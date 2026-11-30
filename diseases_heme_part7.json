@@ -1,0 +1,597 @@
+{
+ "packageId": "diseases-heme-part7",
+ "packageVersion": "7.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 21,
+ "records": [
+  {
+   "id": "dis-leukemia-plasma",
+   "nameAr": "ابيضاض الدم البلازمي",
+   "nameEn": "Plasma Cell Leukemia",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-bleeding",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-electrophoresis",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-bortezomib"
+   ],
+   "redFlagIds": [],
+   "definition": "ابيضاض بلازمي نادر.",
+   "treatmentSummary": "بورتيزوميب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-myeloma-active",
+   "nameAr": "الورم النقوي النشط",
+   "nameEn": "Active Myeloma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-fatigue",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-electrophoresis",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-bortezomib",
+    "drug-lenalidomide",
+    "drug-dexamethasone"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم نقوي نشط.",
+   "treatmentSummary": "بورتيزوميب، ليناليدوميد.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-myeloma-relapsed",
+   "nameAr": "الورم النقوي المنتكس",
+   "nameEn": "Relapsed Myeloma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-electrophoresis",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-carfilzomib",
+    "drug-pomalidomide"
+   ],
+   "redFlagIds": [],
+   "definition": "انتكاسة الورم النقوي.",
+   "treatmentSummary": "كارفيلزوميب، بوماليدوميد.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-amyloid-aa",
+   "nameAr": "الداء النشواني AA",
+   "nameEn": "AA Amyloidosis",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-edema",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-crp"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "أميلويد AA ثانوي.",
+   "treatmentSummary": "علاج السبب (التهاب مزمن).",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nk-cell",
+   "nameAr": "ابيضاض NK",
+   "nameEn": "NK Leukemia",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-flow-cytometry"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ابيضاض NK.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cmml-2",
+   "nameAr": "لوكيميا نقوية مزمنة",
+   "nameEn": "CMML",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-azacitidine"
+   ],
+   "redFlagIds": [],
+   "definition": "لوكيميا نقوية مزمنة.",
+   "treatmentSummary": "أزاسيتيدين.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-juvenile-cml",
+   "nameAr": "لوكيميا نقوية مزمنة يافعة",
+   "nameEn": "Juvenile CML",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-bcr-abl"
+   ],
+   "drugIds": [
+    "drug-imatinib"
+   ],
+   "redFlagIds": [],
+   "definition": "CML في الأطفال.",
+   "treatmentSummary": "إيماتينيب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cel",
+   "nameAr": "ابيضاض الخلايا القاعدية",
+   "nameEn": "Chronic Eosinophilic Leukemia",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-rash",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-pdgf"
+   ],
+   "drugIds": [
+    "drug-imatinib"
+   ],
+   "redFlagIds": [],
+   "definition": "لوكيميا يوزينية.",
+   "treatmentSummary": "إيماتينيب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cel-hypereo",
+   "nameAr": "فرط الحمضات",
+   "nameEn": "Hypereosinophilic Syndrome",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-dyspnea",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-fip1l1"
+   ],
+   "drugIds": [
+    "drug-imatinib"
+   ],
+   "redFlagIds": [],
+   "definition": "فرط الحمضات.",
+   "treatmentSummary": "إيماتينيب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "اضطرابات الصفائح والخلايا",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mastocytosis-adv",
+   "nameAr": "كثرة الخلايا البدينة المتقدمة",
+   "nameEn": "Advanced Mastocytosis",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-abdominal-pain"
+   ],
+   "testIds": [
+    "test-tryptase",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-midostaurin"
+   ],
+   "redFlagIds": [],
+   "definition": "كثرة بدينة متقدمة.",
+   "treatmentSummary": "ميدوستورين.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hlh-adult",
+   "nameAr": "لمفوما البلعمة عند البالغين",
+   "nameEn": "Adult HLH",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fever",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ferritin",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-dexamethasone",
+    "drug-etoposide"
+   ],
+   "redFlagIds": [],
+   "definition": "HLH عند البالغين.",
+   "treatmentSummary": "كورتيزون، إيتوبوسيد.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hlh-familial",
+   "nameAr": "HLH العائلي",
+   "nameEn": "Familial HLH",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-fever",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ferritin",
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-dexamethasone",
+    "drug-etoposide"
+   ],
+   "redFlagIds": [],
+   "definition": "HLH عائلي في الأطفال.",
+   "treatmentSummary": "كورتيزون، إيتوبوسيد.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lch-multi",
+   "nameAr": "داء لانغرهانس متعدد",
+   "nameEn": "Multisystem LCH",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-mri"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-vinblastine"
+   ],
+   "redFlagIds": [],
+   "definition": "LCH متعدد الأجهزة.",
+   "treatmentSummary": "كورتيزون، فينكريستين.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lch-pulmonary",
+   "nameAr": "LCH الرئوي",
+   "nameEn": "Pulmonary LCH",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-cough",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-balg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "LCH في الرئة.",
+   "treatmentSummary": "إقلاع تدخين، كورتيزون.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hemangioma",
+   "nameAr": "الورم الوعائي",
+   "nameEn": "Hemangioma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-propranolol"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم وعائي حميد.",
+   "treatmentSummary": "بروبرانولول.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Vascular",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-kaposiform",
+   "nameAr": "الورم الوعائي الكابوسي",
+   "nameEn": "Kaposiform Hemangioendothelioma",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash",
+    "sym-bleeding",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-sirolimus"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم وعائي نادر.",
+   "treatmentSummary": "سيروليموس.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Vascular",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-kaposi",
+   "nameAr": "ساركوما كابوزي",
+   "nameEn": "Kaposi Sarcoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin",
+    "test-hiv-elisa"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ساركوما مرتبطة بـ HIV.",
+   "treatmentSummary": "ART، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Derm/Vascular",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-angiosarcoma",
+   "nameAr": "ساركوما وعائية",
+   "nameEn": "Angiosarcoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-paclitaxel"
+   ],
+   "redFlagIds": [],
+   "definition": "ساركوما وعائية.",
+   "treatmentSummary": "جراحة، باكليتاكسيل.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Vascular",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-synovial",
+   "nameAr": "ساركوما زليلية",
+   "nameEn": "Synovial Sarcoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-ifosfamide"
+   ],
+   "redFlagIds": [],
+   "definition": "ساركوما زليلية.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - MSK",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-liposarcoma",
+   "nameAr": "ساركوما شحمية",
+   "nameEn": "Liposarcoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ساركوما شحمية.",
+   "treatmentSummary": "جراحة.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - MSK",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-rhabdomyosarcoma",
+   "nameAr": "ساركوما عضلية",
+   "nameEn": "Rhabdomyosarcoma",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-vincristine"
+   ],
+   "redFlagIds": [],
+   "definition": "ساركوما عضلية في الأطفال.",
+   "treatmentSummary": "كيميائي، جراحة.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - MSK",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  }
+ ]
+}

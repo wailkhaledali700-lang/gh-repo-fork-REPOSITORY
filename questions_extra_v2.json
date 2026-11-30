@@ -1,0 +1,372 @@
+{
+  "packageId": "questions-extra-v2",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "questions",
+  "recordCount": 25,
+  "records": [
+    {
+      "id": "q-eye-1",
+      "questionAr": "هل يوجد احمرار في العين مع إفرازات صديدية؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-visual-disturbance",
+        "sym-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": []
+      }
+    },
+    {
+      "id": "q-eye-2",
+      "questionAr": "هل يوجد ألم شديد ومفاجئ في العين مع رؤية هالات حول الضوء؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-visual-disturbance",
+        "sym-headache"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 احتمالية جلوكوما حادة (المياه الزرقاء). طوارئ عيون فوراً.",
+        "prioritizeDiseases": [
+          "dis-glaucoma"
+        ]
+      }
+    },
+    {
+      "id": "q-eye-3",
+      "questionAr": "هل هناك فقدان مفاجئ للرؤية في عين واحدة؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-visual-disturbance"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 احتمالية انسداد الشريان الشبكي أو سكتة. طوارئ.",
+        "prioritizeDiseases": []
+      }
+    },
+    {
+      "id": "q-ear-1",
+      "questionAr": "هل هناك طنين مستمر في الأذن مصحوب بفقدان السمع؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-hearing-loss"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-otitis"
+        ]
+      }
+    },
+    {
+      "id": "q-ear-2",
+      "questionAr": "هل يوجد ألم في الأذن مع خروج إفرازات منها؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-ear-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-otitis"
+        ]
+      }
+    },
+    {
+      "id": "q-ent-1",
+      "questionAr": "هل يوجد ألم شديد في الحلق مع صعوبة في البلع؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-sore-throat"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-tonsillitis"
+        ]
+      }
+    },
+    {
+      "id": "q-ent-2",
+      "questionAr": "هل يوجد انسداد في الأنف مع صداع يزداد عند الانحناء للأمام؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-nasal-congestion",
+        "sym-headache"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-sinusitis"
+        ]
+      }
+    },
+    {
+      "id": "q-obgyn-1",
+      "questionAr": "هل هناك نزيف مهبلي غير طبيعي (بين الدورات أو بعد الجماع)؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-bleeding"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-fibroids",
+          "dis-endometriosis"
+        ]
+      }
+    },
+    {
+      "id": "q-obgyn-2",
+      "questionAr": "هل يوجد ألم شديد في الحوض أثناء الدورة الشهرية لا يستجيب للمسكنات؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-abdominal-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-endometriosis"
+        ]
+      }
+    },
+    {
+      "id": "q-obgyn-3",
+      "questionAr": "هل هناك إفرازات مهبلية غير طبيعية مع حكة أو رائحة كريهة؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-itching",
+        "sym-dysuria"
+      ],
+      "onYes": {
+        "message": "يرجح التهاب مهبلي (بكتيري أو فطري)."
+      }
+    },
+    {
+      "id": "q-endo-1",
+      "questionAr": "هل هناك زيادة في الوزن، جفاف في الجلد، وإمساك؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-weight-gain",
+        "sym-constipation"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-hypothyroid"
+        ]
+      }
+    },
+    {
+      "id": "q-endo-2",
+      "questionAr": "هل يوجد خفقان، فقدان وزن غير مبرر، وتعرق زائد؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-palpitations",
+        "sym-weight-loss",
+        "sym-night-sweats"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-hyperthyroid"
+        ]
+      }
+    },
+    {
+      "id": "q-endo-3",
+      "questionAr": "هل يعاني المريض من عطش شديد وكثرة في التبول؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-frequency"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-dm1",
+          "dis-dm2"
+        ]
+      }
+    },
+    {
+      "id": "q-peds-1",
+      "questionAr": "هل الطفل يعاني من جفاف (قلة التبول، جفاف الفم، بكاء بلا دموع)؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-diarrhea",
+        "sym-vomiting",
+        "sym-fever"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 خطر جفاف عند الطفل. سوائل وريدية عاجلة أو محلول معالجة الجفاف."
+      }
+    },
+    {
+      "id": "q-peds-2",
+      "questionAr": "هل يعاني الطفل من سعال نباحي (يشبه نباح الكلب)؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-cough"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-croup"
+        ]
+      }
+    },
+    {
+      "id": "q-gen-1",
+      "questionAr": "هل الألم في المفاصل يزداد مع الحركة ويخف بالراحة؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-joint-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-oa"
+        ]
+      }
+    },
+    {
+      "id": "q-gen-2",
+      "questionAr": "هل يوجد صعوبة في البلع مصحوبة بنقص في الوزن؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dysphagia",
+        "sym-weight-loss"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 يجب استبعاد ورم المريء. منظار علوي عاجل.",
+        "prioritizeDiseases": []
+      }
+    },
+    {
+      "id": "q-gen-3",
+      "questionAr": "هل هناك تنميل في الأطراف (اليدين والقدمين) كأنها إبر؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-numbness"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-neuropathy",
+          "dis-dm2"
+        ]
+      }
+    },
+    {
+      "id": "q-gen-4",
+      "questionAr": "هل يوجد توتر مستمر وصعوبة في النوم؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-fatigue"
+      ],
+      "onYes": {
+        "prioritizeDiseases": []
+      }
+    },
+    {
+      "id": "q-gen-5",
+      "questionAr": "هل تعاني المريضة من هبات حرارية وتعرق ليلي (سن اليأس)؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-night-sweats"
+      ],
+      "onYes": {
+        "message": "يرجح أعراض سن اليأس."
+      }
+    },
+    {
+      "id": "q-gen-6",
+      "questionAr": "هل هناك حمى وتعرق ليلي مع فقدان وزن كبير؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-fever",
+        "sym-night-sweats",
+        "sym-weight-loss"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-tb"
+        ]
+      }
+    },
+    {
+      "id": "q-gen-7",
+      "questionAr": "هل يوجد دم في البول؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-hematuria"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-uti",
+          "dis-kidney-stones"
+        ]
+      }
+    },
+    {
+      "id": "q-gen-8",
+      "questionAr": "هل هناك ألم في الظهر مع حمى؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-back-pain",
+        "sym-fever"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-pyelonephritis",
+          "dis-osteomyelitis"
+        ]
+      }
+    },
+    {
+      "id": "q-gen-9",
+      "questionAr": "هل يوجد ألم في البطن مع إسهال مستمر لأكثر من أسبوع؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-abdominal-pain",
+        "sym-diarrhea"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-ibs",
+          "dis-crohn",
+          "dis-uc"
+        ]
+      }
+    },
+    {
+      "id": "q-gen-10",
+      "questionAr": "هل يتعرض المريض للسقوط المتكرر (أكثر من مرتين في السنة)؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dizziness",
+        "sym-weakness"
+      ],
+      "onYes": {
+        "message": "يستدعي تقييم خطر السقوط (أدوية، نظر، توازن، هشاشة)."
+      }
+    }
+  ]
+}

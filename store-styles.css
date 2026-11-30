@@ -1,0 +1,57 @@
+/* =========================================================
+   store-styles.css — V17.7.3
+   مستخرج من installStyles() داخل الملف الأصلي
+   - هذا هو ملف الستايل الوحيد. لا تضع CSS داخل JS بعد الآن
+   - يُحمّل بعد ملف الستايل الأساسي V7.1 وقبل أي Patch
+   - كل الكلاسات محفوظة كما هي: .store-v172-grid / .store-v172-card / .record-row
+   - الثيم الداكن V9.2 DARK FIX محفوظ هنا بالكامل
+   ========================================================= */
+
+.store-v172-grid, .record-list.store-v172-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; flex-direction: unset !important; }
+.store-v172-card { display: flex !important; flex-direction: row !important; align-items: center !important; justify-content: flex-start !important; gap: 12px !important; min-height: 78px !important; height: auto !important; padding: 12px !important; border: 1px solid var(--border) !important; border-radius: 16px !important; background: var(--card) !important; text-align: right !important; cursor: pointer; color: inherit; box-shadow: 0 2px 8px rgba(0,0,0,.25) !important; }
+.store-v172-card:active { transform: scale(.98); }
+.store-v172-card .store-v172-icon { flex: 0 0 44px !important; width: 44px !important; height: 44px !important; display: flex !important; align-items: center !important; justify-content: center !important; font-size: 22px !important; border-radius: 13px !important; margin: 0 !important; border: 0 !important; background: var(--surface-muted) !important; }
+.store-v172-card .store-v172-copy { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.store-v172-card .store-v172-title { font-weight: 800; font-size: 14px !important; line-height: 1.4 !important; }
+.store-v172-card .store-v172-count { display: inline-flex !important; margin-top: 0 !important; font-size: 11px !important; font-weight: 700 !important; color: #99f6e4 !important; background: var(--primary-light) !important; border: 1px solid var(--border) !important; padding: 3px 8px !important; border-radius: 999px !important; opacity: 1 !important; }
+.store-v172-card .store-v172-subs { font-size: 11px; color: var(--muted); line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.store-v172-card:nth-child(6n+1) .store-v172-icon { background: #4a1a24 !important; }
+.store-v172-card:nth-child(6n+2) .store-v172-icon { background: #172f50 !important; }
+.store-v172-card:nth-child(6n+3) .store-v172-icon { background: #123b32 !important; }
+.store-v172-card:nth-child(6n+4) .store-v172-icon { background: #44351a !important; }
+.store-v172-card:nth-child(6n+5) .store-v172-icon { background: #2e1a4a !important; }
+.store-v172-card:nth-child(6n+6) .store-v172-icon { background: #3a2a0a !important; }
+.store-v172-toolbar, .store-v172-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 12px 0; }
+.store-v172-crumbs { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 12px 0; font-size: 13px; }
+.store-v172-crumbs button { border: 0; background: transparent; color: var(--primary); cursor: pointer; padding: 4px; }
+.store-v172-actions button, .store-v172-pagination button { padding: 8px 12px; border-radius: 9px; border: 1px solid var(--border-color, rgba(148,163,184,.3)); background: transparent; color: inherit; cursor: pointer; }
+.store-v172-actions button.active, .store-v172-pagination button.active { background: var(--primary); color: var(--on-primary, #06251f); font-weight: 800; }
+.store-v172-empty { padding: 28px 12px; text-align: center; opacity: .7; }
+.record-list { display: flex; flex-direction: column; gap: 12px; }
+.record-row { display: flex; align-items: flex-start; gap: 13px; width: 100%; text-align: right; padding: 14px; border: 1px solid var(--border); border-radius: 16px; background: var(--card); box-shadow: 0 2px 8px rgba(0,0,0,.25); cursor: pointer; position: relative; overflow: hidden; }
+.record-row::before { content: ""; position: absolute; top: 0; bottom: 0; right: 0; width: 4px; background: linear-gradient(180deg, var(--primary), var(--info)); }
+.record-row .record-icon { flex: 0 0 48px; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; font-size: 24px; background: var(--primary-light); border-radius: 14px; }
+.record-row .record-copy { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.record-row .record-tag { display: inline-flex; align-self: flex-start; font-size: 11px; font-weight: 700; color: #99f6e4; background: var(--primary-light); border: 1px solid var(--border); padding: 3px 9px; border-radius: 999px; }
+.record-row .record-copy strong { font-size: 15px; line-height: 1.5; color: var(--text); }
+.record-row .record-copy small { font-size: 12px; line-height: 1.6; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.record-row .record-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 2px; }
+.record-row .record-more { font-size: 12px; font-weight: 700; color: var(--primary); }
+.store-v172-pagination { display: flex; justify-content: center; flex-wrap: wrap; gap: 5px; margin-top: 15px; }
+.store-v172-pagination button { min-width: 34px; }
+@media(max-width:360px) { .store-v172-grid, .record-list.store-v172-grid { grid-template-columns: 1fr 1fr !important; gap: 8px !important; } .store-v172-card { padding: 10px !important; min-height: 72px !important; } }
+.dev-drug-box, .dev-disease-box, .dev-hybrid-box { margin: 12px 0; padding: 14px; border: 1px solid var(--border); border-radius: 16px; background: var(--primary-light); }
+.dev-drug-box h3, .dev-disease-box h3, .dev-hybrid-box h3 { margin: 0 0 8px; font-size: 15px; }
+.dev-drug-row { padding: 8px 0; border-top: 1px solid var(--border); font-size: 13px; line-height: 1.6; }
+.dev-drug-row strong { color: var(--text); }
+.dev-advantage { display: inline-block; margin-top: 4px; padding: 3px 8px; border-radius: 999px; background: var(--warning-bg); border: 1px solid var(--border); font-size: 11px; font-weight: 700; color: var(--warning-text); }
+.dev-note { font-size: 11px; color: var(--muted); margin: 8px 0 0; }
+.welcome-card-large, .hero-welcome, [data-welcome-large] { display: none !important; }
+.add-btn-visible, [data-add-visible] { display: none !important; }
+.diagnosis-btn ~ .diagnosis-btn, [data-diagnosis] ~ [data-diagnosis] { display: none !important; }
+.store-v172.is-subscreen .store-v172-actions,
+.store-v172.is-subscreen .store-v172-toolbar,
+.store-v172.is-subscreen .page-top > h1,
+.store-v172.is-subscreen .page-top > span { display: none !important; }
+.store-v172.is-subscreen .page-top { margin-bottom: 8px !important; padding-bottom: 6px !important; border-bottom: none !important; }
+.store-v172.is-subscreen .store-v172-crumbs { display: flex !important; margin: 4px 0 10px !important; font-size: 12.5px; }

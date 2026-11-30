@@ -1,0 +1,854 @@
+{
+ "packageId": "diseases-neuro-part6",
+ "packageVersion": "6.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 29,
+ "records": [
+  {
+   "id": "dis-encephalopathy-metabolic",
+   "nameAr": "الاعتلال الدماغي الاستقلابي",
+   "nameEn": "Metabolic Encephalopathy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-seizure",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-electrolytes",
+    "test-glucose",
+    "test-abg",
+    "test-ammonia"
+   ],
+   "drugIds": [
+    "drug-dextrose",
+    "drug-thiamine"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "خلل دماغي بسبب اضطراب استقلابي.",
+   "treatmentSummary": "تصحيح السبب، ثيامين، جلوكوز.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-wernicke",
+   "nameAr": "اعتلال فيرنيك الدماغي",
+   "nameEn": "Wernicke Encephalopathy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-vitamin-b1",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-thiamine"
+   ],
+   "redFlagIds": [],
+   "definition": "نقص ثيامين (B1) يسبب اعتلالاً دماغياً.",
+   "treatmentSummary": "ثيامين وريدي عاجل.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الخرف والاضطرابات المعرفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-korsakoff",
+   "nameAr": "متلازمة كورساكوف",
+   "nameEn": "Korsakoff Syndrome",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-memory-loss",
+    "sym-confusion"
+   ],
+   "testIds": [
+    "test-vitamin-b1"
+   ],
+   "drugIds": [
+    "drug-thiamine"
+   ],
+   "redFlagIds": [],
+   "definition": "فقدان ذاكرة بعد فيرنيك (كحول).",
+   "treatmentSummary": "ثيامين، دعم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الخرف والاضطرابات المعرفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-uremic-encephalopathy",
+   "nameAr": "الاعتلال الدماغي اليوريمي",
+   "nameEn": "Uremic Encephalopathy",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-fatigue",
+    "sym-seizure"
+   ],
+   "testIds": [
+    "test-kidney",
+    "test-electrolytes"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "اعتلال دماغي بسبب الفشل الكلوي.",
+   "treatmentSummary": "غسيل كلوي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hyponatremia-neuro",
+   "nameAr": "الاعتلال الدماغي بنقص الصوديوم",
+   "nameEn": "Hyponatremic Encephalopathy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-seizure"
+   ],
+   "testIds": [
+    "test-electrolytes",
+    "test-osmolality"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "اعتلال دماغي بسبب نقص صوديوم.",
+   "treatmentSummary": "تصحيح تدريجي للصوديوم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypercalcemia-neuro",
+   "nameAr": "الاعتلال الدماغي بفرط الكالسيوم",
+   "nameEn": "Hypercalcemic Encephalopathy",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-calcium",
+    "test-pth"
+   ],
+   "drugIds": [
+    "drug-zoledronic-acid"
+   ],
+   "redFlagIds": [],
+   "definition": "اعتلال دماغي بفرط كالسيوم.",
+   "treatmentSummary": "سوائل، زوليدرونيك.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sepsis-encephalopathy",
+   "nameAr": "الاعتلال الدماغي الإنتاني",
+   "nameEn": "Sepsis-Associated Encephalopathy",
+   "specialtyId": "spec-critical-care",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-fever",
+    "sym-fast-heart-rate"
+   ],
+   "testIds": [
+    "test-lactate",
+    "test-blood-culture",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone",
+    "drug-norepinephrine-noradrenaline"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "خلل دماغي بسبب الإنتان.",
+   "treatmentSummary": "علاج الإنتان، دعم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypoglycemic-encephalopathy",
+   "nameAr": "الاعتلال الدماغي بنقص السكر",
+   "nameEn": "Hypoglycemic Encephalopathy",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-seizure",
+    "sym-syncope"
+   ],
+   "testIds": [
+    "test-glucose"
+   ],
+   "drugIds": [
+    "drug-dextrose"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "خلل دماغي بسبب هبوط سكر.",
+   "treatmentSummary": "جلوكوز فوري.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypoxic-encephalopathy",
+   "nameAr": "الاعتلال الدماغي بنقص الأكسجة",
+   "nameEn": "Hypoxic-Ischemic Encephalopathy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-syncope",
+    "sym-seizure"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-abg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "تلف دماغي بسبب نقص أكسجة.",
+   "treatmentSummary": "دعم، تبريد في المواليد.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-encephalitis-autoimmune",
+   "nameAr": "التهاب الدماغ المناعي",
+   "nameEn": "Autoimmune Encephalitis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-seizure",
+    "sym-confusion",
+    "sym-memory-loss"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-lumbar-puncture",
+    "test-antibodies"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone",
+    "drug-ivig"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "التهاب دماغي مناعي.",
+   "treatmentSummary": "كورتيزون، IVIG، بلازمافيريس.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-limbic-encephalitis",
+   "nameAr": "التهاب الدماغ الحوفي",
+   "nameEn": "Limbic Encephalitis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-seizure",
+    "sym-memory-loss",
+    "sym-confusion"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-antibodies"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "التهاب مناعي في النظام الحوفي.",
+   "treatmentSummary": "كورتيزون، IVIG.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-morvan",
+   "nameAr": "متلازمة مورفان",
+   "nameEn": "Morvan Syndrome",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-seizure",
+    "sym-confusion",
+    "sym-tremor"
+   ],
+   "testIds": [
+    "test-emg",
+    "test-antibodies"
+   ],
+   "drugIds": [
+    "drug-ivig"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "متلازمة مناعية عصبية.",
+   "treatmentSummary": "IVIG، بلازمافيريس.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الحركة والتنكس",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-stiff-person",
+   "nameAr": "متلازمة الشخص المتصلب",
+   "nameEn": "Stiff Person Syndrome",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-myalgia",
+    "sym-tremor"
+   ],
+   "testIds": [
+    "test-gad-antibodies",
+    "test-emg"
+   ],
+   "drugIds": [
+    "drug-diazepam",
+    "drug-ivig"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض مناعي يسبب تيبساً عضلياً.",
+   "treatmentSummary": "ديازيبام، IVIG.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الحركة والتنكس",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-bickerstaff",
+   "nameAr": "التهاب جذع الدماغ بيكرستاف",
+   "nameEn": "Bickerstaff Encephalitis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-confusion",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-antibodies"
+   ],
+   "drugIds": [
+    "drug-ivig"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب مناعي في جذع الدماغ.",
+   "treatmentSummary": "IVIG، بلازمافيريس.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neuromyelitis",
+   "nameAr": "التهاب النخاع الشامل",
+   "nameEn": "Transverse Myelitis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-numbness",
+    "sym-incontinence"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-lumbar-puncture"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في الحبل الشوكي.",
+   "treatmentSummary": "كورتيزون وريدي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ms-progressive",
+   "nameAr": "التصلب المتعدد التقدمي",
+   "nameEn": "Progressive MS",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-mri-spine"
+   ],
+   "drugIds": [
+    "drug-ocrelizumab"
+   ],
+   "redFlagIds": [],
+   "definition": "شكل تقدمي من التصلب المتعدد.",
+   "treatmentSummary": "أوكريليزوماب.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-gbs-miller-fisher",
+   "nameAr": "متلازمة ميلر-فيشر",
+   "nameEn": "Miller Fisher Syndrome",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-weakness",
+    "sym-dizziness"
+   ],
+   "testIds": [
+    "test-gq1b-antibodies",
+    "test-lumbar-puncture"
+   ],
+   "drugIds": [
+    "drug-ivig"
+   ],
+   "redFlagIds": [],
+   "definition": "شكل من غيلان-باريه مع شلل العين.",
+   "treatmentSummary": "IVIG، بلازمافيريس.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-bickerstaff-brainstem",
+   "nameAr": "التهاب جذع الدماغ المناعي",
+   "nameEn": "Brainstem Encephalitis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-ivig"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب مناعي في جذع الدماغ.",
+   "treatmentSummary": "IVIG، كورتيزون.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-opsoclonus",
+   "nameAr": "متلازمة الرمع العيني العضلي",
+   "nameEn": "Opsoclonus-Myoclonus",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-tremor",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-antibodies"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "حركات عينية سريعة مع رجفات.",
+   "treatmentSummary": "كورتيزون، علاج الورم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الحركة والتنكس",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tumor-lumbosacral",
+   "nameAr": "أورام الضفيرة القطنية",
+   "nameEn": "Lumbosacral Plexus Tumor",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "أورام في الضفيرة القطنية.",
+   "treatmentSummary": "جراحة، إشعاع.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-spinal-tumor",
+   "nameAr": "أورام الحبل الشوكي",
+   "nameEn": "Spinal Cord Tumor",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-weakness",
+    "sym-numbness"
+   ],
+   "testIds": [
+    "test-mri-spine"
+   ],
+   "drugIds": [
+    "drug-dexamethasone"
+   ],
+   "redFlagIds": [],
+   "definition": "أورام في الحبل الشوكي.",
+   "treatmentSummary": "جراحة، إشعاع.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-syrinx",
+   "nameAr": "التكهف النخاعي",
+   "nameEn": "Syringomyelia",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-spine"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تكهف في النخاع الشوكي.",
+   "treatmentSummary": "جراحة إذا تقدم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "تشوهات خلقية والحبل الشوكي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dural-avf",
+   "nameAr": "الناسور الشرياني الوريدي الجافي",
+   "nameEn": "Dural AV Fistula",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-numbness",
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-angiography"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ناسور شرياني وريدي في الجافية.",
+   "treatmentSummary": "قسطرة أو جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "تشوهات خلقية والحبل الشوكي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-spinal-avm",
+   "nameAr": "تشوه شرياني وريدي شوكي",
+   "nameEn": "Spinal AVM",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-weakness",
+    "sym-numbness"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-angiography"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تشوه شرياني وريدي في النخاع.",
+   "treatmentSummary": "قسطرة، جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "تشوهات خلقية والحبل الشوكي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-epidural-abscess",
+   "nameAr": "خراج فوق الجافية الشوكي",
+   "nameEn": "Spinal Epidural Abscess",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-fever",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-cbc",
+    "test-blood-culture"
+   ],
+   "drugIds": [
+    "drug-vancomycin",
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [
+    "rf-incontinence"
+   ],
+   "definition": "خراج فوق الجافية الشوكي، طارئ.",
+   "treatmentSummary": "مضادات حيوية، جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-discitis",
+   "nameAr": "التهاب القرص الفقري",
+   "nameEn": "Discitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-cbc",
+    "test-esr"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في القرص الفقري.",
+   "treatmentSummary": "مضادات حيوية طويلة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vertebral-osteomyelitis",
+   "nameAr": "التهاب الفقار والنقي",
+   "nameEn": "Vertebral Osteomyelitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-esr",
+    "test-crp",
+    "test-blood-culture"
+   ],
+   "drugIds": [
+    "drug-vancomycin"
+   ],
+   "redFlagIds": [
+    "rf-incontinence"
+   ],
+   "definition": "عدوى في الفقرات.",
+   "treatmentSummary": "مضادات حيوية طويلة، جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-spinal-stenosis",
+   "nameAr": "تضيق القناة الشوكية",
+   "nameEn": "Spinal Stenosis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-weakness",
+    "sym-numbness"
+   ],
+   "testIds": [
+    "test-mri-spine"
+   ],
+   "drugIds": [
+    "drug-pregabalin"
+   ],
+   "redFlagIds": [
+    "rf-incontinence"
+   ],
+   "definition": "تضيق في القناة الشوكية.",
+   "treatmentSummary": "علاج طبيعي، جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "تشوهات خلقية والحبل الشوكي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-spondylolisthesis",
+   "nameAr": "انزلاق الفقار",
+   "nameEn": "Spondylolisthesis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-xray-spine",
+    "test-mri-spine"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "انزلاق فقرة على أخرى.",
+   "treatmentSummary": "علاج طبيعي، جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "تشوهات خلقية والحبل الشوكي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  }
+ ]
+}

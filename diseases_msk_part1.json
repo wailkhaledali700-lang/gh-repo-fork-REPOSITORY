@@ -1,0 +1,178 @@
+{
+ "packageId": "diseases-msk-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 6,
+ "records": [
+  {
+   "id": "dis-oa",
+   "nameAr": "خشونة المفاصل (الفصال)",
+   "nameEn": "Osteoarthritis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-localized-swelling",
+    "sym-morning-stiffness",
+    "sym-weakness"
+   ],
+   "definition": "تآكل في الغضروف المفصلي مع تقدم العمر أو الإجهاد.",
+   "diagnosis": "X-ray",
+   "treatment": "مسكنات، علاج طبيعي.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "التهاب المفاصل وأمراض المفاصل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true,
+   "testIds": [
+    "test-xray-joint",
+    "test-mri-joint"
+   ],
+   "drugIds": [
+    "drug-paracetamol",
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "treatmentSummary": "مسكنات، علاج طبيعي، جراحة."
+  },
+  {
+   "id": "dis-fracture",
+   "nameAr": "الكسور",
+   "nameEn": "Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "definition": "كسر في العظام.",
+   "diagnosis": "X-ray",
+   "treatment": "تجبير، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العظام والكسور والعدوى العظمية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fibromyalgia",
+   "nameAr": "الفيبروميالجيا",
+   "nameEn": "Fibromyalgia",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-myalgia",
+    "sym-fatigue"
+   ],
+   "definition": "ألم عضلي هيكلي مزمن منتشر.",
+   "diagnosis": "Clinical",
+   "treatment": "تمارين، أدوية للأعصاب.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true,
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-pregabalin",
+    "drug-duloxetine",
+    "drug-amitriptyline"
+   ],
+   "redFlagIds": [],
+   "treatmentSummary": "بريجابالين، دولوكسيتين."
+  },
+  {
+   "id": "dis-lupus",
+   "nameAr": "الذئبة الحمراء",
+   "nameEn": "SLE",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-joint-pain",
+    "sym-fatigue"
+   ],
+   "definition": "مرض مناعي جهازي.",
+   "diagnosis": "ANA, Anti-dsDNA",
+   "treatment": "هيدروكسي كلوروكين.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-as",
+   "nameAr": "التهاب الفقار المقسط",
+   "nameEn": "Ankylosing Spondylitis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-morning-stiffness"
+   ],
+   "definition": "التهاب مزمن في العمود الفقري.",
+   "diagnosis": "X-ray, HLA-B27",
+   "treatment": "بيولوجيكس، تمارين.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العمود الفقري",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true,
+   "testIds": [
+    "test-hla-b27",
+    "test-mri-spine",
+    "test-esr"
+   ],
+   "drugIds": [
+    "drug-naproxen",
+    "drug-adalimumab"
+   ],
+   "redFlagIds": [],
+   "treatmentSummary": "NSAIDs، بيولوجيكس."
+  },
+  {
+   "id": "dis-carpal",
+   "nameAr": "متلازمة النفق الرسغي",
+   "nameEn": "Carpal Tunnel Syndrome",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "definition": "ضغط على العصب المتوسط في wrist.",
+   "diagnosis": "EMG",
+   "treatment": "جبيرة، جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true,
+   "testIds": [
+    "test-emg"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "treatmentSummary": "جبيرة ليلية، كورتيزون موضعي، جراحة."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "packageId": "interactions-extra-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "drugInteractions",
+  "recordCount": 8,
+  "records": [
+    { "id": "int-ex-1", "nameAr": "الوارفارين مع الميترونيدازول", "nameEn": "Warfarin + Metronidazole", "severity": "عالية جداً", "description": "زيادة حادة في تأثير الوارفارين وخطر النزيف." },
+    { "id": "int-ex-2", "nameAr": "الوارفارين مع التتراسيكلين", "nameEn": "Warfarin + Tetracycline", "severity": "عالية", "description": "زيادة INR وخطر النزيف." },
+    { "id": "int-ex-3", "nameAr": "الستاتين مع الأزول antifungals", "nameEn": "Statins + Azole Antifungals", "severity": "عالية", "description": "زيادة خطر اعتلال العضلات الربيدي." },
+    { "id": "int-ex-4", "nameAr": "مثبطات MAOI مع السيروتونين", "nameEn": "MAOIs + SSRIs", "severity": "عالية جداً (ممنوع)", "description": "خطر متلازمة السيروتونين القاتلة." },
+    { "id": "int-ex-5", "nameAr": "الديجوكسين مع الفوروسيميد", "nameEn": "Digoxin + Furosemide", "severity": "متوسطة", "description": "نقص بوتاسيوم الدم يزيد سمية الديجوكسين." },
+    { "id": "int-ex-6", "nameAr": "الليثيوم مع مضادات الالتهاب اللاستيرويدية", "nameEn": "Lithium + NSAIDs", "severity": "عالية", "description": "زيادة سمية الليثيوم." },
+    { "id": "int-ex-7", "nameAr": "البيتا بلوكرز مع الأنسولين", "nameEn": "Beta-blockers + Insulin", "severity": "متوسطة", "description": "قد تحجب أعراض هبوط السكر." },
+    { "id": "int-ex-8", "nameAr": "الكلاريثرومايسين مع الدومبيريدون", "nameEn": "Clarithromycin + Domperidone", "severity": "عالية جداً", "description": "خطر اضطراب نظم القلب (QT prolongation)." }
+  ]
+}

@@ -1,0 +1,896 @@
+{
+  "packageId": "diseases-respiratory-v3",
+  "packageVersion": "3.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 28,
+  "records": [
+    {
+      "id": "dis-asthma",
+      "nameAr": "الربو",
+      "nameEn": "Asthma",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-wheezing",
+        "sym-cough",
+        "sym-chest-pain"
+      ],
+      "testIds": [
+        "test-spirometry",
+        "test-ige",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-salbutamol",
+        "drug-budesonide",
+        "drug-montelukast",
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "التهاب مزمن في الشعب الهوائية يسبب نوبات ضيق تنفس وأزيز.",
+      "treatmentSummary": "بخاخات SABA عند الحاجة، كورتيزون استنشاقي، مضادات لوكوترين.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض مجرى الهواء المزمنة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-copd",
+      "nameAr": "الانسداد الرئوي المزمن",
+      "nameEn": "COPD",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-cough",
+        "sym-wheezing",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-spirometry",
+        "test-chest-xray",
+        "test-abg"
+      ],
+      "drugIds": [
+        "drug-salbutamol",
+        "drug-tiotropium",
+        "drug-budesonide",
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe",
+        "rf-cyanosis"
+      ],
+      "definition": "مرض رئوي مزمن يسبب انسداداً في مجرى الهواء.",
+      "treatmentSummary": "بخاخات LAMA و LABA، إقلاع عن التدخين، أوكسجين.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض مجرى الهواء المزمنة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-copd-exac",
+      "nameAr": "التفاقم الحاد للـ COPD",
+      "nameEn": "COPD Exacerbation",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-cough",
+        "sym-wheezing"
+      ],
+      "testIds": [
+        "test-abg",
+        "test-chest-xray",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-salbutamol",
+        "drug-prednisolone",
+        "drug-amoxicillin"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe",
+        "rf-cyanosis"
+      ],
+      "definition": "تفاقم حاد في أعراض الانسداد الرئوي.",
+      "treatmentSummary": "بخاخات، كورتيزون، مضادات حيوية، أوكسجين.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض مجرى الهواء المزمنة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pneumonia",
+      "nameAr": "الالتهاب الرئوي",
+      "nameEn": "Pneumonia",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-cough",
+        "sym-dyspnea",
+        "sym-chest-pain"
+      ],
+      "testIds": [
+        "test-chest-xray",
+        "test-cbc",
+        "test-crp",
+        "test-sputum_culture"
+      ],
+      "drugIds": [
+        "drug-amoxicillin",
+        "drug-azithromycin",
+        "drug-ceftriaxone"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe",
+        "rf-cyanosis"
+      ],
+      "definition": "عدوى تصيب الحويصلات الهوائية في الرئة.",
+      "treatmentSummary": "مضادات حيوية، أكسجين، سوائل.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "التهابات الجهاز التنفسي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cap",
+      "nameAr": "الالتهاب الرئوي المكتسب من المجتمع",
+      "nameEn": "Community-Acquired Pneumonia",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-cough",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-chest-xray",
+        "test-cbc",
+        "test-crp"
+      ],
+      "drugIds": [
+        "drug-amoxicillin",
+        "drug-azithromycin",
+        "drug-levofloxacin"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "التهاب رئوي يحدث خارج المستشفى.",
+      "treatmentSummary": "تقييم CURB-65، مضادات حيوية تجريبية.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "التهابات الجهاز التنفسي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-bronchitis",
+      "nameAr": "التهاب الشعب الهوائية الحاد",
+      "nameEn": "Acute Bronchitis",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-cough",
+        "sym-dyspnea",
+        "sym-chest-pain"
+      ],
+      "testIds": [
+        "test-chest-xray",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-salbutamol",
+        "drug-codeine"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب فيروسي في الشعب الهوائية.",
+      "treatmentSummary": "غالباً فيروسي، بخاخات، مسكنات.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض مجرى الهواء المزمنة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-bronchiolitis",
+      "nameAr": "التهاب القصيبات",
+      "nameEn": "Bronchiolitis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cough",
+        "sym-wheezing",
+        "sym-dyspnea",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-chest-xray",
+        "test-pcr"
+      ],
+      "drugIds": [
+        "drug-salbutamol"
+      ],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "عدوى فيروسية تصيب الأطفال < 2 سنة (غالباً RSV).",
+      "treatmentSummary": "دعم، أكسجين، سوائل، لا تفيد المضادات.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض مجرى الهواء المزمنة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pleurisy",
+      "nameAr": "التهاب الجنبة",
+      "nameEn": "Pleurisy",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-cough",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-chest-xray",
+        "test-crp"
+      ],
+      "drugIds": [
+        "drug-ibuprofen"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب في الغشاء المحيط بالرئة.",
+      "treatmentSummary": "مسكنات، علاج السبب.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض الجنب والاسترواح",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pneumothorax",
+      "nameAr": "استرواح الصدر",
+      "nameEn": "Pneumothorax",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-chest-xray"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "تسرب هواء إلى التجويف الجنبي.",
+      "treatmentSummary": "أنبوب صدر، أوكسجين.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض الجنب والاسترواح",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ards",
+      "nameAr": "متلازمة الضائقة التنفسية الحادة",
+      "nameEn": "ARDS",
+      "specialtyId": "spec-critical-care",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-fatigue",
+        "sym-cyanosis"
+      ],
+      "testIds": [
+        "test-abg",
+        "test-chest-xray"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-cyanosis",
+        "rf-dyspnea-severe"
+      ],
+      "definition": "فشل تنفسي حاد مع ارتشاح رئوي.",
+      "treatmentSummary": "تنفس صناعي، علاج السبب.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "اضطرابات التنفس والنوم والطوارئ التنفسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tb",
+      "nameAr": "السل",
+      "nameEn": "Tuberculosis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-cough",
+        "sym-fever",
+        "sym-night-sweats",
+        "sym-weight-loss",
+        "sym-hemoptysis"
+      ],
+      "testIds": [
+        "test-afb",
+        "test-chest-xray",
+        "test-mantoux",
+        "test-pcr"
+      ],
+      "drugIds": [
+        "drug-rifampicin-rifampin",
+        "drug-isoniazid",
+        "drug-pyrazinamide",
+        "drug-ethambutol"
+      ],
+      "redFlagIds": [
+        "rf-hemoptysis"
+      ],
+      "definition": "عدوى بكتيرية مزمنة تصيب الرئتين.",
+      "treatmentSummary": "علاج مركب لـ 6 أشهر على الأقل (RIPE).",
+      "category": "العدوى",
+      "categoryAr": "العدوى",
+      "system": "العدوى",
+      "bodySystem": "العدوى",
+      "subcategory": "عدوى بكتيرية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "infectious",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-covid",
+      "nameAr": "كوفيد-19",
+      "nameEn": "COVID-19",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-fever",
+        "sym-cough",
+        "sym-fatigue",
+        "sym-sore-throat",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-pcr",
+        "test-cbc",
+        "test-crp",
+        "test-d-dimer"
+      ],
+      "drugIds": [
+        "drug-dexamethasone",
+        "drug-azithromycin"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe",
+        "rf-cyanosis"
+      ],
+      "definition": "مرض فيروسي تنفسي يسببه SARS-CoV-2.",
+      "treatmentSummary": "رعاية داعمة، كورتيزون في الحالات الحرجة.",
+      "category": "العدوى",
+      "categoryAr": "العدوى",
+      "system": "العدوى",
+      "bodySystem": "العدوى",
+      "subcategory": "عدوى فيروسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "infectious",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-flu",
+      "nameAr": "الإنفلونزا",
+      "nameEn": "Influenza",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-fever",
+        "sym-cough",
+        "sym-myalgia",
+        "sym-headache"
+      ],
+      "testIds": [
+        "test-pcr",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-oseltamivir",
+        "drug-paracetamol"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "عدوى فيروسية حادة تصيب الجهاز التنفسي.",
+      "treatmentSummary": "أوسيلتاميفير، راحة، سوائل.",
+      "category": "العدوى",
+      "categoryAr": "العدوى",
+      "system": "العدوى",
+      "bodySystem": "العدوى",
+      "subcategory": "عدوى فيروسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "infectious",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-lung-cancer",
+      "nameAr": "سرطان الرئة",
+      "nameEn": "Lung Cancer",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-cough",
+        "sym-hemoptysis",
+        "sym-weight-loss",
+        "sym-dyspnea",
+        "sym-chest-pain"
+      ],
+      "testIds": [
+        "test-ct-chest",
+        "test-cbc"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-hemoptysis"
+      ],
+      "definition": "ورم خبيث في أنسجة الرئة.",
+      "treatmentSummary": "جراحة، كيميائي، إشعاعي، مناعي حسب المرحلة.",
+      "category": "الأورام الصلبة",
+      "categoryAr": "الأورام الصلبة",
+      "system": "الأورام الصلبة",
+      "bodySystem": "الأورام الصلبة",
+      "subcategory": "أورام صلبة - Respiratory",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "oncology",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-sleep-apnea",
+      "nameAr": "انقطاع النفس النومي",
+      "nameEn": "Sleep Apnea",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-headache",
+        "sym-snoring"
+      ],
+      "testIds": [
+        "test-polysomnography"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "توقف التنفس المتكرر أثناء النوم.",
+      "treatmentSummary": "CPAP، إنقاص الوزن.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "اضطرابات التنفس والنوم والطوارئ التنفسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cystic-fibrosis",
+      "nameAr": "التليف الكيسي",
+      "nameEn": "Cystic Fibrosis",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-cough",
+        "sym-dyspnea",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-sweat-chloride",
+        "test-chest-xray"
+      ],
+      "drugIds": [
+        "drug-salbutamol"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض وراثي يؤثر على الرئتين والهضم.",
+      "treatmentSummary": "علاج فيزيائي، إنزيمات بنكرياسية، مضادات حيوية.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض مجرى الهواء المزمنة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-bronchiectasis",
+      "nameAr": "توسع الشعب الهوائية",
+      "nameEn": "Bronchiectasis",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-cough",
+        "sym-dyspnea",
+        "sym-hemoptysis"
+      ],
+      "testIds": [
+        "test-ct-chest",
+        "test-sputum_culture"
+      ],
+      "drugIds": [
+        "drug-azithromycin"
+      ],
+      "redFlagIds": [
+        "rf-hemoptysis"
+      ],
+      "definition": "تلف دائم وتوسع في الشعب الهوائية.",
+      "treatmentSummary": "مضادات حيوية دورية، علاج فيزيائي.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض مجرى الهواء المزمنة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-sinusitis",
+      "nameAr": "التهاب الجيوب الأنفية",
+      "nameEn": "Sinusitis",
+      "specialtyId": "spec-otorhinolaryngology",
+      "symptomIds": [
+        "sym-nasal-congestion",
+        "sym-headache",
+        "sym-fever",
+        "sym-cough"
+      ],
+      "testIds": [
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-amoxicillin",
+        "drug-amoxicillin-clavulanate-augmentin"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب في بطانة الجيوب الأنفية.",
+      "treatmentSummary": "مضادات حيوية، بخاخات أنف، مسكنات.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض مجرى الهواء العلوي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tonsillitis",
+      "nameAr": "التهاب اللوزتين",
+      "nameEn": "Tonsillitis",
+      "specialtyId": "spec-otorhinolaryngology",
+      "symptomIds": [
+        "sym-sore-throat",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-amoxicillin"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى تصيب اللوزتين.",
+      "treatmentSummary": "مضادات حيوية، مسكنات.",
+      "category": "الأنف والأذن والحنجرة",
+      "categoryAr": "الأنف والأذن والحنجرة",
+      "system": "الأنف والأذن والحنجرة",
+      "bodySystem": "الأنف والأذن والحنجرة",
+      "subcategory": "أمراض الحلق واللوز",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "ent",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-croup",
+      "nameAr": "الخانوق (Croup)",
+      "nameEn": "Croup",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cough",
+        "sym-dyspnea",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-chest-xray"
+      ],
+      "drugIds": [
+        "drug-dexamethasone"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "التهاب حاد في الحنجرة والقصبة الهوائية عند الأطفال.",
+      "treatmentSummary": "ديكساميثازون، أبخرة أدرينالين.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض مجرى الهواء العلوي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pulmonary-fibrosis",
+      "nameAr": "التليف الرئوي",
+      "nameEn": "Pulmonary Fibrosis",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-cough",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-ct-chest",
+        "test-spirometry"
+      ],
+      "drugIds": [
+        "drug-pirfenidone"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "تليف مزمن في أنسجة الرئة.",
+      "treatmentSummary": "مضادات التليف، أكسجين، زرع رئة.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض الرئة الخلالية والمهنية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-sarcoidosis",
+      "nameAr": "الساركويد",
+      "nameEn": "Sarcoidosis",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-cough",
+        "sym-dyspnea",
+        "sym-fatigue",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-ct-chest",
+        "test-cbc",
+        "test-crp"
+      ],
+      "drugIds": [
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض التهابي يسبب أوراماً حبيبية في الرئتين والأعضاء.",
+      "treatmentSummary": "كورتيزون في الحالات العرضية.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض الرئة الخلالية والمهنية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-lung-abscess",
+      "nameAr": "خراج الرئة",
+      "nameEn": "Lung Abscess",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-cough",
+        "sym-chest-pain",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-ct-chest",
+        "test-sputum_culture",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-amoxicillin",
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [],
+      "definition": "تجميع صديدي في نسيج الرئة.",
+      "treatmentSummary": "مضادات حيوية طويلة، تصريف.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "التهابات الجهاز التنفسي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-aspiration-pneumonia",
+      "nameAr": "الالتهاب الرئوي الاستنشاقي",
+      "nameEn": "Aspiration Pneumonia",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-cough",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-chest-xray",
+        "test-sputum_culture"
+      ],
+      "drugIds": [
+        "drug-amoxicillin",
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "التهاب رئوي بسبب استنشاق محتوى المعدة أو الفم.",
+      "treatmentSummary": "مضادات حيوية تغطي اللاهوائيات.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "التهابات الجهاز التنفسي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-empyema",
+      "nameAr": "الدبيلة الجنبية",
+      "nameEn": "Empyema",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-chest-pain",
+        "sym-dyspnea",
+        "sym-cough"
+      ],
+      "testIds": [
+        "test-ct-chest",
+        "test-pleural-fluid",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-ceftriaxone",
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [],
+      "definition": "تجميع صديدي في التجويف الجنبي.",
+      "treatmentSummary": "تصريف جراحي، مضادات حيوية وريدية.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض الجنب والاسترواح",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hemothorax",
+      "nameAr": "تدمي الصدر",
+      "nameEn": "Hemothorax",
+      "specialtyId": "spec-emergency-medicine",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-dyspnea",
+        "sym-syncope"
+      ],
+      "testIds": [
+        "test-chest-xray",
+        "test-cbc"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-dyspnea-severe",
+        "rf-hemoptysis"
+      ],
+      "definition": "تجميع دم في التجويف الجنبي.",
+      "treatmentSummary": "أنبوب صدر، سوائل، جراحة.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض الجنب والاسترواح",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-allergic-rhinitis",
+      "nameAr": "التهاب الأنف التحسسي",
+      "nameEn": "Allergic Rhinitis",
+      "specialtyId": "spec-otorhinolaryngology",
+      "symptomIds": [
+        "sym-runny-nose",
+        "sym-sneezing",
+        "sym-nasal-congestion",
+        "sym-itching"
+      ],
+      "testIds": [
+        "test-ige"
+      ],
+      "drugIds": [
+        "drug-cetirizine",
+        "drug-fluticasone"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب تحسسي في الأنف (حمى القش).",
+      "treatmentSummary": "مضادات هيستامين، بخاخ كورتيزون أنفي.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض مجرى الهواء العلوي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-epiglottitis",
+      "nameAr": "التهاب لسان المزمار",
+      "nameEn": "Epiglottitis",
+      "specialtyId": "spec-emergency-medicine",
+      "symptomIds": [
+        "sym-sore-throat",
+        "sym-fever",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-ceftriaxone"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "التهاب حاد في لسان المزمار قد يسد مجرى الهواء.",
+      "treatmentSummary": "طوارئ! تأمين مجرى الهواء + مضادات حيوية.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض مجرى الهواء العلوي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    }
+  ]
+}

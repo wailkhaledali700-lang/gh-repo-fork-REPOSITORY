@@ -1,0 +1,117 @@
+{
+  "packageId": "symptoms-mega-part1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "symptoms",
+  "recordCount": 18,
+  "records": [
+    {
+      "id": "sym-poor-feeding",
+      "nameAr": "ضعف الرضاعة / فقدان الشهية",
+      "nameEn": "Poor Feeding / Anorexia",
+      "category": "أعراض عامة (General)"
+    },
+    {
+      "id": "sym-lethargy",
+      "nameAr": "خمول / عدم استجابة",
+      "nameEn": "Lethargy",
+      "category": "أعراض عامة (General)"
+    },
+    {
+      "id": "sym-failure-to-thrive",
+      "nameAr": "فشل النمو",
+      "nameEn": "Failure to Thrive",
+      "category": "أعراض عامة (General)"
+    },
+    {
+      "id": "sym-delayed-development",
+      "nameAr": "تأخر في النمو",
+      "nameEn": "Delayed Development",
+      "category": "أعراض عامة (General)"
+    },
+    {
+      "id": "sym-short-stature",
+      "nameAr": "قصر القامة",
+      "nameEn": "Short Stature",
+      "category": "أعراض عامة (General)"
+    },
+    {
+      "id": "sym-tall-stature",
+      "nameAr": "طول القامة",
+      "nameEn": "Tall Stature",
+      "category": "أعراض عامة (General)"
+    },
+    {
+      "id": "sym-stridor",
+      "nameAr": "صرير (صوت عالي عند الشهيق)",
+      "nameEn": "Stridor",
+      "category": "أعراض تنفسية (Respiratory)"
+    },
+    {
+      "id": "sym-apnea",
+      "nameAr": "انقطاع النفس",
+      "nameEn": "Apnea",
+      "category": "أعراض تنفسية (Respiratory)"
+    },
+    {
+      "id": "sym-sputum",
+      "nameAr": "بلغم",
+      "nameEn": "Sputum Production",
+      "category": "أعراض تنفسية (Respiratory)"
+    },
+    {
+      "id": "sym-pleuritic-pain",
+      "nameAr": "ألم صدري جنبي (يزداد مع التنفس)",
+      "nameEn": "Pleuritic Chest Pain",
+      "category": "أعراض تنفسية (Respiratory)"
+    },
+    {
+      "id": "sym-hoarseness",
+      "nameAr": "بحّة في الصوت",
+      "nameEn": "Hoarseness",
+      "category": "أعراض تنفسية (Respiratory)"
+    },
+    {
+      "id": "sym-hypotension",
+      "nameAr": "انخفاض ضغط الدم",
+      "nameEn": "Hypotension",
+      "category": "أعراض قلبية (Cardiovascular)"
+    },
+    {
+      "id": "sym-hypertension",
+      "nameAr": "ارتفاع ضغط الدم",
+      "nameEn": "Hypertension",
+      "category": "أعراض قلبية (Cardiovascular)"
+    },
+    {
+      "id": "sym-murmur",
+      "nameAr": "لغط قلبي",
+      "nameEn": "Heart Murmur",
+      "category": "أعراض قلبية (Cardiovascular)"
+    },
+    {
+      "id": "sym-hematemesis",
+      "nameAr": "تقيأ دموي",
+      "nameEn": "Hematemesis",
+      "category": "أعراض هضمية (Gastrointestinal)"
+    },
+    {
+      "id": "sym-melena",
+      "nameAr": "تغوط أسود (دموي)",
+      "nameEn": "Melena",
+      "category": "أعراض هضمية (Gastrointestinal)"
+    },
+    {
+      "id": "sym-ascites",
+      "nameAr": "استسقاء بطني",
+      "nameEn": "Ascites",
+      "category": "أعراض هضمية (Gastrointestinal)"
+    },
+    {
+      "id": "sym-polyuria",
+      "nameAr": "كثرة التبول",
+      "nameEn": "Polyuria",
+      "category": "أعراض بولية (Urinary)"
+    }
+  ]
+}

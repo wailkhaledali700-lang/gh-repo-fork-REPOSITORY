@@ -1,0 +1,14 @@
+{
+  "packageId": "redflags-extra-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "redFlags",
+  "recordCount": 5,
+  "records": [
+    { "id": "rf-ex-1", "nameAr": "بطن صلب كالخشب مع ألم شديد", "nameEn": "Board-like abdomen", "urgency": "طوارئ قصوى", "description": "قد يشير إلى التهاب الصفاق أو انثقاب معوي." },
+    { "id": "rf-ex-2", "nameAr": "طفح جلدي لا يزول عند الضغط (نزفي)", "nameEn": "Non-blanching rash", "urgency": "طوارئ قصوى", "description": "قد يشير إلى إنتان (تسمم دم) أو نزيف." },
+    { "id": "rf-ex-3", "nameAr": "فقدان مفاجئ للرؤية في عين واحدة", "nameEn": "Sudden monocular vision loss", "urgency": "طوارئ", "description": "قد يشير إلى جلطة الشريان الشبكي." },
+    { "id": "rf-ex-4", "nameAr": "ألم صدري مع تعرق بارد وغثيان", "nameEn": "Chest pain with diaphoresis", "urgency": "طوارئ قصوى", "description": "علامة كلاسيكية لاحتشاء عضلة القلب." },
+    { "id": "rf-ex-5", "nameAr": "نزيف مهبلي مع الحمل", "nameEn": "Vaginal bleeding in pregnancy", "urgency": "طوارئ", "description": "يجب استبعاد الإجهاض أو الحمل خارج الرحم." }
+  ]
+}

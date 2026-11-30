@@ -1,0 +1,30 @@
+{
+  "packageId": "imaging-mri-us-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "imaging",
+  "recordCount": 3,
+  "records": [
+    {
+      "id": "img-mri",
+      "nameAr": "الرنين المغناطيسي (MRI)",
+      "nameEn": "MRI",
+      "modality": "مغناطيسي",
+      "clinicalUse": "تصوير الأنسجة الرخوة، الدماغ، الحبل الشوكي، والمفاصل."
+    },
+    {
+      "id": "img-us",
+      "nameAr": "السونار (الموجات فوق الصوتية)",
+      "nameEn": "Ultrasound",
+      "modality": "موجات صوتية",
+      "clinicalUse": "فحص الحمل، الأعضاء الداخلية، والقلب. — فحص الحمل، الأعضاء الداخلية، والقلب (إيكو)."
+    },
+    {
+      "id": "img-echo",
+      "nameAr": "إيكو القلب (Echocardiography)",
+      "nameEn": "Echocardiography",
+      "modality": "موجات صوتية",
+      "clinicalUse": "تقييم صمامات القلب وعضلته."
+    }
+  ]
+}

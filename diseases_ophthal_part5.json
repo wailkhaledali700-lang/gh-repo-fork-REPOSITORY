@@ -1,0 +1,810 @@
+{
+ "packageId": "diseases-ophthal-part5",
+ "packageVersion": "5.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 28,
+ "records": [
+  {
+   "id": "dis-orbital-floor-fracture",
+   "nameAr": "كسر أرضية الحجاج",
+   "nameEn": "Orbital Floor Fracture",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ct-orbit"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "كسر في أرضية الحجاج.",
+   "treatmentSummary": "جراحة تصحيحية.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-orbital-roof-fracture",
+   "nameAr": "كسر سقف الحجاج",
+   "nameEn": "Orbital Roof Fracture",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ct-orbit"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "كسر في سقف الحجاج.",
+   "treatmentSummary": "جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-zygomatic-fracture",
+   "nameAr": "كسر الوجنة",
+   "nameEn": "Zygomatic Fracture",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ct-orbit"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "كسر في عظم الوجنة.",
+   "treatmentSummary": "جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nasoorbital-fracture",
+   "nameAr": "كسر الأنف والحجاج",
+   "nameEn": "Naso-orbital Fracture",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ct-orbit"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "كسر معقد في الأنف والحجاج.",
+   "treatmentSummary": "جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-optic-canal-fracture",
+   "nameAr": "كسر القناة البصرية",
+   "nameEn": "Optic Canal Fracture",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ct-orbit"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "كسر في القناة البصرية.",
+   "treatmentSummary": "كورتيزون، جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-orbital-foreign-body",
+   "nameAr": "جسم غريب حجاجي",
+   "nameEn": "Orbital Foreign Body",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ct-orbit"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "جسم غريب في الحجاج.",
+   "treatmentSummary": "استخراج جراحي.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-intraocular-foreign-body",
+   "nameAr": "جسم غريب داخل العين",
+   "nameEn": "Intraocular Foreign Body",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ct-orbit",
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "جسم غريب داخل العين.",
+   "treatmentSummary": "استخراج عاجل.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-canalicular-laceration",
+   "nameAr": "تمزق القنيب الدمعي",
+   "nameEn": "Canalicular Laceration",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "تمزق في القنيب الدمعي.",
+   "treatmentSummary": "جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-eyelid-laceration",
+   "nameAr": "تمزق الجفن",
+   "nameEn": "Eyelid Laceration",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-mupirocin"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "جرح في الجفن.",
+   "treatmentSummary": "خياطة، جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-corneal-laceration",
+   "nameAr": "تمزق القرنية",
+   "nameEn": "Corneal Laceration",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-ciprofloxacin"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "جرح نافذ في القرنية.",
+   "treatmentSummary": "جراحة عاجلة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-scleral-rupture",
+   "nameAr": "تمزق الصلبة",
+   "nameEn": "Scleral Rupture",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-ct-orbit"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "تمزق في الصلبة.",
+   "treatmentSummary": "جراحة عاجلة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-traumatic-hyphema",
+   "nameAr": "نزيف في الغرفة الأمامية",
+   "nameEn": "Traumatic Hyphema",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-atropine",
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "نزيف في الغرفة الأمامية بعد رضح.",
+   "treatmentSummary": "راحة، قطرات.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-traumatic-mydriasis",
+   "nameAr": "توسع الحدقة الرضحي",
+   "nameEn": "Traumatic Mydriasis",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "توسع الحدقة بعد رضح.",
+   "treatmentSummary": "مراقبة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lens-subluxation",
+   "nameAr": "انخلاع جزئي للعدسة",
+   "nameEn": "Lens Subluxation",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "انخلاع جزئي للعدسة.",
+   "treatmentSummary": "جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العدسة والساد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aphakia",
+   "nameAr": "انعدام العدسة",
+   "nameEn": "Aphakia",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "غياب العدسة.",
+   "treatmentSummary": "زرع عدسة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العدسة والساد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pseudophakia",
+   "nameAr": "زرع عدسة داخل العين",
+   "nameEn": "Pseudophakia",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "وجود عدسة مزروعة.",
+   "treatmentSummary": "متابعة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "العنبية والتهابات العين المناعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pco",
+   "nameAr": "عتامة المحفظة الخلفية",
+   "nameEn": "Posterior Capsular Opacification",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "عتامة المحفظة الخلفية بعد الجراحة.",
+   "treatmentSummary": "ليزر YAG.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العدسة والساد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-retained-lens-fragment",
+   "nameAr": "بقايا عدسة داخل العين",
+   "nameEn": "Retained Lens Fragment",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "بقايا عدسة بعد جراحة.",
+   "treatmentSummary": "جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "العنبية والتهابات العين المناعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-endophthalmitis",
+   "nameAr": "التهاب داخل العين",
+   "nameEn": "Endophthalmitis",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-vancomycin",
+    "drug-ceftazidime"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss",
+    "rf-sepsis"
+   ],
+   "definition": "عدوى داخل العين.",
+   "treatmentSummary": "حقن مضادات حيوية داخل العين.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "العنبية والتهابات العين المناعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-panuveitis",
+   "nameAr": "التهاب شامل للعنبية",
+   "nameEn": "Panuveitis",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-ana"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-methotrexate"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "التهاب في كل أجزاء العنبية.",
+   "treatmentSummary": "كورتيزون، مثبطات مناعة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "العنبية والتهابات العين المناعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vkh",
+   "nameAr": "التهاب العنبية المرتبط بـ VKH",
+   "nameEn": "VKH Syndrome",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-ana"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-azathioprine-msk"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "التهاب عنبية مناعي مع أعراض جهازية.",
+   "treatmentSummary": "كورتيزون، أزاثيوبرين.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "العنبية والتهابات العين المناعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-birdshot",
+   "nameAr": "اعتلال شبكي Birdshot",
+   "nameEn": "Birdshot Chorioretinopathy",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-hla-a29"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-cyclosporine"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "التهاب شبكي مناعي نادر.",
+   "treatmentSummary": "كورتيزون، سيكلوسبورين.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الشبكية والبقعة والجسم الزجاجي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-behcet-eye",
+   "nameAr": "بهجت العيني",
+   "nameEn": "Ocular Behçet's",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-pathergy"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-azathioprine-msk"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "التهاب عيني في بهجت.",
+   "treatmentSummary": "كورتيزون، أزاثيوبرين.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "العنبية والتهابات العين المناعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sarcoid-eye",
+   "nameAr": "الساركويد العيني",
+   "nameEn": "Ocular Sarcoidosis",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-ct-chest"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-methotrexate"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "ساركويد في العين.",
+   "treatmentSummary": "كورتيزون، ميثوتريكسات.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "العنبية والتهابات العين المناعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lupus-eye",
+   "nameAr": "الذئبة العينية",
+   "nameEn": "Ocular Lupus",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-ana",
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-hydroxychloroquine",
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "ذئبة في العين.",
+   "treatmentSummary": "هيدروكسي كلوروكوين، كورتيزون.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "العنبية والتهابات العين المناعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-jsle-eye",
+   "nameAr": "الذئبة الجهازية العينية",
+   "nameEn": "JSLE Eye",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ana"
+   ],
+   "drugIds": [
+    "drug-hydroxychloroquine"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "ذئبة جهازية تصيب العين.",
+   "treatmentSummary": "هيدروكسي كلوروكوين.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "العنبية والتهابات العين المناعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ocular-tic",
+   "nameAr": "تشنج العين",
+   "nameEn": "Ocular Tic",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-tremor"
+   ],
+   "testIds": [
+    "test-neurology"
+   ],
+   "drugIds": [
+    "drug-clonidine"
+   ],
+   "redFlagIds": [],
+   "definition": "تشنج لا إرادي في العين.",
+   "treatmentSummary": "كلونيدين، بوتوكس.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ocular-motor-nerve-palsy",
+   "nameAr": "شلل العصب المحرك للعين",
+   "nameEn": "Oculomotor Nerve Palsy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "شلل في العصب الثالث.",
+   "treatmentSummary": "علاج السبب.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  }
+ ]
+}

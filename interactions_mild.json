@@ -1,0 +1,14 @@
+{
+  "packageId": "interactions-mild-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "drugInteractions",
+  "recordCount": 5,
+  "records": [
+    { "id": "int-l1", "nameAr": "الباراسيتامول مع الميتوكلوبراميد", "nameEn": "Paracetamol + Metoclopramide", "severity": "خفيفة", "description": "يزيد من سرعة امتصاص الباراسيتامول." },
+    { "id": "int-l2", "nameAr": "الأموكسيسيلين مع حبوب منع الحمل", "nameEn": "Amoxicillin + Oral Contraceptives", "severity": "خفيفة", "description": "قد يقلل من فعالية حبوب منع الحمل (احتياط مطلوب)." },
+    { "id": "int-l3", "nameAr": "الأسبرين مع الكافيين", "nameEn": "Aspirin + Caffeine", "severity": "خفيفة", "description": "يزيد من تأثير الأسبرين المسكن." },
+    { "id": "int-l4", "nameAr": "الفيتامينات المتعددة مع الحديد", "nameEn": "Multivitamins + Iron", "severity": "خفيفة", "description": "قد يسبب اضطراباً بسيطاً في المعدة." },
+    { "id": "int-l5", "nameAr": "مضادات الهيستامين مع الكحول", "nameEn": "Antihistamines + Alcohol", "severity": "خفيفة", "description": "زيادة الشعور بالنعاس والخمول." }
+  ]
+}

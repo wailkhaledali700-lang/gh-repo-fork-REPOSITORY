@@ -1,0 +1,240 @@
+{
+  "packageId": "tests-hormones-absolute-final",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 9,
+  "records": [
+    {
+      "id": "test-pth",
+      "nameAr": "هرمون الغدة الجاردرقية (PTH)",
+      "nameEn": "Parathyroid Hormone",
+      "abbreviation": "PTH",
+      "category": "الهرمونات - الجاردرقية",
+      "clinicalPurpose": "تقييم وظائف الغدة الجاردرقية وتوازن الكالسيوم.",
+      "indications": [
+        "فرط كالسيوم",
+        "نقص كالسيوم",
+        "هشاشة عظام",
+        "حصوات كلى"
+      ],
+      "referenceRange": {
+        "PTH": "15-65 pg/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "صيام 8-12 ساعة (يفضل).",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-hyperparathyroidism",
+        "dis-hypopara"
+      ]
+    },
+    {
+      "id": "test-vitamin-d",
+      "nameAr": "فيتامين د (25-OH)",
+      "nameEn": "Vitamin D (25-OH)",
+      "abbreviation": "Vit D",
+      "category": "الهرمونات - الفيتامينات",
+      "clinicalPurpose": "تقييم نقص فيتامين د.",
+      "indications": [
+        "هشاشة عظام",
+        "تعب مزمن",
+        "ألم عضلي",
+        "تساقط شعر"
+      ],
+      "referenceRange": {
+        "25_OH_Vitamin_D": "30-100 ng/mL (كافٍ)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-rickets",
+        "dis-osteoporosis"
+      ],
+      "specimen": "مصل"
+    },
+    {
+      "id": "test-calcitonin",
+      "nameAr": "الكالسيتونين",
+      "nameEn": "Calcitonin",
+      "abbreviation": "Calcitonin",
+      "category": "الهرمونات - الجاردرقية",
+      "clinicalPurpose": "تشخيص سرطان الغدة الدرقية النخاعي.",
+      "indications": [
+        "عقيدات درقية",
+        "تاريخ عائلي لسرطان الغدة الدرقية"
+      ],
+      "referenceRange": {
+        "Calcitonin": "رجال < 8.4 pg/mL | نساء < 5.0 pg/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "صيام 8-12 ساعة.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-thyroid-cancer-medullary"
+      ]
+    },
+    {
+      "id": "test-gastrin",
+      "nameAr": "الجاسترين",
+      "nameEn": "Gastrin",
+      "abbreviation": "Gastrin",
+      "category": "الهرمونات - الهضم",
+      "clinicalPurpose": "تشخيص متلازمة زولينجر-إليسون.",
+      "indications": [
+        "قرحة معدة متكررة",
+        "إسهال مزمن",
+        "ألم بطني"
+      ],
+      "referenceRange": {
+        "Gastrin": "< 100 pg/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "صيام 12 ساعة.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-zollinger-ellison"
+      ]
+    },
+    {
+      "id": "test-beta-hcg",
+      "nameAr": "بيتا HCG (الحمل الرقمي)",
+      "nameEn": "Beta HCG",
+      "abbreviation": "β-HCG",
+      "category": "الهرمونات - الحمل",
+      "clinicalPurpose": "تأكيد الحمل ومتابعة الحمل المبكر.",
+      "indications": [
+        "تأخر الدورة",
+        "متابعة حمل",
+        "الاشتباه في حمل خارج الرحم"
+      ],
+      "referenceRange": {
+        "Non_Pregnant": "< 5 mIU/mL",
+        "Pregnant": "> 25 mIU/mL",
+        "Pregnant_Early": "> 25 mIU/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر). — دم.",
+      "turnaroundTime": "2-4 ساعات.",
+      "linkedDiseases": [
+        "dis-ectopic"
+      ]
+    },
+    {
+      "id": "test-hpl",
+      "nameAr": "هرمون المشيمة (hPL)",
+      "nameEn": "Human Placental Lactogen",
+      "abbreviation": "hPL",
+      "category": "الهرمونات - الحمل",
+      "clinicalPurpose": "تقييم وظيفة المشيمة.",
+      "indications": [
+        "تأخر نمو الجنين",
+        "ارتفاع ضغط الحمل"
+      ],
+      "referenceRange": {
+        "hPL": "حسب عمر الحمل"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-preeclampsia"
+      ]
+    },
+    {
+      "id": "test-tsh-neonatal",
+      "nameAr": "TSH لحديثي الولادة",
+      "nameEn": "Neonatal TSH",
+      "abbreviation": "nTSH",
+      "category": "الهرمونات - الدرقية",
+      "clinicalPurpose": "الكشف المبكر عن قصور الغدة الدرقية الخلقي.",
+      "indications": [
+        "فحص المولودين (Newborn Screening)"
+      ],
+      "referenceRange": {
+        "Neonatal_TSH": "< 15 mIU/L"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم من كعب المولود (Dried Blood Spot).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-peds-congenital-hypothyroidism"
+      ]
+    },
+    {
+      "id": "test-dhea-s",
+      "nameAr": "DHEA-S (هرمون الكظر الذكوري)",
+      "nameEn": "DHEA-Sulfate",
+      "abbreviation": "DHEA-S",
+      "category": "الهرمونات - الكظر",
+      "clinicalPurpose": "تقييم إفراز الأندروجين من الغدة الكظرية.",
+      "indications": [
+        "زيادة شعر عند النساء",
+        "حب شباب شديد",
+        "الاشتباه في ورم كظري"
+      ],
+      "referenceRange": {
+        "DHEA_S": "حسب العمر والجنس"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً. الفحص صباحاً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-pcos"
+      ]
+    },
+    {
+      "id": "test-tsh-pregnancy",
+      "nameAr": "TSH في الحمل (مجال خاص)",
+      "nameEn": "Pregnancy TSH",
+      "abbreviation": "Preg TSH",
+      "category": "الهرمونات - الحمل",
+      "clinicalPurpose": "تقييم وظائف الغدة الدرقية في الحمل.",
+      "indications": [
+        "متابعة الحمل",
+        "تاريخ أمراض الغدة الدرقية",
+        "الإجهاض المتكرر"
+      ],
+      "referenceRange": {
+        "1st_Trimester": "0.1-2.5 mIU/L",
+        "2nd_Trimester": "0.2-3.0 mIU/L",
+        "3rd_Trimester": "0.3-3.0 mIU/L"
+      },
+      "rangeVariation": {
+        "labMethod": "مجالات خاصة بالحمل."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "4-6 ساعات.",
+      "linkedDiseases": [
+        "dis-hypothyroid",
+        "dis-hyperthyroid"
+      ]
+    }
+  ]
+}

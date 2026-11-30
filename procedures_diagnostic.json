@@ -1,0 +1,12 @@
+{
+  "packageId": "procedures-diagnostic-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "procedures",
+  "recordCount": 3,
+  "records": [
+    { "id": "proc-endoscopy", "nameAr": "المنظار (Endoscopy)", "nameEn": "Endoscopy", "category": "تشخيصي", "clinicalUse": "فحص الجهاز الهضمي من الداخل." },
+    { "id": "proc-biopsy", "nameAr": "أخذ خزعة (Biopsy)", "nameEn": "Biopsy", "category": "تشخيصي", "clinicalUse": "سحب عينة نسيجية لفحصها مجهرياً." },
+    { "id": "proc-lumbar", "nameAr": "بزل النخاع الشوكي", "nameEn": "Lumbar Puncture", "category": "تشخيصي", "clinicalUse": "سحب سائل النخاع الشوكي للتحليل." }
+  ]
+}

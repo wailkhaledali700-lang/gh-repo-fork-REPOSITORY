@@ -1,0 +1,210 @@
+{
+  "packageId": "drug-interactions-part3",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "drugInteractions",
+  "recordCount": 14,
+  "records": [
+    {
+      "id": "int-warfarin-vitk",
+      "nameEn": "Warfarin + Vitamin K (Green Leafy Vegetables)",
+      "nameAr": "وارفارين + فيتامين K (الخضروات الورقية)",
+      "drug1Id": "drug-warfarin",
+      "drug2Id": "food-vitamin-k",
+      "severity": "moderate",
+      "description": "انخفاض فعالية الوارفارين وفشل الوقاية من الجلطات.",
+      "mechanism": "فيتامين K هو مضاد الوارفارين الطبيعي.",
+      "management": "لا تمتنع عن الخضروات، لكن حافظ على كمية ثابتة يومياً، وراقب INR بانتظام.",
+      "sources": [
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-simvastatin-grapefruit",
+      "nameEn": "Simvastatin + Grapefruit Juice",
+      "nameAr": "سيمفاستاتين + عصير الجريب فروت",
+      "drug1Id": "drug-simvastatin",
+      "drug2Id": "food-grapefruit",
+      "severity": "major",
+      "description": "ارتفاع مستوى السيمفاستاتين وخطر الانحلال العضلي.",
+      "mechanism": "الجريب فروت يثبط إنزيم CYP3A4 في الأمعاء.",
+      "management": "تجنب عصير الجريب فروت تماماً مع السيمفاستاتين. استخدم ستاتين آخر (مثل روزوفاستاتين).",
+      "sources": [
+        "FDA"
+      ]
+    },
+    {
+      "id": "int-maoi-cheese",
+      "nameEn": "MAOIs (Phenelzine) + Tyramine-rich Foods (Cheese/Wine)",
+      "nameAr": "مثبطات MAOI + الأطعمة الغنية بالتيرامين (أجبان/نبيذ)",
+      "drug1Id": "drug-phenelzine",
+      "drug2Id": "food-tyramine",
+      "severity": "contraindicated",
+      "description": "أزمة ارتفاع ضغط الدم (Hypertensive Crisis) القاتلة.",
+      "mechanism": "التيرامين يرفع الضغط، ومثبطات MAOI تمنع تكسيره.",
+      "management": "ممنوع تماماً. تجنب الأجبان المعتقة، النبيذ، الكبدة، والمخللات.",
+      "sources": [
+        "FDA",
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-tetracycline-dairy",
+      "nameEn": "Tetracyclines (Doxycycline) + Dairy",
+      "nameAr": "تتراسيكلينات + منتجات الألبان",
+      "drug1Id": "drug-doxycycline",
+      "drug2Id": "food-dairy",
+      "severity": "moderate",
+      "description": "انخفاض امتصاص المضاد الحيوي وفشل العلاج.",
+      "mechanism": "الكالسيوم في الحليب يرتبط بالتتراسيكلين ويمنع امتصاصه.",
+      "management": "تناوله قبل ساعة من الحليب أو بعده بساعتين.",
+      "sources": [
+        "FDA",
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-levothyroxine-coffee",
+      "nameEn": "Levothyroxine + Coffee",
+      "nameAr": "ليفوثيروكسين + قهوة",
+      "drug1Id": "drug-levothyroxine",
+      "drug2Id": "food-coffee",
+      "severity": "moderate",
+      "description": "انخفاض امتصاص هرمون الغدة الدرقية.",
+      "mechanism": "القهوة تقلل امتصاص الليفوثيروكسين.",
+      "management": "تناول الليفوثيروكسين على معدة فارغة، وانتظر 30-60 دقيقة قبل شرب القهوة.",
+      "sources": [
+        "ATA"
+      ]
+    },
+    {
+      "id": "int-metronidazole-alcohol",
+      "nameEn": "Metronidazole + Alcohol",
+      "nameAr": "ميترونيدازول + كحول",
+      "drug1Id": "drug-metronidazole",
+      "drug2Id": "food-alcohol",
+      "severity": "major",
+      "description": "تفاعل يشبه الدايسلفيرام (غثيان، قيء، هبوط ضغط، تشنجات).",
+      "mechanism": "الميترونيدازول يثبط إنزيم الألدهيد ديهيدروجيناز، فيتراكم الأسيتالدهيد السام.",
+      "management": "ممنوع تماماً شرب الكحول أثناء العلاج ولمدة 48 ساعة بعد إيقافه.",
+      "sources": [
+        "FDA",
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-st-johns-wort-ssri",
+      "nameEn": "St. John's Wort + SSRIs",
+      "nameAr": "عشبة سانت جون + مضادات الاكتئاب",
+      "drug1Id": "herb-st-johns-wort",
+      "drug2Id": "drug-sertraline",
+      "severity": "major",
+      "description": "متلازمة السيروتونين القاتلة.",
+      "mechanism": "كلاهما يزيد السيروتونين.",
+      "management": "ممنوع الجمع. يجب التوقف عن سانت جون قبل بدء SSRI.",
+      "sources": [
+        "FDA",
+        "NCCIH"
+      ]
+    },
+    {
+      "id": "int-ssri-tyramine",
+      "nameEn": "MAOIs + Tyramine-rich Foods",
+      "nameAr": "مثبطات MAOI + الأطعمة الغنية بالتيرامين",
+      "drug1Id": "drug-phenelzine",
+      "drug2Id": "food-tyramine",
+      "severity": "contraindicated",
+      "description": "أزمة ارتفاع ضغط الدم.",
+      "mechanism": "تفسيرها كما في السابق.",
+      "management": "تجنب الأجبان المعتقة، النبيذ، واللحوم المعتقة.",
+      "sources": [
+        "FDA"
+      ]
+    },
+    {
+      "id": "int-spironolactone-salt",
+      "nameEn": "Spironolactone + Potassium-rich Salt Substitutes",
+      "nameAr": "سبيرونولاكتون + بدائل الملح الغنية بالبوتاسيوم",
+      "drug1Id": "drug-spironolactone",
+      "drug2Id": "food-potassium-salt",
+      "severity": "major",
+      "description": "خطر فرط بوتاسيوم الدم واضطرابات القلب.",
+      "mechanism": "السبيرونولاكتون يحتفظ بالبوتاسيوم، وبدائل الملح تحتوي على بوتاسيوم.",
+      "management": "تجنب بدائل الملح الغنية بالبوتاسيوم، وراقب مستوى البوتاسيوم.",
+      "sources": [
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-metformin-alcohol",
+      "nameEn": "Metformin + Alcohol",
+      "nameAr": "ميتفورمين + كحول",
+      "drug1Id": "drug-metformin",
+      "drug2Id": "food-alcohol",
+      "severity": "major",
+      "description": "خطر الحماض اللبني.",
+      "mechanism": "الكحول يزيد إنتاج اللاكتات ويقلل طرحها.",
+      "management": "تجنب الكحول، خاصة مع الصيام أو أمراض الكبد.",
+      "sources": [
+        "FDA"
+      ]
+    },
+    {
+      "id": "int-ciprofloxacin-caffeine",
+      "nameEn": "Ciprofloxacin + Caffeine",
+      "nameAr": "سيبروفلوكساسين + كافيين",
+      "drug1Id": "drug-ciprofloxacin",
+      "drug2Id": "food-caffeine",
+      "severity": "moderate",
+      "description": "زيادة تأثير الكافيين (أرق، رجفة، تسرع قلب).",
+      "mechanism": "السيبروفلوكساسين يثبط إنزيم CYP1A2 الذي يكسر الكافيين.",
+      "management": "قلل استهلاك القهوة والشاي أثناء العلاج.",
+      "sources": [
+        "FDA"
+      ]
+    },
+    {
+      "id": "int-digoxin-licorice",
+      "nameEn": "Digoxin + Licorice (عرق السوس)",
+      "nameAr": "ديجوكسين + عرق السوس",
+      "drug1Id": "drug-digoxin",
+      "drug2Id": "herb-licorice",
+      "severity": "major",
+      "description": "زيادة سمية الديجوكسين.",
+      "mechanism": "عرق السوس يخفض البوتاسيوم، مما يزيد سمية الديجوكسين.",
+      "management": "تجنب عرق السوس مع الديجوكسين.",
+      "sources": [
+        "FDA"
+      ]
+    },
+    {
+      "id": "int-corticosteroids-salt",
+      "nameEn": "Corticosteroids + High-Salt Diet",
+      "nameAr": "كورتيزون + نظام غذائي عالي الملح",
+      "drug1Id": "drug-prednisolone",
+      "drug2Id": "food-salt",
+      "severity": "moderate",
+      "description": "زيادة احتباس السوائل وارتفاع ضغط الدم.",
+      "mechanism": "الكورتيزون يسبب احتباس الصوديوم والماء.",
+      "management": "قلل الملح في الطعام أثناء العلاج بالكورتيزون.",
+      "sources": [
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-benzodiazepine-alcohol",
+      "nameEn": "Benzodiazepines + Alcohol",
+      "nameAr": "بنزوديازيبينات + كحول",
+      "drug1Id": "drug-diazepam",
+      "drug2Id": "food-alcohol",
+      "severity": "major",
+      "description": "تثبيط تنفسي شديد وغيبوبة.",
+      "mechanism": "كلا الدواءين يثبطان الجهاز العصبي المركزي.",
+      "management": "ممنوع تماماً.",
+      "sources": [
+        "FDA",
+        "CDC"
+      ]
+    }
+  ]
+}

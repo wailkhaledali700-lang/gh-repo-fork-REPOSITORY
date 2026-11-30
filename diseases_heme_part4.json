@@ -1,0 +1,814 @@
+{
+  "packageId": "diseases-heme-part4",
+  "packageVersion": "4.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 28,
+  "records": [
+    {
+      "id": "dis-mpn-et",
+      "nameAr": "كثرة الصفيحات الأساسية",
+      "nameEn": "Essential Thrombocythemia",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-headache",
+        "sym-fatigue",
+        "sym-bleeding"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-jak2",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-hydroxyurea",
+        "drug-aspirin-analgesic"
+      ],
+      "redFlagIds": [],
+      "definition": "زيادة مزمنة في الصفيحات.",
+      "treatmentSummary": "هيدروكسي يوريا، أسبرين.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "اضطرابات الصفائح والخلايا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mpn-pv",
+      "nameAr": "كثرة الحمراء الحقيقية",
+      "nameEn": "Polycythemia Vera",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-headache",
+        "sym-itching",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-jak2",
+        "test-epo"
+      ],
+      "drugIds": [
+        "drug-hydroxyurea",
+        "drug-aspirin-analgesic"
+      ],
+      "redFlagIds": [],
+      "definition": "زيادة مزمنة في كريات الدم.",
+      "treatmentSummary": "سحب دم، هيدروكسي يوريا.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "اضطرابات الصفائح والخلايا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mpn-pmf",
+      "nameAr": "التليف النقوي الأولي",
+      "nameEn": "Primary Myelofibrosis",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-night-sweats",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-bone-marrow",
+        "test-jak2"
+      ],
+      "drugIds": [
+        "drug-ruxolitinib"
+      ],
+      "redFlagIds": [],
+      "definition": "تليف في نخاع العظم.",
+      "treatmentSummary": "روكسوليتينيب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mpn-unclassifiable",
+      "nameAr": "الأورام النقوية غير المصنفة",
+      "nameEn": "MPN-U",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-hydroxyurea"
+      ],
+      "redFlagIds": [],
+      "definition": "أورام نقوية غير مصنفة.",
+      "treatmentSummary": "هيدروكسي يوريا.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mastocytosis",
+      "nameAr": "كثرة الخلايا البدينة",
+      "nameEn": "Mastocytosis",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-itching",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-tryptase",
+        "test-bone-marrow",
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-cromolyn",
+        "drug-omalizumab"
+      ],
+      "redFlagIds": [],
+      "definition": "زيادة الخلايا البدينة.",
+      "treatmentSummary": "كرومولين، أوماليزوماب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-langerhans",
+      "nameAr": "داء خلايا لانغرهانس",
+      "nameEn": "Langerhans Cell Histiocytosis",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fatigue",
+        "sym-dyspnea",
+        "sym-cough"
+      ],
+      "testIds": [
+        "test-biopsy",
+        "test-mri",
+        "test-ct-chest",
+        "test-balg"
+      ],
+      "drugIds": [
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض نادر يسبب أكياساً رئوية.",
+      "treatmentSummary": "إقلاع عن التدخين، كورتيزون.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hemophagocytic",
+      "nameAr": "لمفوما البلعمة",
+      "nameEn": "HLH",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-fatigue",
+        "sym-jaundice"
+      ],
+      "testIds": [
+        "test-ferritin",
+        "test-cbc",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-dexamethasone",
+        "drug-etoposide"
+      ],
+      "redFlagIds": [],
+      "definition": "متلازمة البلعمة.",
+      "treatmentSummary": "كورتيزون، إيتوبوسيد.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-aiha-warm",
+      "nameAr": "فقر الدم الانحلالي المناعي الدافئ",
+      "nameEn": "Warm AIHA",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-jaundice"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-coombs"
+      ],
+      "drugIds": [
+        "drug-prednisolone",
+        "drug-rituximab"
+      ],
+      "redFlagIds": [],
+      "definition": "انحلال مناعي دافئ.",
+      "treatmentSummary": "كورتيزون، ريتوكسيماب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "فقر الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-aiha-cold",
+      "nameAr": "فقر الدم الانحلالي المناعي البارد",
+      "nameEn": "Cold AIHA",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-jaundice"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-coombs"
+      ],
+      "drugIds": [
+        "drug-rituximab"
+      ],
+      "redFlagIds": [],
+      "definition": "انحلال مناعي بارد.",
+      "treatmentSummary": "ريتوكسيماب، تجنب البرد.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "فقر الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-aplastic-moderate",
+      "nameAr": "فقر الدم اللاتنسجي المتوسط",
+      "nameEn": "Moderate Aplastic Anemia",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-bleeding",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-cyclosporine",
+        "drug-eltrombopag"
+      ],
+      "redFlagIds": [],
+      "definition": "فشل متوسط في النخاع.",
+      "treatmentSummary": "مثبطات مناعة.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "فقر الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mds-low-risk",
+      "nameAr": "خلل التنسج النقوي منخفض الخطورة",
+      "nameEn": "Low-Risk MDS",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-bleeding"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-erythropoietin",
+        "drug-lenalidomide"
+      ],
+      "redFlagIds": [],
+      "definition": "MDS منخفض الخطورة.",
+      "treatmentSummary": "إريثروبويتين، ليناليدوميد.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mds-high-risk",
+      "nameAr": "خلل التنسج النقوي مرتفع الخطورة",
+      "nameEn": "High-Risk MDS",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-bleeding",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-bone-marrow",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-azacitidine"
+      ],
+      "redFlagIds": [],
+      "definition": "MDS مرتفع الخطورة.",
+      "treatmentSummary": "أزاسيتيدين، زرع.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-myeloproliferative-mds",
+      "nameAr": "MDS/MPN مختلط",
+      "nameEn": "MDS/MPN Overlap",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-azacitidine"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل مختلط MDS/MPN.",
+      "treatmentSummary": "أزاسيتيدين.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-systemic-mastocytosis",
+      "nameAr": "كثرة الخلايا البدينة الجهازية",
+      "nameEn": "Systemic Mastocytosis",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-abdominal-pain",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-tryptase",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-cromolyn",
+        "drug-midostaurin"
+      ],
+      "redFlagIds": [],
+      "definition": "كثرة خلايا بدينة جهازية.",
+      "treatmentSummary": "كرومولين، ميدوستورين.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-myeloma-smoldering",
+      "nameAr": "الورم النقوي الخامل",
+      "nameEn": "Smoldering Myeloma",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-electrophoresis",
+        "test-bone-marrow"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "ورم نقوي بلا أعراض.",
+      "treatmentSummary": "مراقبة.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-plasmacytoma",
+      "nameAr": "الورم البلازمي الانفرادي",
+      "nameEn": "Solitary Plasmacytoma",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-back-pain",
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-biopsy",
+        "test-mri"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "ورم بلازمي انفرادي.",
+      "treatmentSummary": "إشعاع، جراحة.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-poems",
+      "nameAr": "متلازمة POEMS",
+      "nameEn": "POEMS Syndrome",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-edema",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-electrophoresis",
+        "test-vegf"
+      ],
+      "drugIds": [
+        "drug-bortezomib"
+      ],
+      "redFlagIds": [],
+      "definition": "متلازمة نادرة متعددة الأعراض.",
+      "treatmentSummary": "بورتيزوميب، زرع.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hcl-variant",
+      "nameAr": "نوع خلية الشعر الشعرية",
+      "nameEn": "HCL Variant",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-cladribine"
+      ],
+      "redFlagIds": [],
+      "definition": "متغير من ابيضاض خلية الشعر.",
+      "treatmentSummary": "كلادريبين.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-b-pll",
+      "nameAr": "ابيضاض لمفاوي بائي",
+      "nameEn": "B-PLL",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-ibrutinib"
+      ],
+      "redFlagIds": [],
+      "definition": "ابيضاض بائي.",
+      "treatmentSummary": "إيبروتينيب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-t-lgl",
+      "nameAr": "ابيضاض لمفاوي T",
+      "nameEn": "T-LGL",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-flow-cytometry"
+      ],
+      "drugIds": [
+        "drug-methotrexate"
+      ],
+      "redFlagIds": [],
+      "definition": "ابيضاض T.",
+      "treatmentSummary": "ميثوتريكسات.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-atll",
+      "nameAr": "ابيضاض الخلايا T البالغة",
+      "nameEn": "ATLL",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fever",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-htlv",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-zidovudine"
+      ],
+      "redFlagIds": [],
+      "definition": "ابيضاض T مرتبط بـ HTLV.",
+      "treatmentSummary": "زيفودوفين، إنترفيرون.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-sezary",
+      "nameAr": "متلازمة سيزاري",
+      "nameEn": "Sézary Syndrome",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-itching",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-biopsy-skin",
+        "test-flow-cytometry"
+      ],
+      "drugIds": [
+        "drug-mogamulizumab"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما جلدية نادرة.",
+      "treatmentSummary": "موغاموليزوماب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mycosis",
+      "nameAr": "فطر الغشاء المخاطي",
+      "nameEn": "Mycosis Fungoides",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-itching"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-bexarotene"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما جلدية T.",
+      "treatmentSummary": "بيكساروتين.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hstcl",
+      "nameAr": "لمفوما الخلايا T الكبدية الطحالية",
+      "nameEn": "HSTCL",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-ct-abdomen",
+        "test-biopsy"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "لمفوما نادرة.",
+      "treatmentSummary": "كيميائي.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-blastic-plasmacytoid",
+      "nameAr": "لمفوما الخلايا البلازمية",
+      "nameEn": "BPDCN",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-tagraxofusp"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما نادرة.",
+      "treatmentSummary": "تاغراكسوفوسب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mantle-blastic",
+      "nameAr": "اللمفوما الردائية الانفجارية",
+      "nameEn": "Blastic Mantle Cell",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-night-sweats",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-biopsy",
+        "test-cyclin-d1"
+      ],
+      "drugIds": [
+        "drug-ibrutinib",
+        "drug-cytarabine"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل انفجاري من اللمفوما الردائية.",
+      "treatmentSummary": "إيبروتينيب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hiv-lymphoma",
+      "nameAr": "لمفوما HIV",
+      "nameEn": "HIV Lymphoma",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-night-sweats",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-hiv-elisa",
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-rituximab",
+        "drug-chop"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما مرتبطة بـ HIV.",
+      "treatmentSummary": "R-CHOP + ART.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ptld",
+      "nameAr": "لمفوما ما بعد الزرع",
+      "nameEn": "PTLD",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-ebv",
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-rituximab"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما بعد زرع.",
+      "treatmentSummary": "ريتوكسيماب، تخفيف كبت المناعة.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "packageId": "tests-immunology-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 6,
+  "records": [
+    {
+      "id": "test-crp",
+      "nameAr": "البروتين المتفاعل C (CRP)",
+      "nameEn": "C-Reactive Protein",
+      "abbreviation": "CRP",
+      "category": "immunology",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "تقييم الالتهاب. — تقييم وجود الالتهاب ومتابعة تغيره — تقييم الالتهاب والعدوى.",
+      "preparation": "لا يحتاج صيام. — حسب تعليمات المختبر — لا يحتاج صياماً.",
+      "interpretationNote": "مؤشر غير نوعي ويحتاج ربطاً سريرياً",
+      "limitations": [
+        "تختلف الحدود حسب طريقة القياس",
+        "ليس خاصاً بالعدوى البكتيرية",
+        "يرتفع في الالتهاب"
+      ],
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "CRP"
+      ],
+      "legacyGroup": "inflammation",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم وجود الالتهاب ومتابعة تغيره",
+      "legacyEvidenceStatus": "needs_review",
+      "mergedFromPackage": "core-medical-tests-master-001",
+      "indications": [
+        "حمى",
+        "اشتباه عدوى",
+        "متابعة أمراض المناعة"
+      ],
+      "referenceRange": {
+        "CRP": "< 10 mg/L (أو < 5 mg/L حسب المختبر)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (عادي أو عالي الحساسية hs-CRP).",
+        "populationAge": "لا يوجد فرق كبير.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "يرتفع قليلاً في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-sepsis",
+        "dis-pneumonia",
+        "dis-ra"
+      ],
+      "equipment": "جهاز الكيمياء الحيوية أو التحليل المناعي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica"
+      ],
+      "equipmentPrinciple": "التحليل المناعي أو القياس الطيفي.",
+      "equipmentAdvantages": [
+        "سرعة",
+        "دقة"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بالسمنة",
+        "يحتاج معايرة"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "Harrison's"
+      ],
+      "interpretation": "CRP > 10 = التهاب نشط. > 100 = عدوى بكتيرية شديدة.",
+      "components": [
+        {
+          "name": "CRP",
+          "range": "< 10 mg/L",
+          "highCauses": [
+            "العدوى البكتيرية",
+            "الالتهاب",
+            "الروماتويد",
+            "بعد الجراحة"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "السمنة (ترفع CRP)",
+        "الأدوية",
+        "الحمل"
+      ],
+      "clinicalPearls": [
+        "CRP يرتفع بسرعة ويزول بسرعة (أفضل من ESR)",
+        "CRP > 100 = عدوى بكتيرية محتملة",
+        "CRP طبيعي لا يستبعد العدوى الفيروسية"
+      ],
+      "commonMistakes": [
+        "تفسير CRP المرتفع كعدوى بكتيرية حتمية",
+        "إهمال ESR",
+        "عدم مراعاة السمنة"
+      ],
+      "relatedTests": [
+        "test-esr",
+        "test-cbc",
+        "test-procalcitonin"
+      ]
+    },
+    {
+      "id": "test-rf",
+      "nameAr": "العامل الروماتويدي (RF)",
+      "nameEn": "Rheumatoid Factor",
+      "abbreviation": "RF",
+      "category": "immunology",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم الروماتويد. — يساعد في تقييم التهاب المفاصل الروماتويدي ضمن السياق",
+      "preparation": "لا يحتاج صيام. — لا يتطلب عادة صياماً",
+      "interpretationNote": "ليس نوعياً وقد يكون سلبياً في المرض",
+      "limitations": "العمر والعدوى وأمراض أخرى تؤثر",
+      "referenceRange": {
+        "RF": "< 14 IU/mL"
+      },
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "indications": [
+        "ألم مفاصل",
+        "تورم مفاصل",
+        "تيبس صباحي"
+      ],
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "كبار السن لديهم إيجابية كاذبة.",
+        "populationSex": "النساء أكثر عرضة.",
+        "populationPregnancy": "قد يتغير.",
+        "calibration": "معايرة الجهاز."
+      },
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-ra"
+      ],
+      "equipment": "جهاز التحليل المناعي الآلي أو ELISA",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica"
+      ],
+      "equipmentPrinciple": "التحليل المناعي (Latex أو ELISA).",
+      "equipmentAdvantages": [
+        "سرعة",
+        "دقة"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بالأمراض المزمنة",
+        "يحتاج معايرة"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "ACR Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "RF الإيجابي = قد يكون روماتويد. لكن ليس كل إيجابي يعني روماتويد.",
+      "components": [
+        {
+          "name": "RF",
+          "range": "< 14 IU/mL",
+          "highCauses": [
+            "الروماتويد",
+            "الذئبة",
+            "الالتهاب المزمن",
+            "الأمراض المعدية"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "كبار السن (إيجابية كاذبة)",
+        "الأدوية",
+        "الأمراض المزمنة"
+      ],
+      "clinicalPearls": [
+        "RF الإيجابي لا يعني روماتويد (يحتاج Anti-CCP)",
+        "RF يرتفع في الالتهاب المزمن",
+        "Anti-CCP أكثر خصوصية"
+      ],
+      "commonMistakes": [
+        "تفسير RF الإيجابي كروماتويد",
+        "إهمال Anti-CCP",
+        "عدم فحص CRP و ESR"
+      ],
+      "relatedTests": [
+        "test-anti-ccp",
+        "test-crp",
+        "test-esr"
+      ]
+    },
+    {
+      "id": "test-anti-ccp",
+      "nameAr": "الأجسام المضادة للسيترولين (Anti-CCP)",
+      "nameEn": "Anti-CCP",
+      "abbreviation": "Anti-CCP",
+      "category": "immunology",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم الروماتويد.",
+      "preparation": "لا يحتاج صيام."
+    },
+    {
+      "id": "test-anti-dsdna",
+      "nameAr": "الأجسام المضادة للحمض النووي (Anti-dsDNA)",
+      "nameEn": "Anti-dsDNA",
+      "abbreviation": "Anti-dsDNA",
+      "category": "immunology",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم الذئبة الحمراء.",
+      "preparation": "لا يحتاج صيام."
+    },
+    {
+      "id": "test-c3-c4",
+      "nameAr": "المكملات C3 و C4",
+      "nameEn": "C3/C4",
+      "abbreviation": "C3/C4",
+      "category": "immunology",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم نشاط المناعة.",
+      "preparation": "لا يحتاج صيام."
+    },
+    {
+      "id": "test-anca",
+      "nameAr": "الأجسام المضادة للسيتوبلازم (ANCA)",
+      "nameEn": "ANCA",
+      "abbreviation": "ANCA",
+      "category": "immunology",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم التهابات الأوعية.",
+      "preparation": "لا يحتاج صيام."
+    }
+  ]
+}

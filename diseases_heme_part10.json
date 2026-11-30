@@ -1,0 +1,835 @@
+{
+ "packageId": "diseases-heme-part10",
+ "packageVersion": "10.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 29,
+ "records": [
+  {
+   "id": "dis-leukemia-aml-adult",
+   "nameAr": "AML البالغين",
+   "nameEn": "Adult AML",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-bone-marrow",
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-cytarabine",
+    "drug-daunorubicin"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "ابيضاض نقوي حاد عند البالغين.",
+   "treatmentSummary": "كيميائي، زرع نخاع.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml-mrc",
+   "nameAr": "AML مع تغيرات MDS",
+   "nameEn": "AML-MRC",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-azacitidine",
+    "drug-venetoclax"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "AML مع تغيرات MDS.",
+   "treatmentSummary": "أزاسيتيدين، فينيتوكلاكس.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml-therapy",
+   "nameAr": "AML مرتبط بالعلاج",
+   "nameEn": "Therapy-Related AML",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-azacitidine",
+    "drug-cytarabine",
+    "drug-venetoclax"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "AML ثانوي للعلاج.",
+   "treatmentSummary": "أزاسيتيدين + فينيتوكلاكس.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-all-ph",
+   "nameAr": "ALL إيجابي فيلادلفيا",
+   "nameEn": "Ph+ ALL",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-bcr-abl",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-imatinib",
+    "drug-vincristine"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "ALL مع كروموسوم فيلادلفيا.",
+   "treatmentSummary": "إيماتينيب + كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-all-burkitt-like",
+   "nameAr": "ALL شكل بوركيت",
+   "nameEn": "Burkitt-like ALL",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cyclophosphamide"
+   ],
+   "redFlagIds": [],
+   "definition": "ALL شبيه ببوركيت.",
+   "treatmentSummary": "كيميائي مكثف.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-t-all",
+   "nameAr": "ALL في الخلايا T",
+   "nameEn": "T-ALL",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-bone-marrow",
+    "test-ct-chest"
+   ],
+   "drugIds": [
+    "drug-vincristine",
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "ALL في الخلايا T.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-b-all",
+   "nameAr": "ALL في الخلايا B",
+   "nameEn": "B-ALL",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-vincristine",
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "ALL في الخلايا B.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-burkitt-leukemia",
+   "nameAr": "ابيضاض بوركيت",
+   "nameEn": "Burkitt Leukemia",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cyclophosphamide"
+   ],
+   "redFlagIds": [],
+   "definition": "ابيضاض بوركيت.",
+   "treatmentSummary": "كيميائي مكثف.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml-m5",
+   "nameAr": "AML وحيد النواة (M5)",
+   "nameEn": "AML M5",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-rash",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-bone-marrow",
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-cytarabine"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "AML وحيد النواة.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml-m7",
+   "nameAr": "AML مع تليف (M7)",
+   "nameEn": "AML M7",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cytarabine"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "AML مع تليف النخاع.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml-m6",
+   "nameAr": "AML في كريات الدم الحمراء (M6)",
+   "nameEn": "AML M6",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cytarabine"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "AML في كريات الدم الحمراء.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml-m1",
+   "nameAr": "AML (M1)",
+   "nameEn": "AML M1",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cytarabine"
+   ],
+   "redFlagIds": [],
+   "definition": "AML M1.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml-m2",
+   "nameAr": "AML (M2)",
+   "nameEn": "AML M2",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cytarabine"
+   ],
+   "redFlagIds": [],
+   "definition": "AML M2.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml-m4",
+   "nameAr": "AML (M4)",
+   "nameEn": "AML M4",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cytarabine"
+   ],
+   "redFlagIds": [],
+   "definition": "AML M4.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml-erythroid",
+   "nameAr": "AML في الأرومات الحمراء",
+   "nameEn": "Erythroleukemia",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cytarabine"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "أرومات حمراء AML.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-megakaryoblastic",
+   "nameAr": "AML في الأرومات النقوية",
+   "nameEn": "Megakaryoblastic AML",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cytarabine"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "AML في الأرومات النقوية.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml-ds",
+   "nameAr": "AML في داء داون",
+   "nameEn": "AML in Down Syndrome",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cytarabine"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "AML في داء داون.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml-infant",
+   "nameAr": "AML في الرضع",
+   "nameEn": "Infant AML",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cytarabine"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "AML في الرضع.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml-elderly",
+   "nameAr": "AML في المسنين",
+   "nameEn": "Elderly AML",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-azacitidine",
+    "drug-venetoclax"
+   ],
+   "redFlagIds": [],
+   "definition": "AML في المسنين.",
+   "treatmentSummary": "أزاسيتيدين + فينيتوكلاكس.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hcl-relapse",
+   "nameAr": "HCL منتكس",
+   "nameEn": "Relapsed HCL",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cladribine"
+   ],
+   "redFlagIds": [],
+   "definition": "انتكاسة HCL.",
+   "treatmentSummary": "كلادريبين.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hcl-transformed",
+   "nameAr": "HCL متحول",
+   "nameEn": "Transformed HCL",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-rituximab"
+   ],
+   "redFlagIds": [],
+   "definition": "HCL متحول.",
+   "treatmentSummary": "ريتوكسيماب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nk-large-granular",
+   "nameAr": "ابيضاض NK LGL",
+   "nameEn": "NK-LGL Leukemia",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-flow-cytometry"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "NK-LGL.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-t-large-granular",
+   "nameAr": "ابيضاض T LGL",
+   "nameEn": "T-LGL Leukemia",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-flow-cytometry"
+   ],
+   "drugIds": [
+    "drug-methotrexate"
+   ],
+   "redFlagIds": [],
+   "definition": "T-LGL.",
+   "treatmentSummary": "ميثوتريكسات.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ptcl-adv",
+   "nameAr": "لمفوما T متقدمة",
+   "nameEn": "Advanced PTCL",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fever",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-chop"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما T متقدمة.",
+   "treatmentSummary": "CHOP.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-htlv-adv",
+   "nameAr": "ATLL متقدم",
+   "nameEn": "Advanced ATLL",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-htlv"
+   ],
+   "drugIds": [
+    "drug-zidovudine"
+   ],
+   "redFlagIds": [],
+   "definition": "ATLL متقدم.",
+   "treatmentSummary": "زيفودوفين.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mf-advanced",
+   "nameAr": "لمفوما جلدية متقدمة",
+   "nameEn": "Advanced Mycosis Fungoides",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-bexarotene"
+   ],
+   "redFlagIds": [],
+   "definition": "MF متقدم.",
+   "treatmentSummary": "بيكساروتين.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sezary-adv",
+   "nameAr": "سيزاري متقدم",
+   "nameEn": "Advanced Sézary",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-flow-cytometry"
+   ],
+   "drugIds": [
+    "drug-mogamulizumab"
+   ],
+   "redFlagIds": [],
+   "definition": "سيزاري متقدم.",
+   "treatmentSummary": "موغاموليزوماب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ptld-adv",
+   "nameAr": "PTLD متقدم",
+   "nameEn": "Advanced PTLD",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fever",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ebv",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-rituximab"
+   ],
+   "redFlagIds": [],
+   "definition": "PTLD متقدم.",
+   "treatmentSummary": "ريتوكسيماب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pcnsl-adv",
+   "nameAr": "لمفوما CNS متقدمة",
+   "nameEn": "Advanced CNS Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-seizure"
+   ],
+   "testIds": [
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-methotrexate"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "لمفوما CNS متقدمة.",
+   "treatmentSummary": "ميثوتريكسات.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  }
+ ]
+}

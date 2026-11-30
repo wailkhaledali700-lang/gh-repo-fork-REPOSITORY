@@ -1,0 +1,706 @@
+{
+ "packageId": "diseases-endocrine-part2",
+ "packageVersion": "2.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 24,
+ "records": [
+  {
+   "id": "dis-acromegaly",
+   "nameAr": "ضخامة النهايات",
+   "nameEn": "Acromegaly",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-fatigue",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-igf1",
+    "test-gh",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-octreotide",
+    "drug-pegvisomant"
+   ],
+   "redFlagIds": [],
+   "definition": "زيادة مزمنة في هرمون النمو عند البالغين.",
+   "treatmentSummary": "أوكتريوتيد، بيغفيسومانت، جراحة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-gigantism",
+   "nameAr": "العملقة",
+   "nameEn": "Gigantism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-igf1",
+    "test-gh",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-octreotide"
+   ],
+   "redFlagIds": [],
+   "definition": "زيادة هرمون النمو في الأطفال.",
+   "treatmentSummary": "أوكتريوتيد، جراحة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sheehan",
+   "nameAr": "متلازمة شيهان",
+   "nameEn": "Sheehan Syndrome",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-weight-gain"
+   ],
+   "testIds": [
+    "test-prolactin",
+    "test-tsh",
+    "test-cortisol"
+   ],
+   "drugIds": [
+    "drug-hydrocortisone",
+    "drug-levothyroxine"
+   ],
+   "redFlagIds": [],
+   "definition": "قصور نخامي بعد نزيف ولادي.",
+   "treatmentSummary": "بدائل هرمونية.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-empty-sella",
+   "nameAr": "متلازمة السرج الفارغ",
+   "nameEn": "Empty Sella Syndrome",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-hormones"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "اتساع السرج التركي.",
+   "treatmentSummary": "بدائل حسب الحاجة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-kallmann",
+   "nameAr": "متلازمة كالمان",
+   "nameEn": "Kallmann Syndrome",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-lh",
+    "test-fsh",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-testosterone-gel",
+    "drug-estradiol-hrt"
+   ],
+   "redFlagIds": [],
+   "definition": "قصور غدد تناسلية مع فقد شم.",
+   "treatmentSummary": "بدائل هرمونية.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "أورام الغدد والمتلازمات الوراثية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-diabetes-insipidus-central",
+   "nameAr": "البوال التفه المركزي",
+   "nameEn": "Central Diabetes Insipidus",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-frequency",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-osmolality",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-desmopressin"
+   ],
+   "redFlagIds": [],
+   "definition": "نقص ADH مركزي.",
+   "treatmentSummary": "ديسموبريسين.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "السكري",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nephrogenic-di",
+   "nameAr": "البوال التفه الكلوي",
+   "nameEn": "Nephrogenic DI",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-frequency",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-osmolality",
+    "test-kidney"
+   ],
+   "drugIds": [
+    "drug-hydrochlorothiazide"
+   ],
+   "redFlagIds": [],
+   "definition": "عدم استجابة الكلى لـ ADH.",
+   "treatmentSummary": "HCTZ، سوائل.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-siadh",
+   "nameAr": "متلازمة SIADH",
+   "nameEn": "SIADH",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-seizure",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-electrolytes",
+    "test-osmolality"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "نقص صوديوم بسبب ADH زائد.",
+   "treatmentSummary": "تقييد سوائل، تصحيح الصوديوم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "اضطرابات اللاإرادي والإغماء",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-conn",
+   "nameAr": "فرط الألدوستيرون الأولي",
+   "nameEn": "Primary Aldosteronism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-aldosterone",
+    "test-renin",
+    "test-electrolytes"
+   ],
+   "drugIds": [
+    "drug-spironolactone"
+   ],
+   "redFlagIds": [],
+   "definition": "زيادة الألدوستيرون.",
+   "treatmentSummary": "سبيرونولاكتون، جراحة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-secondary-hyperaldo",
+   "nameAr": "فرط الألدوستيرون الثانوي",
+   "nameEn": "Secondary Hyperaldosteronism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-edema",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-aldosterone",
+    "test-renin"
+   ],
+   "drugIds": [
+    "drug-spironolactone"
+   ],
+   "redFlagIds": [],
+   "definition": "فرط ألدوستيرون ثانوي.",
+   "treatmentSummary": "علاج السبب.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pheochromocytoma",
+   "nameAr": "ورم القواتم",
+   "nameEn": "Pheochromocytoma",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-headache",
+    "sym-night-sweats"
+   ],
+   "testIds": [
+    "test-catecholamines",
+    "test-mri-abdomen"
+   ],
+   "drugIds": [
+    "drug-phenoxybenzamine",
+    "drug-propranolol"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم في الكظر يفرز كاتيكولامينات.",
+   "treatmentSummary": "فينوكسي بنزامين، جراحة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neuroblastoma",
+   "nameAr": "الورم الأرومي العصبي",
+   "nameEn": "Neuroblastoma",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-weight-loss",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-catecholamines",
+    "test-ct-abdomen",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم في الأطفال من الجهاز العصبي.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Peds",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ganglioma",
+   "nameAr": "الورم العقدي",
+   "nameEn": "Ganglioma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-palpitations"
+   ],
+   "testIds": [
+    "test-catecholamines",
+    "test-mri-abdomen"
+   ],
+   "drugIds": [
+    "drug-phenoxybenzamine"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم في الجهاز العصبي اللاإرادي.",
+   "treatmentSummary": "جراحة.",
+   "_originalCategory": "",
+   "_originalSubcategory": "",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "يحتاج مراجعة تصنيفية",
+   "classificationSource": "embedded-uncovered-review",
+   "classificationEmbedded": true,
+   "classificationReviewRequired": true
+  },
+  {
+   "id": "dis-cushing-disease",
+   "nameAr": "مرض كوشينغ",
+   "nameEn": "Cushing's Disease",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-weight-gain",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-cortisol",
+    "test-acth",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-ketoconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "زيادة كورتيزول بسبب ورم نخامي.",
+   "treatmentSummary": "جراحة، كيتوكونازول.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cushing-adrenal",
+   "nameAr": "كوشينغ الكظري",
+   "nameEn": "Adrenal Cushing's",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-weight-gain",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-cortisol",
+    "test-acth",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [
+    "drug-ketoconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "زيادة كورتيزول بسبب ورم كظري.",
+   "treatmentSummary": "استئصال جراحي.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cushing-ectopic",
+   "nameAr": "كوشينغ خارج الكظر",
+   "nameEn": "Ectopic Cushing's",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-weight-gain",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-cortisol",
+    "test-acth",
+    "test-ct-chest"
+   ],
+   "drugIds": [
+    "drug-ketoconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "كورتيزول بسبب ورم خارج الكظر.",
+   "treatmentSummary": "علاج الورم.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-secondary-adrenal",
+   "nameAr": "قصور كظري ثانوي",
+   "nameEn": "Secondary Adrenal Insufficiency",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-cortisol",
+    "test-acth"
+   ],
+   "drugIds": [
+    "drug-hydrocortisone"
+   ],
+   "redFlagIds": [],
+   "definition": "قصور كظري بسبب نقص ACTH.",
+   "treatmentSummary": "هيدروكورتيزون.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-adrenal-crisis",
+   "nameAr": "الأزمة الكظرية",
+   "nameEn": "Adrenal Crisis",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-vomiting",
+    "sym-syncope"
+   ],
+   "testIds": [
+    "test-cortisol",
+    "test-electrolytes"
+   ],
+   "drugIds": [
+    "drug-hydrocortisone",
+    "drug-dextrose"
+   ],
+   "redFlagIds": [],
+   "definition": "قصور كظري حاد.",
+   "treatmentSummary": "هيدروكورتيزون وريدي، سوائل.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cah",
+   "nameAr": "فرط تنسج الكظر الخلقي",
+   "nameEn": "CAH",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-vomiting",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-17-oh-progesterone",
+    "test-electrolytes"
+   ],
+   "drugIds": [
+    "drug-hydrocortisone",
+    "drug-fludrocortisone"
+   ],
+   "redFlagIds": [],
+   "definition": "خلل وراثي في تصنيع الستيرويدات.",
+   "treatmentSummary": "كورتيزون، فلودروكورتيزون.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hyperparathyroidism",
+   "nameAr": "فرط جارات الدرقية الأولي",
+   "nameEn": "Primary Hyperparathyroidism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-back-pain",
+    "sym-constipation"
+   ],
+   "testIds": [
+    "test-calcium",
+    "test-pth",
+    "test-vitamin-d"
+   ],
+   "drugIds": [
+    "drug-cinacalcet"
+   ],
+   "redFlagIds": [],
+   "definition": "زيادة PTH من الغدد جارات الدرقية.",
+   "treatmentSummary": "جراحة، سيناكالسيت.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "جارات الدرقية والكالسيوم والعظام الأيضية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-secondary-hyperpara",
+   "nameAr": "فرط جارات الدرقية الثانوي",
+   "nameEn": "Secondary Hyperparathyroidism",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-calcium",
+    "test-pth",
+    "test-kidney"
+   ],
+   "drugIds": [
+    "drug-calcitriol",
+    "drug-sevelamer"
+   ],
+   "redFlagIds": [],
+   "definition": "فرط PTH بسبب الفشل الكلوي.",
+   "treatmentSummary": "كالسيتريول، سيفيلامر.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "جارات الدرقية والكالسيوم والعظام الأيضية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tertiary-hyperpara",
+   "nameAr": "فرط جارات الدرقية الثالثي",
+   "nameEn": "Tertiary Hyperparathyroidism",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-calcium",
+    "test-pth",
+    "test-kidney"
+   ],
+   "drugIds": [
+    "drug-cinacalcet"
+   ],
+   "redFlagIds": [],
+   "definition": "فرط PTH مستقل بعد زرع كلوي.",
+   "treatmentSummary": "سيناكالسيت، جراحة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "جارات الدرقية والكالسيوم والعظام الأيضية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypopara",
+   "nameAr": "قصور جارات الدرقية",
+   "nameEn": "Hypoparathyroidism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-seizure"
+   ],
+   "testIds": [
+    "test-calcium",
+    "test-pth"
+   ],
+   "drugIds": [
+    "drug-calcitriol",
+    "drug-calcium-carbonate"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "نقص PTH يسبب نقص كالسيوم.",
+   "treatmentSummary": "كالسيوم، كالسيتريول.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "جارات الدرقية والكالسيوم والعظام الأيضية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pseudohypopara",
+   "nameAr": "قصور جارات الدرقية الكاذب",
+   "nameEn": "Pseudohypoparathyroidism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-calcium",
+    "test-pth"
+   ],
+   "drugIds": [
+    "drug-calcitriol"
+   ],
+   "redFlagIds": [],
+   "definition": "مقاومة PTH تسبب نقص كالسيوم.",
+   "treatmentSummary": "كالسيوم، كالسيتريول.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "جارات الدرقية والكالسيوم والعظام الأيضية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  }
+ ]
+}

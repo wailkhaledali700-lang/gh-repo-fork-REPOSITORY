@@ -1,0 +1,635 @@
+{
+ "packageId": "diseases-msk-part5",
+ "packageVersion": "5.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 24,
+ "records": [
+  {
+   "id": "dis-bone-tumor-benign",
+   "nameAr": "أورام العظام الحميدة",
+   "nameEn": "Benign Bone Tumor",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone",
+    "test-mri"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "أورام عظمية حميدة.",
+   "treatmentSummary": "مراقبة، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أورام العظام والأنسجة الرخوة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-osteoid-osteoma",
+   "nameAr": "الورم العظمي العظماني",
+   "nameEn": "Osteoid Osteoma",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-xray-bone",
+    "test-ct-bone"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم عظمي حميد مؤلم.",
+   "treatmentSummary": "استئصال، تردد حراري.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أورام العظام والأنسجة الرخوة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-enchondroma",
+   "nameAr": "الورم الغضروفي الداخلي",
+   "nameEn": "Enchondroma",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-xray-bone",
+    "test-mri"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم غضروفي حميد.",
+   "treatmentSummary": "مراقبة، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أورام العظام والأنسجة الرخوة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-giant-cell-tumor",
+   "nameAr": "الورم العظمي العملاق",
+   "nameEn": "Giant Cell Tumor",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone",
+    "test-mri",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم عظمي حميد موضعي.",
+   "treatmentSummary": "جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أورام العظام والأنسجة الرخوة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-chondroblastoma",
+   "nameAr": "الورم الغضروفي الأرومي",
+   "nameEn": "Chondroblastoma",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-mri"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم غضروفي نادر.",
+   "treatmentSummary": "جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أورام العظام والأنسجة الرخوة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aneurysmal-bone-cyst",
+   "nameAr": "كيس عظمي أم دمي",
+   "nameEn": "Aneurysmal Bone Cyst",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "كيس عظمي نادر.",
+   "treatmentSummary": "جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أورام العظام والأنسجة الرخوة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-simple-bone-cyst",
+   "nameAr": "كيس عظمي بسيط",
+   "nameEn": "Simple Bone Cyst",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "كيس عظمي حميد في الأطفال.",
+   "treatmentSummary": "حقن، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أورام العظام والأنسجة الرخوة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fibrous-dysplasia",
+   "nameAr": "خلل التنسج الليفي",
+   "nameEn": "Fibrous Dysplasia",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-zoledronic-acid"
+   ],
+   "redFlagIds": [],
+   "definition": "خلل تنسج عظمي حميد.",
+   "treatmentSummary": "بايفوسفونات.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العظام والكسور والعدوى العظمية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-osteopetrosis",
+   "nameAr": "تصلب العظام",
+   "nameEn": "Osteopetrosis",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-xray-bone",
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تصلب عظام وراثي.",
+   "treatmentSummary": "زرع نخاع.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العظام والكسور والعدوى العظمية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-paget-bone-adv",
+   "nameAr": "باجيت العظمي المتقدم",
+   "nameEn": "Advanced Paget's",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-joint-pain"
+   ],
+   "testIds": [
+    "test-alp",
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-zoledronic-acid"
+   ],
+   "redFlagIds": [],
+   "definition": "شكل متقدم من باجيت.",
+   "treatmentSummary": "بايفوسفونات.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العظام والكسور والعدوى العظمية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fibromyalgia-2",
+   "nameAr": "الفيبروميالجيا المزمنة",
+   "nameEn": "Chronic Fibromyalgia",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-myalgia",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-pregabalin",
+    "drug-duloxetine"
+   ],
+   "redFlagIds": [],
+   "definition": "فيبروميالجيا مزمنة.",
+   "treatmentSummary": "بريجابالين، دولوكسيتين.",
+   "_originalCategory": "",
+   "_originalSubcategory": "",
+   "category": "أمراض أخرى",
+   "categoryAr": "أمراض أخرى",
+   "system": "أمراض أخرى",
+   "bodySystem": "أمراض أخرى",
+   "subcategory": "يحتاج مراجعة تصنيفية",
+   "classificationSource": "embedded-uncovered-review",
+   "classificationEmbedded": true,
+   "classificationReviewRequired": true
+  },
+  {
+   "id": "dis-soft-tissue-sarcoma",
+   "nameAr": "الورم اللحمي الرخو",
+   "nameEn": "Soft Tissue Sarcoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-doxorubicin",
+    "drug-ifosfamide"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم لحمي رخو.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - MSK",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lipoma",
+   "nameAr": "الورم الشحمي",
+   "nameEn": "Lipoma",
+   "specialtyId": "spec-plastic-surgery",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound",
+    "test-mri"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم شحمي حميد.",
+   "treatmentSummary": "استئصال إن عرضي.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أورام العظام والأنسجة الرخوة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fibroma",
+   "nameAr": "الورم الليفي",
+   "nameEn": "Fibroma",
+   "specialtyId": "spec-plastic-surgery",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم ليفي حميد.",
+   "treatmentSummary": "استئصال.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أورام العظام والأنسجة الرخوة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hemangioma-soft",
+   "nameAr": "الورم الوعائي الرخو",
+   "nameEn": "Soft Tissue Hemangioma",
+   "specialtyId": "spec-plastic-surgery",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم وعائي رخو.",
+   "treatmentSummary": "مراقبة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أورام العظام والأنسجة الرخوة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-glomus-tumor",
+   "nameAr": "الورم الأصم",
+   "nameEn": "Glomus Tumor",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-mri"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم وعائي مؤلم.",
+   "treatmentSummary": "استئصال.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أورام العظام والأنسجة الرخوة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-plantar-fibroma",
+   "nameAr": "التليف الأخمصي",
+   "nameEn": "Plantar Fibroma",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-ultrasound"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تليف في أخمص القدم.",
+   "treatmentSummary": "دعم، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العضلات والأوتار والجراب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dup uytren-2",
+   "nameAr": "داء دوبويتران المتقدم",
+   "nameEn": "Advanced Dupuytren",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تليف راحة اليد.",
+   "treatmentSummary": "جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العضلات والأوتار والجراب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-carpal-instability",
+   "nameAr": "عدم استقرار الرسغ",
+   "nameEn": "Carpal Instability",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "عدم استقرار في الرسغ.",
+   "treatmentSummary": "جبيرة، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض القدم والكاحل واليد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-foot-arthritis",
+   "nameAr": "التهاب مفاصل القدم",
+   "nameEn": "Foot Arthritis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-joint-pain"
+   ],
+   "testIds": [
+    "test-xray-joint",
+    "test-rf"
+   ],
+   "drugIds": [
+    "drug-ibuprofen",
+    "drug-methotrexate"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب مفاصل القدم.",
+   "treatmentSummary": "مسكنات، مضادات روماتويد.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض القدم والكاحل واليد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-anterior-ankle",
+   "nameAr": "التصادم الأمامي للكاحل",
+   "nameEn": "Anterior Ankle Impingement",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain"
+   ],
+   "testIds": [
+    "test-mri"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "تصادم في الكاحل.",
+   "treatmentSummary": "إعادة تأهيل، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-peroneal-tendon",
+   "nameAr": "التهاب وتر الشظية",
+   "nameEn": "Peroneal Tendinitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب وتر الشظية.",
+   "treatmentSummary": "راحة، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-posterior-tibial",
+   "nameAr": "التهاب وتر الظنبوبي",
+   "nameEn": "Posterior Tibial Tendinitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب وتر الظنبوبي.",
+   "treatmentSummary": "دعامات، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tarsal-coalition",
+   "nameAr": "الالتحام الرسغي",
+   "nameEn": "Tarsal Coalition",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-ct-bone"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التحام عظمي خلقي.",
+   "treatmentSummary": "جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض القدم والكاحل واليد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  }
+ ]
+}

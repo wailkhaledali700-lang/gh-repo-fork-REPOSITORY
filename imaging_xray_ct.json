@@ -1,0 +1,30 @@
+{
+  "packageId": "imaging-xray-ct-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "imaging",
+  "recordCount": 3,
+  "records": [
+    {
+      "id": "img-xray",
+      "nameAr": "الأشعة السينية (X-Ray)",
+      "nameEn": "X-Ray",
+      "modality": "إشعاعي",
+      "clinicalUse": "تصوير العظام والصدر للكشف عن الكسور والالتهابات."
+    },
+    {
+      "id": "img-ct",
+      "nameAr": "الأشعة المقطعية (CT Scan)",
+      "nameEn": "CT Scan",
+      "modality": "إشعاعي",
+      "clinicalUse": "تصوير مقطعي دقيق للدماغ والصدر والبطن. — تصوير مقطعي دقيق للدماغ والصدر والبطن والأوعية."
+    },
+    {
+      "id": "img-mammo",
+      "nameAr": "الماموجرام",
+      "nameEn": "Mammogram",
+      "modality": "إشعاعي",
+      "clinicalUse": "الكشف المبكر عن سرطان الثدي."
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+ "packageId": "diseases-respiratory-part4",
+ "packageVersion": "4.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 18,
+ "records": [
+  {
+   "id": "dis-sarcoid-lung",
+   "nameAr": "الساركويد الرئوي",
+   "nameEn": "Pulmonary Sarcoidosis",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-cough",
+    "sym-dyspnea",
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-cbc",
+    "test-crp",
+    "test-ace"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض التهابي يسبب أوراماً حبيبية في الرئتين.",
+   "treatmentSummary": "كورتيزون في الحالات العرضية.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الرئة الخلالية والمهنية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-eaa",
+   "nameAr": "التهاب القصبات التحسسي الرشاشي",
+   "nameEn": "ABPA",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-wheezing",
+    "sym-cough",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-ige",
+    "test-chest-xray",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-itraconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "رد فعل تحسسي تجاه فطر الرشاشية في مرضى الربو.",
+   "treatmentSummary": "كورتيزون، مضادات فطرية.",
+   "_originalCategory": "",
+   "_originalSubcategory": "",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "يحتاج مراجعة تصنيفية",
+   "classificationSource": "embedded-uncovered-review",
+   "classificationEmbedded": true,
+   "classificationReviewRequired": true,
+   "classificationSystemCode": "respiratory"
+  },
+  {
+   "id": "dis-allergic-bronchopulmonary",
+   "nameAr": "داء الرشاشيات القصبي التحسسي",
+   "nameEn": "Allergic Bronchopulmonary Aspergillosis",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-wheezing",
+    "sym-cough",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-ige",
+    "test-chest-xray"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-itraconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "رد فعل تحسسي تجاه فطر الرشاشية.",
+   "treatmentSummary": "كورتيزون، إيتراكونازول.",
+   "_originalCategory": "",
+   "_originalSubcategory": "",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "يحتاج مراجعة تصنيفية",
+   "classificationSource": "embedded-uncovered-review",
+   "classificationEmbedded": true,
+   "classificationReviewRequired": true
+  },
+  {
+   "id": "dis-lung-carcinoid",
+   "nameAr": "الورم السرطاوي الرئوي",
+   "nameEn": "Pulmonary Carcinoid",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-cough",
+    "sym-hemoptysis",
+    "sym-wheezing"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-bronchoscopy",
+    "test-5-hiaa"
+   ],
+   "drugIds": [
+    "drug-octreotide"
+   ],
+   "redFlagIds": [
+    "rf-hemoptysis"
+   ],
+   "definition": "ورم سرطاوي في الرئة.",
+   "treatmentSummary": "استئصال جراحي، أوكتريوتيد.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أورام الرئة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mesothelioma",
+   "nameAr": "الورم الظهارة المتوسطة",
+   "nameEn": "Mesothelioma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-chest-pain",
+    "sym-dyspnea",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-biopsy",
+    "test-pleural-fluid"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "ورم خبيث في غشاء الجنبة (مرتبط بالأسبستوس).",
+   "treatmentSummary": "كيميائي، جراحة محدودة.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Respiratory",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pleurodesis",
+   "nameAr": "التصاق الجنبة العلاجي",
+   "nameEn": "Pleurodesis",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-chest-xray"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "إجراء لعلاج الانصباب الجنبي المتكرر.",
+   "treatmentSummary": "تالك أو بليوميسين عبر أنبوب صدري.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الجنب والاسترواح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pneumomediastinum",
+   "nameAr": "استرواح المنصف",
+   "nameEn": "Pneumomediastinum",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-chest-pain",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-ct-chest"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تسرب هواء إلى المنصف.",
+   "treatmentSummary": "غالباً لا يحتاج علاجاً، أكسجين.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الجنب والاسترواح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pneumoperitoneum",
+   "nameAr": "استرواح الصفاق",
+   "nameEn": "Pneumoperitoneum",
+   "specialtyId": "spec-general-surgery",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-chest-xray"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-belly-rigid"
+   ],
+   "definition": "هواء داخل تجويف الصفاق (قد يدل على انثقاب).",
+   "treatmentSummary": "جراحة عاجلة.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الجنب والاسترواح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pneumatosis-intestinalis",
+   "nameAr": "الغاز المعوي الجداري",
+   "nameEn": "Pneumatosis Intestinalis",
+   "specialtyId": "spec-general-surgery",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-bloating"
+   ],
+   "testIds": [
+    "test-ct-abdomen"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "هواء في جدار الأمعاء.",
+   "treatmentSummary": "مراقبة أو جراحة حسب السبب.",
+   "_originalCategory": "",
+   "_originalSubcategory": "",
+   "category": "أمراض أخرى",
+   "categoryAr": "أمراض أخرى",
+   "system": "أمراض أخرى",
+   "bodySystem": "أمراض أخرى",
+   "subcategory": "يحتاج مراجعة تصنيفية",
+   "classificationSource": "embedded-uncovered-review",
+   "classificationEmbedded": true,
+   "classificationReviewRequired": true
+  },
+  {
+   "id": "dis-svc-syndrome",
+   "nameAr": "متلازمة الوريد الأجوف العلوي",
+   "nameEn": "SVC Syndrome",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-localized-swelling",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-dexamethasone"
+   ],
+   "redFlagIds": [],
+   "definition": "انسداد الوريد الأجوف العلوي (سرطان الرئة، ليمفوما).",
+   "treatmentSummary": "كورتيزون، دعامة، علاج الورم.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الأوعية الرئوية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lung-hernia",
+   "nameAr": "فتق الرئة",
+   "nameEn": "Lung Hernia",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-chest-pain",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-ct-chest"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "بروز نسيج الرئة عبر جدار الصدر.",
+   "treatmentSummary": "جراحة في الحالات العرضية.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "اضطرابات التنفس والنوم والطوارئ التنفسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-diaphragmatic-paralysis",
+   "nameAr": "شلل الحجاب الحاجز",
+   "nameEn": "Diaphragmatic Paralysis",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-fluoroscopy",
+    "test-spirometry"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "شلل في أحد نصفي الحجاب الحاجز.",
+   "treatmentSummary": "علاج السبب، دعم.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "اضطرابات التنفس والنوم والطوارئ التنفسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-singultus",
+   "nameAr": "الزغطة المزمنة",
+   "nameEn": "Chronic Hiccups",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-chest-pain"
+   ],
+   "testIds": [
+    "test-endoscopy",
+    "test-ct-chest"
+   ],
+   "drugIds": [
+    "drug-metoclopramide",
+    "drug-chlorpromazine"
+   ],
+   "redFlagIds": [],
+   "definition": "زغطة تستمر أكثر من 48 ساعة.",
+   "treatmentSummary": "علاج السبب، ميترونيدازول.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "اضطرابات التنفس والنوم والطوارئ التنفسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pulmonary-hemosiderosis",
+   "nameAr": "داء هيموسيدرين الرئة",
+   "nameEn": "Idiopathic Pulmonary Hemosiderosis",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-hemoptysis",
+    "sym-dyspnea",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-ct-chest",
+    "test-balg"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-hemoptysis"
+   ],
+   "definition": "نزيف رئوي متكرر بسبب ترسب الهيموسيدرين.",
+   "treatmentSummary": "كورتيزون، مثبطات مناعة.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الأوعية الرئوية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hemosiderosis-renal",
+   "nameAr": "متلازمة الرئة والكلية",
+   "nameEn": "Pulmonary-Renal Syndrome",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-hemoptysis",
+    "sym-hematuria",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-anti-gbm",
+    "test-ana",
+    "test-ct-chest",
+    "test-kidney"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-cyclophosphamide"
+   ],
+   "redFlagIds": [
+    "rf-hemoptysis"
+   ],
+   "definition": "تزامن نزيف رئوي وفشل كلوي (Goodpasture، GPA).",
+   "treatmentSummary": "كورتيزون، سيكلوفوسفاميد، بلازمافيريس.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الأوعية الرئوية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-daah",
+   "nameAr": "نزيف الحويصلات المنتشر",
+   "nameEn": "DAH",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-hemoptysis",
+    "sym-dyspnea",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-ct-chest",
+    "test-ana"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-hemoptysis",
+    "rf-dyspnea-severe"
+   ],
+   "definition": "نزيف في الحويصلات الرئوية من أسباب مناعية.",
+   "treatmentSummary": "كورتيزون، مثبطات مناعة، دعم.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الأوعية الرئوية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pulmonary-veno-occlusive",
+   "nameAr": "داء الانسداد الوريدي الرئوي",
+   "nameEn": "PVOD",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-fatigue",
+    "sym-syncope"
+   ],
+   "testIds": [
+    "test-echo",
+    "test-ct-chest",
+    "test-rhc"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "انسداد الأوردة الرئوية الصغيرة.",
+   "treatmentSummary": "زرع رئة.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الأوعية الرئوية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pulmonary-capillary-hemangiomatosis",
+   "nameAr": "داء الأوعية الشعرية الرئوية",
+   "nameEn": "PCH",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-hemoptysis",
+    "sym-cyanosis"
+   ],
+   "testIds": [
+    "test-echo",
+    "test-ct-chest"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-cyanosis"
+   ],
+   "definition": "تكاثر شعيرات دموية رئوية نادر.",
+   "treatmentSummary": "زرع رئة.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الأوعية الرئوية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  }
+ ]
+}

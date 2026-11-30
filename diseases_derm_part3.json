@@ -1,0 +1,724 @@
+{
+ "packageId": "diseases-derm-part3",
+ "packageVersion": "3.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 26,
+ "records": [
+  {
+   "id": "dis-tinea-incognito",
+   "nameAr": "السعفة المخفية",
+   "nameEn": "Tinea Incognito",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-koh"
+   ],
+   "drugIds": [
+    "drug-terbinafine"
+   ],
+   "redFlagIds": [],
+   "definition": "سعفة معدلة بالكورتيزون.",
+   "treatmentSummary": "مضادات فطرية.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-majocchi",
+   "nameAr": "داء ماجوتشي",
+   "nameEn": "Majocchi Granuloma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-terbinafine"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية عميقة.",
+   "treatmentSummary": "تيربينافين جهازي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-kerion",
+   "nameAr": "الشعرينة الفطرية",
+   "nameEn": "Kerion",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-koh"
+   ],
+   "drugIds": [
+    "drug-griseofulvin",
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب فطري شديد في فروة الرأس.",
+   "treatmentSummary": "جريزيوفولفين، كورتيزون.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-candidiasis-cutaneous",
+   "nameAr": "المبيضات الجلدية",
+   "nameEn": "Cutaneous Candidiasis",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-koh"
+   ],
+   "drugIds": [
+    "drug-clotrimazole",
+    "drug-fluconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية جلدية.",
+   "treatmentSummary": "كلوتريمازول، فلوكونازول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-candidiasis-nail",
+   "nameAr": "المبيضات في الأظافر",
+   "nameEn": "Candida Nail Infection",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-nail-changes"
+   ],
+   "testIds": [
+    "test-koh"
+   ],
+   "drugIds": [
+    "drug-itraconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية في الأظافر.",
+   "treatmentSummary": "إيتراكونازول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الأظافر",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cryptococcosis",
+   "nameAr": "داء المستخفيات الجلدي",
+   "nameEn": "Cutaneous Cryptococcosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-crypto-antigen"
+   ],
+   "drugIds": [
+    "drug-fluconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية في الجلد.",
+   "treatmentSummary": "فلوكونازول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-histoplasmosis",
+   "nameAr": "داء النوسجات",
+   "nameEn": "Histoplasmosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-cough"
+   ],
+   "testIds": [
+    "test-antigen"
+   ],
+   "drugIds": [
+    "drug-itraconazole",
+    "drug-amphotericin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية.",
+   "treatmentSummary": "إيتراكونازول، أمفوتريسين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-blastomycosis",
+   "nameAr": "داء البلاستوميسيتس",
+   "nameEn": "Blastomycosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-cough"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-itraconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية.",
+   "treatmentSummary": "إيتراكونازول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-coccidioidomycosis",
+   "nameAr": "داء الكوكسيديويد",
+   "nameEn": "Coccidioidomycosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-cough"
+   ],
+   "testIds": [
+    "test-serology"
+   ],
+   "drugIds": [
+    "drug-fluconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية.",
+   "treatmentSummary": "فلوكونازول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sporotrichosis",
+   "nameAr": "داء الشعريات",
+   "nameEn": "Sporotrichosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-itraconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية.",
+   "treatmentSummary": "إيتراكونازول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-chromoblastomycosis",
+   "nameAr": "داء الفطر الأسود",
+   "nameEn": "Chromoblastomycosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-itraconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية مزمنة.",
+   "treatmentSummary": "إيتراكونازول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mycetoma",
+   "nameAr": "الورم الفطري",
+   "nameEn": "Mycetoma",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-itraconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية أو بكتيرية مزمنة.",
+   "treatmentSummary": "إيتراكونازول، جراحة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mucormycosis",
+   "nameAr": "داء الغفاريات",
+   "nameEn": "Mucormycosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-fever",
+    "sym-rash",
+    "sym-confusion"
+   ],
+   "testIds": [
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-amphotericin"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "عدوى فطرية سريعة.",
+   "treatmentSummary": "أمفوتريسين، جراحة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aspergillosis-skin",
+   "nameAr": "الرشاشية الجلدية",
+   "nameEn": "Cutaneous Aspergillosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-voriconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية جلدية.",
+   "treatmentSummary": "فوريكونازول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fusariosis",
+   "nameAr": "داء الفيوزاريوم",
+   "nameEn": "Fusariosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-voriconazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية نادرة.",
+   "treatmentSummary": "فوريكونازول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-malassezia",
+   "nameAr": "عدوى الملاسيزيا",
+   "nameEn": "Malassezia Infection",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-koh"
+   ],
+   "drugIds": [
+    "drug-ketoconazole-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية جلدية.",
+   "treatmentSummary": "كيتوكونازول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-bacillary-angiomatosis",
+   "nameAr": "داء الأوعية العصوية",
+   "nameEn": "Bacillary Angiomatosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-hiv-elisa"
+   ],
+   "drugIds": [
+    "drug-erythromycin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية في HIV.",
+   "treatmentSummary": "إريثرومايسين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lyme",
+   "nameAr": "داء لايم",
+   "nameEn": "Lyme Disease",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-lyme"
+   ],
+   "drugIds": [
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية من القراد.",
+   "treatmentSummary": "دوكسيسيكلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ehrlichiosis",
+   "nameAr": "داء الإرليخيا",
+   "nameEn": "Ehrlichiosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-fever",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-pcr"
+   ],
+   "drugIds": [
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى من القراد.",
+   "treatmentSummary": "دوكسيسيكلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-anaplasmosis",
+   "nameAr": "داء الأنابلازما",
+   "nameEn": "Anaplasmosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-fever",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-pcr"
+   ],
+   "drugIds": [
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى من القراد.",
+   "treatmentSummary": "دوكسيسيكلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-leprosy",
+   "nameAr": "الجذام",
+   "nameEn": "Leprosy",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-numbness"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-dapsone",
+    "drug-rifampicin-rifampin",
+    "drug-clofazimine"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية مزمنة.",
+   "treatmentSummary": "علاج متعدد الأدوية.",
+   "category": "العدوى",
+   "categoryAr": "العدوى",
+   "system": "العدوى",
+   "bodySystem": "العدوى",
+   "subcategory": "عدوى بكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "infectious",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cutaneous-tb",
+   "nameAr": "السل الجلدي",
+   "nameEn": "Cutaneous TB",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-ulcer"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-rifampicin-rifampin",
+    "drug-isoniazid",
+    "drug-pyrazinamide",
+    "drug-ethambutol"
+   ],
+   "redFlagIds": [],
+   "definition": "السل في الجلد.",
+   "treatmentSummary": "RIPE.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nocardiosis",
+   "nameAr": "داء النوكارديا",
+   "nameEn": "Nocardiosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-trimethoprim-sulfamethoxazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية.",
+   "treatmentSummary": "تريميثوبريم-سلفاميثوكسازول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-actinomycosis",
+   "nameAr": "داء الشعيات",
+   "nameEn": "Actinomycosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-penicillin-g"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية مزمنة.",
+   "treatmentSummary": "بنسلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tularemia",
+   "nameAr": "التولاريميا",
+   "nameEn": "Tularemia",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-fever",
+    "sym-rash",
+    "sym-ulcer"
+   ],
+   "testIds": [
+    "test-serology"
+   ],
+   "drugIds": [
+    "drug-ciprofloxacin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية.",
+   "treatmentSummary": "سيبروفلوكساسين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-anthrax",
+   "nameAr": "الجمرة الخبيثة",
+   "nameEn": "Anthrax",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-ulcer"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-ciprofloxacin",
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية.",
+   "treatmentSummary": "سيبروفلوكساسين، دوكسيسيكلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  }
+ ]
+}

@@ -1,0 +1,1766 @@
+{
+  "version": "1.2-final",
+  "title": "تصنيف الأدوية - Taxonomy V1.2",
+  "total_systems": 18,
+  "total_drugs": 1036,
+  "total_subcategories": 213,
+  "systems": [
+    {
+      "code": "neuro",
+      "name_ar": "الأعصاب",
+      "name_en": "Neurology",
+      "count": 123,
+      "subcategories": [
+        {
+          "name_ar": "مضادات الاكتئاب",
+          "name_en": "Antidepressants",
+          "count": 18
+        },
+        {
+          "name_ar": "أدوية باركنسون والحركة",
+          "name_en": "Parkinson and Movement",
+          "count": 17
+        },
+        {
+          "name_ar": "أدوية الصرع",
+          "name_en": "Antiepileptics",
+          "count": 14
+        },
+        {
+          "name_ar": "مضادات القلق والمنومات",
+          "name_en": "Anxiolytics and Hypnotics",
+          "count": 12
+        },
+        {
+          "name_ar": "أدوية الصداع",
+          "name_en": "Headache and Migraine",
+          "count": 10
+        },
+        {
+          "name_ar": "أدوية التصلب المتعدد",
+          "name_en": "Multiple Sclerosis",
+          "count": 10
+        },
+        {
+          "name_ar": "مضادات الذهان",
+          "name_en": "Antipsychotics",
+          "count": 8
+        },
+        {
+          "name_ar": "أدوية الأعصاب الطرفية",
+          "name_en": "Peripheral Neuropathy",
+          "count": 8
+        },
+        {
+          "name_ar": "منشطات ومنبهات",
+          "name_en": "Stimulants",
+          "count": 7
+        },
+        {
+          "name_ar": "أدوية الزهايمر والخرف",
+          "name_en": "Alzheimer and Dementia",
+          "count": 5
+        },
+        {
+          "name_ar": "أدوية الإدمان",
+          "name_en": "Addiction",
+          "count": 3
+        },
+        {
+          "name_ar": "أدوية الدوار والدهليز",
+          "name_en": "Vertigo and Vestibular",
+          "count": 2
+        },
+        {
+          "name_ar": "مثبتات المزاج",
+          "name_en": "Mood Stabilizers",
+          "count": 2
+        },
+        {
+          "name_ar": "مثبطات الكولين استراز - الوهن العضلي",
+          "name_en": "Cholinesterase Inhibitors - Myasthenia",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات التشنج والحركة - توكسين البوتولينوم",
+          "name_en": "Botulinum Toxin - Spasticity",
+          "count": 1
+        },
+        {
+          "name_ar": "مرخيات العضلات - علاج فرط الحرارة الخبيث",
+          "name_en": "Muscle Relaxants - Malignant Hyperthermia",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية التصلب الجانبي الضموري",
+          "name_en": "ALS Drugs",
+          "count": 1
+        },
+        {
+          "name_ar": "مثبطات المناعة",
+          "name_en": "Immunosuppressants",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية ضمور العضلات الشوكي",
+          "name_en": "SMA Drugs",
+          "count": 1
+        },
+        {
+          "name_ar": "حاصرات قنوات الكالسيوم - النزف تحت العنكبوتية",
+          "name_en": "Calcium Channel Blockers - SAH",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "msk",
+      "name_ar": "العظام والمفاصل والروماتيزم",
+      "name_en": "Musculoskeletal",
+      "count": 87,
+      "subcategories": [
+        {
+          "name_ar": "أدوية الروماتيزم البيولوجية والمعدلة",
+          "name_en": "Biologic and DMARDs",
+          "count": 26
+        },
+        {
+          "name_ar": "أدوية هشاشة العظام",
+          "name_en": "Osteoporosis",
+          "count": 15
+        },
+        {
+          "name_ar": "مضادات التهاب غير ستيرويدية",
+          "name_en": "NSAIDs",
+          "count": 15
+        },
+        {
+          "name_ar": "مسكنات مركبة",
+          "name_en": "Combination Analgesics",
+          "count": 5
+        },
+        {
+          "name_ar": "أدوية الغضروف والمكملات",
+          "name_en": "Cartilage Supplements",
+          "count": 5
+        },
+        {
+          "name_ar": "مرخيات العضلات",
+          "name_en": "Muscle Relaxants",
+          "count": 4
+        },
+        {
+          "name_ar": "أدوية النقرس - خافضات حمض اليوريك",
+          "name_en": "Gout - Uricosurics",
+          "count": 4
+        },
+        {
+          "name_ar": "أدوية النقرس",
+          "name_en": "Gout",
+          "count": 2
+        },
+        {
+          "name_ar": "إنزيمات - مضادات الالتهاب",
+          "name_en": "Enzymes - Anti-inflammatory",
+          "count": 2
+        },
+        {
+          "name_ar": "مسكنات موضعية",
+          "name_en": "Topical Analgesics",
+          "count": 2
+        },
+        {
+          "name_ar": "أدوية الصدفية والتهاب المفاصل الصدفي",
+          "name_en": "Psoriasis - Psoriatic Arthritis",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية الصدفية البيولوجية",
+          "name_en": "Biologics - Psoriasis",
+          "count": 1
+        },
+        {
+          "name_ar": "مضادات الالتهاب غير الستيرويدية",
+          "name_en": "NSAIDs",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية النقرس - علاج فرط حمض اليوريك",
+          "name_en": "Gout - Hyperuricemia",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية الروماتيزم المعدلة",
+          "name_en": "DMARDs",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات تشنجات العضلات",
+          "name_en": "Muscle Cramps",
+          "count": 1
+        },
+        {
+          "name_ar": "ستيرويدات ابتنائية",
+          "name_en": "Anabolic Steroids",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "antiinfective",
+      "name_ar": "مضادات العدوى",
+      "name_en": "Anti-infectives",
+      "count": 85,
+      "subcategories": [
+        {
+          "name_ar": "مضادات بكتيرية",
+          "name_en": "Antibacterials",
+          "count": 57
+        },
+        {
+          "name_ar": "مضادات السل",
+          "name_en": "Antituberculosis",
+          "count": 10
+        },
+        {
+          "name_ar": "مضادات طفيلية",
+          "name_en": "Antiparasitics",
+          "count": 9
+        },
+        {
+          "name_ar": "مضادات فيروسية",
+          "name_en": "Antivirals",
+          "count": 6
+        },
+        {
+          "name_ar": "مضادات فطرية",
+          "name_en": "Antifungals",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "code": "emergency",
+      "name_ar": "طب الطوارئ",
+      "name_en": "Emergency",
+      "count": 85,
+      "subcategories": [
+        {
+          "name_ar": "الترياق ومضادات السموم",
+          "name_en": "Antidotes",
+          "count": 18
+        },
+        {
+          "name_ar": "التخدير والشلل",
+          "name_en": "Anesthesia and Blockade",
+          "count": 17
+        },
+        {
+          "name_ar": "سوائل ومشتقات دم",
+          "name_en": "Fluids and Blood Products",
+          "count": 13
+        },
+        {
+          "name_ar": "مقويات القلب - أدوية الإنعاش",
+          "name_en": "Inotropes - Resuscitation",
+          "count": 6
+        },
+        {
+          "name_ar": "علاجات الضغط الرئوي",
+          "name_en": "Pulmonary Hypertension",
+          "count": 5
+        },
+        {
+          "name_ar": "مضادات اضطراب النظم",
+          "name_en": "Antiarrhythmics",
+          "count": 2
+        },
+        {
+          "name_ar": "رافعات الضغط - أدوية الإنعاش",
+          "name_en": "Pressors - Resuscitation",
+          "count": 2
+        },
+        {
+          "name_ar": "محفزات الصفيحات - عوامل الدم",
+          "name_en": "Thrombopoietin Agonists",
+          "count": 2
+        },
+        {
+          "name_ar": "خافضات البوتاسيوم",
+          "name_en": "Potassium Binders",
+          "count": 2
+        },
+        {
+          "name_ar": "مضادات الكولين - أدوية الإنعاش",
+          "name_en": "Anticholinergics - Resuscitation",
+          "count": 1
+        },
+        {
+          "name_ar": "مضادات اضطراب النظم - أدوية القلب",
+          "name_en": "Antiarrhythmics",
+          "count": 1
+        },
+        {
+          "name_ar": "الترياق - علاج ميتهيموغلوبين الدم",
+          "name_en": "Antidote - Methemoglobinemia",
+          "count": 1
+        },
+        {
+          "name_ar": "التخدير والمسكنات - غاز الضحك",
+          "name_en": "Anesthesia - Analgesia",
+          "count": 1
+        },
+        {
+          "name_ar": "محفزات تكون الدم - عوامل الدم",
+          "name_en": "Erythropoiesis Stimulants",
+          "count": 1
+        },
+        {
+          "name_ar": "موسعات الأوعية الرئوية - الضغط الرئوي",
+          "name_en": "Pulmonary Vasodilators",
+          "count": 1
+        },
+        {
+          "name_ar": "محفزات بيتا - أدوية القلب",
+          "name_en": "Beta Agonists - Cardiac",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات الوذمة الوعائية الوراثية",
+          "name_en": "Hereditary Angioedema",
+          "count": 1
+        },
+        {
+          "name_ar": "موسعات الأوعية الرئوية",
+          "name_en": "Pulmonary Vasodilators",
+          "count": 1
+        },
+        {
+          "name_ar": "الترياق - عكس الهيبارين",
+          "name_en": "Antidote - Heparin Reversal",
+          "count": 1
+        },
+        {
+          "name_ar": "مميعات - مضادات التخثر",
+          "name_en": "Anticoagulants",
+          "count": 1
+        },
+        {
+          "name_ar": "عوامل التخثر - عوامل الدم",
+          "name_en": "Coagulation Factors",
+          "count": 1
+        },
+        {
+          "name_ar": "رافعات الضغط - علاجات الكبد",
+          "name_en": "Pressors - Hepatorenal",
+          "count": 1
+        },
+        {
+          "name_ar": "الترياق - علاج نقص السكر",
+          "name_en": "Antidote - Hypoglycemia",
+          "count": 1
+        },
+        {
+          "name_ar": "مضادات الهيستامين",
+          "name_en": "Antihistamines",
+          "count": 1
+        },
+        {
+          "name_ar": "رافعات الضغط - مضادات الاحتقان",
+          "name_en": "Pressors - Decongestants",
+          "count": 1
+        },
+        {
+          "name_ar": "لقاحات - الوقاية من داء الكلب",
+          "name_en": "Vaccines - Rabies",
+          "count": 1
+        },
+        {
+          "name_ar": "موسعات الأوعية - خافضات الضغط",
+          "name_en": "Vasodilators - Antihypertensives",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "oncology",
+      "name_ar": "الأورام الصلبة",
+      "name_en": "Oncology",
+      "count": 75,
+      "subcategories": [
+        {
+          "name_ar": "العلاج الكيميائي",
+          "name_en": "Chemotherapy",
+          "count": 68
+        },
+        {
+          "name_ar": "العلاج الموجه",
+          "name_en": "Targeted Therapy",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "code": "derm",
+      "name_ar": "الجلد",
+      "name_en": "Dermatology",
+      "count": 73,
+      "subcategories": [
+        {
+          "name_ar": "مضادات فطريات موضعية",
+          "name_en": "Topical Antifungals",
+          "count": 13
+        },
+        {
+          "name_ar": "علاجات حب الشباب",
+          "name_en": "Acne Treatments",
+          "count": 7
+        },
+        {
+          "name_ar": "علاجات الصدفية",
+          "name_en": "Psoriasis Treatments",
+          "count": 7
+        },
+        {
+          "name_ar": "ستيرويدات موضعية",
+          "name_en": "Topical Steroids",
+          "count": 7
+        },
+        {
+          "name_ar": "مضادات الجرب والقمل",
+          "name_en": "Scabies and Lice",
+          "count": 4
+        },
+        {
+          "name_ar": "مضادات الهيستامين الجلدية",
+          "name_en": "Dermatologic Antihistamines",
+          "count": 4
+        },
+        {
+          "name_ar": "علاجات الوردية والتهاب الجلد",
+          "name_en": "Rosacea and Dermatitis",
+          "count": 4
+        },
+        {
+          "name_ar": "مضادات فيروسية جلدية",
+          "name_en": "Dermatologic Antivirals",
+          "count": 3
+        },
+        {
+          "name_ar": "علاجات الثآليل",
+          "name_en": "Wart Treatments",
+          "count": 3
+        },
+        {
+          "name_ar": "مضادات حيوية موضعية",
+          "name_en": "Topical Antibiotics",
+          "count": 3
+        },
+        {
+          "name_ar": "علاجات التصبغ",
+          "name_en": "Pigmentation",
+          "count": 2
+        },
+        {
+          "name_ar": "معدلات المناعة الموضعية - علاج الثآليل",
+          "name_en": "Topical Immunomodulators - Warts",
+          "count": 1
+        },
+        {
+          "name_ar": "كورتيكوستيرويدات جهازية",
+          "name_en": "Systemic Corticosteroids",
+          "count": 1
+        },
+        {
+          "name_ar": "مخدرات موضعية",
+          "name_en": "Topical Anesthetics",
+          "count": 1
+        },
+        {
+          "name_ar": "مضادات فطرية جهازية",
+          "name_en": "Systemic Antifungals",
+          "count": 1
+        },
+        {
+          "name_ar": "ريتينويدات - علاج الأورام الجلدية",
+          "name_en": "Retinoids - Cutaneous Lymphoma",
+          "count": 1
+        },
+        {
+          "name_ar": "مضادات الجذام والالتهاب الجلدي",
+          "name_en": "Antileprosy - Dermatitis",
+          "count": 1
+        },
+        {
+          "name_ar": "هرمونات - علاج حب الشباب",
+          "name_en": "Hormonal - Acne",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات سرطان الخلايا القاعدية",
+          "name_en": "Basal Cell Carcinoma",
+          "count": 1
+        },
+        {
+          "name_ar": "ملطفات ومضادات الحكة",
+          "name_en": "Soothing - Antipruritic",
+          "count": 1
+        },
+        {
+          "name_ar": "مضادات بكتيرية موضعية",
+          "name_en": "Topical Antibacterials",
+          "count": 1
+        },
+        {
+          "name_ar": "مضادات التعرق",
+          "name_en": "Antiperspirants",
+          "count": 1
+        },
+        {
+          "name_ar": "مرطبات الجلد",
+          "name_en": "Skin Moisturizers",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات الصدفية - العلاج الضوئي",
+          "name_en": "Psoriasis - Phototherapy",
+          "count": 1
+        },
+        {
+          "name_ar": "مثبطات المناعة",
+          "name_en": "Immunosuppressants",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات تساقط الشعر",
+          "name_en": "Hair Loss",
+          "count": 1
+        },
+        {
+          "name_ar": "مرطبات ومقشرات",
+          "name_en": "Emollients - Keratolytics",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "cardio",
+      "name_ar": "القلب والأوعية",
+      "name_en": "Cardiovascular",
+      "count": 69,
+      "subcategories": [
+        {
+          "name_ar": "خافضات ضغط الدم",
+          "name_en": "Antihypertensives",
+          "count": 33
+        },
+        {
+          "name_ar": "مميعات ومضادات تخثر",
+          "name_en": "Anticoagulants",
+          "count": 11
+        },
+        {
+          "name_ar": "مضادات الصفيحات",
+          "name_en": "Antiplatelets",
+          "count": 7
+        },
+        {
+          "name_ar": "خافضات الدهون",
+          "name_en": "Lipid-Lowering",
+          "count": 5
+        },
+        {
+          "name_ar": "مذيبات الخثرة",
+          "name_en": "Thrombolytics",
+          "count": 4
+        },
+        {
+          "name_ar": "مدرات البول",
+          "name_en": "Diuretics",
+          "count": 4
+        },
+        {
+          "name_ar": "موسعات الأوعية - علاج نقص السكر",
+          "name_en": "Vasodilators - Hypoglycemia",
+          "count": 1
+        },
+        {
+          "name_ar": "مضادات اضطراب النظم",
+          "name_en": "Antiarrhythmics",
+          "count": 1
+        },
+        {
+          "name_ar": "حاصرات ألفا - ورم القواتم",
+          "name_en": "Alpha Blockers - Pheochromocytoma",
+          "count": 1
+        },
+        {
+          "name_ar": "رافعات الضغط - انخفاض الضغط الانتصابي",
+          "name_en": "Pressors - Orthostatic Hypotension",
+          "count": 1
+        },
+        {
+          "name_ar": "موسعات الأوعية - علاج الذبحة",
+          "name_en": "Vasodilators - Angina",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "gi",
+      "name_ar": "الجهاز الهضمي والكبد",
+      "name_en": "GI",
+      "count": 63,
+      "subcategories": [
+        {
+          "name_ar": "مضادات الحموضة",
+          "name_en": "Antacids and Acid Suppressants",
+          "count": 13
+        },
+        {
+          "name_ar": "مضادات القيء والغثيان",
+          "name_en": "Antiemetics",
+          "count": 9
+        },
+        {
+          "name_ar": "منظمات حركة الأمعاء",
+          "name_en": "GI Motility",
+          "count": 8
+        },
+        {
+          "name_ar": "ملينات",
+          "name_en": "Laxatives",
+          "count": 8
+        },
+        {
+          "name_ar": "أدوية الكبد والصفراء",
+          "name_en": "Liver and Biliary",
+          "count": 6
+        },
+        {
+          "name_ar": "مثبطات المناعة وأدوية الأمعاء الالتهابية",
+          "name_en": "Immunosuppressants and IBD",
+          "count": 5
+        },
+        {
+          "name_ar": "مضادات الإسهال",
+          "name_en": "Antidiarrheals",
+          "count": 4
+        },
+        {
+          "name_ar": "إنزيمات وعلاجات هضمية",
+          "name_en": "Digestive Enzymes",
+          "count": 2
+        },
+        {
+          "name_ar": "مضادات فيروسية كبدية",
+          "name_en": "Hepatic Antivirals",
+          "count": 2
+        },
+        {
+          "name_ar": "بروبيوتيك",
+          "name_en": "Probiotics",
+          "count": 2
+        },
+        {
+          "name_ar": "خافضات الفوسفات",
+          "name_en": "Phosphate Binders",
+          "count": 1
+        },
+        {
+          "name_ar": "محاليل الإماهة الفموية",
+          "name_en": "Oral Rehydration Solutions",
+          "count": 1
+        },
+        {
+          "name_ar": "مضادات التشنج - القولون العصبي",
+          "name_en": "Antispasmodics - IBS",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية الاستقلاب الوراثية - غوشر",
+          "name_en": "Metabolic - Gaucher",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "endocrine",
+      "name_ar": "الغدد الصماء",
+      "name_en": "Endocrine",
+      "count": 56,
+      "subcategories": [
+        {
+          "name_ar": "الهرمونات",
+          "name_en": "Hormones",
+          "count": 28
+        },
+        {
+          "name_ar": "أدوية السكري",
+          "name_en": "Antidiabetics",
+          "count": 12
+        },
+        {
+          "name_ar": "أدوية الاستقلاب الوراثية",
+          "name_en": "Inborn Metabolic",
+          "count": 6
+        },
+        {
+          "name_ar": "الكورتيزون والستيرويدات",
+          "name_en": "Corticosteroids",
+          "count": 5
+        },
+        {
+          "name_ar": "ناهضات الدوبامين - فرط البرولاكتين",
+          "name_en": "Dopamine Agonists - Hyperprolactinemia",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات ضخامة الأطراف",
+          "name_en": "Acromegaly",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات التقزم - الودانة",
+          "name_en": "Achondroplasia",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية الغدة الدرقية",
+          "name_en": "Thyroid Drugs",
+          "count": 1
+        },
+        {
+          "name_ar": "ناهضات GnRH - هرمونات",
+          "name_en": "GnRH Agonists",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "obgyn",
+      "name_ar": "النساء والتوليد",
+      "name_en": "OB-GYN",
+      "count": 53,
+      "subcategories": [
+        {
+          "name_ar": "علاجات هرمونية نسائية",
+          "name_en": "Gynecologic Hormonal",
+          "count": 13
+        },
+        {
+          "name_ar": "أدوية الحمل والولادة",
+          "name_en": "Pregnancy and Labor",
+          "count": 8
+        },
+        {
+          "name_ar": "مضادات العدوى المهبلية",
+          "name_en": "Vaginal Anti-Infectives",
+          "count": 7
+        },
+        {
+          "name_ar": "منشطات الإباضة والخصوبة",
+          "name_en": "Ovulation and Fertility",
+          "count": 7
+        },
+        {
+          "name_ar": "موانع الحمل",
+          "name_en": "Contraceptives",
+          "count": 5
+        },
+        {
+          "name_ar": "مقبضات الرحم - نزف ما بعد الولادة",
+          "name_en": "Uterotonics - PPH",
+          "count": 3
+        },
+        {
+          "name_ar": "موقفات الطلق",
+          "name_en": "Tocolytics",
+          "count": 1
+        },
+        {
+          "name_ar": "موانع الحمل الهرمونية",
+          "name_en": "Hormonal Contraceptives",
+          "count": 1
+        },
+        {
+          "name_ar": "كورتيكوستيرويدات - نضج رئة الجنين",
+          "name_en": "Corticosteroids - Fetal Lung Maturity",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية الغثيان الحملي",
+          "name_en": "Pregnancy Nausea",
+          "count": 1
+        },
+        {
+          "name_ar": "محرضات الولادة - بروستاغلاندينات",
+          "name_en": "Labor Induction - Prostaglandins",
+          "count": 1
+        },
+        {
+          "name_ar": "غلوبولينات مناعية - وقاية ريزوس",
+          "name_en": "Anti-D Immunoglobulin",
+          "count": 1
+        },
+        {
+          "name_ar": "محرضات الولادة - علاج النزف",
+          "name_en": "Labor - PPH",
+          "count": 1
+        },
+        {
+          "name_ar": "موانع الحمل - لولب هرموني",
+          "name_en": "Hormonal IUD",
+          "count": 1
+        },
+        {
+          "name_ar": "موانع الحمل الطارئة",
+          "name_en": "Emergency Contraception",
+          "count": 1
+        },
+        {
+          "name_ar": "موانع الحمل الهرمونية - بروجستين فقط",
+          "name_en": "Progestin-Only Pills",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "eye",
+      "name_ar": "العيون",
+      "name_en": "Ophthalmology",
+      "count": 51,
+      "subcategories": [
+        {
+          "name_ar": "مضادات الجلوكوما",
+          "name_en": "Antiglaucoma",
+          "count": 13
+        },
+        {
+          "name_ar": "مضادات الالتهاب الستيرويدية للعين",
+          "name_en": "Ophthalmic Steroids",
+          "count": 7
+        },
+        {
+          "name_ar": "مضادات العدوى للعين",
+          "name_en": "Ophthalmic Anti-Infectives",
+          "count": 5
+        },
+        {
+          "name_ar": "مضادات الحساسية للعين",
+          "name_en": "Ophthalmic Anti-Allergy",
+          "count": 4
+        },
+        {
+          "name_ar": "حقن داخل العين",
+          "name_en": "Intravitreal Injections",
+          "count": 3
+        },
+        {
+          "name_ar": "مضادات الالتهاب غير الستيرويدية للعين",
+          "name_en": "Ophthalmic NSAIDs",
+          "count": 3
+        },
+        {
+          "name_ar": "موسعات ومضيقات الحدقة",
+          "name_en": "Mydriatics and Miotics",
+          "count": 3
+        },
+        {
+          "name_ar": "مخدرات موضعية للعين",
+          "name_en": "Topical Anesthetics - Eye",
+          "count": 2
+        },
+        {
+          "name_ar": "صبغات تشخيصية للعين",
+          "name_en": "Diagnostic Dyes - Eye",
+          "count": 2
+        },
+        {
+          "name_ar": "الدموع الصناعية والترطيب",
+          "name_en": "Artificial Tears",
+          "count": 2
+        },
+        {
+          "name_ar": "مضادات طفيلية للعين - التهاب القرنية",
+          "name_en": "Antiparasitic - Keratitis",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات اعتلال العين الدرقي",
+          "name_en": "Thyroid Eye Disease",
+          "count": 1
+        },
+        {
+          "name_ar": "مطهرات ومنظفات الجفن",
+          "name_en": "Eyelid Cleansers - Antiseptics",
+          "count": 1
+        },
+        {
+          "name_ar": "موسعات الحدقة",
+          "name_en": "Mydriatics",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية جفاف العين - مثبطات المناعة",
+          "name_en": "Dry Eye - Immunosuppressants",
+          "count": 1
+        },
+        {
+          "name_ar": "منظفات الجفن - علاج التهاب الجفن",
+          "name_en": "Eyelid Cleansers - Blepharitis",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية جفاف العين",
+          "name_en": "Dry Eye",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "vitamins",
+      "name_ar": "الفيتامينات والمكملات",
+      "name_en": "Vitamins and Supplements",
+      "count": 49,
+      "subcategories": [
+        {
+          "name_ar": "فيتامينات",
+          "name_en": "Vitamins",
+          "count": 38
+        },
+        {
+          "name_ar": "مكملات غذائية",
+          "name_en": "Dietary Supplements",
+          "count": 6
+        },
+        {
+          "name_ar": "معادن ومكملات",
+          "name_en": "Minerals and Supplements",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "code": "ent",
+      "name_ar": "الأنف والأذن والحنجرة",
+      "name_en": "ENT",
+      "count": 41,
+      "subcategories": [
+        {
+          "name_ar": "بخاخات الأنف",
+          "name_en": "Nasal Sprays",
+          "count": 13
+        },
+        {
+          "name_ar": "قطرات الأذن",
+          "name_en": "Ear Drops",
+          "count": 10
+        },
+        {
+          "name_ar": "أدوية الكحة والبلغم",
+          "name_en": "Cough and Mucolytics",
+          "count": 5
+        },
+        {
+          "name_ar": "غرغرة ومطهرات الفم",
+          "name_en": "Gargles and Oral Antiseptics",
+          "count": 5
+        },
+        {
+          "name_ar": "مضادات فطرية فموية",
+          "name_en": "Oral Antifungals",
+          "count": 2
+        },
+        {
+          "name_ar": "مخدرات موضعية - أدوية الحلق",
+          "name_en": "Local Anesthetics - Throat",
+          "count": 1
+        },
+        {
+          "name_ar": "مطهرات الأذن",
+          "name_en": "Ear Antiseptics",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية الدوار",
+          "name_en": "Vertigo Drugs",
+          "count": 1
+        },
+        {
+          "name_ar": "مضادات الاحتقان - أدوية الأنف",
+          "name_en": "Decongestants - Nasal",
+          "count": 1
+        },
+        {
+          "name_ar": "مضادات الهيستامين",
+          "name_en": "Antihistamines",
+          "count": 1
+        },
+        {
+          "name_ar": "مسكنات - أدوية الحلق",
+          "name_en": "Analgesics - Throat",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "analgesic",
+      "name_ar": "مسكنات ومضادات الالتهاب",
+      "name_en": "Analgesics",
+      "count": 37,
+      "subcategories": [
+        {
+          "name_ar": "مسكنات وخافضات حرارة",
+          "name_en": "Analgesics and Antipyretics",
+          "count": 27
+        },
+        {
+          "name_ar": "مضادات التهاب غير ستيرويدية",
+          "name_en": "NSAIDs",
+          "count": 5
+        },
+        {
+          "name_ar": "مسكنات أفيونية",
+          "name_en": "Opioid Analgesics",
+          "count": 3
+        },
+        {
+          "name_ar": "مسكنات الألم العصبي",
+          "name_en": "Neuropathic Pain",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "code": "renal",
+      "name_ar": "الكلى والمسالك",
+      "name_en": "Renal and Urology",
+      "count": 37,
+      "subcategories": [
+        {
+          "name_ar": "أدوية المثانة",
+          "name_en": "Bladder Drugs",
+          "count": 9
+        },
+        {
+          "name_ar": "أدوية ضعف الانتصاب",
+          "name_en": "Erectile Dysfunction",
+          "count": 4
+        },
+        {
+          "name_ar": "أدوية الكلى",
+          "name_en": "Kidney Drugs",
+          "count": 4
+        },
+        {
+          "name_ar": "أدوية البروستات",
+          "name_en": "Prostate Drugs",
+          "count": 4
+        },
+        {
+          "name_ar": "أدوية حصوات الكلى",
+          "name_en": "Kidney Stone Drugs",
+          "count": 3
+        },
+        {
+          "name_ar": "حاصرات ألفا - تضخم البروستاتا",
+          "name_en": "Alpha Blockers - BPH",
+          "count": 2
+        },
+        {
+          "name_ar": "هرمونات - علاج نقص التستوستيرون",
+          "name_en": "Testosterone Replacement",
+          "count": 2
+        },
+        {
+          "name_ar": "حاصرات ألفا - تضخم البروستاتا والضغط",
+          "name_en": "Alpha Blockers - BPH",
+          "count": 2
+        },
+        {
+          "name_ar": "أدوية ضعف الانتصاب وتضخم البروستاتا",
+          "name_en": "ED - BPH",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات سرعة القذف",
+          "name_en": "Premature Ejaculation",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية الضعف الجنسي",
+          "name_en": "Erectile Dysfunction",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات الخصوبة - محفزات الإباضة",
+          "name_en": "Fertility - Ovulation Induction",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات انثناء القضيب - بيروني",
+          "name_en": "Peyronie Disease",
+          "count": 1
+        },
+        {
+          "name_ar": "مخدرات موضعية - سرعة القذف",
+          "name_en": "Topical Anesthetics - PE",
+          "count": 1
+        },
+        {
+          "name_ar": "قلويات البول - علاج الحصوات",
+          "name_en": "Urinary Alkalinizers",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "psych",
+      "name_ar": "الطب النفسي",
+      "name_en": "Psychiatry",
+      "count": 26,
+      "subcategories": [
+        {
+          "name_ar": "مضادات الذهان",
+          "name_en": "Antipsychotics",
+          "count": 9
+        },
+        {
+          "name_ar": "أدوية الإدمان والإقلاع",
+          "name_en": "Addiction and Cessation",
+          "count": 4
+        },
+        {
+          "name_ar": "مضادات الاكتئاب",
+          "name_en": "Antidepressants",
+          "count": 4
+        },
+        {
+          "name_ar": "مضادات القلق والمنومات",
+          "name_en": "Anxiolytics and Hypnotics",
+          "count": 3
+        },
+        {
+          "name_ar": "مثبتات المزاج",
+          "name_en": "Mood Stabilizers",
+          "count": 3
+        },
+        {
+          "name_ar": "مضادات الهيستامين - فاتحات الشهية",
+          "name_en": "Antihistamines - Appetite",
+          "count": 1
+        },
+        {
+          "name_ar": "مضادات الاكتئاب - مثبطات MAO",
+          "name_en": "Antidepressants - MAOIs",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية فرط الحركة",
+          "name_en": "ADHD Drugs",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "respiratory",
+      "name_ar": "الجهاز التنفسي",
+      "name_en": "Respiratory",
+      "count": 14,
+      "subcategories": [
+        {
+          "name_ar": "موسعات الشعب والربو",
+          "name_en": "Bronchodilators and Asthma",
+          "count": 9
+        },
+        {
+          "name_ar": "أدوية الربو التحسسي البيولوجية",
+          "name_en": "Biologic Asthma",
+          "count": 2
+        },
+        {
+          "name_ar": "موسعات الأوعية الرئوية",
+          "name_en": "Pulmonary Vasodilators",
+          "count": 1
+        },
+        {
+          "name_ar": "علاجات متلازمة الضائقة التنفسية",
+          "name_en": "Surfactant - RDS",
+          "count": 1
+        },
+        {
+          "name_ar": "أدوية التليف الرئوي",
+          "name_en": "Pulmonary Fibrosis",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "heme",
+      "name_ar": "الدم",
+      "name_en": "Hematology",
+      "count": 12,
+      "subcategories": [
+        {
+          "name_ar": "عوامل الدم ومشتقاته",
+          "name_en": "Blood Factors",
+          "count": 11
+        },
+        {
+          "name_ar": "مثبطات JAK - أمراض الدم",
+          "name_en": "JAK Inhibitors - Hematology",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "classificationMaps": {
+    "neuro": {
+      "name_ar": "الأعصاب",
+      "name_en": "Neurology",
+      "count": 123,
+      "subcategories": [
+        "مضادات الاكتئاب",
+        "أدوية باركنسون والحركة",
+        "أدوية الصرع",
+        "مضادات القلق والمنومات",
+        "أدوية الصداع",
+        "أدوية التصلب المتعدد",
+        "مضادات الذهان",
+        "أدوية الأعصاب الطرفية",
+        "منشطات ومنبهات",
+        "أدوية الزهايمر والخرف",
+        "أدوية الإدمان",
+        "أدوية الدوار والدهليز",
+        "مثبتات المزاج",
+        "مثبطات الكولين استراز - الوهن العضلي",
+        "علاجات التشنج والحركة - توكسين البوتولينوم",
+        "مرخيات العضلات - علاج فرط الحرارة الخبيث",
+        "أدوية التصلب الجانبي الضموري",
+        "مثبطات المناعة",
+        "أدوية ضمور العضلات الشوكي",
+        "حاصرات قنوات الكالسيوم - النزف تحت العنكبوتية"
+      ]
+    },
+    "msk": {
+      "name_ar": "العظام والمفاصل والروماتيزم",
+      "name_en": "Musculoskeletal",
+      "count": 87,
+      "subcategories": [
+        "أدوية الروماتيزم البيولوجية والمعدلة",
+        "أدوية هشاشة العظام",
+        "مضادات التهاب غير ستيرويدية",
+        "مسكنات مركبة",
+        "أدوية الغضروف والمكملات",
+        "مرخيات العضلات",
+        "أدوية النقرس - خافضات حمض اليوريك",
+        "أدوية النقرس",
+        "إنزيمات - مضادات الالتهاب",
+        "مسكنات موضعية",
+        "أدوية الصدفية والتهاب المفاصل الصدفي",
+        "أدوية الصدفية البيولوجية",
+        "مضادات الالتهاب غير الستيرويدية",
+        "أدوية النقرس - علاج فرط حمض اليوريك",
+        "أدوية الروماتيزم المعدلة",
+        "علاجات تشنجات العضلات",
+        "ستيرويدات ابتنائية"
+      ]
+    },
+    "antiinfective": {
+      "name_ar": "مضادات العدوى",
+      "name_en": "Anti-infectives",
+      "count": 85,
+      "subcategories": [
+        "مضادات بكتيرية",
+        "مضادات السل",
+        "مضادات طفيلية",
+        "مضادات فيروسية",
+        "مضادات فطرية"
+      ]
+    },
+    "emergency": {
+      "name_ar": "طب الطوارئ",
+      "name_en": "Emergency",
+      "count": 85,
+      "subcategories": [
+        "الترياق ومضادات السموم",
+        "التخدير والشلل",
+        "سوائل ومشتقات دم",
+        "مقويات القلب - أدوية الإنعاش",
+        "علاجات الضغط الرئوي",
+        "مضادات اضطراب النظم",
+        "رافعات الضغط - أدوية الإنعاش",
+        "محفزات الصفيحات - عوامل الدم",
+        "خافضات البوتاسيوم",
+        "مضادات الكولين - أدوية الإنعاش",
+        "مضادات اضطراب النظم - أدوية القلب",
+        "الترياق - علاج ميتهيموغلوبين الدم",
+        "التخدير والمسكنات - غاز الضحك",
+        "محفزات تكون الدم - عوامل الدم",
+        "موسعات الأوعية الرئوية - الضغط الرئوي",
+        "محفزات بيتا - أدوية القلب",
+        "علاجات الوذمة الوعائية الوراثية",
+        "موسعات الأوعية الرئوية",
+        "الترياق - عكس الهيبارين",
+        "مميعات - مضادات التخثر",
+        "عوامل التخثر - عوامل الدم",
+        "رافعات الضغط - علاجات الكبد",
+        "الترياق - علاج نقص السكر",
+        "مضادات الهيستامين",
+        "رافعات الضغط - مضادات الاحتقان",
+        "لقاحات - الوقاية من داء الكلب",
+        "موسعات الأوعية - خافضات الضغط"
+      ]
+    },
+    "oncology": {
+      "name_ar": "الأورام الصلبة",
+      "name_en": "Oncology",
+      "count": 75,
+      "subcategories": [
+        "العلاج الكيميائي",
+        "العلاج الموجه"
+      ]
+    },
+    "derm": {
+      "name_ar": "الجلد",
+      "name_en": "Dermatology",
+      "count": 73,
+      "subcategories": [
+        "مضادات فطريات موضعية",
+        "علاجات حب الشباب",
+        "علاجات الصدفية",
+        "ستيرويدات موضعية",
+        "مضادات الجرب والقمل",
+        "مضادات الهيستامين الجلدية",
+        "علاجات الوردية والتهاب الجلد",
+        "مضادات فيروسية جلدية",
+        "علاجات الثآليل",
+        "مضادات حيوية موضعية",
+        "علاجات التصبغ",
+        "معدلات المناعة الموضعية - علاج الثآليل",
+        "كورتيكوستيرويدات جهازية",
+        "مخدرات موضعية",
+        "مضادات فطرية جهازية",
+        "ريتينويدات - علاج الأورام الجلدية",
+        "مضادات الجذام والالتهاب الجلدي",
+        "هرمونات - علاج حب الشباب",
+        "علاجات سرطان الخلايا القاعدية",
+        "ملطفات ومضادات الحكة",
+        "مضادات بكتيرية موضعية",
+        "مضادات التعرق",
+        "مرطبات الجلد",
+        "علاجات الصدفية - العلاج الضوئي",
+        "مثبطات المناعة",
+        "علاجات تساقط الشعر",
+        "مرطبات ومقشرات"
+      ]
+    },
+    "cardio": {
+      "name_ar": "القلب والأوعية",
+      "name_en": "Cardiovascular",
+      "count": 69,
+      "subcategories": [
+        "خافضات ضغط الدم",
+        "مميعات ومضادات تخثر",
+        "مضادات الصفيحات",
+        "خافضات الدهون",
+        "مذيبات الخثرة",
+        "مدرات البول",
+        "موسعات الأوعية - علاج نقص السكر",
+        "مضادات اضطراب النظم",
+        "حاصرات ألفا - ورم القواتم",
+        "رافعات الضغط - انخفاض الضغط الانتصابي",
+        "موسعات الأوعية - علاج الذبحة"
+      ]
+    },
+    "gi": {
+      "name_ar": "الجهاز الهضمي والكبد",
+      "name_en": "GI",
+      "count": 63,
+      "subcategories": [
+        "مضادات الحموضة",
+        "مضادات القيء والغثيان",
+        "منظمات حركة الأمعاء",
+        "ملينات",
+        "أدوية الكبد والصفراء",
+        "مثبطات المناعة وأدوية الأمعاء الالتهابية",
+        "مضادات الإسهال",
+        "إنزيمات وعلاجات هضمية",
+        "مضادات فيروسية كبدية",
+        "بروبيوتيك",
+        "خافضات الفوسفات",
+        "محاليل الإماهة الفموية",
+        "مضادات التشنج - القولون العصبي",
+        "أدوية الاستقلاب الوراثية - غوشر"
+      ]
+    },
+    "endocrine": {
+      "name_ar": "الغدد الصماء",
+      "name_en": "Endocrine",
+      "count": 56,
+      "subcategories": [
+        "الهرمونات",
+        "أدوية السكري",
+        "أدوية الاستقلاب الوراثية",
+        "الكورتيزون والستيرويدات",
+        "ناهضات الدوبامين - فرط البرولاكتين",
+        "علاجات ضخامة الأطراف",
+        "علاجات التقزم - الودانة",
+        "أدوية الغدة الدرقية",
+        "ناهضات GnRH - هرمونات"
+      ]
+    },
+    "obgyn": {
+      "name_ar": "النساء والتوليد",
+      "name_en": "OB-GYN",
+      "count": 53,
+      "subcategories": [
+        "علاجات هرمونية نسائية",
+        "أدوية الحمل والولادة",
+        "مضادات العدوى المهبلية",
+        "منشطات الإباضة والخصوبة",
+        "موانع الحمل",
+        "مقبضات الرحم - نزف ما بعد الولادة",
+        "موقفات الطلق",
+        "موانع الحمل الهرمونية",
+        "كورتيكوستيرويدات - نضج رئة الجنين",
+        "أدوية الغثيان الحملي",
+        "محرضات الولادة - بروستاغلاندينات",
+        "غلوبولينات مناعية - وقاية ريزوس",
+        "محرضات الولادة - علاج النزف",
+        "موانع الحمل - لولب هرموني",
+        "موانع الحمل الطارئة",
+        "موانع الحمل الهرمونية - بروجستين فقط"
+      ]
+    },
+    "eye": {
+      "name_ar": "العيون",
+      "name_en": "Ophthalmology",
+      "count": 51,
+      "subcategories": [
+        "مضادات الجلوكوما",
+        "مضادات الالتهاب الستيرويدية للعين",
+        "مضادات العدوى للعين",
+        "مضادات الحساسية للعين",
+        "حقن داخل العين",
+        "مضادات الالتهاب غير الستيرويدية للعين",
+        "موسعات ومضيقات الحدقة",
+        "مخدرات موضعية للعين",
+        "صبغات تشخيصية للعين",
+        "الدموع الصناعية والترطيب",
+        "مضادات طفيلية للعين - التهاب القرنية",
+        "علاجات اعتلال العين الدرقي",
+        "مطهرات ومنظفات الجفن",
+        "موسعات الحدقة",
+        "أدوية جفاف العين - مثبطات المناعة",
+        "منظفات الجفن - علاج التهاب الجفن",
+        "أدوية جفاف العين"
+      ]
+    },
+    "vitamins": {
+      "name_ar": "الفيتامينات والمكملات",
+      "name_en": "Vitamins and Supplements",
+      "count": 49,
+      "subcategories": [
+        "فيتامينات",
+        "مكملات غذائية",
+        "معادن ومكملات"
+      ]
+    },
+    "ent": {
+      "name_ar": "الأنف والأذن والحنجرة",
+      "name_en": "ENT",
+      "count": 41,
+      "subcategories": [
+        "بخاخات الأنف",
+        "قطرات الأذن",
+        "أدوية الكحة والبلغم",
+        "غرغرة ومطهرات الفم",
+        "مضادات فطرية فموية",
+        "مخدرات موضعية - أدوية الحلق",
+        "مطهرات الأذن",
+        "أدوية الدوار",
+        "مضادات الاحتقان - أدوية الأنف",
+        "مضادات الهيستامين",
+        "مسكنات - أدوية الحلق"
+      ]
+    },
+    "analgesic": {
+      "name_ar": "مسكنات ومضادات الالتهاب",
+      "name_en": "Analgesics",
+      "count": 37,
+      "subcategories": [
+        "مسكنات وخافضات حرارة",
+        "مضادات التهاب غير ستيرويدية",
+        "مسكنات أفيونية",
+        "مسكنات الألم العصبي"
+      ]
+    },
+    "renal": {
+      "name_ar": "الكلى والمسالك",
+      "name_en": "Renal and Urology",
+      "count": 37,
+      "subcategories": [
+        "أدوية المثانة",
+        "أدوية ضعف الانتصاب",
+        "أدوية الكلى",
+        "أدوية البروستات",
+        "أدوية حصوات الكلى",
+        "حاصرات ألفا - تضخم البروستاتا",
+        "هرمونات - علاج نقص التستوستيرون",
+        "حاصرات ألفا - تضخم البروستاتا والضغط",
+        "أدوية ضعف الانتصاب وتضخم البروستاتا",
+        "علاجات سرعة القذف",
+        "أدوية الضعف الجنسي",
+        "علاجات الخصوبة - محفزات الإباضة",
+        "علاجات انثناء القضيب - بيروني",
+        "مخدرات موضعية - سرعة القذف",
+        "قلويات البول - علاج الحصوات"
+      ]
+    },
+    "psych": {
+      "name_ar": "الطب النفسي",
+      "name_en": "Psychiatry",
+      "count": 26,
+      "subcategories": [
+        "مضادات الذهان",
+        "أدوية الإدمان والإقلاع",
+        "مضادات الاكتئاب",
+        "مضادات القلق والمنومات",
+        "مثبتات المزاج",
+        "مضادات الهيستامين - فاتحات الشهية",
+        "مضادات الاكتئاب - مثبطات MAO",
+        "أدوية فرط الحركة"
+      ]
+    },
+    "respiratory": {
+      "name_ar": "الجهاز التنفسي",
+      "name_en": "Respiratory",
+      "count": 14,
+      "subcategories": [
+        "موسعات الشعب والربو",
+        "أدوية الربو التحسسي البيولوجية",
+        "موسعات الأوعية الرئوية",
+        "علاجات متلازمة الضائقة التنفسية",
+        "أدوية التليف الرئوي"
+      ]
+    },
+    "heme": {
+      "name_ar": "الدم",
+      "name_en": "Hematology",
+      "count": 12,
+      "subcategories": [
+        "عوامل الدم ومشتقاته",
+        "مثبطات JAK - أمراض الدم"
+      ]
+    }
+  },
+  "subcategory_to_system": {
+    "مضادات الاكتئاب": "psych",
+    "أدوية باركنسون والحركة": "neuro",
+    "أدوية الصرع": "neuro",
+    "مضادات القلق والمنومات": "psych",
+    "أدوية الصداع": "neuro",
+    "أدوية التصلب المتعدد": "neuro",
+    "مضادات الذهان": "psych",
+    "أدوية الأعصاب الطرفية": "neuro",
+    "منشطات ومنبهات": "neuro",
+    "أدوية الزهايمر والخرف": "neuro",
+    "أدوية الإدمان": "neuro",
+    "أدوية الدوار والدهليز": "neuro",
+    "مثبتات المزاج": "psych",
+    "مثبطات الكولين استراز - الوهن العضلي": "neuro",
+    "علاجات التشنج والحركة - توكسين البوتولينوم": "neuro",
+    "مرخيات العضلات - علاج فرط الحرارة الخبيث": "neuro",
+    "أدوية التصلب الجانبي الضموري": "neuro",
+    "مثبطات المناعة": "derm",
+    "أدوية ضمور العضلات الشوكي": "neuro",
+    "حاصرات قنوات الكالسيوم - النزف تحت العنكبوتية": "neuro",
+    "أدوية الروماتيزم البيولوجية والمعدلة": "msk",
+    "أدوية هشاشة العظام": "msk",
+    "مضادات التهاب غير ستيرويدية": "analgesic",
+    "مسكنات مركبة": "msk",
+    "أدوية الغضروف والمكملات": "msk",
+    "مرخيات العضلات": "msk",
+    "أدوية النقرس - خافضات حمض اليوريك": "msk",
+    "أدوية النقرس": "msk",
+    "إنزيمات - مضادات الالتهاب": "msk",
+    "مسكنات موضعية": "msk",
+    "أدوية الصدفية والتهاب المفاصل الصدفي": "msk",
+    "أدوية الصدفية البيولوجية": "msk",
+    "مضادات الالتهاب غير الستيرويدية": "msk",
+    "أدوية النقرس - علاج فرط حمض اليوريك": "msk",
+    "أدوية الروماتيزم المعدلة": "msk",
+    "علاجات تشنجات العضلات": "msk",
+    "ستيرويدات ابتنائية": "msk",
+    "مضادات بكتيرية": "antiinfective",
+    "مضادات السل": "antiinfective",
+    "مضادات طفيلية": "antiinfective",
+    "مضادات فيروسية": "antiinfective",
+    "مضادات فطرية": "antiinfective",
+    "الترياق ومضادات السموم": "emergency",
+    "التخدير والشلل": "emergency",
+    "سوائل ومشتقات دم": "emergency",
+    "مقويات القلب - أدوية الإنعاش": "emergency",
+    "علاجات الضغط الرئوي": "emergency",
+    "مضادات اضطراب النظم": "cardio",
+    "رافعات الضغط - أدوية الإنعاش": "emergency",
+    "محفزات الصفيحات - عوامل الدم": "emergency",
+    "خافضات البوتاسيوم": "emergency",
+    "مضادات الكولين - أدوية الإنعاش": "emergency",
+    "مضادات اضطراب النظم - أدوية القلب": "emergency",
+    "الترياق - علاج ميتهيموغلوبين الدم": "emergency",
+    "التخدير والمسكنات - غاز الضحك": "emergency",
+    "محفزات تكون الدم - عوامل الدم": "emergency",
+    "موسعات الأوعية الرئوية - الضغط الرئوي": "emergency",
+    "محفزات بيتا - أدوية القلب": "emergency",
+    "علاجات الوذمة الوعائية الوراثية": "emergency",
+    "موسعات الأوعية الرئوية": "respiratory",
+    "الترياق - عكس الهيبارين": "emergency",
+    "مميعات - مضادات التخثر": "emergency",
+    "عوامل التخثر - عوامل الدم": "emergency",
+    "رافعات الضغط - علاجات الكبد": "emergency",
+    "الترياق - علاج نقص السكر": "emergency",
+    "مضادات الهيستامين": "ent",
+    "رافعات الضغط - مضادات الاحتقان": "emergency",
+    "لقاحات - الوقاية من داء الكلب": "emergency",
+    "موسعات الأوعية - خافضات الضغط": "emergency",
+    "العلاج الكيميائي": "oncology",
+    "العلاج الموجه": "oncology",
+    "مضادات فطريات موضعية": "derm",
+    "علاجات حب الشباب": "derm",
+    "علاجات الصدفية": "derm",
+    "ستيرويدات موضعية": "derm",
+    "مضادات الجرب والقمل": "derm",
+    "مضادات الهيستامين الجلدية": "derm",
+    "علاجات الوردية والتهاب الجلد": "derm",
+    "مضادات فيروسية جلدية": "derm",
+    "علاجات الثآليل": "derm",
+    "مضادات حيوية موضعية": "derm",
+    "علاجات التصبغ": "derm",
+    "معدلات المناعة الموضعية - علاج الثآليل": "derm",
+    "كورتيكوستيرويدات جهازية": "derm",
+    "مخدرات موضعية": "derm",
+    "مضادات فطرية جهازية": "derm",
+    "ريتينويدات - علاج الأورام الجلدية": "derm",
+    "مضادات الجذام والالتهاب الجلدي": "derm",
+    "هرمونات - علاج حب الشباب": "derm",
+    "علاجات سرطان الخلايا القاعدية": "derm",
+    "ملطفات ومضادات الحكة": "derm",
+    "مضادات بكتيرية موضعية": "derm",
+    "مضادات التعرق": "derm",
+    "مرطبات الجلد": "derm",
+    "علاجات الصدفية - العلاج الضوئي": "derm",
+    "علاجات تساقط الشعر": "derm",
+    "مرطبات ومقشرات": "derm",
+    "خافضات ضغط الدم": "cardio",
+    "مميعات ومضادات تخثر": "cardio",
+    "مضادات الصفيحات": "cardio",
+    "خافضات الدهون": "cardio",
+    "مذيبات الخثرة": "cardio",
+    "مدرات البول": "cardio",
+    "موسعات الأوعية - علاج نقص السكر": "cardio",
+    "حاصرات ألفا - ورم القواتم": "cardio",
+    "رافعات الضغط - انخفاض الضغط الانتصابي": "cardio",
+    "موسعات الأوعية - علاج الذبحة": "cardio",
+    "مضادات الحموضة": "gi",
+    "مضادات القيء والغثيان": "gi",
+    "منظمات حركة الأمعاء": "gi",
+    "ملينات": "gi",
+    "أدوية الكبد والصفراء": "gi",
+    "مثبطات المناعة وأدوية الأمعاء الالتهابية": "gi",
+    "مضادات الإسهال": "gi",
+    "إنزيمات وعلاجات هضمية": "gi",
+    "مضادات فيروسية كبدية": "gi",
+    "بروبيوتيك": "gi",
+    "خافضات الفوسفات": "gi",
+    "محاليل الإماهة الفموية": "gi",
+    "مضادات التشنج - القولون العصبي": "gi",
+    "أدوية الاستقلاب الوراثية - غوشر": "gi",
+    "الهرمونات": "endocrine",
+    "أدوية السكري": "endocrine",
+    "أدوية الاستقلاب الوراثية": "endocrine",
+    "الكورتيزون والستيرويدات": "endocrine",
+    "ناهضات الدوبامين - فرط البرولاكتين": "endocrine",
+    "علاجات ضخامة الأطراف": "endocrine",
+    "علاجات التقزم - الودانة": "endocrine",
+    "أدوية الغدة الدرقية": "endocrine",
+    "ناهضات GnRH - هرمونات": "endocrine",
+    "علاجات هرمونية نسائية": "obgyn",
+    "أدوية الحمل والولادة": "obgyn",
+    "مضادات العدوى المهبلية": "obgyn",
+    "منشطات الإباضة والخصوبة": "obgyn",
+    "موانع الحمل": "obgyn",
+    "مقبضات الرحم - نزف ما بعد الولادة": "obgyn",
+    "موقفات الطلق": "obgyn",
+    "موانع الحمل الهرمونية": "obgyn",
+    "كورتيكوستيرويدات - نضج رئة الجنين": "obgyn",
+    "أدوية الغثيان الحملي": "obgyn",
+    "محرضات الولادة - بروستاغلاندينات": "obgyn",
+    "غلوبولينات مناعية - وقاية ريزوس": "obgyn",
+    "محرضات الولادة - علاج النزف": "obgyn",
+    "موانع الحمل - لولب هرموني": "obgyn",
+    "موانع الحمل الطارئة": "obgyn",
+    "موانع الحمل الهرمونية - بروجستين فقط": "obgyn",
+    "مضادات الجلوكوما": "eye",
+    "مضادات الالتهاب الستيرويدية للعين": "eye",
+    "مضادات العدوى للعين": "eye",
+    "مضادات الحساسية للعين": "eye",
+    "حقن داخل العين": "eye",
+    "مضادات الالتهاب غير الستيرويدية للعين": "eye",
+    "موسعات ومضيقات الحدقة": "eye",
+    "مخدرات موضعية للعين": "eye",
+    "صبغات تشخيصية للعين": "eye",
+    "الدموع الصناعية والترطيب": "eye",
+    "مضادات طفيلية للعين - التهاب القرنية": "eye",
+    "علاجات اعتلال العين الدرقي": "eye",
+    "مطهرات ومنظفات الجفن": "eye",
+    "موسعات الحدقة": "eye",
+    "أدوية جفاف العين - مثبطات المناعة": "eye",
+    "منظفات الجفن - علاج التهاب الجفن": "eye",
+    "أدوية جفاف العين": "eye",
+    "فيتامينات": "vitamins",
+    "مكملات غذائية": "vitamins",
+    "معادن ومكملات": "vitamins",
+    "بخاخات الأنف": "ent",
+    "قطرات الأذن": "ent",
+    "أدوية الكحة والبلغم": "ent",
+    "غرغرة ومطهرات الفم": "ent",
+    "مضادات فطرية فموية": "ent",
+    "مخدرات موضعية - أدوية الحلق": "ent",
+    "مطهرات الأذن": "ent",
+    "أدوية الدوار": "ent",
+    "مضادات الاحتقان - أدوية الأنف": "ent",
+    "مسكنات - أدوية الحلق": "ent",
+    "مسكنات وخافضات حرارة": "analgesic",
+    "مسكنات أفيونية": "analgesic",
+    "مسكنات الألم العصبي": "analgesic",
+    "أدوية المثانة": "renal",
+    "أدوية ضعف الانتصاب": "renal",
+    "أدوية الكلى": "renal",
+    "أدوية البروستات": "renal",
+    "أدوية حصوات الكلى": "renal",
+    "حاصرات ألفا - تضخم البروستاتا": "renal",
+    "هرمونات - علاج نقص التستوستيرون": "renal",
+    "حاصرات ألفا - تضخم البروستاتا والضغط": "renal",
+    "أدوية ضعف الانتصاب وتضخم البروستاتا": "renal",
+    "علاجات سرعة القذف": "renal",
+    "أدوية الضعف الجنسي": "renal",
+    "علاجات الخصوبة - محفزات الإباضة": "renal",
+    "علاجات انثناء القضيب - بيروني": "renal",
+    "مخدرات موضعية - سرعة القذف": "renal",
+    "قلويات البول - علاج الحصوات": "renal",
+    "أدوية الإدمان والإقلاع": "psych",
+    "مضادات الهيستامين - فاتحات الشهية": "psych",
+    "مضادات الاكتئاب - مثبطات MAO": "psych",
+    "أدوية فرط الحركة": "psych",
+    "موسعات الشعب والربو": "respiratory",
+    "أدوية الربو التحسسي البيولوجية": "respiratory",
+    "علاجات متلازمة الضائقة التنفسية": "respiratory",
+    "أدوية التليف الرئوي": "respiratory",
+    "عوامل الدم ومشتقاته": "heme",
+    "مثبطات JAK - أمراض الدم": "heme"
+  },
+  "changelog": "V1.2-final: 1036 دواء، 0 عامة، 0 يحتاج مراجعة. الليزر نُقل إلى ملف الإجراءات."
+}

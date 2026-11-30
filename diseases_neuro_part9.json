@@ -1,0 +1,731 @@
+{
+ "packageId": "diseases-neuro-part9",
+ "packageVersion": "9.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 26,
+ "records": [
+  {
+   "id": "dis-lems-cancer",
+   "nameAr": "لامبرت-إيتون مع سرطان",
+   "nameEn": "LEMS with Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-vgcc",
+    "test-ct-chest"
+   ],
+   "drugIds": [
+    "drug-pyridostigmine"
+   ],
+   "redFlagIds": [],
+   "definition": "متلازمة لامبرت-إيتون مرتبطة بسرطان الرئة.",
+   "treatmentSummary": "علاج الورم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-polymyositis",
+   "nameAr": "التهاب العضلات المتعدد",
+   "nameEn": "Polymyositis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-myalgia",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-ck",
+    "test-jo1",
+    "test-emg",
+    "test-muscle-biopsy"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-methotrexate"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب مناعي في العضلات.",
+   "treatmentSummary": "كورتيزون، ميثوتريكسات.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dermatomyositis",
+   "nameAr": "التهاب الجلد والعضلات",
+   "nameEn": "Dermatomyositis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-myalgia",
+    "sym-rash",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-ck",
+    "test-jo1",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-methotrexate"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب جلدي عضلي مناعي.",
+   "treatmentSummary": "كورتيزون، ميثوتريكسات.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-inclusion-body",
+   "nameAr": "التهاب العضلات الإشعاعي",
+   "nameEn": "Inclusion Body Myositis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ck",
+    "test-emg",
+    "test-muscle-biopsy"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب عضلي مزمن مقاوم.",
+   "treatmentSummary": "دعم، كورتيزون محدود.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-polymyalgia",
+   "nameAr": "التهاب العضلات الروماتيزمي",
+   "nameEn": "Polymyalgia Rheumatica",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-myalgia",
+    "sym-fatigue",
+    "sym-joint-pain"
+   ],
+   "testIds": [
+    "test-esr",
+    "test-crp"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب عضلي في الكبار.",
+   "treatmentSummary": "كورتيزون منخفض الجرعة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-myalgic-enceph",
+   "nameAr": "الاعتلال الدماغي العضلي",
+   "nameEn": "Myalgic Encephalomyelitis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-myalgia"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "إرهاق مزمن مع ألم عضلي.",
+   "treatmentSummary": "دعم تدريجي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cfs",
+   "nameAr": "متلازمة التعب المزمن",
+   "nameEn": "Chronic Fatigue Syndrome",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-myalgia"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-cbc",
+    "test-vitamin-b12"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "إرهاق مزمن مجهول السبب.",
+   "treatmentSummary": "دعم تدريجي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pots-secondary",
+   "nameAr": "POTS الثانوي",
+   "nameEn": "Secondary POTS",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-palpitations",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-tilt-table",
+    "test-ecg"
+   ],
+   "drugIds": [
+    "drug-fludrocortisone",
+    "drug-metoprolol"
+   ],
+   "redFlagIds": [],
+   "definition": "تسارع قلبي انتصابي ثانوي.",
+   "treatmentSummary": "فلودروكورتيزون، بيتا بلوكر.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "اضطرابات اللاإرادي والإغماء",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-syncope-cardiac",
+   "nameAr": "إغماء قلبي المنشأ",
+   "nameEn": "Cardiac Syncope",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-syncope",
+    "sym-palpitations"
+   ],
+   "testIds": [
+    "test-ecg",
+    "test-echo",
+    "test-holter"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-fainting"
+   ],
+   "definition": "إغماء بسبب اضطراب قلبي.",
+   "treatmentSummary": "حسب السبب (ناظم، أدوية).",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "اضطرابات اللاإرادي والإغماء",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-syncope-neurologic",
+   "nameAr": "إغماء عصبي المنشأ",
+   "nameEn": "Neurologic Syncope",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-syncope",
+    "sym-seizure"
+   ],
+   "testIds": [
+    "test-eeg",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-levetiracetam"
+   ],
+   "redFlagIds": [
+    "rf-fainting"
+   ],
+   "definition": "إغماء بسبب نوبة صرع.",
+   "treatmentSummary": "مضادات اختلاج.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "اضطرابات اللاإرادي والإغماء",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vertigo-menieres",
+   "nameAr": "داء مينيير",
+   "nameEn": "Meniere's Disease",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-hearing-loss",
+    "sym-tinnitus"
+   ],
+   "testIds": [
+    "test-audiometry",
+    "test-ecog"
+   ],
+   "drugIds": [
+    "drug-betahistine-ent",
+    "drug-furosemide"
+   ],
+   "redFlagIds": [],
+   "definition": "دوار مع طنين وفقدان سمع.",
+   "treatmentSummary": "بيتاهيستين، مدرات.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الدوار والدهليز",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vertigo-vestibular",
+   "nameAr": "التهاب العصب الدهليزي",
+   "nameEn": "Vestibular Neuritis",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-nausea",
+    "sym-vomiting"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-betahistine-ent",
+    "drug-ondansetron"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب فيروسي في العصب الدهليزي.",
+   "treatmentSummary": "بيتاهيستين، مضادات قيء، تمارين توازن.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الدوار والدهليز",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vertigo-central",
+   "nameAr": "دوار مركزي",
+   "nameEn": "Central Vertigo",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-mri-brain"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-stroke"
+   ],
+   "definition": "دوار بسبب آفة دماغية.",
+   "treatmentSummary": "علاج السبب.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الدوار والدهليز",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vertigo-cervical",
+   "nameAr": "دوار عنقي",
+   "nameEn": "Cervical Vertigo",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-mri-spine"
+   ],
+   "drugIds": [
+    "drug-betahistine-ent"
+   ],
+   "redFlagIds": [],
+   "definition": "دوار بسبب مشاكل الرقبة.",
+   "treatmentSummary": "علاج طبيعي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الدوار والدهليز",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-benign-paroxysmal",
+   "nameAr": "دوار انتيابي حميد",
+   "nameEn": "Benign Paroxysmal Positional Vertigo",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-nausea"
+   ],
+   "testIds": [
+    "test-dix-hallpike"
+   ],
+   "drugIds": [
+    "drug-betahistine-ent"
+   ],
+   "redFlagIds": [],
+   "definition": "دوار وضعي حميد.",
+   "treatmentSummary": "مناورة إيبلي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vestibular-migraine",
+   "nameAr": "الصداع النصفي الدهليزي",
+   "nameEn": "Vestibular Migraine",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-topiramate-epilepsy",
+    "drug-propranolol"
+   ],
+   "redFlagIds": [],
+   "definition": "دوار مرتبط بالصداع النصفي.",
+   "treatmentSummary": "توبيراميت، بروبرانولول.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الصداع والألم العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tinnitus",
+   "nameAr": "طنين الأذن",
+   "nameEn": "Tinnitus",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-hearing-loss",
+    "sym-tinnitus"
+   ],
+   "testIds": [
+    "test-audiometry"
+   ],
+   "drugIds": [
+    "drug-betahistine-ent"
+   ],
+   "redFlagIds": [],
+   "definition": "طنين مستمر في الأذن.",
+   "treatmentSummary": "بيتاهيستين، دعم.",
+   "category": "الأنف والأذن والحنجرة",
+   "categoryAr": "الأنف والأذن والحنجرة",
+   "system": "الأنف والأذن والحنجرة",
+   "bodySystem": "الأنف والأذن والحنجرة",
+   "subcategory": "أمراض الأذن",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "ent",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hearing-loss-sudden",
+   "nameAr": "فقدان سمع مفاجئ",
+   "nameEn": "Sudden Sensorineural Hearing Loss",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-hearing-loss",
+    "sym-tinnitus"
+   ],
+   "testIds": [
+    "test-audiometry",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "فقدان سمع مفاجئ.",
+   "treatmentSummary": "كورتيزون عاجل.",
+   "category": "الأنف والأذن والحنجرة",
+   "categoryAr": "الأنف والأذن والحنجرة",
+   "system": "الأنف والأذن والحنجرة",
+   "bodySystem": "الأنف والأذن والحنجرة",
+   "subcategory": "أمراض الأذن",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "ent",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hearing-loss-presbycusis",
+   "nameAr": "فقدان السمع الشيخوخي",
+   "nameEn": "Presbycusis",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-hearing-loss"
+   ],
+   "testIds": [
+    "test-audiometry"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "فقدان سمع تدريجي في الكبار.",
+   "treatmentSummary": "سماعات.",
+   "category": "الأنف والأذن والحنجرة",
+   "categoryAr": "الأنف والأذن والحنجرة",
+   "system": "الأنف والأذن والحنجرة",
+   "bodySystem": "الأنف والأذن والحنجرة",
+   "subcategory": "أمراض الأذن",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "ent",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hearing-loss-noise",
+   "nameAr": "فقدان السمع بالضوضاء",
+   "nameEn": "Noise-Induced Hearing Loss",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-hearing-loss",
+    "sym-tinnitus"
+   ],
+   "testIds": [
+    "test-audiometry"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "فقدان سمع بسبب الضوضاء.",
+   "treatmentSummary": "حماية، سماعات.",
+   "category": "الأنف والأذن والحنجرة",
+   "categoryAr": "الأنف والأذن والحنجرة",
+   "system": "الأنف والأذن والحنجرة",
+   "bodySystem": "الأنف والأذن والحنجرة",
+   "subcategory": "أمراض الأذن",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "ent",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ototoxicity",
+   "nameAr": "سمية الأذن الدوائية",
+   "nameEn": "Ototoxicity",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-hearing-loss",
+    "sym-tinnitus"
+   ],
+   "testIds": [
+    "test-audiometry"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "فقدان سمع بسبب أدوية.",
+   "treatmentSummary": "إيقاف الدواء.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التسممات والعدوى العصبية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cholesteatoma",
+   "nameAr": "الورم الكوليسترولي",
+   "nameEn": "Cholesteatoma",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-hearing-loss",
+    "sym-ear-pain",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-ct-temporal-bone"
+   ],
+   "drugIds": [
+    "drug-ciprofloxacin"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم كيسي في الأذن الوسطى.",
+   "treatmentSummary": "جراحة.",
+   "category": "الأنف والأذن والحنجرة",
+   "categoryAr": "الأنف والأذن والحنجرة",
+   "system": "الأنف والأذن والحنجرة",
+   "bodySystem": "الأنف والأذن والحنجرة",
+   "subcategory": "أمراض الأذن",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "ent",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-otitis-externa",
+   "nameAr": "التهاب الأذن الخارجية",
+   "nameEn": "Otitis Externa",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-ear-pain",
+    "sym-itching"
+   ],
+   "testIds": [],
+   "drugIds": [
+    "drug-ciprofloxacin"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في الأذن الخارجية.",
+   "treatmentSummary": "قطرات مضاد حيوي.",
+   "category": "الأنف والأذن والحنجرة",
+   "categoryAr": "الأنف والأذن والحنجرة",
+   "system": "الأنف والأذن والحنجرة",
+   "bodySystem": "الأنف والأذن والحنجرة",
+   "subcategory": "أمراض الأذن",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "ent",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-otitis-media",
+   "nameAr": "التهاب الأذن الوسطى",
+   "nameEn": "Otitis Media",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-ear-pain",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-otoscopy"
+   ],
+   "drugIds": [
+    "drug-amoxicillin"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في الأذن الوسطى.",
+   "treatmentSummary": "أموكسيسيلين.",
+   "category": "الأنف والأذن والحنجرة",
+   "categoryAr": "الأنف والأذن والحنجرة",
+   "system": "الأنف والأذن والحنجرة",
+   "bodySystem": "الأنف والأذن والحنجرة",
+   "subcategory": "أمراض الأذن",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "ent",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-otitis-media-effusion",
+   "nameAr": "ارتشاح الأذن الوسطى",
+   "nameEn": "Otitis Media with Effusion",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-hearing-loss",
+    "sym-ear-pain"
+   ],
+   "testIds": [
+    "test-otoscopy",
+    "test-audiometry"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ارتشاح سائل في الأذن الوسطى.",
+   "treatmentSummary": "مراقبة، أنابيب تهوية.",
+   "category": "الأنف والأذن والحنجرة",
+   "categoryAr": "الأنف والأذن والحنجرة",
+   "system": "الأنف والأذن والحنجرة",
+   "bodySystem": "الأنف والأذن والحنجرة",
+   "subcategory": "أمراض الأذن",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "ent",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mastoiditis",
+   "nameAr": "التهاب الخشاء",
+   "nameEn": "Mastoiditis",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-ear-pain",
+    "sym-fever",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ct-temporal-bone",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone",
+    "drug-vancomycin"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في الخشاء (مضاعفة التهاب أذن).",
+   "treatmentSummary": "مضادات حيوية وريدية، جراحة.",
+   "category": "الأنف والأذن والحنجرة",
+   "categoryAr": "الأنف والأذن والحنجرة",
+   "system": "الأنف والأذن والحنجرة",
+   "bodySystem": "الأنف والأذن والحنجرة",
+   "subcategory": "أمراض الأذن",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "ent",
+   "classificationEmbedded": true
+  }
+ ]
+}

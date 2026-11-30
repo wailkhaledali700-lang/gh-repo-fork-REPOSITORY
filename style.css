@@ -1,0 +1,1652 @@
+/* =========================================================
+   Medical Reference — Apex Clinical Reference (v3.9.4.2)
+   نسخة محدثة متكاملة:
+   - ثيم داكن موحد ومريح للقراءة
+   - وضع تركيز للشاشات الفرعية (.store-v172.is-subscreen)
+     يُبقي المسار ومحتوى الشاشة فقط ويخفي الأزرار والزوائد
+   - تحسين بطاقات العرض، البحث، والتفاصيل
+   ========================================================= */
+
+:root {
+  color-scheme: dark;
+
+  /* الهوية اللونية */
+  --primary: #58e0cb;
+  --primary-bright: #7cf0de;
+  --primary-dark: #127c70;
+  --primary-light: #153c37;
+  --primary-color: #127c70;
+  --primary-soft: rgba(88, 224, 203, .14);
+  --primary-ring: rgba(88, 224, 203, .24);
+
+  /* الأسطح والخلفيات */
+  --bg: #0b131a;
+  --bg-deep: #070d12;
+  --surface: #121f29;
+  --surface-muted: #182936;
+  --surface-2: #182936;
+  --surface-3: #203646;
+  --card: #152530;
+  --card-bg: #152530;
+  --card-hover: #1b303e;
+
+  /* النصوص والحدود */
+  --text: #f2f8fc;
+  --text-soft: #c7d7e3;
+  --muted: #98aec0;
+  --border: #283b49;
+  --border-color: #283b49;
+  --border-strong: #3f5869;
+
+  /* الشارات والحالات */
+  --chip-bg: #153c37;
+  --chip-color: #a8f5e6;
+  --success: #34d399;
+  --success-bg: rgba(52, 211, 153, .14);
+  --warning: #fbbf24;
+  --warning-bg: rgba(251, 191, 36, .14);
+  --danger: #f87171;
+  --danger-bg: rgba(248, 113, 113, .15);
+
+  /* v13.10.1: متغيّرات كانت مستخدمة وغير معرّفة (كانت تُفسد التدرّج وتلوين النصوص) */
+  --info: #8bbdf5;
+  --info-bg: rgba(139, 189, 245, .14);
+  --warning-text: #fde68a;
+  --success-text: #a7f3d0;
+  --danger-text: #fecaca;
+  --on-primary: #06251f;
+
+  /* الخطوط والأبعاد */
+  --font: "IBM Plex Sans Arabic", "Cairo", Tahoma, Arial, sans-serif;
+  --font-family: var(--font);
+  --font-size: 15.5px;
+  --font-md: 0.95rem;
+  --line-height: 1.8;
+
+  --r-xs: 10px;
+  --r-sm: 14px;
+  --r-md: 18px;
+  --r-lg: 24px;
+  --r-full: 999px;
+
+  --nav-height: 78px;
+  --nav-padding: 112px;
+  --content-max: 1180px;
+  --content-pad: 16px;
+
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, .22);
+  --shadow: 0 16px 38px rgba(0, 0, 0, .32);
+  --shadow-focus: 0 0 0 3px var(--primary-ring);
+}
+
+/* =========================================================
+   الأساسيات وإعادة الضبط
+   ========================================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 104px;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  padding-bottom: calc(112px + env(safe-area-inset-bottom, 0px));
+  font: var(--font-size) / var(--line-height) var(--font);
+  direction: rtl;
+  text-align: right;
+  color: var(--text);
+  background:
+    radial-gradient(1150px 520px at 95% -10%, rgba(88, 224, 203, .11), transparent 60%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button, input, select, textarea {
+  font-family: var(--font-family);
+  color: inherit;
+}
+
+button, summary {
+  cursor: pointer;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+button, a, input, select, textarea {
+  max-width: 100%;
+}
+
+button:disabled, input:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+:is(button, a, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+  box-shadow: var(--shadow-focus);
+}
+
+img, svg, video {
+  max-width: 100%;
+}
+
+p, h1, h2, h3, h4, pre, code,
+.detail-value, .detail-mini-value, .detail-nested-value, .record-desc {
+  overflow-wrap: anywhere;
+  unicode-bidi: plaintext;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* =========================================================
+   الهيدر الثابت والبحث السريع
+   ========================================================= */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 11px;
+  padding: 14px var(--content-pad);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.app-header::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--primary), transparent);
+  opacity: .75;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 0;
+  gap: 10px;
+}
+
+.app-title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+  font-size: clamp(18px, 4.2vw, 24px);
+  font-weight: 800;
+  color: var(--text);
+}
+
+.icon-button {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: var(--surface-muted);
+  color: var(--primary);
+  font-size: 19px;
+  transition: border-color .16s ease, background-color .16s ease, transform .14s ease;
+}
+
+.icon-button:hover {
+  border-color: var(--primary);
+  background: var(--surface-3);
+}
+
+.icon-button:active {
+  transform: scale(.95);
+}
+
+.search-bar {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+}
+
+.search-bar::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 18px;
+  top: 50%;
+  width: 13px;
+  height: 13px;
+  margin-top: -8px;
+  border: 2px solid var(--muted);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.search-bar::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 29px;
+  top: 50%;
+  width: 7px;
+  height: 2px;
+  margin-top: 4px;
+  background: var(--muted);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+#globalSearch {
+  width: 100%;
+  min-height: 56px;
+  margin: 0;
+  padding: 13px 16px 13px 48px;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  background: #0c1720;
+  color: var(--text);
+  font-size: 16px;
+  transition: border-color .18s ease, box-shadow .18s ease, background-color .18s ease;
+}
+
+#globalSearch::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+#globalSearch:focus {
+  outline: none;
+  background: #10212b;
+  border-color: var(--primary);
+  box-shadow: var(--shadow-focus);
+}
+
+.status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.status-text, .total-records {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 3px 11px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.status-text {
+  border-color: #28584d;
+  background: #15382f;
+  color: #b0f3d8;
+}
+
+.total-records {
+  background: var(--surface-muted);
+  color: var(--text-soft);
+}
+
+.phase-bar {
+  text-align: start;
+}
+
+.phase-label {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.datetime-bar {
+  display: none;
+}
+
+/* =========================================================
+   تحكم الأوضاع عبر body.mode-home و body.mode-inner
+   ========================================================= */
+body.mode-inner .app-header {
+  gap: 0;
+  padding-block: 10px;
+}
+
+body.mode-inner .app-header :is(.search-bar, .status-bar, .phase-bar, .datetime-bar, .home-only) {
+  display: none;
+}
+
+body.mode-inner #navSearch {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+body.mode-inner #navHome {
+  background: transparent;
+  color: var(--muted);
+}
+
+body.mode-home .inner-only {
+  display: none;
+}
+
+/* =========================================================
+   الحاويات والألواح الرئيسية
+   ========================================================= */
+.main, #mainContent.main-content {
+  width: 100%;
+  max-width: var(--content-max);
+  min-width: 0;
+  margin-inline: auto;
+  padding: 24px var(--content-pad) 32px;
+}
+
+body.mode-inner #mainContent {
+  padding-top: 18px;
+}
+
+/* =========================================================
+   تركيز الشاشات الفرعية: إظهار المسار والمحتوى فقط
+   ========================================================= */
+body.mode-inner .store-v172.is-subscreen .store-v172-actions,
+body.mode-inner .store-v172.is-subscreen .store-v172-toolbar,
+body.mode-inner .store-v172.is-subscreen .page-top > h1,
+body.mode-inner .store-v172.is-subscreen .page-top > span {
+  display: none;
+}
+
+body.mode-inner .store-v172.is-subscreen .page-top {
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: none;
+}
+
+body.mode-inner .store-v172.is-subscreen .store-v172-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0 10px;
+  font-size: 12.5px;
+}
+
+.panel, .detail-panel {
+  min-width: 0;
+  margin-bottom: 18px;
+  padding: clamp(16px, 3vw, 26px);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 28px 0 16px;
+}
+
+.section-heading h2, .tools-panel h2 {
+  margin: 0;
+  font-size: clamp(18px, 3vw, 22px);
+  font-weight: 800;
+  color: var(--text);
+}
+
+.hint {
+  color: var(--muted);
+}
+
+/* =========================================================
+   الصفحة الرئيسية وبطاقات الأقسام
+   ========================================================= */
+.home-approved {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.store-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.store-card {
+  --tile-accent: var(--primary);
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  align-content: center;
+  align-items: center;
+  justify-items: stretch;
+  gap: 5px 12px;
+  min-width: 0;
+  min-height: 118px;
+  padding: 18px 14px;
+  text-align: start;
+  border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--tile-accent);
+  border-radius: 19px;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: none;
+  overflow: hidden;
+  transition: border-color .16s ease, background-color .16s ease, transform .16s ease;
+}
+
+.store-card::after {
+  content: none;
+}
+
+.store-card .store-icon {
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 15px;
+  background: var(--surface-muted);
+  font-size: 26px;
+  line-height: 1;
+}
+
+.store-card :is(.store-title, .store-count, .store-open) {
+  grid-column: 2;
+  min-width: 0;
+}
+
+.store-card .store-title {
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 800;
+}
+
+.store-card .store-count {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.store-card .store-open {
+  display: none;
+}
+
+.store-card.card-diseases { --tile-accent: #f39ba9; }
+.store-card.card-drugs { --tile-accent: #f2c879; }
+.store-card.card-symptoms { --tile-accent: #66dcc3; }
+.store-card.card-tests { --tile-accent: #8bbdf5; }
+.store-card.card-imaging { --tile-accent: #bea5f5; }
+.store-card.card-more { --tile-accent: #a4bacb; }
+
+/* بطاقة التشخيص */
+.diagnosis-hero, .diagnosis-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  min-height: 138px;
+  margin-bottom: 24px;
+  padding: 24px;
+  border: 1px solid #307b73;
+  border-radius: 24px;
+  background: linear-gradient(115deg, #173d46, #115e56);
+  color: #f1fffb;
+  box-shadow: var(--shadow-sm);
+  transition: transform .16s ease, border-color .16s ease;
+}
+
+.diagnosis-hero:hover, .diagnosis-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+}
+
+.diag-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  gap: 7px;
+  text-align: right;
+}
+
+.diag-text strong {
+  font-size: clamp(20px, 4vw, 27px);
+  line-height: 1.5;
+  font-weight: 800;
+}
+
+.diag-text small {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #c4e9df;
+}
+
+.diag-icon {
+  font-size: 38px;
+}
+
+.diag-arrow {
+  font-size: 27px;
+}
+
+/* =========================================================
+   قوائم الأقسام والتصنيفات (.store-v172)
+   ========================================================= */
+#mainContent > .panel.store-v172 {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+#mainContent :is(.store-v172-grid, .record-list.store-v172-grid) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+#mainContent .store-v172 .store-v172-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  min-height: 100px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: none;
+}
+
+#mainContent .store-v172 .store-v172-copy {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+}
+
+#mainContent .store-v172 .store-v172-title {
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+#mainContent .store-v172 .store-v172-count {
+  align-self: flex-start;
+  padding: 3px 9px;
+  border: 1px solid #2b594f;
+  border-radius: 8px;
+  background: #153c34;
+  color: #b0f3df;
+  font-size: 11px;
+}
+
+#mainContent .store-v172 .store-v172-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: var(--surface-muted);
+}
+
+.store-v172-toolbar, .store-v172-actions, .audit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.store-v172-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin-block: 14px;
+  font-size: 13px;
+}
+
+.store-v172-crumbs button {
+  padding: 5px;
+  border: 0;
+  background: transparent;
+  color: var(--primary);
+}
+
+/* =========================================================
+   الأزرار وحقول الإدخال والقوائم
+   ========================================================= */
+:is(.secondary-button, .back-button, .detail-button, .audit-action-btn,
+.pagination button, .store-v172-pagination button, .store-v172-actions button,
+.back-btn, .load-more-btn) {
+  min-height: 44px;
+  padding: 10px 15px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-muted);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 700;
+  transition: border-color .15s ease, background-color .15s ease, transform .12s ease;
+}
+
+:is(.secondary-button, .back-button, .detail-button, .audit-action-btn,
+.pagination button, .store-v172-pagination button, .store-v172-actions button,
+.back-btn, .load-more-btn):hover {
+  border-color: var(--primary);
+  background: var(--surface-3);
+}
+
+:is(.secondary-button, .back-button, .detail-button, .back-btn, .load-more-btn):active {
+  transform: scale(.97);
+}
+
+:is(.store-v172-actions button, .store-v172-pagination button).active {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  color: #ffffff;
+}
+
+/* v13.10: حقول الإدخال كانت تذوب في الخلفية (بلا حدود واضحة).
+   الآن: حدود أوضح + خلفية أغمق + حلقة تركيز عند الكتابة. */
+#mainContent :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]), select, textarea) {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 14px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 13px;
+  background: #0a1620;
+  color: var(--text);
+  font-size: 16px;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, .35);
+  transition: border-color .16s ease, box-shadow .16s ease, background-color .16s ease;
+}
+
+#mainContent :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]), select, textarea):hover {
+  border-color: var(--primary-dark);
+}
+
+#mainContent :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]), select, textarea):focus {
+  outline: none;
+  border-color: var(--primary);
+  background: #0c1a25;
+  box-shadow: 0 0 0 3px var(--primary-ring), inset 0 1px 2px rgba(0, 0, 0, .35);
+}
+
+/* تسميات الحقول داخل الحاسبات */
+#mainContent :is(label, .field-label) {
+  color: var(--text-soft);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+#mainContent textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+#mainContent :is(input, textarea)::placeholder {
+  color: var(--muted);
+}
+
+.page-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.page-top h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.record-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.record-row,
+#mainContent .store-v172 .record-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  width: 100%;
+  min-width: 0;
+  padding: 17px;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: none;
+  transition: border-color .16s ease, background-color .16s ease;
+}
+
+.record-copy {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.record-copy strong {
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.record-copy small {
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.8;
+}
+
+.record-icon, .record-number {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  min-height: 44px;
+  border-radius: 13px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.record-tag {
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: 8px;
+  background: var(--primary-light);
+  color: var(--chip-color);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.record-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.record-more, .row-arrow {
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.row-arrow {
+  font-size: 22px;
+}
+
+.pagination, .store-v172-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+/* =========================================================
+   صفحة البحث الموحد ولوحة البحث البديلة
+   ========================================================= */
+#mainContent .search-page {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--text);
+}
+
+.search-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.search-title {
+  margin: 0;
+  font-size: clamp(24px, 5vw, 32px);
+  font-weight: 800;
+}
+
+.back-btn {
+  align-self: flex-start;
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-muted);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 700;
+  transition:
+    border-color .15s ease,
+    background-color .15s ease,
+    transform .12s ease;
+}
+
+.back-btn:hover {
+  border-color: var(--primary);
+  background: var(--surface-3);
+}
+
+.back-btn:active {
+  transform: scale(.97);
+}
+
+#mainContent #globalSearchInput {
+  min-height: 60px;
+  margin: 0 0 18px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  border-color: #3c5a65;
+  background: #111f29;
+  font-size: 16px;
+}
+
+#mainContent #globalSearchInput:focus {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-focus);
+}
+
+.search-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.search-filters .filter-btn {
+  min-height: 44px;
+  padding: 10px 17px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text-soft);
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: none;
+}
+
+.search-filters .filter-btn.active {
+  border-color: var(--primary);
+  background: #153c37;
+  color: #b6ffed;
+}
+
+#globalSearchResults,
+.search-results {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+#globalSearchResults .results-count {
+  margin: 0;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+#globalSearchResults .search-meta {
+  margin: -5px 0 8px;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+#mainContent #globalSearchResults .record-row,
+#mainContent .store-v172 #globalSearchResults .record-row {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 7px;
+  width: 100%;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--primary);
+  border-radius: 17px;
+  background: var(--card);
+  color: var(--text);
+  text-align: start;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+#globalSearchResults .record-title {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.7;
+  font-weight: 800;
+  color: var(--text);
+}
+
+#globalSearchResults .record-subtitle {
+  align-self: flex-start;
+  margin: 0;
+  padding: 2px 9px;
+  border-radius: 7px;
+  background: var(--primary-light);
+  color: var(--chip-color);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+#globalSearchResults .record-desc {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+#globalSearchResults :is(.empty-state, .loading-state) {
+  grid-column: 1 / -1;
+  padding: 48px 22px;
+  border: 1px dashed var(--border-strong);
+  border-radius: 20px;
+  background: var(--surface);
+  color: var(--muted);
+  line-height: 2;
+  text-align: center;
+}
+
+.search-fallback-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.search-result-item {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--primary);
+  border-radius: 14px;
+  background: var(--card);
+  cursor: pointer;
+  transition:
+    border-color .16s ease,
+    background-color .16s ease,
+    transform .12s ease;
+}
+
+.search-result-item:hover,
+.search-result-item:focus-visible {
+  border-color: var(--primary);
+  background: var(--card-hover);
+}
+
+.search-result-item:active {
+  transform: scale(.99);
+}
+
+.search-result-title {
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.search-result-snippet {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+.load-more-btn {
+  min-height: 48px;
+  margin-top: 8px;
+  padding: 12px 18px;
+}
+
+/* =========================================================
+   صفحة التفاصيل والمحتوى المرجعي
+   ========================================================= */
+.detail-panel, .detail-container, .detail-content {
+  width: 100%;
+  min-width: 0;
+}
+
+#mainContent .details-page {
+  min-height: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+.details-page h2, .drug-name {
+  margin: 0 0 6px;
+  font-size: clamp(24px, 4vw, 34px);
+  line-height: 1.55;
+  font-weight: 800;
+}
+
+.drug-generic-name, .version, .principle {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.drug-category, .detail-chip {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 6px 13px;
+  border: 1px solid #2d6258;
+  border-radius: var(--r-full);
+  background: var(--chip-bg);
+  color: var(--chip-color);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.details-page p {
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  color: var(--text-soft);
+  line-height: 2;
+}
+
+.detail-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0 22px;
+}
+
+:is(.summary-item, .detail-field, .detail-object, .detail-nested, .audit-section) {
+  min-width: 0;
+  padding: 17px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface-muted);
+}
+
+:is(.summary-label, .detail-label, .detail-mini-label, .detail-nested-label) {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.summary-value {
+  font-weight: 800;
+  color: var(--text);
+}
+
+.detail-sections, .detail-fields {
+  display: grid;
+  gap: 14px;
+}
+
+.detail-section {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.detail-section > summary, .detail-section-title {
+  padding: 17px 18px;
+  background: var(--surface-muted);
+  color: var(--text);
+  font-weight: 800;
+}
+
+.detail-section-body {
+  padding: 18px;
+}
+
+:is(.detail-value, .detail-mini-value, .detail-nested-value) {
+  color: var(--text);
+  line-height: 1.95;
+}
+
+.detail-field pre {
+  margin: 0;
+  white-space: pre-wrap;
+  font: 12.5px / 1.85 var(--font);
+  color: var(--text-soft);
+}
+
+:is(.detail-list, .detail-value-list, .audit-list) {
+  padding-inline-start: 22px;
+}
+
+:is(.detail-list, .detail-value-list) li {
+  margin: 6px 0;
+}
+
+.detail-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.detail-highlight {
+  padding: 16px 18px;
+  border-inline-start: 4px solid var(--primary);
+  border-radius: 14px;
+  background: var(--primary-soft);
+}
+
+.detail-mini-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 12px;
+}
+
+:is(.detail-mini-card, .audit-stat-card, .audit-store-row) {
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  background: var(--card);
+}
+
+:is(.detail-mini-row, .detail-object-item, .detail-nested-row) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+:is(.detail-mini-row, .detail-object-item, .detail-nested-row):last-child {
+  border-bottom: 0;
+}
+
+:is(.detail-mini-value, .detail-nested-value) {
+  flex: 1;
+  min-width: 0;
+}
+
+.detail-original-key {
+  direction: ltr;
+  unicode-bidi: plaintext;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.detail-link {
+  color: var(--primary);
+}
+
+:is(.safety-note, .error-box, .audit-error, .audit-warning, .audit-success) {
+  margin: 12px 0;
+  padding: 15px 17px;
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+:is(.safety-note, .audit-warning, .detail-status.warning) {
+  background: var(--warning-bg);
+  color: #fde68a;
+}
+
+:is(.error-box, .audit-error, .detail-status.error) {
+  background: var(--danger-bg);
+  color: #fecaca;
+}
+
+:is(.audit-success, .detail-status.success) {
+  background: var(--success-bg);
+  color: #a7f3d0;
+}
+
+.detail-status {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: var(--r-full);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.audit-statistics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+  gap: 12px;
+}
+
+.audit-stat-card {
+  text-align: center;
+}
+
+.audit-store-list {
+  display: grid;
+  gap: 8px;
+}
+
+:is(.audit-store-row, .audit-actions) {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.audit-actions {
+  justify-content: flex-start;
+  margin: 14px 0;
+}
+
+:is(.audit-loading, .audit-footer, .app-footer) {
+  padding: 14px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.app-footer {
+  text-align: center;
+}
+
+#mainContent table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+#mainContent :is(th, td) {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  text-align: start;
+}
+
+#mainContent th {
+  background: var(--surface-muted);
+  color: var(--text);
+}
+
+/* =========================================================
+   بطاقات العرض والشاشات الداخلية
+   ========================================================= */
+.related-section {
+  margin-top: 22px;
+}
+
+.related-section .detail-section-title {
+  margin: -17px -17px 14px;
+  border-radius: 15px 15px 0 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.related-row {
+  border-inline-start: 3px solid var(--primary);
+  transition: transform .14s ease, border-color .16s ease, background-color .16s ease;
+}
+
+.related-row:hover {
+  transform: translateY(-2px);
+  background: var(--card-hover);
+  border-color: var(--primary);
+}
+
+.record-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.record-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--surface-3);
+  color: var(--text-soft);
+  border: 1px solid var(--border);
+}
+
+.record-badge.accent {
+  background: var(--primary-light);
+  color: var(--chip-color);
+  border-color: #2d6258;
+}
+
+.internal-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface-muted);
+}
+
+.internal-toolbar-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+/* =========================================================
+   شريط التنقل السفلي والجانبي
+   ========================================================= */
+.bottom-nav {
+  position: fixed;
+  inset-inline: 12px;
+  bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 4px;
+  width: auto;
+  min-height: 76px;
+  margin: 0;
+  padding: 7px;
+  border: 1px solid #344c5b;
+  border-radius: 23px;
+  background: #14242f;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, .35);
+}
+
+:is(.nav-button, .nav-item) {
+  position: relative;
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  min-height: 58px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 7px 3px;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+  color: var(--muted);
+  transition: color .16s ease, background-color .16s ease, transform .12s ease;
+}
+
+.nav-icon {
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.nav-label {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+:is(.nav-button, .nav-item):active {
+  transform: scale(.95);
+}
+
+:is(.nav-button, .nav-item).active {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+/* =========================================================
+   التجاوب مع مختلف المقاسات
+   ========================================================= */
+@media (max-width: 389px) {
+  :root { --content-pad: 12px; }
+  .app-header { padding-inline: 10px; }
+  .icon-button { width: 40px; height: 40px; flex-basis: 40px; }
+  .app-title { font-size: 17px; }
+  .store-grid { gap: 9px; }
+  .store-card {
+    grid-template-columns: 1fr;
+    justify-items: start;
+    min-height: 140px;
+    padding: 14px;
+  }
+  .store-card :is(.store-icon, .store-title, .store-count) {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .store-card .store-title { font-size: 14px; }
+  #mainContent :is(.store-v172-grid, .record-list.store-v172-grid) { grid-template-columns: minmax(0, 1fr); }
+  .detail-summary { grid-template-columns: minmax(0, 1fr); }
+  .bottom-nav { inset-inline: 8px; border-radius: 19px; }
+  .nav-label { font-size: 9px; }
+}
+
+@media (min-width: 700px) {
+  :root { --content-pad: 28px; }
+  .app-header { padding-inline: 28px; }
+  .main, #mainContent.main-content { padding: 30px 28px; }
+  .store-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .store-card { min-height: 132px; padding: 22px 18px; }
+  .bottom-nav {
+    inset-inline: 0;
+    width: min(620px, calc(100% - 40px));
+    margin-inline: auto;
+  }
+  #globalSearchResults {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+  #globalSearchResults > :is(.results-count, .search-meta, .load-more-btn) {
+    grid-column: 1 / -1;
+  }
+  .detail-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  :is(.detail-mini-row, .detail-object-item, .detail-nested-row) { display: flex; }
+}
+
+@media (max-width: 699px) {
+  :is(.detail-mini-row, .detail-object-item, .detail-nested-row) { display: block; }
+}
+
+@media (min-width: 1100px) {
+  :root { --content-pad: 32px; }
+  body {
+    padding-inline-start: var(--nav-padding);
+    padding-bottom: 32px;
+  }
+  .app-header {
+    grid-template-columns: minmax(280px, 1fr) minmax(320px, 1fr);
+    align-items: center;
+    gap: 12px 30px;
+    padding: 18px 32px;
+  }
+  body.mode-inner .app-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding-block: 12px;
+  }
+  .app-header .header-top { grid-column: 1; }
+  body.mode-home .app-header .search-bar { grid-column: 2; grid-row: 1; }
+  body.mode-home .app-header .status-bar { grid-column: 1; }
+  body.mode-home .app-header .phase-bar { grid-column: 2; text-align: end; }
+  .main, #mainContent.main-content { padding: 36px 32px; }
+  .bottom-nav {
+    inset-inline-start: 14px;
+    inset-inline-end: auto;
+    top: 50%;
+    bottom: auto;
+    flex-direction: column;
+    gap: 8px;
+    width: 84px;
+    min-height: 0;
+    margin: 0;
+    padding: 10px 6px;
+    border-radius: 24px;
+    transform: translateY(-50%);
+  }
+  .bottom-nav .nav-button { flex: none; width: 100%; min-height: 68px; }
+  .nav-label { font-size: 11px; }
+  #mainContent :is(.store-v172-grid, .record-list.store-v172-grid) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .diagnosis-hero, .diagnosis-btn { min-height: 160px; padding: 30px; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .store-card:hover {
+    transform: translateY(-3px);
+    background: var(--card-hover);
+    border-color: var(--border-strong);
+  }
+  .record-row:hover {
+    border-color: #547886;
+  }
+  .nav-button:hover {
+    background: var(--surface-muted);
+    color: var(--text);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none;
+    transition: none;
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  body {
+    padding: 0;
+    background: #ffffff;
+    color: #000000;
+  }
+  :is(.app-header, .bottom-nav, .search-header, .search-filters,
+  .back-btn, .back-button, .detail-button, .audit-actions, .load-more-btn) {
+    display: none;
+  }
+  .main, #mainContent.main-content {
+    max-width: none;
+    padding: 0;
+  }
+  #mainContent :is(.panel, .detail-panel, .record-row, .detail-section, .summary-item, .details-page p) {
+    background: #ffffff;
+    color: #000000;
+    border-color: #aaaaaa;
+    box-shadow: none;
+  }
+}
+
+/* =========================================================
+   v13.10 — قائمة الأدوات: عناوين الأقسام + تحسين البطاقات
+   ========================================================= */
+.tools-group-title {
+  margin: 22px 0 12px;
+  padding-inline-start: 12px;
+  border-inline-start: 3px solid var(--primary);
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.tools-menu-panel .store-card {
+  min-height: 86px;
+  padding: 14px 12px;
+  gap: 4px 10px;
+  grid-template-columns: 42px minmax(0, 1fr);
+}
+
+.tools-menu-panel .store-card .store-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  font-size: 22px;
+  background: var(--surface-3);
+}
+
+.tools-menu-panel .store-card .store-title {
+  font-size: 13.5px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+.tools-menu-panel .store-card:hover {
+  background: var(--card-hover);
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 420px) {
+  .tools-menu-panel .store-card {
+    grid-template-columns: 36px minmax(0, 1fr);
+    padding: 12px 10px;
+  }
+  .tools-menu-panel .store-card .store-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 19px;
+  }
+  .tools-menu-panel .store-card .store-title { font-size: 12.5px; }
+}
+
+/* v13.10 — بانر شاشة الأدوات */
+.tools-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 8px;
+  padding: 22px 20px;
+  border: 1px solid var(--primary-dark);
+  border-radius: 20px;
+  background:
+    radial-gradient(120% 160% at 100% 0%, rgba(88, 224, 203, .22) 0%, rgba(88, 224, 203, 0) 60%),
+    linear-gradient(135deg, #123a37 0%, #10242e 55%, #0d1c26 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .05);
+}
+
+.tools-hero strong {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.tools-hero span {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--text-soft);
+}
+
+/* v13.10.2: تنبيه السجلات التصنيفية / المحتوى المختصر */
+.content-note {
+  margin: 10px 0 14px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  background: var(--info-bg, rgba(139, 189, 245, .14));
+  border: 1px solid rgba(139, 189, 245, .38);
+  border-inline-start: 4px solid var(--info, #8bbdf5);
+  color: var(--info, #8bbdf5);
+  font-size: .93rem;
+  line-height: 1.75;
+}

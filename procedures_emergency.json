@@ -1,0 +1,11 @@
+{
+  "packageId": "procedures-emergency-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "procedures",
+  "recordCount": 2,
+  "records": [
+    { "id": "proc-intubation", "nameAr": "التنبيب الرغامي", "nameEn": "Endotracheal Intubation", "category": "طوارئ", "clinicalUse": "تأمين مجرى الهواء للمرضى في حالة حرجة." },
+    { "id": "proc-cpr", "nameAr": "الإنعاش القلبي الرئوي (CPR)", "nameEn": "CPR", "category": "طوارئ", "clinicalUse": "إنقاذ حياة المصابين بتوقف القلب أو التنفس." }
+  ]
+}

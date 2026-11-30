@@ -1,0 +1,531 @@
+{
+  "packageId": "diseases-derm-part17",
+  "packageVersion": "17.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 20,
+  "records": [
+    {
+      "id": "dis-pityriasis-alba",
+      "nameAr": "النخالية البيضاء",
+      "nameEn": "Pityriasis Alba",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-moisturizer",
+        "drug-hydrocortisone-cream"
+      ],
+      "redFlagIds": [],
+      "definition": "بقع جلدية فاتحة حميدة.",
+      "treatmentSummary": "مرطبات، حماية شمسية.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "اضطرابات التصبغ",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-steatocystoma",
+      "nameAr": "الكيسات الدهنية المتعددة",
+      "nameEn": "Steatocystoma Multiplex",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-isotretinoin"
+      ],
+      "redFlagIds": [],
+      "definition": "أكياس جلدية متعددة حميدة.",
+      "treatmentSummary": "أيزوتريتينوين، استئصال.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "الأورام والآفات الحميدة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-vellus-hair-cysts",
+      "nameAr": "أكياس الشعر الزغبي",
+      "nameEn": "Eruptive Vellus Hair Cysts",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-tretinoin"
+      ],
+      "redFlagIds": [],
+      "definition": "أكياس شعرية حميدة.",
+      "treatmentSummary": "تريتينوين، ليزر.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "الأورام والآفات الحميدة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-dowling-degos",
+      "nameAr": "داء داولنغ-ديغوس",
+      "nameEn": "Dowling-Degos Disease",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-biopsy-skin"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض وراثي جلدي.",
+      "treatmentSummary": "مراقبة، ليزر.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "اضطرابات التصبغ",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-fox-fordyce",
+      "nameAr": "داء فوكس-فوردايس",
+      "nameEn": "Fox-Fordyce Disease",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-itching",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-clindamycin"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض جلدي في الغدد العرقية.",
+      "treatmentSummary": "مضادات حيوية، كورتيزون.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الغدد العرقية والتعرق",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-granulosis-rubra-nasi",
+      "nameAr": "التهاب الأنف الأحمر",
+      "nameEn": "Granulosis Rubra Nasi",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-aluminum-chloride"
+      ],
+      "redFlagIds": [],
+      "definition": "احمرار حميد في الأنف.",
+      "treatmentSummary": "كلوريد ألمنيوم.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الغدد العرقية والتعرق",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hydroa-vacciniforme",
+      "nameAr": "الجدري المائي الشمسي",
+      "nameEn": "Hydroa Vacciniforme",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-phototest",
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-hydroxychloroquine"
+      ],
+      "redFlagIds": [],
+      "definition": "حساسية ضوئية نادرة.",
+      "treatmentSummary": "حماية شمسية، هيدروكسي كلوروكوين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الفيروسية والثآليل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-kyrle-disease",
+      "nameAr": "داء كيرل",
+      "nameEn": "Kyrle Disease",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-itching"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-acitretin"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض جلدي نادر.",
+      "treatmentSummary": "أسيتريتين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-perforating-collagenosis",
+      "nameAr": "انثقاب الكولاجين",
+      "nameEn": "Perforating Collagenosis",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-acitretin"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض جلدي نادر.",
+      "treatmentSummary": "أسيتريتين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-xanthoma",
+      "nameAr": "الورم الأصفر",
+      "nameEn": "Xanthoma",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-lipid",
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-atorvastatin"
+      ],
+      "redFlagIds": [],
+      "definition": "ترسبات دهنية جلدية.",
+      "treatmentSummary": "ستاتين، علاج السبب.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "الأورام والآفات الحميدة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-eruptive-xanthoma",
+      "nameAr": "الورم الأصفر المنتشر",
+      "nameEn": "Eruptive Xanthoma",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-lipid"
+      ],
+      "drugIds": [
+        "drug-atorvastatin"
+      ],
+      "redFlagIds": [],
+      "definition": "أورام صفراء منتشرة.",
+      "treatmentSummary": "ستاتين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "الأورام والآفات الحميدة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-xanthelasma",
+      "nameAr": "الورم الأصفر الجفني",
+      "nameEn": "Xanthelasma",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-lipid"
+      ],
+      "drugIds": [
+        "drug-atorvastatin"
+      ],
+      "redFlagIds": [],
+      "definition": "ترسبات دهنية في الجفون.",
+      "treatmentSummary": "جراحة، ليزر.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "الأورام والآفات الحميدة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-dermatosis-neglecta",
+      "nameAr": "التهاب الجلد المهمل",
+      "nameEn": "Dermatosis Neglecta",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تصبغ جلدي بسبب الإهمال.",
+      "treatmentSummary": "تنظيف.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض مناعية وجهازية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-trichostasis-spinulosa",
+      "nameAr": "الشعر المغزلي",
+      "nameEn": "Trichostasis Spinulosa",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-tretinoin"
+      ],
+      "redFlagIds": [],
+      "definition": "حزم شعرية حميدة.",
+      "treatmentSummary": "تريتينوين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الشعر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-acrodermatitis-continua",
+      "nameAr": "التهاب الجلد الطرفي المستمر",
+      "nameEn": "Acrodermatitis Continua",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-acitretin",
+        "drug-methotrexate"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل من الصدفية.",
+      "treatmentSummary": "أسيتريتين، ميثوتريكسات.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض مناعية وجهازية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-brachioradial-pruritus",
+      "nameAr": "حكة الساعد",
+      "nameEn": "Brachioradial Pruritus",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-itching"
+      ],
+      "testIds": [
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-gabapentin",
+        "drug-amitriptyline"
+      ],
+      "redFlagIds": [],
+      "definition": "حكة في الساعد.",
+      "treatmentSummary": "جابابنتين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-melanoma-insitu",
+      "nameAr": "ميلانوما في الموقع",
+      "nameEn": "Melanoma In Situ",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "ميلانوما مبكرة.",
+      "treatmentSummary": "استئصال جراحي.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "الأورام والآفات الحميدة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-lentigo-maligna",
+      "nameAr": "الوحمة الخبيثة",
+      "nameEn": "Lentigo Maligna",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "ميلانوما مبكرة.",
+      "treatmentSummary": "استئصال.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "الأورام والآفات الحميدة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-kimura-disease",
+      "nameAr": "داء كيمورا",
+      "nameEn": "Kimura Disease",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض التهابي نادر.",
+      "treatmentSummary": "كورتيزون، جراحة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض مناعية وجهازية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-alhe",
+      "nameAr": "التكاثر الوعائي اللمفي",
+      "nameEn": "ALHE",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-itching"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض جلدي وعائي نادر.",
+      "treatmentSummary": "كورتيزون، جراحة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الأوعية والفرفرية والحمامى",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "packageId": "sources-extra-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "sources",
+  "recordCount": 3,
+  "records": [
+    { "id": "src-ex-1", "nameAr": "دليل ميرك", "nameEn": "Merck Manual", "type": "مرجع طبي", "url": "https://www.merckmanuals.com" },
+    { "id": "src-ex-2", "nameAr": "منظمة الصحة العالمية - ICD-11", "nameEn": "WHO ICD-11", "type": "تصنيف دولي", "url": "https://icd.who.int" },
+    { "id": "src-ex-3", "nameAr": "الجمعية الأمريكية للقلب", "nameEn": "AHA", "type": "إرشادات", "url": "https://www.heart.org" }
+  ]
+}

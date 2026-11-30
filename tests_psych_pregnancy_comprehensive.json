@@ -1,0 +1,168 @@
+{
+  "packageId": "tests-psych-pregnancy-comprehensive",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 6,
+  "records": [
+    {
+      "id": "test-phq9",
+      "nameAr": "استبيان الاكتئاب (PHQ-9)",
+      "nameEn": "PHQ-9 Depression Scale",
+      "abbreviation": "PHQ-9",
+      "category": "الفحوصات النفسية",
+      "clinicalPurpose": "تقييم شدة أعراض الاكتئاب.",
+      "indications": [
+        "حزن مستمر",
+        "فقدان اهتمام",
+        "تعب مزمن",
+        "أفكار انتحارية"
+      ],
+      "referenceRange": {
+        "Score": "0-4 (لا يوجد اكتئاب)"
+      },
+      "rangeVariation": {
+        "labMethod": "استبيان سريري."
+      },
+      "preparation": "لا يحتاج.",
+      "sampleType": "استبيان.",
+      "turnaroundTime": "5 دقائق.",
+      "linkedDiseases": [
+        "dis-psych-mdd"
+      ]
+    },
+    {
+      "id": "test-gad7",
+      "nameAr": "استبيان القلق (GAD-7)",
+      "nameEn": "GAD-7 Anxiety Scale",
+      "abbreviation": "GAD-7",
+      "category": "الفحوصات النفسية",
+      "clinicalPurpose": "تقييم شدة أعراض القلق.",
+      "indications": [
+        "قلق مستمر",
+        "توتر",
+        "أرق",
+        "نوبات هلع"
+      ],
+      "referenceRange": {
+        "Score": "0-4 (لا يوجد قلق)"
+      },
+      "rangeVariation": {
+        "labMethod": "استبيان سريري."
+      },
+      "preparation": "لا يحتاج.",
+      "sampleType": "استبيان.",
+      "turnaroundTime": "5 دقائق.",
+      "linkedDiseases": [
+        "dis-psych-gad"
+      ]
+    },
+    {
+      "id": "test-pregnancy-test",
+      "nameAr": "اختبار الحمل (HCG)",
+      "nameEn": "Pregnancy Test (HCG)",
+      "abbreviation": "HCG",
+      "category": "فحوصات الحمل",
+      "clinicalPurpose": "الكشف عن الحمل.",
+      "indications": [
+        "تأخر الدورة",
+        "غثيان صباحي",
+        "قبل العمليات"
+      ],
+      "referenceRange": {
+        "HCG_Urine": "سلبي",
+        "HCG_Serum": "< 5 mIU/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "بول أو دم."
+      },
+      "preparation": "عينة بول صباحية أو دم.",
+      "sampleType": "بول أو دم.",
+      "turnaroundTime": "5 دقائق (بول) أو 2 ساعة (دم).",
+      "linkedDiseases": [
+        "dis-ectopic"
+      ]
+    },
+    {
+      "id": "test-amniocentesis",
+      "nameAr": "بزل السلى (Amniocentesis)",
+      "nameEn": "Amniocentesis",
+      "abbreviation": "Amnio",
+      "category": "فحوصات الحمل",
+      "clinicalPurpose": "تشخيص التشوهات الجنينية والعدوى.",
+      "indications": [
+        "عمر الأم > 35",
+        "تاريخ عائلي لتشوهات",
+        "تحليل السائل الأمنيوسي"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب طريقة السحب."
+      },
+      "preparation": "تقييم طبي مسبق.",
+      "sampleType": "سائل أمنيوسي.",
+      "turnaroundTime": "1-2 أسبوع.",
+      "linkedDiseases": [
+        "dis-peds-down-syndrome"
+      ]
+    },
+    {
+      "id": "test-cvs",
+      "nameAr": "أخذ خزعة الزغابات المشيمية (CVS)",
+      "nameEn": "Chorionic Villus Sampling",
+      "abbreviation": "CVS",
+      "category": "فحوصات الحمل",
+      "clinicalPurpose": "تشخيص التشوهات الجنينية المبكر.",
+      "indications": [
+        "عمر الأم > 35",
+        "تاريخ عائلي",
+        "نتائج تحاليل غير طبيعية"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب طريقة السحب."
+      },
+      "preparation": "تقييم طبي مسبق.",
+      "sampleType": "خزعة مشيمية.",
+      "turnaroundTime": "1-2 أسبوع.",
+      "linkedDiseases": [
+        "dis-peds-down-syndrome"
+      ]
+    },
+    {
+      "id": "test-semen-analysis",
+      "nameAr": "تحليل السائل المنوي",
+      "nameEn": "Semen Analysis",
+      "abbreviation": "SA",
+      "category": "فحوصات الخصوبة",
+      "clinicalPurpose": "تقييم الخصوبة عند الرجال.",
+      "indications": [
+        "عقم",
+        "تأخر الحمل",
+        "تقييم الخصوبة بعد العمليات"
+      ],
+      "referenceRange": {
+        "Count": "> 15 مليون/مل",
+        "Motility": "> 40%",
+        "Morphology": "> 4%"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب منظمة الصحة العالمية."
+      },
+      "preparation": "امتناع 2-5 أيام قبل التحليل.",
+      "sampleType": "سائل منوي.",
+      "turnaroundTime": "1-3 ساعات.",
+      "linkedDiseases": [],
+      "specimen": "سائل منوي",
+      "interpretationNote": "تتطلب النتائج غالباً إعادة الفحص وتفسير اختصاصي",
+      "limitations": "الحمى والامتناع ووقت النقل تؤثر",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    }
+  ]
+}

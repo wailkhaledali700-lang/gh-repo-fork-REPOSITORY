@@ -1,0 +1,57 @@
+{
+ "packageId": "symptoms-msk-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "symptoms",
+ "recordCount": 8,
+ "records": [
+  {
+   "id": "sym-joint-pain",
+   "nameAr": "ألم المفاصل",
+   "nameEn": "Joint Pain",
+   "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+  },
+  {
+   "id": "sym-back-pain",
+   "nameAr": "ألم الظهر",
+   "nameEn": "Back Pain",
+   "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+  },
+  {
+   "id": "sym-myalgia",
+   "nameAr": "ألم العضلات",
+   "nameEn": "Myalgia",
+   "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+  },
+  {
+   "id": "sym-localized-swelling",
+   "nameAr": "تورم موضعي",
+   "nameEn": "Localized swelling",
+   "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+  },
+  {
+   "id": "sym-morning-stiffness",
+   "nameAr": "تيبس صباحي",
+   "nameEn": "Morning Stiffness",
+   "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+  },
+  {
+   "id": "sym-limited-range-of-motion",
+   "nameAr": "محدودية الحركة",
+   "nameEn": "Limited range of motion",
+   "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+  },
+  {
+   "id": "sym-bone-pain",
+   "nameAr": "ألم العظام",
+   "nameEn": "Bone Pain",
+   "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+  },
+  {
+   "id": "sym-muscle-cramps",
+   "nameAr": "تشنجات عضلية",
+   "nameEn": "Muscle cramps",
+   "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+  }
+ ]
+}

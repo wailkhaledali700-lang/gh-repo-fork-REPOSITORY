@@ -1,0 +1,69 @@
+{
+ "packageId": "symptoms-general-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "symptoms",
+ "recordCount": 10,
+ "records": [
+  {
+   "id": "sym-fever",
+   "nameAr": "الحمى",
+   "nameEn": "Fever",
+   "category": "أعراض عامة (General)"
+  },
+  {
+   "id": "sym-fatigue",
+   "nameAr": "التعب والإرهاق",
+   "nameEn": "Fatigue",
+   "category": "أعراض عامة (General)"
+  },
+  {
+   "id": "sym-weight-loss",
+   "nameAr": "فقدان الوزن",
+   "nameEn": "Weight Loss",
+   "category": "أعراض عامة (General)"
+  },
+  {
+   "id": "sym-weight-gain",
+   "nameAr": "زيادة الوزن",
+   "nameEn": "Weight Gain",
+   "category": "أعراض عامة (General)"
+  },
+  {
+   "id": "sym-night-sweats",
+   "nameAr": "التعرق الليلي",
+   "nameEn": "Night Sweats",
+   "category": "أعراض عامة (General)"
+  },
+  {
+   "id": "sym-loss-appetite",
+   "nameAr": "فقدان الشهية",
+   "nameEn": "Loss of appetite",
+   "category": "أعراض عامة (General)"
+  },
+  {
+   "id": "sym-chills",
+   "nameAr": "القشعريرة",
+   "nameEn": "Chills",
+   "category": "أعراض عامة (General)"
+  },
+  {
+   "id": "sym-malaise",
+   "nameAr": "توعك عام",
+   "nameEn": "Malaise",
+   "category": "أعراض عامة (General)"
+  },
+  {
+   "id": "sym-syncope",
+   "nameAr": "الإغماء",
+   "nameEn": "Syncope",
+   "category": "أعراض عامة (General)"
+  },
+  {
+   "id": "sym-edema",
+   "nameAr": "الوذمة (تورم)",
+   "nameEn": "Edema",
+   "category": "أعراض عامة (General)"
+  }
+ ]
+}

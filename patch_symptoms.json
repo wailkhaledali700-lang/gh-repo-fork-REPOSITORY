@@ -1,0 +1,333 @@
+{
+  "packageId": "patch-symptoms",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "symptoms",
+  "recordCount": 54,
+  "records": [
+    {
+      "id": "sym-dvt",
+      "nameAr": "أعراض تجلط وريدي عميق",
+      "nameEn": "DVT symptoms",
+      "category": "أعراض قلبية (Cardiovascular)"
+    },
+    {
+      "id": "sym-stroke",
+      "nameAr": "أعراض سكتة دماغية",
+      "nameEn": "Stroke symptoms",
+      "category": "أعراض عصبية (Neurological)"
+    },
+    {
+      "id": "sym-unresponsive",
+      "nameAr": "عدم استجابة",
+      "nameEn": "Unresponsive",
+      "category": "أعراض عامة (General)"
+    },
+    {
+      "id": "sym-cyanosis-sym",
+      "nameAr": "زراق (ازرقاق)",
+      "nameEn": "Cyanosis",
+      "category": "أعراض تنفسية (Respiratory)"
+    },
+    {
+      "id": "sym-hematochezia",
+      "nameAr": "نزيف أحمر في البراز",
+      "nameEn": "Hematochezia",
+      "category": "أعراض هضمية (Gastrointestinal)"
+    },
+    {
+      "id": "sym-scrotal-pain",
+      "nameAr": "ألم في الصفن",
+      "nameEn": "Scrotal Pain",
+      "category": "أعراض بولية (Urinary)"
+    },
+    {
+      "id": "sym-sinusitis",
+      "nameAr": "التهاب الجيوب الأنفية",
+      "nameEn": "Sinusitis",
+      "category": "أعراض تنفسية (Respiratory)"
+    },
+    {
+      "id": "sym-pneumothorax",
+      "nameAr": "استرواح صدري",
+      "nameEn": "Pneumothorax",
+      "category": "أعراض تنفسية (Respiratory)"
+    },
+    {
+      "id": "sym-limb-deformity",
+      "nameAr": "تشوه في الأطراف",
+      "nameEn": "Limb Deformity",
+      "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+    },
+    {
+      "id": "sym-ambiguous-genitalia",
+      "nameAr": "أعضاء تناسلية غامضة",
+      "nameEn": "Ambiguous Genitalia",
+      "category": "أعراض عامة (General)"
+    },
+    {
+      "id": "sym-cleft-palate",
+      "nameAr": "شق الحنك",
+      "nameEn": "Cleft Palate",
+      "category": "أعراض عامة (General)"
+    },
+    {
+      "id": "sym-neck-mass",
+      "nameAr": "كتلة في الرقبة",
+      "nameEn": "Neck Mass",
+      "category": "أعراض عامة (General)"
+    },
+    {
+      "id": "sym-absent-testicle",
+      "nameAr": "غياب الخصية",
+      "nameEn": "Absent Testicle",
+      "category": "أعراض بولية (Urinary)"
+    },
+    {
+      "id": "sym-hip-click",
+      "nameAr": "طقطقة الورك",
+      "nameEn": "Hip Click",
+      "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+    },
+    {
+      "id": "sym-hypotonia",
+      "nameAr": "ارتخاء عضلي",
+      "nameEn": "Hypotonia",
+      "category": "أعراض عصبية (Neurological)"
+    },
+    {
+      "id": "sym-encopresis",
+      "nameAr": "تغوط لا إرادي",
+      "nameEn": "Encopresis",
+      "category": "أعراض هضمية (Gastrointestinal)"
+    },
+    {
+      "id": "sym-enuresis",
+      "nameAr": "تبول لا إرادي",
+      "nameEn": "Enuresis",
+      "category": "أعراض بولية (Urinary)"
+    },
+    {
+      "id": "sym-xanthoma",
+      "nameAr": "ورم أصفر",
+      "nameEn": "Xanthoma",
+      "category": "أعراض جلدية (Dermatological)"
+    },
+    {
+      "id": "sym-abdominal-mass",
+      "nameAr": "كتلة بطنية",
+      "nameEn": "Abdominal Mass",
+      "category": "أعراض هضمية (Gastrointestinal)"
+    },
+    {
+      "id": "sym-macrocephaly",
+      "nameAr": "كبر حجم الرأس",
+      "nameEn": "Macrocephaly",
+      "category": "أعراض عصبية (Neurological)"
+    },
+    {
+      "id": "sym-abnormal-urethral-meatus",
+      "nameAr": "فتحة إحليل غير طبيعية",
+      "nameEn": "Abnormal Urethral Meatus",
+      "category": "أعراض بولية (Urinary)"
+    },
+    {
+      "id": "sym-hip-pain",
+      "nameAr": "ألم في الورك",
+      "nameEn": "Hip Pain",
+      "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+    },
+    {
+      "id": "sym-eye-discharge",
+      "nameAr": "إفرازات العين",
+      "nameEn": "Eye Discharge",
+      "category": "أعراض حسية (Sensory)"
+    },
+    {
+      "id": "sym-bone-deformity",
+      "nameAr": "تشوه في العظام",
+      "nameEn": "Bone Deformity",
+      "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+    },
+    {
+      "id": "sym-leukocoria",
+      "nameAr": "بياض الحدقة",
+      "nameEn": "Leukocoria",
+      "category": "أعراض حسية (Sensory)"
+    },
+    {
+      "id": "sym-spinal-defect",
+      "nameAr": "عيب في العمود الفقري",
+      "nameEn": "Spinal Defect",
+      "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+    },
+    {
+      "id": "sym-flashback",
+      "nameAr": "استرجاع ذكريات صادمة",
+      "nameEn": "Flashback",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-nightmares",
+      "nameAr": "كوابيس",
+      "nameEn": "Nightmares",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-inattention",
+      "nameAr": "نقص الانتباه",
+      "nameEn": "Inattention",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-hyperactivity",
+      "nameAr": "فرط الحركة",
+      "nameEn": "Hyperactivity",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-impulsivity",
+      "nameAr": "الاندفاعية",
+      "nameEn": "Impulsivity",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-worry",
+      "nameAr": "قلق",
+      "nameEn": "Worry",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-social-avoidance",
+      "nameAr": "تجنب اجتماعي",
+      "nameEn": "Social Avoidance",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-fear",
+      "nameAr": "خوف",
+      "nameEn": "Fear",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-panic-attack",
+      "nameAr": "نوبة هلع",
+      "nameEn": "Panic Attack",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-poor-concentration",
+      "nameAr": "ضعف التركيز",
+      "nameEn": "Poor Concentration",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-restricted-eating",
+      "nameAr": "تقييد الأكل",
+      "nameEn": "Restricted Eating",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-body-image-distortion",
+      "nameAr": "اضطراب صورة الجسد",
+      "nameEn": "Body Image Distortion",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-aggression",
+      "nameAr": "عدوانية",
+      "nameEn": "Aggression",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-defiant-behavior",
+      "nameAr": "سلوك معارض",
+      "nameEn": "Defiant Behavior",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-binge-eating",
+      "nameAr": "نهم الأكل",
+      "nameEn": "Binge Eating",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-elevated-mood",
+      "nameAr": "مزاج مرتفع",
+      "nameEn": "Elevated Mood",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-grandiosity",
+      "nameAr": "شعور بالعظمة",
+      "nameEn": "Grandiosity",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-decreased-sleep-need",
+      "nameAr": "قلة الحاجة للنوم",
+      "nameEn": "Decreased Sleep Need",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-emotional-instability",
+      "nameAr": "عدم الاستقرار العاطفي",
+      "nameEn": "Emotional Instability",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-self-harm",
+      "nameAr": "إيذاء ذاتي",
+      "nameEn": "Self-Harm",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-social-withdrawal",
+      "nameAr": "انسحاب اجتماعي",
+      "nameEn": "Social Withdrawal",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-disorganized-speech",
+      "nameAr": "كلام غير منظم",
+      "nameEn": "Disorganized Speech",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-purging",
+      "nameAr": "تقيؤ متعمد",
+      "nameEn": "Purging",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-anhedonia",
+      "nameAr": "فقدان المتعة",
+      "nameEn": "Anhedonia",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-obsession",
+      "nameAr": "وسواس فكري",
+      "nameEn": "Obsession",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-compulsion",
+      "nameAr": "سلوك قهري",
+      "nameEn": "Compulsion",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-tics",
+      "nameAr": "عرات حركية/صوتية",
+      "nameEn": "Tics",
+      "category": "أعراض عصبية (Neurological)"
+    },
+    {
+      "id": "sym-pe",
+      "nameAr": "أعراض الانصمام الرئوي",
+      "nameEn": "PE Symptoms",
+      "category": "أعراض تنفسية (Respiratory)"
+    }
+  ]
+}

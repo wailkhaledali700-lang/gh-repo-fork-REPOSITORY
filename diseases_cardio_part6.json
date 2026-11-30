@@ -1,0 +1,1095 @@
+{
+  "packageId": "diseases-cardio-part6",
+  "packageVersion": "6.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 38,
+  "records": [
+    {
+      "id": "dis-aortic-dissection-type-a",
+      "nameAr": "تسلخ الأورطي النوع A",
+      "nameEn": "Type A Aortic Dissection",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-back-pain",
+        "sym-syncope"
+      ],
+      "testIds": [
+        "test-ct-angiography",
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-metoprolol",
+        "drug-nitroglycerin"
+      ],
+      "redFlagIds": [
+        "rf-chest-tearing"
+      ],
+      "definition": "تسلخ يشمل الشريان الأورطي الصاعد (طارئ جراحي).",
+      "treatmentSummary": "جراحة عاجلة، السيطرة على الضغط.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الأوعية والضغط والشرايين الطرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-aortic-dissection-type-b",
+      "nameAr": "تسلخ الأورطي النوع B",
+      "nameEn": "Type B Aortic Dissection",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-back-pain"
+      ],
+      "testIds": [
+        "test-ct-angiography"
+      ],
+      "drugIds": [
+        "drug-metoprolol"
+      ],
+      "redFlagIds": [
+        "rf-chest-tearing"
+      ],
+      "definition": "تسلخ لا يشمل الأورطي الصاعد.",
+      "treatmentSummary": "سيطرة على الضغط، جراحة عند المضاعفات.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الأوعية والضغط والشرايين الطرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-thoracic-aortic-aneurysm",
+      "nameAr": "أم الدم الأورطي الصدري",
+      "nameEn": "TAA",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-back-pain"
+      ],
+      "testIds": [
+        "test-ct-chest",
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-losartan"
+      ],
+      "redFlagIds": [
+        "rf-chest-tearing"
+      ],
+      "definition": "تمدد الأورطي الصدري.",
+      "treatmentSummary": "متابعة، إصلاح إذا >5.5 سم.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الأوعية والضغط والشرايين الطرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-abdominal-aortic-aneurysm",
+      "nameAr": "أم الدم الأورطي البطني",
+      "nameEn": "AAA",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-back-pain"
+      ],
+      "testIds": [
+        "test-ultrasound",
+        "test-ct-abdomen"
+      ],
+      "drugIds": [
+        "drug-atorvastatin",
+        "drug-aspirin-analgesic"
+      ],
+      "redFlagIds": [
+        "rf-belly-rigid"
+      ],
+      "definition": "تمدد الأورطي البطني.",
+      "treatmentSummary": "متابعة، إصلاح إذا >5.5 سم.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الأوعية والضغط والشرايين الطرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-acute-limb-ischemia",
+      "nameAr": "نقص التروية الحاد للطرف",
+      "nameEn": "Acute Limb Ischemia",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-pain",
+        "sym-weakness",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-doppler",
+        "test-angiography"
+      ],
+      "drugIds": [
+        "drug-heparin-unfractionated-heparin-ufh"
+      ],
+      "redFlagIds": [],
+      "definition": "انسداد مفاجئ في شريان الطرف.",
+      "treatmentSummary": "جراحة أو قسطرة عاجلة.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الأوعية والضغط والشرايين الطرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-critical-limb-ischemia",
+      "nameAr": "نقص التروية الحرج المزمن",
+      "nameEn": "CLI",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-pain",
+        "sym-ulcer",
+        "sym-claudication"
+      ],
+      "testIds": [
+        "test-abi",
+        "test-angiography"
+      ],
+      "drugIds": [
+        "drug-aspirin-analgesic",
+        "drug-atorvastatin"
+      ],
+      "redFlagIds": [],
+      "definition": "نقص تروية مزمن يهدد الطرف.",
+      "treatmentSummary": "إعادة توعية، قسطرة، بتر إذا لزم.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الأوعية والضغط والشرايين الطرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pulmonary-artery-aneurysm",
+      "nameAr": "أم الشريان الرئوي",
+      "nameEn": "Pulmonary Artery Aneurysm",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ctpa"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تمدد الشريان الرئوي.",
+      "treatmentSummary": "متابعة، علاج ضغط رئوي.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الأوعية والضغط والشرايين الطرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-coronary-anomaly",
+      "nameAr": "شذوذ الشريان التاجي",
+      "nameEn": "Coronary Anomaly",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-syncope"
+      ],
+      "testIds": [
+        "test-ct-angiography",
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-metoprolol"
+      ],
+      "redFlagIds": [
+        "rf-fainting"
+      ],
+      "definition": "شذوذ خلقي في منشأ الشريان التاجي.",
+      "treatmentSummary": "جراحة في الحالات الخطرة.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-coronary-fistula",
+      "nameAr": "ناسور الشريان التاجي",
+      "nameEn": "Coronary Fistula",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-angiography"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "اتصال غير طبيعي بين الشريان التاجي وتجويف.",
+      "treatmentSummary": "مراقبة، سد بالقسطرة.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-aortic-root-abscess",
+      "nameAr": "خراج جذر الأورطي",
+      "nameEn": "Aortic Root Abscess",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-chest-pain"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-blood-culture"
+      ],
+      "drugIds": [
+        "drug-vancomycin",
+        "drug-ceftriaxone"
+      ],
+      "redFlagIds": [],
+      "definition": "خراج من مضاعفات التهاب الشغاف.",
+      "treatmentSummary": "جراحة + مضادات حيوية.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الأوعية والضغط والشرايين الطرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-annuloaortic-ectasia",
+      "nameAr": "توسع حلقة الأورطي",
+      "nameEn": "Annuloaortic Ectasia",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-palpitations",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "توسع في حلقة الصمام الأورطي.",
+      "treatmentSummary": "متابعة، جراحة إذا تقدم.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الأوعية والضغط والشرايين الطرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-bicuspid-aortic-valve",
+      "nameAr": "الصمام الأورطي ثنائي الشرف",
+      "nameEn": "Bicuspid Aortic Valve",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-chest-pain"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "صمام أورطي بشرفين (خلقي).",
+      "treatmentSummary": "متابعة، إصلاح إذا تقدم.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-quadricuspid-aortic-valve",
+      "nameAr": "الصمام الأورطي رباعي الشرف",
+      "nameEn": "Quadricuspid Aortic Valve",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "صمام نادر بأربع شرفات.",
+      "treatmentSummary": "متابعة.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-parachute-mitral-valve",
+      "nameAr": "الصمام الميترالي المظلي",
+      "nameEn": "Parachute Mitral Valve",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "شذوذ خلقي نادر في الصمام الميترالي.",
+      "treatmentSummary": "جراحة إذا عرضي.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cleft-mitral-valve",
+      "nameAr": "شق الصمام الميترالي",
+      "nameEn": "Cleft Mitral Valve",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-palpitations",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "شق خلقي في شرفة الصمام الميترالي.",
+      "treatmentSummary": "إصلاح جراحي.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ebstein-anomaly",
+      "nameAr": "شذوذ إبشتاين",
+      "nameEn": "Ebstein Anomaly",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-palpitations",
+        "sym-cyanosis",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ecg"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-fainting"
+      ],
+      "definition": "شذوذ خلقي في الصمام ثلاثي الشرف.",
+      "treatmentSummary": "إصلاح جراحي، غالباً في الطفولة.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tetralogy-fallot",
+      "nameAr": "رباعية فالو",
+      "nameEn": "Tetralogy of Fallot",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cyanosis",
+        "sym-dyspnea",
+        "sym-syncope"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ecg",
+        "test-chest-xray"
+      ],
+      "drugIds": [
+        "drug-propranolol"
+      ],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "عيب خلقي بأربع شذوذات (شائع في الأطفال).",
+      "treatmentSummary": "إصلاح جراحي.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-transposition",
+      "nameAr": "انقلاب الشرايين الكبرى",
+      "nameEn": "Transposition of Great Arteries",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cyanosis",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-chest-xray"
+      ],
+      "drugIds": [
+        "drug-alprostadil-prostaglandin-e1"
+      ],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "انقلاب شرياني خلقي يحتاج تدخلاً فورياً.",
+      "treatmentSummary": "بروستاغلاندين E1 + جراحة.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tapvr",
+      "nameAr": "الرواسب الوريدية الرئوية غير الطبيعية",
+      "nameEn": "TAPVR",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cyanosis",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-chest-xray"
+      ],
+      "drugIds": [
+        "drug-alprostadil-prostaglandin-e1"
+      ],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "عيب خلقي في اتصال الأوردة الرئوية.",
+      "treatmentSummary": "جراحة عاجلة.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-coarctation",
+      "nameAr": "تضيق الأورطي",
+      "nameEn": "Coarctation of the Aorta",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-headache",
+        "sym-claudication",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ct-angiography"
+      ],
+      "drugIds": [
+        "drug-propranolol"
+      ],
+      "redFlagIds": [],
+      "definition": "تضيق خلقي في الأورطي.",
+      "treatmentSummary": "رأب بالبالون أو جراحة.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hypoplastic-left-heart",
+      "nameAr": "نقص تنسج القلب الأيسر",
+      "nameEn": "HLHS",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cyanosis",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-alprostadil-prostaglandin-e1"
+      ],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "نقص تنسج البطين الأيسر، عيب خلقي خطير.",
+      "treatmentSummary": "بروستاغلاندين + جراحات متعددة المراحل.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tricuspid-atresia",
+      "nameAr": "انعدام الصمام ثلاثي الشرف",
+      "nameEn": "Tricuspid Atresia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cyanosis",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-alprostadil-prostaglandin-e1"
+      ],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "غياب الصمام ثلاثي الشرف.",
+      "treatmentSummary": "جراحات Fontan.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pulmonary-atresia",
+      "nameAr": "انعدام الصمام الرئوي",
+      "nameEn": "Pulmonary Atresia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cyanosis"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-alprostadil-prostaglandin-e1"
+      ],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "غياب الصمام الرئوي.",
+      "treatmentSummary": "جراحة عاجلة.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tga-ivs",
+      "nameAr": "انقلاب الشرايين مع حاجز سليم",
+      "nameEn": "TGA with intact septum",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cyanosis",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-alprostadil-prostaglandin-e1"
+      ],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "انقلاب شرايين بدون عيوب أخرى.",
+      "treatmentSummary": "تبديل شرايين جراحي (ASO).",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-arterial-switch",
+      "nameAr": "متابعة تبديل الشرايين",
+      "nameEn": "Post ASO follow-up",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-mri-cardiac"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "متابعة ما بعد جراحة تبديل الشرايين.",
+      "treatmentSummary": "متابعة دورية.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-rheumatic-mv",
+      "nameAr": "تضيق الصمام الميترالي الروماتيزمي",
+      "nameEn": "Rheumatic MS",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-palpitations",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-metoprolol",
+        "drug-furosemide"
+      ],
+      "redFlagIds": [],
+      "definition": "تضيق الصمام الميترالي بسبب الحمى الروماتيزمية.",
+      "treatmentSummary": "حاصرات بيتا، رأب بالبالون.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الصمامات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-rheumatic-av",
+      "nameAr": "ارتجاع الصمام الأورطي الروماتيزمي",
+      "nameEn": "Rheumatic AV disease",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-lisinopril"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف الصمام الأورطي بعد الحمى الروماتيزمية.",
+      "treatmentSummary": "علاج السبب، إصلاح جراحي.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الصمامات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-infective-endocarditis",
+      "nameAr": "التهاب الشغاف الجرثومي",
+      "nameEn": "Infective Endocarditis",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-fatigue",
+        "sym-palpitations",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-blood-culture",
+        "test-cbc",
+        "test-crp"
+      ],
+      "drugIds": [
+        "drug-vancomycin",
+        "drug-ceftriaxone"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى تصيب الصمامات، غالباً في المرضى المعرضين.",
+      "treatmentSummary": "مضادات حيوية وريدية طويلة، جراحة إذا لزم.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض التامور والشغاف",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-marfan-cardiac",
+      "nameAr": "متلازمة مارفان القلبية",
+      "nameEn": "Marfan Cardiac",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ct-angiography"
+      ],
+      "drugIds": [
+        "drug-losartan",
+        "drug-metoprolol"
+      ],
+      "redFlagIds": [
+        "rf-chest-tearing"
+      ],
+      "definition": "تمدد الأورطي في متلازمة مارفان.",
+      "treatmentSummary": "حاصرات بيتا، ARB، جراحة وقائية.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الأوعية والضغط والشرايين الطرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ehlers-danlos-vascular",
+      "nameAr": "متلازمة إهلرز-دانلوس الوعائية",
+      "nameEn": "Vascular EDS",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-back-pain"
+      ],
+      "testIds": [
+        "test-ct-angiography"
+      ],
+      "drugIds": [
+        "drug-metoprolol"
+      ],
+      "redFlagIds": [
+        "rf-chest-tearing"
+      ],
+      "definition": "مرض نسيجي خلقي يسبب تمزق الأوعية.",
+      "treatmentSummary": "حاصرات بيتا، مراقبة دقيقة.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الأوعية والضغط والشرايين الطرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-loeys-dietz",
+      "nameAr": "متلازمة لويز-دايتز",
+      "nameEn": "Loeys-Dietz Syndrome",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-back-pain"
+      ],
+      "testIds": [
+        "test-ct-angiography",
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-losartan"
+      ],
+      "redFlagIds": [
+        "rf-chest-tearing"
+      ],
+      "definition": "مرض نسيجي خلقي مع تمدد أورطي.",
+      "treatmentSummary": "ARB، جراحة استباقية.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الأوعية والضغط والشرايين الطرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cardiac-beriberi",
+      "nameAr": "البري بري القلبي",
+      "nameEn": "Cardiac Beriberi",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-edema",
+        "sym-fatigue",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-vitamin-b1",
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-thiamine"
+      ],
+      "redFlagIds": [],
+      "definition": "قصور قلب بسبب نقص فيتامين B1.",
+      "treatmentSummary": "ثيامين وريدياً.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض عضلة القلب وفشل القلب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-keshan",
+      "nameAr": "مرض كيشان",
+      "nameEn": "Keshan Disease",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-selenium",
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-selenium"
+      ],
+      "redFlagIds": [],
+      "definition": "اعتلال قلب بسبب نقص السيلينيوم.",
+      "treatmentSummary": "مكملات سيلينيوم.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض عضلة القلب وفشل القلب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cobalt-cm",
+      "nameAr": "اعتلال القلب بالكوبالت",
+      "nameEn": "Cobalt Cardiomyopathy",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-cobalt",
+        "test-echo"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تسمم قلبي بسبب الكوبالت (نادر).",
+      "treatmentSummary": "إيقاف التعرض.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض عضلة القلب وفشل القلب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-alcoholic-cm",
+      "nameAr": "اعتلال القلب الكحولي",
+      "nameEn": "Alcoholic Cardiomyopathy",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-edema",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-bnp",
+        "test-lft"
+      ],
+      "drugIds": [
+        "drug-furosemide",
+        "drug-metoprolol"
+      ],
+      "redFlagIds": [],
+      "definition": "قصور قلب بسبب الكحول المزمن.",
+      "treatmentSummary": "إقلاع عن الكحول، علاج قصور القلب.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض عضلة القلب وفشل القلب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cocaine-cm",
+      "nameAr": "اعتلال القلب بالكوكايين",
+      "nameEn": "Cocaine Cardiomyopathy",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-palpitations",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-ecg",
+        "test-troponin",
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-metoprolol",
+        "drug-nitroglycerin"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف قلبي بسبب تعاطي الكوكايين.",
+      "treatmentSummary": "إيقاف الكوكايين، علاج قصور القلب.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض عضلة القلب وفشل القلب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-chemotherapy-cardio",
+      "nameAr": "تسمم القلب الكيميائي (Anthracyclines)",
+      "nameEn": "Anthracycline Cardiotoxicity",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-troponin",
+        "test-bnp"
+      ],
+      "drugIds": [
+        "drug-dexrazoxane"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف قلبي بسبب أدوية كيميائية.",
+      "treatmentSummary": "إيقاف الدواء، علاج قصور القلب.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض عضلة القلب وفشل القلب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-radiation-cardiac",
+      "nameAr": "تلف القلب الإشعاعي",
+      "nameEn": "Radiation Cardiomyopathy",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-furosemide",
+        "drug-metoprolol"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف قلبي بعد الإشعاع (سرطان الثدي أو الرئة).",
+      "treatmentSummary": "علاج قصور القلب، مراقبة دورية.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض عضلة القلب وفشل القلب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    }
+  ]
+}

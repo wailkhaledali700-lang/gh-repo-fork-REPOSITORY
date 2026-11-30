@@ -1,0 +1,804 @@
+{
+ "packageId": "diseases-cardio-part4",
+ "packageVersion": "4.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 29,
+ "records": [
+  {
+   "id": "dis-sinus-brady",
+   "nameAr": "بطء العقدة الجيبية",
+   "nameEn": "Sinus Bradycardia",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ecg",
+    "test-tsh"
+   ],
+   "drugIds": [
+    "drug-atropine"
+   ],
+   "redFlagIds": [
+    "rf-fainting"
+   ],
+   "definition": "نبض أقل من 60 مع أعراض.",
+   "treatmentSummary": "علاج السبب، أتروبين، منظم.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sinus-tachy",
+   "nameAr": "تسارع العقدة الجيبية",
+   "nameEn": "Sinus Tachycardia",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ecg",
+    "test-cbc",
+    "test-tsh"
+   ],
+   "drugIds": [
+    "drug-metoprolol"
+   ],
+   "redFlagIds": [],
+   "definition": "نبض > 100 مع نظم جيبي.",
+   "treatmentSummary": "علاج السبب (فقر دم، فرط درق، قلق).",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-junctional-rhythm",
+   "nameAr": "النظم الوصلي",
+   "nameEn": "Junctional Rhythm",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ecg"
+   ],
+   "drugIds": [
+    "drug-atropine"
+   ],
+   "redFlagIds": [],
+   "definition": "نظم من العقدة الأذينية البطينية.",
+   "treatmentSummary": "غالباً لا علاج، أو منظم.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-first-degree-avb",
+   "nameAr": "إحصار أذيني بطيني من الدرجة الأولى",
+   "nameEn": "First-degree AV Block",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [],
+   "testIds": [
+    "test-ecg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "إطالة PR > 200ms دون فقدان نبضات.",
+   "treatmentSummary": "لا يحتاج علاجاً عادة.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-second-degree-avb-mobitz1",
+   "nameAr": "إحصار موبيتز 1",
+   "nameEn": "Mobitz Type I",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-dizziness"
+   ],
+   "testIds": [
+    "test-ecg"
+   ],
+   "drugIds": [
+    "drug-atropine"
+   ],
+   "redFlagIds": [],
+   "definition": "إطالة PR تدريجية حتى فقدان نبضة.",
+   "treatmentSummary": "أتروبين، منظم إذا عرضي.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-second-degree-avb-mobitz2",
+   "nameAr": "إحصار موبيتز 2",
+   "nameEn": "Mobitz Type II",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-syncope",
+    "sym-dizziness"
+   ],
+   "testIds": [
+    "test-ecg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-fainting"
+   ],
+   "definition": "فقدان نبضات مفاجئ دون إطالة PR.",
+   "treatmentSummary": "منظم قلب دائم.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-third-degree-avb",
+   "nameAr": "إحصار أذيني بطيني كامل",
+   "nameEn": "Complete Heart Block",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-syncope",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ecg"
+   ],
+   "drugIds": [
+    "drug-atropine",
+    "drug-adrenaline"
+   ],
+   "redFlagIds": [
+    "rf-fainting"
+   ],
+   "definition": "انفصال كهربائي كامل بين الأذين والبطين.",
+   "treatmentSummary": "منظم قلب دائم عاجل.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lbbb",
+   "nameAr": "إحصار الحزمة اليسرى",
+   "nameEn": "LBBB",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [],
+   "testIds": [
+    "test-ecg",
+    "test-echo"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تأخر توصيل كهربائي في البطين الأيسر.",
+   "treatmentSummary": "قد يكون علامة على مرض قلبي، يستدعي تقييماً.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-rbbb",
+   "nameAr": "إحصار الحزمة اليمنى",
+   "nameEn": "RBBB",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [],
+   "testIds": [
+    "test-ecg",
+    "test-echo"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تأخر توصيل كهربائي في البطين الأيمن.",
+   "treatmentSummary": "غالباً لا يحتاج علاجاً.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lafb",
+   "nameAr": "إحصار الفرع الأمامي الأيسر",
+   "nameEn": "LAFB",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [],
+   "testIds": [
+    "test-ecg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "انحراف محور القلب لليسار.",
+   "treatmentSummary": "لا يحتاج علاجاً عادة.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-paf",
+   "nameAr": "الرجفان الأذيني الانتيابي",
+   "nameEn": "Paroxysmal AF",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-dizziness"
+   ],
+   "testIds": [
+    "test-ecg",
+    "test-holter",
+    "test-echo"
+   ],
+   "drugIds": [
+    "drug-metoprolol",
+    "drug-apixaban"
+   ],
+   "redFlagIds": [],
+   "definition": "رجفان أذيني يأتي ويذهب.",
+   "treatmentSummary": "حاصرات بيتا، مضادات تخثر.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-permanent-af",
+   "nameAr": "الرجفان الأذيني الدائم",
+   "nameEn": "Permanent AF",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-ecg",
+    "test-echo"
+   ],
+   "drugIds": [
+    "drug-metoprolol",
+    "drug-apixaban"
+   ],
+   "redFlagIds": [
+    "rf-stroke"
+   ],
+   "definition": "رجفان أذيني مزمن مقبول.",
+   "treatmentSummary": "التحكم في المعدل + مضادات تخثر.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-multifocal-atc",
+   "nameAr": "تسارع أذيني متعدد البؤر",
+   "nameEn": "Multifocal Atrial Tachycardia",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-ecg",
+    "test-abg"
+   ],
+   "drugIds": [
+    "drug-metoprolol"
+   ],
+   "redFlagIds": [],
+   "definition": "تسارع أذيني مع 3 أشكال مختلفة من P (غالباً COPD).",
+   "treatmentSummary": "حاصرات بيتا، علاج COPD.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-wandering-pacemaker",
+   "nameAr": "الناظم الجوال",
+   "nameEn": "Wandering Pacemaker",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [],
+   "testIds": [
+    "test-ecg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تغير مكان الناظم بين العقد الجيبية والأذينية.",
+   "treatmentSummary": "لا يحتاج علاجاً.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sinus-arrest",
+   "nameAr": "توقف العقدة الجيبية",
+   "nameEn": "Sinus Arrest",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-syncope",
+    "sym-dizziness"
+   ],
+   "testIds": [
+    "test-ecg"
+   ],
+   "drugIds": [
+    "drug-atropine"
+   ],
+   "redFlagIds": [
+    "rf-fainting"
+   ],
+   "definition": "توقف مفاجئ في إشارات العقدة الجيبية.",
+   "treatmentSummary": "أتروبين، منظم.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-early-repol",
+   "nameAr": "إعادة الاستقطاب المبكر",
+   "nameEn": "Early Repolarization",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [],
+   "testIds": [
+    "test-ecg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "نمط ECG حميد شائع في الشباب.",
+   "treatmentSummary": "لا يحتاج علاجاً.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-brugada-pattern",
+   "nameAr": "نمط بروغادا",
+   "nameEn": "Brugada Pattern",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [],
+   "testIds": [
+    "test-ecg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-fainting"
+   ],
+   "definition": "نمط ECG مميز عند مرضى بروغادا.",
+   "treatmentSummary": "تقييم، ICD في الحالات عالية الخطورة.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-wpw-pattern",
+   "nameAr": "نمط WPW",
+   "nameEn": "WPW Pattern",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [],
+   "testIds": [
+    "test-ecg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-fainting"
+   ],
+   "definition": "موجة دلتا في ECG دون نوبة تسارع.",
+   "treatmentSummary": "تقييم لاختيار كي وقائي.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-short-qt",
+   "nameAr": "متلازمة QT القصير",
+   "nameEn": "Short QT Syndrome",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-syncope"
+   ],
+   "testIds": [
+    "test-ecg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-fainting"
+   ],
+   "definition": "QT قصير يزيد خطر الرجفان البطيني.",
+   "treatmentSummary": "تقييم، ICD في بعض الحالات.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cpvt",
+   "nameAr": "تسارع بطيني كاتيكولاميني",
+   "nameEn": "CPVT",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-syncope"
+   ],
+   "testIds": [
+    "test-ecg",
+    "test-holter"
+   ],
+   "drugIds": [
+    "drug-metoprolol"
+   ],
+   "redFlagIds": [
+    "rf-fainting"
+   ],
+   "definition": "تسارع بطيني يحدث مع الجهد أو الانفعال.",
+   "treatmentSummary": "حاصرات بيتا، تجنب الجهد العنيف.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "اضطرابات النظم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hcm-obstructive",
+   "nameAr": "اعتلال القلب الضخامي الانسدادي",
+   "nameEn": "HOCM",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-syncope",
+    "sym-chest-pain"
+   ],
+   "testIds": [
+    "test-echo",
+    "test-ecg"
+   ],
+   "drugIds": [
+    "drug-metoprolol"
+   ],
+   "redFlagIds": [
+    "rf-fainting"
+   ],
+   "definition": "تضخم في الحاجز يسبب انسداداً في التدفق.",
+   "treatmentSummary": "حاصرات بيتا، قد يحتاج جراحة أو كحول.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "أمراض عضلة القلب وفشل القلب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dcm-idio",
+   "nameAr": "اعتلال القلب المتوسع المجهول",
+   "nameEn": "Idiopathic DCM",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-edema",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-echo",
+    "test-bnp",
+    "test-ecg"
+   ],
+   "drugIds": [
+    "drug-lisinopril",
+    "drug-metoprolol",
+    "drug-furosemide"
+   ],
+   "redFlagIds": [],
+   "definition": "توسع في القلب بدون سبب معروف.",
+   "treatmentSummary": "علاج قصور القلب.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "أمراض عضلة القلب وفشل القلب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-peripartum-cm",
+   "nameAr": "اعتلال القلب حول الولادة",
+   "nameEn": "Peripartum Cardiomyopathy",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-edema",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-echo",
+    "test-bnp"
+   ],
+   "drugIds": [
+    "drug-furosemide",
+    "drug-metoprolol",
+    "drug-lisinopril"
+   ],
+   "redFlagIds": [],
+   "definition": "قصور قلب يحدث حول الولادة.",
+   "treatmentSummary": "علاج قصور القلب، تجنب الحمل اللاحق.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "أمراض عضلة القلب وفشل القلب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-chemotherapy-cm",
+   "nameAr": "اعتلال القلب الكيميائي",
+   "nameEn": "Chemotherapy-Induced Cardiomyopathy",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-echo",
+    "test-bnp"
+   ],
+   "drugIds": [
+    "drug-lisinopril",
+    "drug-metoprolol"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف القلب بسبب أدوية كيميائية (أنثراسيكلين، تراستوزوماب).",
+   "treatmentSummary": "مراقبة، علاج قصور القلب.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "أمراض عضلة القلب وفشل القلب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tachycardia-cm",
+   "nameAr": "اعتلال القلب بسبب التسارع",
+   "nameEn": "Tachycardia-Mediated Cardiomyopathy",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-palpitations",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ecg",
+    "test-echo"
+   ],
+   "drugIds": [
+    "drug-metoprolol"
+   ],
+   "redFlagIds": [],
+   "definition": "قصور قلب بسبب تسارع مزمن غير منضبط.",
+   "treatmentSummary": "التحكم في النظم أو الكي.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "أمراض عضلة القلب وفشل القلب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-stress-cm",
+   "nameAr": "اعتلال القلب بالإجهاد",
+   "nameEn": "Stress Cardiomyopathy",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-chest-pain",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-ecg",
+    "test-troponin",
+    "test-echo"
+   ],
+   "drugIds": [
+    "drug-metoprolol"
+   ],
+   "redFlagIds": [],
+   "definition": "ضعف قلبي مفاجئ بعد إجهاد عاطفي أو جسدي.",
+   "treatmentSummary": "دعم، غالباً يشفى خلال أسابيع.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "أمراض عضلة القلب وفشل القلب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cardiac-amyloid",
+   "nameAr": "الداء النشواني القلبي",
+   "nameEn": "Cardiac Amyloidosis",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-fatigue",
+    "sym-edema"
+   ],
+   "testIds": [
+    "test-echo",
+    "test-biopsy",
+    "test-electrophoresis"
+   ],
+   "drugIds": [
+    "drug-furosemide"
+   ],
+   "redFlagIds": [],
+   "definition": "ترسب بروتين أميلويد في القلب.",
+   "treatmentSummary": "مدرات، علاج السبب.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "أمراض عضلة القلب وفشل القلب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cardiac-sarcoid",
+   "nameAr": "الساركويد القلبي",
+   "nameEn": "Cardiac Sarcoidosis",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-syncope"
+   ],
+   "testIds": [
+    "test-mri-cardiac",
+    "test-pet"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-fainting"
+   ],
+   "definition": "ساركويد يصيب القلب.",
+   "treatmentSummary": "كورتيزون، منظم، ICD.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "أمراض عضلة القلب وفشل القلب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-chagas",
+   "nameAr": "داء شاغاس القلبي",
+   "nameEn": "Chagas Cardiomyopathy",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-serology",
+    "test-ecg",
+    "test-echo"
+   ],
+   "drugIds": [
+    "drug-benznidazole"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض طفيلي يسبب قصور قلب مزمن (أمريكا اللاتينية).",
+   "treatmentSummary": "بنزنيدازول، علاج قصور القلب.",
+   "category": "القلب والأوعية",
+   "categoryAr": "القلب والأوعية",
+   "system": "القلب والأوعية",
+   "bodySystem": "القلب والأوعية",
+   "subcategory": "أمراض عضلة القلب وفشل القلب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "cardio",
+   "classificationEmbedded": true
+  }
+ ]
+}

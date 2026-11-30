@@ -1,0 +1,206 @@
+{
+  "packageId": "diseases-endocrine-part4",
+  "packageVersion": "4.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 7,
+  "records": [
+    {
+      "id": "dis-glucagonoma",
+      "nameAr": "الورم المفرز للغلوكاغون",
+      "nameEn": "Glucagonoma",
+      "specialtyId": "spec-endocrinology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-glucagon",
+        "test-ct-abdomen"
+      ],
+      "drugIds": [
+        "drug-octreotide"
+      ],
+      "redFlagIds": [],
+      "definition": "ورم يفرز الغلوكاغون.",
+      "treatmentSummary": "استئصال، أوكتريوتيد.",
+      "category": "الغدد الصماء",
+      "categoryAr": "الغدد الصماء",
+      "system": "الغدد الصماء",
+      "bodySystem": "الغدد الصماء",
+      "subcategory": "أورام الغدد الصماء",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "endocrine",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-somatostatinoma",
+      "nameAr": "الورم المفرز للسوماتوستاتين",
+      "nameEn": "Somatostatinoma",
+      "specialtyId": "spec-endocrinology",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-somatostatin",
+        "test-ct-abdomen"
+      ],
+      "drugIds": [
+        "drug-octreotide"
+      ],
+      "redFlagIds": [],
+      "definition": "ورم يفرز السوماتوستاتين.",
+      "treatmentSummary": "استئصال.",
+      "category": "الغدد الصماء",
+      "categoryAr": "الغدد الصماء",
+      "system": "الغدد الصماء",
+      "bodySystem": "الغدد الصماء",
+      "subcategory": "أورام الغدد الصماء",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "endocrine",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-carcinoid",
+      "nameAr": "متلازمة السرطاويات",
+      "nameEn": "Carcinoid Syndrome",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-rash",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-5-hiaa",
+        "test-ct-abdomen"
+      ],
+      "drugIds": [
+        "drug-octreotide"
+      ],
+      "redFlagIds": [],
+      "definition": "أعراض من إفراز السيروتونين من ورم سرطاوي.",
+      "treatmentSummary": "أوكتريوتيد.",
+      "category": "الغدد الصماء",
+      "categoryAr": "الغدد الصماء",
+      "system": "الغدد الصماء",
+      "bodySystem": "الغدد الصماء",
+      "subcategory": "أورام الغدد الصماء",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "endocrine",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hyperandrogenism",
+      "nameAr": "فرط الأندروجين عند النساء",
+      "nameEn": "Hyperandrogenism",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-testosterone",
+        "test-dheas",
+        "test-17-oh-progesterone"
+      ],
+      "drugIds": [
+        "drug-spironolactone",
+        "drug-combined-oral-contraceptive"
+      ],
+      "redFlagIds": [],
+      "definition": "زيادة الأندروجينات عند النساء.",
+      "treatmentSummary": "سبيرونولاكتون، حبوب منع حمل.",
+      "category": "الغدد الصماء",
+      "categoryAr": "الغدد الصماء",
+      "system": "الغدد الصماء",
+      "bodySystem": "الغدد الصماء",
+      "subcategory": "الغدد التناسلية والهرمونات الجنسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "endocrine",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cah-late",
+      "nameAr": "فرط تنسج الكظر المتأخر",
+      "nameEn": "Late-onset CAH",
+      "specialtyId": "spec-endocrinology",
+      "symptomIds": [
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-17-oh-progesterone",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-hydrocortisone"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل متأخر من CAH.",
+      "treatmentSummary": "كورتيزون.",
+      "category": "الغدد الصماء",
+      "categoryAr": "الغدد الصماء",
+      "system": "الغدد الصماء",
+      "bodySystem": "الغدد الصماء",
+      "subcategory": "الغدد الكظرية والنخامية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "endocrine",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hypothyroid-pregnancy",
+      "nameAr": "قصور الغدة الدرقية والحمل",
+      "nameEn": "Hypothyroidism in Pregnancy",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-weight-gain"
+      ],
+      "testIds": [
+        "test-tsh",
+        "test-ft4"
+      ],
+      "drugIds": [
+        "drug-levothyroxine"
+      ],
+      "redFlagIds": [],
+      "definition": "قصور درقي أثناء الحمل.",
+      "treatmentSummary": "ليفوثيروكسين.",
+      "category": "الغدد الصماء",
+      "categoryAr": "الغدد الصماء",
+      "system": "الغدد الصماء",
+      "bodySystem": "الغدد الصماء",
+      "subcategory": "الغدة الدرقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "endocrine",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hyperthyroid-pregnancy",
+      "nameAr": "فرط الغدة الدرقية والحمل",
+      "nameEn": "Hyperthyroidism in Pregnancy",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-palpitations",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-tsh",
+        "test-ft4"
+      ],
+      "drugIds": [
+        "drug-propylthiouracil"
+      ],
+      "redFlagIds": [],
+      "definition": "فرط درقية أثناء الحمل.",
+      "treatmentSummary": "بروبيل ثيويوراسيل.",
+      "category": "الغدد الصماء",
+      "categoryAr": "الغدد الصماء",
+      "system": "الغدد الصماء",
+      "bodySystem": "الغدد الصماء",
+      "subcategory": "الغدة الدرقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "endocrine",
+      "classificationEmbedded": true
+    }
+  ]
+}

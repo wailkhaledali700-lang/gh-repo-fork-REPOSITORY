@@ -1,0 +1,700 @@
+{
+  "packageId": "diseases-psych-part2",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 24,
+  "records": [
+    {
+      "id": "dis-psych-persistent-depressive",
+      "nameAr": "الاكتئاب المستمر (العسر المزاجي)",
+      "nameEn": "Persistent Depressive Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-depressed-mood",
+        "sym-fatigue",
+        "sym-insomnia",
+        "sym-poor-concentration"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-phq9",
+        "test-thyroid-function"
+      ],
+      "drugIds": [
+        "drug-sertraline"
+      ],
+      "redFlagIds": [
+        "rf-suicide"
+      ],
+      "definition": "مزاج اكتئابي مستمر ≥ سنتين (سنة عند الأطفال).",
+      "treatmentSummary": "SSRI، CBT، متابعة.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات المزاج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-disruptive-mood",
+      "nameAr": "اضطراب المزاج التخريبي المزعج",
+      "nameEn": "Disruptive Mood Dysregulation Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-aggression",
+        "sym-defiant-behavior",
+        "sym-emotional-instability"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-risperidone"
+      ],
+      "redFlagIds": [],
+      "definition": "نوبات غضب شديدة متكررة عند الأطفال مع مزاج متهيج مستمر.",
+      "treatmentSummary": "CBT، تدريب والدين، ريسپيريدون عند اللزوم.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات المزاج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-pmd",
+      "nameAr": "الاضطراب المزاجي قبل الحيض",
+      "nameEn": "Premenstrual Dysphoric Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-depressed-mood",
+        "sym-emotional-instability",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-sertraline"
+      ],
+      "redFlagIds": [],
+      "definition": "أعراض مزاجية شديدة مرتبطة بالدورة الشهرية.",
+      "treatmentSummary": "SSRI متقطع أو مستمر، CBT.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات المزاج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-postpartum-depression",
+      "nameAr": "اكتئاب ما بعد الولادة",
+      "nameEn": "Postpartum Depression",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-depressed-mood",
+        "sym-insomnia",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-phq9"
+      ],
+      "drugIds": [
+        "drug-sertraline"
+      ],
+      "redFlagIds": [
+        "rf-suicide"
+      ],
+      "definition": "اكتئاب جسيم يبدأ خلال 4 أسابيع بعد الولادة.",
+      "treatmentSummary": "SSRI آمن مع الرضاعة، CBT، دعم.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات المزاج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-postpartum-psychosis",
+      "nameAr": "ذهان ما بعد الولادة",
+      "nameEn": "Postpartum Psychosis",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-hallucination",
+        "sym-delusion",
+        "sym-insomnia"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-drug-screen"
+      ],
+      "drugIds": [
+        "drug-risperidone",
+        "drug-lithium"
+      ],
+      "redFlagIds": [
+        "rf-psychosis",
+        "rf-suicide"
+      ],
+      "definition": "ذهان حاد خلال أسبوعين بعد الولادة، طارئ.",
+      "treatmentSummary": "إدخال عاجل، مضادات ذهان، مثبتات مزاج.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الذهان والفصام",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-illness-anxiety",
+      "nameAr": "قلق المرض",
+      "nameEn": "Illness Anxiety Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-worry",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-fluoxetine"
+      ],
+      "redFlagIds": [],
+      "definition": "انشغال مفرط بالخوف من الإصابة بمرض خطير.",
+      "treatmentSummary": "CBT، SSRI.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات القلق والوسواس والصدمة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-somatic-symptom",
+      "nameAr": "اضطراب الأعراض الجسدية",
+      "nameEn": "Somatic Symptom Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-abdominal-pain",
+        "sym-worry"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-sertraline"
+      ],
+      "redFlagIds": [],
+      "definition": "شكاوى جسدية مستمرة مع قلق مفرط حولها.",
+      "treatmentSummary": "CBT، متابعة منتظمة، تجنب الفحوصات الزائدة.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات الجسدية والانفصالية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-conversion",
+      "nameAr": "اضطراب التحويل",
+      "nameEn": "Conversion Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-muscle-weakness",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-eeg"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "أعراض عصبية حركية أو حسية دون أساس عضوي.",
+      "treatmentSummary": "CBT، علاج فيزيائي، دعم.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات الجسدية والانفصالية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-factitious",
+      "nameAr": "الاضطراب الافتعالي",
+      "nameEn": "Factitious Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "افتعال أعراض طبية لاعتبارات نفسية.",
+      "treatmentSummary": "علاج نفسي دينامي، متابعة.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات الجسدية والانفصالية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-dissociative-identity",
+      "nameAr": "اضطراب الهوية الانفصالي",
+      "nameEn": "Dissociative Identity Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-flashback",
+        "sym-social-withdrawal"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-sertraline"
+      ],
+      "redFlagIds": [
+        "rf-self-harm"
+      ],
+      "definition": "وجود هويتين أو أكثر مع فقدان ذاكرة.",
+      "treatmentSummary": "علاج نفسي طويل الأمد، SSRI.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات الجسدية والانفصالية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-dissociative-amnesia",
+      "nameAr": "فقدان الذاكرة الانفصالي",
+      "nameEn": "Dissociative Amnesia",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-flashback"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-mri-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "فقدان ذاكرة لا يمكن تفسيره عضوياً.",
+      "treatmentSummary": "علاج نفسي، دعم.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات الجسدية والانفصالية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-depersonalization",
+      "nameAr": "اضطراب تبدد الشخصية",
+      "nameEn": "Depersonalization Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-worry",
+        "sym-dizziness"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-fluoxetine"
+      ],
+      "redFlagIds": [],
+      "definition": "شعور مستمر بالانفصال عن الذات.",
+      "treatmentSummary": "CBT، SSRI.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات الجسدية والانفصالية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-insomnia-disorder",
+      "nameAr": "اضطراب الأرق المزمن",
+      "nameEn": "Chronic Insomnia Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-insomnia",
+        "sym-fatigue",
+        "sym-poor-concentration"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-zolpidem",
+        "drug-melatonin"
+      ],
+      "redFlagIds": [],
+      "definition": "صعوبة النوم ≥ 3 ليالٍ أسبوعياً ≥ 3 أشهر.",
+      "treatmentSummary": "CBT-I، ميلاتونين، زولبيديم قصير المدى.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-hypersomnia",
+      "nameAr": "فرط النوم",
+      "nameEn": "Hypersomnolence Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-insomnia",
+        "sym-fatigue",
+        "sym-poor-concentration"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-polysomnography"
+      ],
+      "drugIds": [
+        "drug-modafinil"
+      ],
+      "redFlagIds": [],
+      "definition": "نعاس مفرط رغم نوم كافٍ ≥ 3 أشهر.",
+      "treatmentSummary": "مضادات النعاس، تعديل السلوك.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-gambling",
+      "nameAr": "اضطراب القمار",
+      "nameEn": "Gambling Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-impulsivity",
+        "sym-worry"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-naltrexone"
+      ],
+      "redFlagIds": [],
+      "definition": "سلوك قمار مستمر يسبب ضائقة وأذى.",
+      "treatmentSummary": "CBT، نالتريكسون، مجموعات دعم.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الإدمان",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-alcohol-use",
+      "nameAr": "اضطراب تعاطي الكحول",
+      "nameEn": "Alcohol Use Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-tremor",
+        "sym-seizure",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-lft"
+      ],
+      "drugIds": [
+        "drug-naltrexone",
+        "drug-thiamine"
+      ],
+      "redFlagIds": [
+        "rf-withdrawal"
+      ],
+      "definition": "نمط إشكالي من تعاطي الكحول.",
+      "treatmentSummary": "إزالة سمية، نالتريكسون، ثيامين، دعم.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الإدمان",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-opioid-use",
+      "nameAr": "اضطراب تعاطي الأفيونيات",
+      "nameEn": "Opioid Use Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-drug-screen"
+      ],
+      "drugIds": [
+        "drug-buprenorphine",
+        "drug-naloxone"
+      ],
+      "redFlagIds": [
+        "rf-withdrawal"
+      ],
+      "definition": "نمط إشكالي من تعاطي الأفيونيات.",
+      "treatmentSummary": "بوبرينورفين/ميثادون، نالوكسون.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الإدمان",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-nicotine-use",
+      "nameAr": "اضطراب تعاطي التبغ",
+      "nameEn": "Tobacco Use Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-worry",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-nicotine-replacement",
+        "drug-varenicline"
+      ],
+      "redFlagIds": [],
+      "definition": "اعتماد على النيكوتين.",
+      "treatmentSummary": "بدائل النيكوتين، فارينيكلين، دعم.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الإدمان",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-cannabis-use",
+      "nameAr": "اضطراب تعاطي الحشيش",
+      "nameEn": "Cannabis Use Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-worry",
+        "sym-social-withdrawal"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-drug-screen"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-psychosis"
+      ],
+      "definition": "نمط إشكالي من تعاطي الحشيش.",
+      "treatmentSummary": "CBT، دعم تحفيزي، متابعة.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الإدمان",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-stimulant-use",
+      "nameAr": "اضطراب تعاطي المنشطات",
+      "nameEn": "Stimulant Use Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-hallucination",
+        "sym-palpitations",
+        "sym-insomnia"
+      ],
+      "testIds": [
+        "test-drug-screen",
+        "test-ecg"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-psychosis"
+      ],
+      "definition": "نمط إشكالي من تعاطي المنشطات (أمفيتامين/كوكايين).",
+      "treatmentSummary": "CBT، دعم تحفيزي، متابعة.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الإدمان",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-delirium",
+      "nameAr": "الهذيان",
+      "nameEn": "Delirium",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-poor-concentration",
+        "sym-hallucination"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-cbc",
+        "test-electrolytes"
+      ],
+      "drugIds": [
+        "drug-haloperidol"
+      ],
+      "redFlagIds": [
+        "rf-delirium"
+      ],
+      "definition": "اضطراب حاد في الوعي والانتباه.",
+      "treatmentSummary": "معالجة السبب، هالوبيريدول عند الحاجة.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات العصبية المعرفية والآثار الدوائية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-neurocognitive-major",
+      "nameAr": "الاضطراب العصبي المعرفي الجسيم",
+      "nameEn": "Major Neurocognitive Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-poor-concentration"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-donepezil"
+      ],
+      "redFlagIds": [],
+      "definition": "تدهور معرفي مزمن يؤثر على الاستقلالية.",
+      "treatmentSummary": "مثبطات كولينستراز، دعم.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات العصبية المعرفية والآثار الدوائية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-alzheimer",
+      "nameAr": "داء ألزهايمر",
+      "nameEn": "Alzheimer Disease",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-poor-concentration"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-donepezil",
+        "drug-memantine"
+      ],
+      "redFlagIds": [],
+      "definition": "تدهور معرفي تدريجي مع ضمور دماغي.",
+      "treatmentSummary": "دونيبيزيل، ميمانتين، دعم.",
+      "_originalCategory": "",
+      "_originalSubcategory": "",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "يحتاج مراجعة تصنيفية",
+      "classificationSource": "embedded-uncovered-review",
+      "classificationEmbedded": true,
+      "classificationReviewRequired": true
+    },
+    {
+      "id": "dis-psych-tmj-anxiety",
+      "nameAr": "القلق المرتبط بالألم المزمن",
+      "nameEn": "Chronic Pain-Related Anxiety",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-worry",
+        "sym-fatigue",
+        "sym-insomnia"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-duloxetine"
+      ],
+      "redFlagIds": [],
+      "definition": "قلق مزمن مرتبط بالألم المزمن.",
+      "treatmentSummary": "CBT، دولوكستين، استرخاء.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات القلق والوسواس والصدمة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    }
+  ]
+}

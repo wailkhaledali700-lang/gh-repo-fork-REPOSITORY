@@ -1,0 +1,135 @@
+{
+  "version": "1.0-final-redflags",
+  "title": "تصنيف العلامات الخطرة - كامل V1",
+  "total": 80,
+  "method": "تقسيم على حسب الجهاز والخطر: قلب، أعصاب، تنفسي، هضمي، نزيف، أطفال، حمل.",
+  "warning": "نسخة نهائية V1.0 - كل الأنظمة معتمدة، 0 في عام.",
+  "systems": [
+    {
+      "code": "cardio",
+      "name_ar": "القلب",
+      "name_en": "Cardiac Red Flags",
+      "count": 15,
+      "subcategories": [
+        {
+          "name_ar": "ألم صدر حاد",
+          "name_en": "",
+          "count": 8
+        },
+        {
+          "name_ar": "إغماء وخفقان شديد",
+          "name_en": "",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "code": "neuro",
+      "name_ar": "الأعصاب",
+      "name_en": "Neuro Red Flags",
+      "count": 15,
+      "subcategories": [
+        {
+          "name_ar": "شلل مفاجئ",
+          "name_en": "",
+          "count": 8
+        },
+        {
+          "name_ar": "تشنج وغيبوبة",
+          "name_en": "",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "code": "resp",
+      "name_ar": "التنفسي",
+      "name_en": "Respiratory Red Flags",
+      "count": 10,
+      "subcategories": [
+        {
+          "name_ar": "ضيق نفس شديد",
+          "name_en": "",
+          "count": 5
+        },
+        {
+          "name_ar": "نزيف من الفم",
+          "name_en": "",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "code": "gi",
+      "name_ar": "الهضمي",
+      "name_en": "GI Red Flags",
+      "count": 10,
+      "subcategories": [
+        {
+          "name_ar": "قيء دموي",
+          "name_en": "",
+          "count": 5
+        },
+        {
+          "name_ar": "ألم بطن شديد",
+          "name_en": "",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "code": "bleeding",
+      "name_ar": "النزيف",
+      "name_en": "Bleeding Red Flags",
+      "count": 10,
+      "subcategories": [
+        {
+          "name_ar": "نزيف حاد",
+          "name_en": "",
+          "count": 5
+        },
+        {
+          "name_ar": "كدمات ونزيف غير مبرر",
+          "name_en": "",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "code": "peds",
+      "name_ar": "الأطفال",
+      "name_en": "Pediatric Red Flags",
+      "count": 10,
+      "subcategories": [
+        {
+          "name_ar": "حمى عند حديثي الولادة",
+          "name_en": "",
+          "count": 5
+        },
+        {
+          "name_ar": "جفاف وتشنج عند الأطفال",
+          "name_en": "",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "code": "obgyn",
+      "name_ar": "الحمل",
+      "name_en": "Pregnancy Red Flags",
+      "count": 10,
+      "subcategories": [
+        {
+          "name_ar": "نزيف في الحمل",
+          "name_en": "",
+          "count": 5
+        },
+        {
+          "name_ar": "تسمم حمل",
+          "name_en": "",
+          "count": 5
+        }
+      ]
+    }
+  ]
+}

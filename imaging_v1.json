@@ -1,0 +1,24 @@
+{
+  "packageId": "core-imaging-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "imaging",
+  "recordCount": 2,
+  "dependencies": [],
+  "records": [
+    {
+      "id": "img-ecg",
+      "nameAr": "تخطيط القلب (ECG/EKG)",
+      "nameEn": "Electrocardiogram",
+      "modality": "كهربائي",
+      "clinicalUse": "تسجيل النشاط الكهربائي للقلب."
+    },
+    {
+      "id": "img-endoscopy",
+      "nameAr": "المنظار (Endoscopy)",
+      "nameEn": "Endoscopy",
+      "modality": "بصري",
+      "clinicalUse": "فحص الجهاز الهضمي من الداخل."
+    }
+  ]
+}

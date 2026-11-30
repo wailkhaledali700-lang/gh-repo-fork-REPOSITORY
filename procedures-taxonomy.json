@@ -1,0 +1,186 @@
+{
+  "version": "1.0-final-procedures",
+  "title": "تصنيف الإجراءات الطبية - كامل V1",
+  "total": 150,
+  "method": "تقسيم على حسب التخصص والجهاز: قلب، هضمي، تنفسي، جراحة، عظام، كلى، نساء، عيون وأنف وأذن، جلد.",
+  "warning": "نسخة نهائية V1.0 - كل الأنظمة معتمدة، 0 في عام.",
+  "systems": [
+    {
+      "code": "cardio",
+      "name_ar": "القلب والقسطرة",
+      "name_en": "Cardiac Procedures",
+      "count": 20,
+      "subcategories": [
+        {
+          "name_ar": "قسطرة القلب",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "تركيب منظم ضربات",
+          "name_en": "",
+          "count": 5
+        },
+        {
+          "name_ar": "إجراءات القلب الأخرى",
+          "name_en": "",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "code": "gi",
+      "name_ar": "الجهاز الهضمي والمناظير",
+      "name_en": "GI Endoscopy",
+      "count": 25,
+      "subcategories": [
+        {
+          "name_ar": "منظار المعدة",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "منظار القولون",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "منظار القنوات الصفراوية",
+          "name_en": "",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "code": "resp",
+      "name_ar": "الجهاز التنفسي",
+      "name_en": "Respiratory Procedures",
+      "count": 15,
+      "subcategories": [
+        {
+          "name_ar": "منظار الشعب",
+          "name_en": "",
+          "count": 7
+        },
+        {
+          "name_ar": "بزل الجنب",
+          "name_en": "",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "code": "surgery",
+      "name_ar": "الجراحة العامة والجروح",
+      "name_en": "General Surgery",
+      "count": 20,
+      "subcategories": [
+        {
+          "name_ar": "جراحة البطن",
+          "name_en": "",
+          "count": 8
+        },
+        {
+          "name_ar": "العناية بالجروح",
+          "name_en": "",
+          "count": 7
+        },
+        {
+          "name_ar": "الخزعات",
+          "name_en": "",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "code": "msk",
+      "name_ar": "العظام والمفاصل",
+      "name_en": "Orthopedic Procedures",
+      "count": 15,
+      "subcategories": [
+        {
+          "name_ar": "حقن المفاصل",
+          "name_en": "",
+          "count": 7
+        },
+        {
+          "name_ar": "جبس وتثبيت",
+          "name_en": "",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "code": "renal",
+      "name_ar": "الكلى والمسالك والغسيل",
+      "name_en": "Renal Procedures",
+      "count": 15,
+      "subcategories": [
+        {
+          "name_ar": "غسيل الكلى",
+          "name_en": "",
+          "count": 7
+        },
+        {
+          "name_ar": "قسطرة بولية",
+          "name_en": "",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "code": "obgyn",
+      "name_ar": "النساء والتوليد",
+      "name_en": "OB-GYN Procedures",
+      "count": 15,
+      "subcategories": [
+        {
+          "name_ar": "إجراءات الولادة",
+          "name_en": "",
+          "count": 7
+        },
+        {
+          "name_ar": "إجراءات النساء",
+          "name_en": "",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "code": "ent_eye",
+      "name_ar": "العيون والأنف والأذن",
+      "name_en": "Eye ENT Procedures",
+      "count": 15,
+      "subcategories": [
+        {
+          "name_ar": "إجراءات العيون",
+          "name_en": "",
+          "count": 7
+        },
+        {
+          "name_ar": "إجراءات الأنف والأذن",
+          "name_en": "",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "code": "derm",
+      "name_ar": "الجلد والتجميل",
+      "name_en": "Dermatology Procedures",
+      "count": 10,
+      "subcategories": [
+        {
+          "name_ar": "خزعة الجلد",
+          "name_en": "",
+          "count": 5
+        },
+        {
+          "name_ar": "إجراءات الجلد",
+          "name_en": "",
+          "count": 5
+        }
+      ]
+    }
+  ]
+}

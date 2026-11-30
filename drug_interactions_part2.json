@@ -1,0 +1,299 @@
+{
+  "packageId": "drug-interactions-part2",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "drugInteractions",
+  "recordCount": 20,
+  "records": [
+    {
+      "id": "int-amoxicillin-warfarin",
+      "nameEn": "Amoxicillin + Warfarin",
+      "nameAr": "أموكسيسيلين + وارفارين",
+      "drug1Id": "drug-amoxicillin",
+      "drug2Id": "drug-warfarin",
+      "severity": "moderate",
+      "description": "زيادة خطر النزيف بسبب ارتفاع INR.",
+      "mechanism": "المضادات الحيوية تقتل البكتيريا المعوية التي تنتج فيتامين K، مما يزيد تأثير الوارفارين.",
+      "management": "راقب INR بعد بدء المضاد الحيوي، وعدل جرعة الوارفارين حسب الحاجة.",
+      "sources": [
+        "BNF",
+        "UpToDate"
+      ]
+    },
+    {
+      "id": "int-levothyroxine-calcium",
+      "nameEn": "Levothyroxine + Calcium/Iron/PPIs",
+      "nameAr": "ليفوثيروكسين + كالسيوم/حديد/مثبطات الحموضة",
+      "drug1Id": "drug-levothyroxine",
+      "drug2Id": "drug-calcium-carbonate",
+      "severity": "moderate",
+      "description": "انخفاض امتصاص هرمون الغدة الدرقية وفشل العلاج.",
+      "mechanism": "الكالسيوم والحديد ومضادات الحموضة ترتبط بالليفوثيروكسين في الأمعاء وتمنع امتصاصه.",
+      "management": "افصل بينهما بـ 4 ساعات على الأقل. يؤخذ الليفوثيروكسين على معدة فارغة.",
+      "sources": [
+        "ATA",
+        "FDA"
+      ]
+    },
+    {
+      "id": "int-metoprolol-verapamil",
+      "nameEn": "Metoprolol + Verapamil/Diltiazem",
+      "nameAr": "ميتوبرولول + فيراباميل/ديلتيازيم",
+      "drug1Id": "drug-metoprolol",
+      "drug2Id": "drug-verapamil",
+      "severity": "major",
+      "description": "خطر بطء القلب الشديد، الحصار القلبي، وفشل القلب.",
+      "mechanism": "كلاهما يثبط العقدة الأذينية البطينية ويقلل انقباض القلب.",
+      "management": "تجنب الجمع، خاصة في مرضى فشل القلب. إذا لزم، راقب النبض والضغط بدقة.",
+      "sources": [
+        "ESC",
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-lisinopril-lithium",
+      "nameEn": "Lisinopril + Lithium",
+      "nameAr": "ليزينوبريل + ليثيوم",
+      "drug1Id": "drug-lisinopril",
+      "drug2Id": "drug-lithium",
+      "severity": "major",
+      "description": "زيادة سمية الليثيوم (رجفة، قيء، تشنجات).",
+      "mechanism": "مثبطات ACE تقلل تدفق الدم الكلوي وتزيد إعادة امتصاص الليثيوم.",
+      "management": "تجنب الجمع إن أمكن. إذا لزم، راقب مستوى الليثيوم بانتظام.",
+      "sources": [
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-ssri-nsaids",
+      "nameEn": "SSRIs + NSAIDs",
+      "nameAr": "مضادات الاكتئاب SSRI + مضادات الالتهاب",
+      "drug1Id": "drug-sertraline",
+      "drug2Id": "drug-ibuprofen",
+      "severity": "major",
+      "description": "زيادة خطر النزيف المعدي والهضمي.",
+      "mechanism": "SSRIs تثبط تجمع الصفائح، ومضادات الالتهاب تؤذي المعدة وتثبط COX-1.",
+      "management": "تجنب الجمع إن أمكن. استخدم الباراسيتامول. إذا لزم، أضف PPI واقياً للمعدة.",
+      "sources": [
+        "FDA",
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-prednisolone-nsaids",
+      "nameEn": "Prednisolone + NSAIDs",
+      "nameAr": "بريدنيزولون + مضادات الالتهاب",
+      "drug1Id": "drug-prednisolone",
+      "drug2Id": "drug-ibuprofen",
+      "severity": "major",
+      "description": "زيادة خطر قرحة المعدة والنزيف.",
+      "mechanism": "الكورتيزون ومضادات الالتهاب يؤذيان بطانة المعدة.",
+      "management": "تجنب الجمع. استخدم الباراسيتامول. إذا لزم، أضف PPI.",
+      "sources": [
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-spironolactone-digoxin",
+      "nameEn": "Spironolactone + Digoxin",
+      "nameAr": "سبيرونولاكتون + ديجوكسين",
+      "drug1Id": "drug-spironolactone",
+      "drug2Id": "drug-digoxin",
+      "severity": "major",
+      "description": "ارتفاع مستوى الديجوكسين وسميته.",
+      "mechanism": "السبيرونولاكتون يقلل طرح الديجوكسين في الكلى.",
+      "management": "راقب مستوى الديجوكسين، وقلل الجرعة إذا لزم.",
+      "sources": [
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-ciprofloxacin-glimepiride",
+      "nameEn": "Ciprofloxacin + Glimepiride",
+      "nameAr": "سيبروفلوكساسين + جليميبيريد",
+      "drug1Id": "drug-ciprofloxacin",
+      "drug2Id": "drug-glimepiride",
+      "severity": "moderate",
+      "description": "خطر نقص سكر الدم الشديد.",
+      "mechanism": "الفلوروكينولونات تعزز تأثير أدوية السكري.",
+      "management": "راقب سكر الدم بدقة، وقلل جرعة الجليميبيريد إذا لزم.",
+      "sources": [
+        "FDA"
+      ]
+    },
+    {
+      "id": "int-allopurinol-azathioprine",
+      "nameEn": "Allopurinol + Azathioprine",
+      "nameAr": "ألوبيورينول + أزاثيوبرين",
+      "drug1Id": "drug-allopurinol",
+      "drug2Id": "drug-azathioprine-msk",
+      "severity": "major",
+      "description": "تثبيط شديد لنخاع العظم ونقص كريات الدم البيضاء.",
+      "mechanism": "الألوبيورينول يثبط إنزيم Xanthine oxidase المسؤول عن تكسير الأزاثيوبرين.",
+      "management": "تجنب الجمع. إذا لزم، قلل جرعة الأزاثيوبرين إلى 25% من الجرعة العادية.",
+      "sources": [
+        "BNF",
+        "FDA"
+      ]
+    },
+    {
+      "id": "int-tramadol-carbamazepine",
+      "nameEn": "Tramadol + Carbamazepine",
+      "nameAr": "ترامادول + كاربامازيبين",
+      "drug1Id": "drug-tramadol",
+      "drug2Id": "drug-carbamazepine",
+      "severity": "major",
+      "description": "انخفاض فعالية الترامادول وزيادة خطر التشنجات.",
+      "mechanism": "الكاربامازيبين يحفز إنزيمات الكبد التي تكسر الترامادول، ويقلل عتبة التشنجات.",
+      "management": "تجنب الجمع. استخدم مسكن آخر (مثل الباراسيتامول أو مضادات الالتهاب).",
+      "sources": [
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-amiodarone-digoxin",
+      "nameEn": "Amiodarone + Digoxin",
+      "nameAr": "أميودارون + ديجوكسين",
+      "drug1Id": "drug-amiodarone",
+      "drug2Id": "drug-digoxin",
+      "severity": "major",
+      "description": "ارتفاع مستوى الديجوكسين وسميته (غثيان، اضطراب نظم).",
+      "mechanism": "الأميودارون يثبط إنزيم P-glycoprotein المسؤول عن طرح الديجوكسين.",
+      "management": "قلل جرعة الديجوكسين بنسبة 50% عند بدء الأميودارون، وراقب المستوى.",
+      "sources": [
+        "BNF",
+        "FDA"
+      ]
+    },
+    {
+      "id": "int-omeprazole-methotrexate",
+      "nameEn": "Omeprazole + Methotrexate",
+      "nameAr": "أوميبرازول + ميثوتريكسات",
+      "drug1Id": "drug-omeprazole",
+      "drug2Id": "drug-methotrexate",
+      "severity": "major",
+      "description": "ارتفاع مستوى الميثوتريكسات وسميته (خاصة بجرعات عالية).",
+      "mechanism": "أوميبرازول يقلل طرح الميثوتريكسات في الكلى.",
+      "management": "تجنب الجمع في جرعات الميثوتريكسات العالية. إذا لزم، راقب مستوى الميثوتريكسات.",
+      "sources": [
+        "FDA"
+      ]
+    },
+    {
+      "id": "int-furosemide-gentamicin",
+      "nameEn": "Furosemide + Gentamicin",
+      "nameAr": "فوروسيميد + جنتاميسين",
+      "drug1Id": "drug-furosemide",
+      "drug2Id": "drug-gentamicin",
+      "severity": "major",
+      "description": "زيادة خطر السمية الكلوية والسمعية.",
+      "mechanism": "كلاهما يؤذي الكلى والأذن، والفوروسيميد يزيد تركيز الجنتاميسين.",
+      "management": "تجنب الجمع إن أمكن. راقب وظائف الكلى والسمع.",
+      "sources": [
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-dexamethasone-insulin",
+      "nameEn": "Dexamethasone + Insulin",
+      "nameAr": "ديكساميثازون + أنسولين",
+      "drug1Id": "drug-dexamethasone",
+      "drug2Id": "drug-insulin-aspart",
+      "severity": "moderate",
+      "description": "زيادة سكر الدم وفشل السيطرة على السكري.",
+      "mechanism": "الكورتيزون يزيد مقاومة الأنسولين.",
+      "management": "راقب سكر الدم بدقة، وزد جرعة الأنسولين حسب الحاجة.",
+      "sources": [
+        "ADA"
+      ]
+    },
+    {
+      "id": "int-oc-rifampicin",
+      "nameEn": "Oral Contraceptives + Rifampicin",
+      "nameAr": "حبوب منع الحمل + ريفامبيسين",
+      "drug1Id": "drug-combined-oral-contraceptive",
+      "drug2Id": "drug-rifampicin",
+      "severity": "major",
+      "description": "فشل وسائل منع الحمل والحمل غير المرغوب فيه.",
+      "mechanism": "الريفامبيسين محفز قوي لإنزيمات الكبد، فيسرع تكسير هرمونات منع الحمل.",
+      "management": "استخدم وسيلة منع حمل بديلة (مثل الواقي الذكري) خلال فترة العلاج، ولفترة بعد إيقافه.",
+      "sources": [
+        "CDC",
+        "WHO"
+      ]
+    },
+    {
+      "id": "int-ssri-warfarin",
+      "nameEn": "SSRIs + Warfarin",
+      "nameAr": "مضادات الاكتئاب + وارفارين",
+      "drug1Id": "drug-sertraline",
+      "drug2Id": "drug-warfarin",
+      "severity": "major",
+      "description": "زيادة خطر النزيف.",
+      "mechanism": "SSRIs تثبط تجمع الصفائح، وتزيد تأثير الوارفارين.",
+      "management": "راقب INR وأعراض النزيف بدقة.",
+      "sources": [
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-omeprazole-iron",
+      "nameEn": "Omeprazole + Iron Supplements",
+      "nameAr": "أوميبرازول + مكملات الحديد",
+      "drug1Id": "drug-omeprazole",
+      "drug2Id": "drug-ferrous-sulfate",
+      "severity": "moderate",
+      "description": "انخفاض امتصاص الحديد وفشل علاج الأنيميا.",
+      "mechanism": "أوميبرازول يقلل حمض المعدة اللازم لامتصاص الحديد.",
+      "management": "يفضل استخدام فيتامين C مع الحديد، أو استبدال أوميبرازول بحاصر H2، أو زيادة جرعة الحديد.",
+      "sources": [
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-salbutamol-propranolol",
+      "nameEn": "Salbutamol + Propranolol",
+      "nameAr": "سالبوتامول + بروبرانولول",
+      "drug1Id": "drug-salbutamol",
+      "drug2Id": "drug-propranolol",
+      "severity": "major",
+      "description": "تضيق الشعب الهوائية وفشل علاج الربو.",
+      "mechanism": "البروبرانولول حاصر بيتا غير انتقائي، فيمنع تأثير السالبوتامول الموسع للشعب.",
+      "management": "ممنوع استخدام حاصرات بيتا غير الانتقائية في مرضى الربو. استخدم حاصرات بيتا-1 انتقائية (مثل بيسوبرولول) بحذر.",
+      "sources": [
+        "GINA",
+        "BNF"
+      ]
+    },
+    {
+      "id": "int-metformin-contrast",
+      "nameEn": "Metformin + Contrast Media",
+      "nameAr": "ميتفورمين + صبغة الأشعة",
+      "drug1Id": "drug-metformin",
+      "drug2Id": "contrast-media",
+      "severity": "major",
+      "description": "خطر الحماض اللبني (Lactic Acidosis).",
+      "mechanism": "الصبغة تسبب قصوراً كلوياً حاداً، فيتراكم الميتفورمين.",
+      "management": "أوقف الميتفورمين قبل 48 ساعة من الصبغة، وأعد استخدامه بعد التأكد من سلامة الكلى.",
+      "sources": [
+        "ACR",
+        "FDA"
+      ]
+    },
+    {
+      "id": "int-clopidogrel-nsaids",
+      "nameEn": "Clopidogrel + NSAIDs",
+      "nameAr": "كلوبيدوغريل + مضادات الالتهاب",
+      "drug1Id": "drug-clopidogrel",
+      "drug2Id": "drug-diclofenac",
+      "severity": "major",
+      "description": "زيادة خطر النزيف المعدي.",
+      "mechanism": "كلاهما يؤذي المعدة ويثبط تجمع الصفائح.",
+      "management": "تجنب الجمع. إذا لزم، أضف PPI واقياً، واستخدم أقل جرعة من مضاد الالتهاب.",
+      "sources": [
+        "FDA",
+        "ESC"
+      ]
+    }
+  ]
+}

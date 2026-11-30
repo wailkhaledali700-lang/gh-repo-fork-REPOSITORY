@@ -1,0 +1,896 @@
+{
+  "packageId": "diseases-peds-part4",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 30,
+  "records": [
+    {
+      "id": "dis-peds-jia",
+      "nameAr": "التهاب المفاصل الروماتويدي اليفعي",
+      "nameEn": "Juvenile Idiopathic Arthritis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-joint-pain",
+        "sym-fever",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-esr",
+        "test-cbc",
+        "test-rf"
+      ],
+      "drugIds": [
+        "drug-ibuprofen",
+        "drug-methotrexate"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب مفاصل مزمن مجهول السبب عند الأطفال.",
+      "treatmentSummary": "مضادات التهاب، ميثوتريكسات، علاج فيزيائي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العظام والمفاصل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-scarlet-fever",
+      "nameAr": "الحمى القرمزية — أطفال",
+      "nameEn": "Scarlet Fever",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-sore-throat",
+        "sym-fever",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-throat-swab",
+        "test-aso"
+      ],
+      "drugIds": [
+        "drug-penicillin-g"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى بالمكورات العقدية المفرزة للسموم.",
+      "treatmentSummary": "بنسلين، خافض حرارة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-diphtheria",
+      "nameAr": "الخناق",
+      "nameEn": "Diphtheria",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-sore-throat",
+        "sym-fever",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-throat-swab",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-penicillin-g",
+        "drug-diphtheria-antitoxin"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "عدوى بالوتدية الخناقية مع غشاء كاذب.",
+      "treatmentSummary": "مصل خناقي + مضادات حيوية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-tetanus",
+      "nameAr": "الكزاز — أطفال",
+      "nameEn": "Tetanus",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-muscle-spasm",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-metronidazole",
+        "drug-tetanus-ig"
+      ],
+      "redFlagIds": [
+        "rf-respiratory-failure"
+      ],
+      "definition": "عدوى بالكلوستريدية الكزازية مع تشنجات عضلية.",
+      "treatmentSummary": "غلوبيولين مناعي، مضادات حيوية، تهوية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-polio",
+      "nameAr": "شلل الأطفال",
+      "nameEn": "Poliomyelitis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-muscle-weakness",
+        "sym-fever",
+        "sym-muscle-spasm"
+      ],
+      "testIds": [
+        "test-stool-analysis",
+        "test-cbc"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-respiratory-failure"
+      ],
+      "definition": "عدوى بفيروس شلل الأطفال قد تسبب شللاً.",
+      "treatmentSummary": "دعم، علاج فيزيائي، تطعيم وقائي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-mumps",
+      "nameAr": "النكاف",
+      "nameEn": "Mumps",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-localized-swelling",
+        "sym-fever",
+        "sym-joint-pain"
+      ],
+      "testIds": [
+        "test-igm",
+        "test-amylase"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "عدوى فيروسية تصيب الغدة النكفية.",
+      "treatmentSummary": "دعم، مسكنات.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-hepatitis-a",
+      "nameAr": "التهاب الكبد A — أطفال",
+      "nameEn": "Hepatitis A",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-jaundice",
+        "sym-vomiting",
+        "sym-fatigue",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-lft",
+        "test-igm"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "عدوى فيروسية تنتقل فموياً-شرجياً.",
+      "treatmentSummary": "دعم، راحة، تغذية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-hepatitis-b",
+      "nameAr": "التهاب الكبد B — أطفال",
+      "nameEn": "Hepatitis B",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-jaundice",
+        "sym-fatigue",
+        "sym-vomiting"
+      ],
+      "testIds": [
+        "test-lft",
+        "test-hbsag"
+      ],
+      "drugIds": [
+        "drug-tenofovir"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى فيروسية تنتقل دموياً ومن الأم.",
+      "treatmentSummary": "متابعة، مضادات فيروسية عند اللزوم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-hiv",
+      "nameAr": "فيروس نقص المناعة البشري عند الأطفال",
+      "nameEn": "Pediatric HIV",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fever",
+        "sym-weight-loss",
+        "sym-diarrhea",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-hiv-elisa",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-zidovudine",
+        "drug-lamivudine"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "عدوى HIV عند الأطفال غالباً بالانتقال العمودي.",
+      "treatmentSummary": "علاج مضاد فيروسي مركب، متابعة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-malaria",
+      "nameAr": "الملاريا — أطفال",
+      "nameEn": "Malaria",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fever",
+        "sym-fatigue",
+        "sym-headache",
+        "sym-vomiting"
+      ],
+      "testIds": [
+        "test-blood-smear",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-artemether-lumefantrine"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "عدوى طفيلية بلاسمودية تنتقل بالبعوض.",
+      "treatmentSummary": "أرتيميثرين-لوميفانترين، دعم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-dengue",
+      "nameAr": "حمى الضنك — أطفال",
+      "nameEn": "Dengue Fever",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fever",
+        "sym-headache",
+        "sym-rash",
+        "sym-bone-pain"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-igm",
+        "test-ns1"
+      ],
+      "drugIds": [
+        "drug-paracetamol"
+      ],
+      "redFlagIds": [
+        "rf-bleeding-severe"
+      ],
+      "definition": "عدوى فيروسية تنقلها البعوضة الزاعجة.",
+      "treatmentSummary": "سوائل، باراسيتامول، مراقبة الصفيحات.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-typhoid",
+      "nameAr": "التيفوئيد — أطفال",
+      "nameEn": "Typhoid Fever",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fever",
+        "sym-abdominal-pain",
+        "sym-constipation",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-blood-culture",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-ceftriaxone",
+        "drug-azithromycin"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى بالسالمونيلا التيفية.",
+      "treatmentSummary": "مضادات حيوية، سوائل.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-brucellosis",
+      "nameAr": "الحمى المالطية — أطفال",
+      "nameEn": "Brucellosis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fever",
+        "sym-joint-pain",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-blood-culture",
+        "test-brucella-serology"
+      ],
+      "drugIds": [
+        "drug-doxycycline",
+        "drug-rifampicin-rifampin"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى بجراثيم البروسيلا تنتقل من الحيوانات.",
+      "treatmentSummary": "دوكسيسيكلين + ريفامبيسين لعدة أسابيع.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-ascariasis",
+      "nameAr": "الأسكاريس",
+      "nameEn": "Ascariasis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-diarrhea",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-stool-analysis"
+      ],
+      "drugIds": [
+        "drug-albendazole"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى ديدان الإسكاريس المعوية.",
+      "treatmentSummary": "ألبيندازول، نظافة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-giardiasis",
+      "nameAr": "الجرادية",
+      "nameEn": "Giardiasis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-abdominal-pain",
+        "sym-bloating"
+      ],
+      "testIds": [
+        "test-stool-analysis"
+      ],
+      "drugIds": [
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [
+        "rf-dehydration"
+      ],
+      "definition": "عدوى طفيلية بالجياردا.",
+      "treatmentSummary": "ميترونيدازول، سوائل.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-amebiasis",
+      "nameAr": "داء الأميبات",
+      "nameEn": "Amebiasis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-abdominal-pain",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-stool-analysis"
+      ],
+      "drugIds": [
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [
+        "rf-dehydration"
+      ],
+      "definition": "عدوى بالأميبة الحالة للنسج.",
+      "treatmentSummary": "ميترونيدازول، تعويض سوائل.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-enterobiasis",
+      "nameAr": "الدودة الدبوسية",
+      "nameEn": "Enterobiasis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-itching",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-stool-analysis"
+      ],
+      "drugIds": [
+        "drug-albendazole"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى الدودة الدبوسية الشرجية.",
+      "treatmentSummary": "ألبيندازول للطفل والأسرة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العدوى والطفح والطفيليات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-cmpa",
+      "nameAr": "حساسية بروتين حليب البقر",
+      "nameEn": "Cow's Milk Protein Allergy",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-vomiting",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-ige",
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تفاعل تحسسي ضد بروتين حليب البقر.",
+      "treatmentSummary": "حليب متحلل أو أمينوأسيد.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الجلد والحساسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-food-allergy",
+      "nameAr": "حساسية الطعام",
+      "nameEn": "Food Allergy",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-rash",
+        "sym-vomiting",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-ige",
+        "test-skin-prick"
+      ],
+      "drugIds": [
+        "drug-adrenaline",
+        "drug-diphenhydramine"
+      ],
+      "redFlagIds": [
+        "rf-anaphylaxis"
+      ],
+      "definition": "تفاعل مناعي مفرط تجاه طعام معين.",
+      "treatmentSummary": "تجنب، أدرينالين عند الحاجة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الجلد والحساسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-anaphylaxis",
+      "nameAr": "التحسس المفرط (الصدمة التحسسية)",
+      "nameEn": "Anaphylaxis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-rash",
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-adrenaline"
+      ],
+      "redFlagIds": [
+        "rf-anaphylaxis",
+        "rf-shock"
+      ],
+      "definition": "تفاعل تحسسي جهازي مهدد للحياة.",
+      "treatmentSummary": "أدرينالين عضلي فوراً، سوائل، أكسجين.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الجلد والحساسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-atopic-dermatitis",
+      "nameAr": "التهاب الجلد التأتبي — أطفال",
+      "nameEn": "Atopic Dermatitis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-itching",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-hydrocortisone",
+        "drug-moisturizer"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب جلدي مزمن حاك.",
+      "treatmentSummary": "مرطبات، كورتيزون موضعي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الجلد والحساسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-impetigo",
+      "nameAr": "القوباء — أطفال",
+      "nameEn": "Impetigo",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-rash",
+        "sym-itching",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-mupirocin",
+        "drug-cephalexin"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى جلدية سطحية بكتيرية.",
+      "treatmentSummary": "مضادات حيوية موضعية أو فموية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الجلد والحساسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-cellulitis",
+      "nameAr": "التهاب النسيج الخلوي — أطفال",
+      "nameEn": "Cellulitis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fever",
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-blood-culture"
+      ],
+      "drugIds": [
+        "drug-cephalexin",
+        "drug-clindamycin"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "عدوى بكتيرية عميقة في الجلد.",
+      "treatmentSummary": "مضادات حيوية، دعم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الجلد والحساسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-celiac",
+      "nameAr": "الداء البطني (السيلياك)",
+      "nameEn": "Celiac Disease",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-weight-loss",
+        "sym-bloating",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-celiac-serology",
+        "test-biopsy-intestine"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "عدم تحمل دائم للجلوتين.",
+      "treatmentSummary": "حمية خالية من الغلوتين.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الهضمي والجراحة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-ibd",
+      "nameAr": "داء الأمعاء الالتهابي",
+      "nameEn": "Inflammatory Bowel Disease",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-diarrhea",
+        "sym-weight-loss",
+        "sym-rectal-bleeding"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-esr",
+        "test-colonoscopy"
+      ],
+      "drugIds": [
+        "drug-mesalamine",
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [
+        "rf-bleeding-severe"
+      ],
+      "definition": "داء كرون أو التهاب القولون التقرحي.",
+      "treatmentSummary": "أمينوساليسيلات، كورتيزون، بيولوجي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الهضمي والجراحة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-appendicitis",
+      "nameAr": "التهاب الزائدة الدودية — أطفال",
+      "nameEn": "Appendicitis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-vomiting",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-ultrasound",
+        "test-ct-abdomen"
+      ],
+      "drugIds": [
+        "drug-ceftriaxone",
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "التهاب حاد في الزائدة الدودية.",
+      "treatmentSummary": "استئصال جراحي عاجل + مضادات حيوية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الهضمي والجراحة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-inguinal-hernia",
+      "nameAr": "الفتق الإربي — أطفال",
+      "nameEn": "Inguinal Hernia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-localized-swelling",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-ultrasound"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "خروج أحشاء عبر القناة الإربية.",
+      "treatmentSummary": "إصلاح جراحي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الهضمي والجراحة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-phimosis",
+      "nameAr": "تضيق القلفة — أطفال",
+      "nameEn": "Phimosis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-dysuria"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-hydrocortisone"
+      ],
+      "redFlagIds": [],
+      "definition": "ضيق القلفة لا تسمح بكشف الحشفة.",
+      "treatmentSummary": "كورتيزون موضعي، ختان عند اللزوم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-hydrocele",
+      "nameAr": "القيلة المائية — أطفال",
+      "nameEn": "Hydrocele",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-ultrasound"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تجمّع سائل حول الخصية.",
+      "treatmentSummary": "مراقبة، جراحة عند اللزوم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-testicular-torsion",
+      "nameAr": "التواء الخصية — أطفال",
+      "nameEn": "Testicular Torsion",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-scrotal-pain",
+        "sym-vomiting",
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-ultrasound"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-testicular-torsion"
+      ],
+      "definition": "التواء الحبل المنوي يقطع التروية.",
+      "treatmentSummary": "جراحة عاجلة لفك الالتواء وتثبيت الخصية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    }
+  ]
+}

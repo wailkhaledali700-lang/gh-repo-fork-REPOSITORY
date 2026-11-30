@@ -1,0 +1,9 @@
+{
+  "packageId": "core-rules-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "rules",
+  "recordCount": 0,
+  "dependencies": [],
+  "records": []
+}

@@ -1,0 +1,776 @@
+[
+  {
+    "id": "dis-pe",
+    "removed_from": "packages/1-diseases/02-respiratory/diseases_resp.json",
+    "original_index": 7,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_cardio.json"
+  },
+  {
+    "id": "dis-pulmonary-htn",
+    "removed_from": "packages/1-diseases/02-respiratory/diseases_resp.json",
+    "original_index": 29,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_cardio_extra.json"
+  },
+  {
+    "id": "dis-gastric-varices",
+    "removed_from": "packages/1-diseases/03-gastrointestinal/diseases_gi_part2.json",
+    "original_index": 12,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_extra.json"
+  },
+  {
+    "id": "dis-gastric-outlet-obstruction",
+    "removed_from": "packages/1-diseases/03-gastrointestinal/diseases_gi_part5.json",
+    "original_index": 4,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_extra.json"
+  },
+  {
+    "id": "dis-pituitary-apoplexy",
+    "removed_from": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json",
+    "original_index": 2,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part8.json"
+  },
+  {
+    "id": "dis-cerebral-salt-wasting",
+    "removed_from": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json",
+    "original_index": 9,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part10.json"
+  },
+  {
+    "id": "dis-addison",
+    "removed_from": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json",
+    "original_index": 18,
+    "canonical_file": "packages/1-diseases/05-endocrine/diseases_endo.json"
+  },
+  {
+    "id": "dis-osteoporosis",
+    "removed_from": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json",
+    "original_index": 29,
+    "canonical_file": "packages/1-diseases/05-endocrine/diseases_endo.json"
+  },
+  {
+    "id": "dis-pcos",
+    "removed_from": "packages/1-diseases/05-endocrine/diseases_endocrine_part3.json",
+    "original_index": 22,
+    "canonical_file": "packages/1-diseases/05-endocrine/diseases_endo.json"
+  },
+  {
+    "id": "dis-insulinoma",
+    "removed_from": "packages/1-diseases/05-endocrine/diseases_endocrine_part4.json",
+    "original_index": 0,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json"
+  },
+  {
+    "id": "dis-vipoma",
+    "removed_from": "packages/1-diseases/05-endocrine/diseases_endocrine_part4.json",
+    "original_index": 1,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json"
+  },
+  {
+    "id": "dis-pituitary-apoplexy",
+    "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+    "original_index": 0,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part8.json"
+  },
+  {
+    "id": "dis-cerebral-salt-wasting",
+    "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+    "original_index": 1,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part10.json"
+  },
+  {
+    "id": "dis-addison",
+    "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+    "original_index": 2,
+    "canonical_file": "packages/1-diseases/05-endocrine/diseases_endo.json"
+  },
+  {
+    "id": "dis-osteoporosis",
+    "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+    "original_index": 3,
+    "canonical_file": "packages/1-diseases/05-endocrine/diseases_endo.json"
+  },
+  {
+    "id": "dis-goodpasture",
+    "removed_from": "packages/1-diseases/06-renal/diseases_renal.json",
+    "original_index": 10,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_respiratory_extra.json"
+  },
+  {
+    "id": "dis-renal-artery-stenosis",
+    "removed_from": "packages/1-diseases/06-renal/diseases_renal_part2.json",
+    "original_index": 16,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_cardio_part5.json"
+  },
+  {
+    "id": "dis-osteoporosis",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part1.json",
+    "original_index": 8,
+    "canonical_file": "packages/1-diseases/05-endocrine/diseases_endo.json"
+  },
+  {
+    "id": "dis-carpal-tunnel",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part2.json",
+    "original_index": 11,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro.json"
+  },
+  {
+    "id": "dis-spinal-stenosis",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part3.json",
+    "original_index": 2,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part6.json"
+  },
+  {
+    "id": "dis-spondylolisthesis",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part3.json",
+    "original_index": 3,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part6.json"
+  },
+  {
+    "id": "dis-sciatica",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part3.json",
+    "original_index": 4,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part8.json"
+  },
+  {
+    "id": "dis-vertebral-osteomyelitis",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part3.json",
+    "original_index": 13,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part6.json"
+  },
+  {
+    "id": "dis-discitis",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part3.json",
+    "original_index": 14,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part6.json"
+  },
+  {
+    "id": "dis-epidural-abscess",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part3.json",
+    "original_index": 15,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part6.json"
+  },
+  {
+    "id": "dis-dermatomyositis",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json",
+    "original_index": 4,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part9.json"
+  },
+  {
+    "id": "dis-polymyositis",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json",
+    "original_index": 5,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part9.json"
+  },
+  {
+    "id": "dis-giant-cell-arteritis",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json",
+    "original_index": 7,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_cardio_part5.json"
+  },
+  {
+    "id": "dis-takayasu",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json",
+    "original_index": 8,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_cardio_part5.json"
+  },
+  {
+    "id": "dis-fibromyalgia",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json",
+    "original_index": 17,
+    "canonical_file": "packages/1-diseases/07-musculoskeletal/diseases_msk_part1.json"
+  },
+  {
+    "id": "dis-ehlers-danlos",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json",
+    "original_index": 29,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part7.json"
+  },
+  {
+    "id": "dis-myalgic-enceph",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part5.json",
+    "original_index": 12,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part9.json"
+  },
+  {
+    "id": "dis-desmoid",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part5.json",
+    "original_index": 17,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json"
+  },
+  {
+    "id": "dis-schwannoma",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part5.json",
+    "original_index": 18,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part8.json"
+  },
+  {
+    "id": "dis-neurofibroma",
+    "removed_from": "packages/1-diseases/07-musculoskeletal/diseases_msk_part5.json",
+    "original_index": 19,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part8.json"
+  },
+  {
+    "id": "dis-eczema",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part1.json",
+    "original_index": 0,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_derm_part1.json"
+  },
+  {
+    "id": "dis-psoriasis",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part1.json",
+    "original_index": 4,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_derm_part1.json"
+  },
+  {
+    "id": "dis-acne",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part1.json",
+    "original_index": 7,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_derm_part1.json"
+  },
+  {
+    "id": "dis-urticaria",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part1.json",
+    "original_index": 10,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_derm_part1.json"
+  },
+  {
+    "id": "dis-hirsutism",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part1.json",
+    "original_index": 23,
+    "canonical_file": "packages/1-diseases/05-endocrine/diseases_endocrine_part3.json"
+  },
+  {
+    "id": "dis-birt-hogg-dube",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part10.json",
+    "original_index": 18,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_respiratory_part3.json"
+  },
+  {
+    "id": "dis-sturge-weber",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part13.json",
+    "original_index": 21,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part2.json"
+  },
+  {
+    "id": "dis-scabies",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part2.json",
+    "original_index": 21,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_derm_part1.json"
+  },
+  {
+    "id": "dis-cellulitis",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part2.json",
+    "original_index": 23,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_derm_part1.json"
+  },
+  {
+    "id": "dis-melanoma",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part5.json",
+    "original_index": 2,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_derm_part1.json"
+  },
+  {
+    "id": "dis-acne-inversa",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part5.json",
+    "original_index": 27,
+    "canonical_file": "packages/1-diseases/08-dermatolog/diseases_derm_part11.json"
+  },
+  {
+    "id": "dis-pityriasis-rubra-pilaris",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part7.json",
+    "original_index": 13,
+    "canonical_file": "packages/1-diseases/08-dermatolog/diseases_derm_part11.json"
+  },
+  {
+    "id": "dis-keratosis-pilaris",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part9.json",
+    "original_index": 0,
+    "canonical_file": "packages/1-diseases/08-dermatolog/diseases_derm_part4.json"
+  },
+  {
+    "id": "dis-folliculitis-decalvans",
+    "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part9.json",
+    "original_index": 12,
+    "canonical_file": "packages/1-diseases/08-dermatolog/diseases_derm_part6.json"
+  },
+  {
+    "id": "dis-covid",
+    "removed_from": "packages/1-diseases/10-infectious/diseases_infectious.json",
+    "original_index": 0,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_resp.json"
+  },
+  {
+    "id": "dis-flu",
+    "removed_from": "packages/1-diseases/10-infectious/diseases_infectious.json",
+    "original_index": 1,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_resp.json"
+  },
+  {
+    "id": "dis-tb",
+    "removed_from": "packages/1-diseases/10-infectious/diseases_infectious.json",
+    "original_index": 2,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_resp.json"
+  },
+  {
+    "id": "dis-leprosy",
+    "removed_from": "packages/1-diseases/10-infectious/diseases_infectious.json",
+    "original_index": 9,
+    "canonical_file": "packages/1-diseases/08-dermatolog/diseases_derm_part3.json"
+  },
+  {
+    "id": "dis-hemochromatosis",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part1.json",
+    "original_index": 21,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_part2.json"
+  },
+  {
+    "id": "dis-hcc",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part2.json",
+    "original_index": 17,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json"
+  },
+  {
+    "id": "dis-cholangiocarcinoma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part2.json",
+    "original_index": 18,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json"
+  },
+  {
+    "id": "dis-gallbladder-cancer",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part2.json",
+    "original_index": 19,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json"
+  },
+  {
+    "id": "dis-pancreatic-cancer",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part2.json",
+    "original_index": 20,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json"
+  },
+  {
+    "id": "dis-gastric-cancer",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part2.json",
+    "original_index": 21,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi.json"
+  },
+  {
+    "id": "dis-esophageal-cancer",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part2.json",
+    "original_index": 22,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi.json"
+  },
+  {
+    "id": "dis-lung-cancer",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part2.json",
+    "original_index": 25,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_resp.json"
+  },
+  {
+    "id": "dis-melanoma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part2.json",
+    "original_index": 26,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_derm_part1.json"
+  },
+  {
+    "id": "dis-prostate-cancer",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part2.json",
+    "original_index": 27,
+    "canonical_file": "packages/1-diseases/06-renal/diseases_renal_part2.json"
+  },
+  {
+    "id": "dis-bladder-cancer",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part2.json",
+    "original_index": 28,
+    "canonical_file": "packages/1-diseases/06-renal/diseases_renal_part2.json"
+  },
+  {
+    "id": "dis-kidney-cancer",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part3.json",
+    "original_index": 0,
+    "canonical_file": "packages/1-diseases/06-renal/diseases_renal_part2.json"
+  },
+  {
+    "id": "dis-thymoma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part3.json",
+    "original_index": 13,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part12.json"
+  },
+  {
+    "id": "dis-mesothelioma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part3.json",
+    "original_index": 14,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_respiratory_part4.json"
+  },
+  {
+    "id": "dis-soft-tissue-sarcoma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part3.json",
+    "original_index": 15,
+    "canonical_file": "packages/1-diseases/07-musculoskeletal/diseases_msk_part5.json"
+  },
+  {
+    "id": "dis-gist",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part3.json",
+    "original_index": 19,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_extra.json"
+  },
+  {
+    "id": "dis-neuroblastoma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part3.json",
+    "original_index": 21,
+    "canonical_file": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+  },
+  {
+    "id": "dis-medulloblastoma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part3.json",
+    "original_index": 24,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part8.json"
+  },
+  {
+    "id": "dis-ependymoma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part3.json",
+    "original_index": 25,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part8.json"
+  },
+  {
+    "id": "dis-astrocytoma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part3.json",
+    "original_index": 26,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part8.json"
+  },
+  {
+    "id": "dis-waldenstrom",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part4.json",
+    "original_index": 16,
+    "canonical_file": "packages/1-diseases/11-hematology/diseases_heme_part2.json"
+  },
+  {
+    "id": "dis-cryoglobulinemia",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part5.json",
+    "original_index": 19,
+    "canonical_file": "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json"
+  },
+  {
+    "id": "dis-takayasu",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part5.json",
+    "original_index": 20,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_cardio_part5.json"
+  },
+  {
+    "id": "dis-basal-cell",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part6.json",
+    "original_index": 2,
+    "canonical_file": "packages/1-diseases/08-dermatolog/diseases_derm_part5.json"
+  },
+  {
+    "id": "dis-squamous-cell",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part6.json",
+    "original_index": 3,
+    "canonical_file": "packages/1-diseases/08-dermatolog/diseases_derm_part5.json"
+  },
+  {
+    "id": "dis-carcinoid-heart",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part6.json",
+    "original_index": 13,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_cardio_extra.json"
+  },
+  {
+    "id": "dis-gastric-lymphoma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part6.json",
+    "original_index": 19,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json"
+  },
+  {
+    "id": "dis-colon-cancer",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part6.json",
+    "original_index": 20,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi.json"
+  },
+  {
+    "id": "dis-mesothelioma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part6.json",
+    "original_index": 25,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_respiratory_part4.json"
+  },
+  {
+    "id": "dis-thymic-carcinoma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part6.json",
+    "original_index": 26,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro_part12.json"
+  },
+  {
+    "id": "dis-myeloma-smoldering",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part7.json",
+    "original_index": 2,
+    "canonical_file": "packages/1-diseases/11-hematology/diseases_heme_part4.json"
+  },
+  {
+    "id": "dis-amyloid-als",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part7.json",
+    "original_index": 6,
+    "canonical_file": "packages/1-diseases/11-hematology/diseases_heme_part2.json"
+  },
+  {
+    "id": "dis-hcl-variant",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part7.json",
+    "original_index": 8,
+    "canonical_file": "packages/1-diseases/11-hematology/diseases_heme_part4.json"
+  },
+  {
+    "id": "dis-t-lgl",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part7.json",
+    "original_index": 9,
+    "canonical_file": "packages/1-diseases/11-hematology/diseases_heme_part4.json"
+  },
+  {
+    "id": "dis-mpn-unclassifiable",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part7.json",
+    "original_index": 13,
+    "canonical_file": "packages/1-diseases/11-hematology/diseases_heme_part4.json"
+  },
+  {
+    "id": "dis-osteosarcoma",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part7.json",
+    "original_index": 29,
+    "canonical_file": "packages/1-diseases/11-hematology/diseases_heme_part3.json"
+  },
+  {
+    "id": "dis-sezary",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part9.json",
+    "original_index": 19,
+    "canonical_file": "packages/1-diseases/11-hematology/diseases_heme_part4.json"
+  },
+  {
+    "id": "dis-alcl",
+    "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part9.json",
+    "original_index": 22,
+    "canonical_file": "packages/1-diseases/11-hematology/diseases_heme_part5.json"
+  },
+  {
+    "id": "dis-burns",
+    "removed_from": "packages/1-diseases/13-others/diseases_others.json",
+    "original_index": 2,
+    "canonical_file": "packages/1-diseases/08-dermatolog/diseases_derm_part7.json"
+  },
+  {
+    "id": "dis-kawasaki",
+    "removed_from": "packages/1-diseases/13-others/diseases_peds_obgyn.json",
+    "original_index": 0,
+    "canonical_file": "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json"
+  },
+  {
+    "id": "dis-bronchiolitis",
+    "removed_from": "packages/1-diseases/13-others/diseases_peds_obgyn.json",
+    "original_index": 1,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_resp.json"
+  },
+  {
+    "id": "dis-croup",
+    "removed_from": "packages/1-diseases/13-others/diseases_peds_obgyn.json",
+    "original_index": 2,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_resp.json"
+  },
+  {
+    "id": "dis-intussusception",
+    "removed_from": "packages/1-diseases/13-others/diseases_peds_obgyn.json",
+    "original_index": 3,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi_extra.json"
+  },
+  {
+    "id": "dis-hfmd",
+    "removed_from": "packages/1-diseases/13-others/diseases_peds_obgyn.json",
+    "original_index": 5,
+    "canonical_file": "packages/1-diseases/08-dermatolog/diseases_derm_part2.json"
+  },
+  {
+    "id": "dis-pcos",
+    "removed_from": "packages/1-diseases/13-others/diseases_peds_obgyn.json",
+    "original_index": 14,
+    "canonical_file": "packages/1-diseases/05-endocrine/diseases_endo.json"
+  },
+  {
+    "id": "dis-asthma",
+    "removed_from": "packages/diseases_v2.json",
+    "original_index": 1,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_resp.json"
+  },
+  {
+    "id": "dis-uti",
+    "removed_from": "packages/diseases_v2.json",
+    "original_index": 3,
+    "canonical_file": "packages/1-diseases/06-renal/diseases_renal.json"
+  },
+  {
+    "id": "dis-migraine",
+    "removed_from": "packages/diseases_v2.json",
+    "original_index": 4,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro.json"
+  },
+  {
+    "id": "dis-gastritis",
+    "removed_from": "packages/diseases_v2.json",
+    "original_index": 5,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi.json"
+  },
+  {
+    "id": "dis-pneumonia",
+    "removed_from": "packages/diseases_v2.json",
+    "original_index": 6,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_resp.json"
+  },
+  {
+    "id": "dis-hepatitis-b",
+    "removed_from": "packages/diseases_v2.json",
+    "original_index": 9,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi.json"
+  },
+  {
+    "id": "dis-gout",
+    "removed_from": "packages/diseases_v2.json",
+    "original_index": 11,
+    "canonical_file": "packages/1-diseases/07-musculoskeletal/diseases_msk_part1.json"
+  },
+  {
+    "id": "dis-gerd",
+    "removed_from": "packages/diseases_v2.json",
+    "original_index": 12,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi.json"
+  },
+  {
+    "id": "dis-eczema",
+    "removed_from": "packages/diseases_v2.json",
+    "original_index": 13,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_derm_part1.json"
+  },
+  {
+    "id": "dis-ckd",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 1,
+    "canonical_file": "packages/1-diseases/06-renal/diseases_renal.json"
+  },
+  {
+    "id": "dis-afib",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 4,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_cardio.json"
+  },
+  {
+    "id": "dis-cirrhosis",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 6,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi.json"
+  },
+  {
+    "id": "dis-epilepsy",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 8,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro.json"
+  },
+  {
+    "id": "dis-parkinson",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 9,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro.json"
+  },
+  {
+    "id": "dis-alzheimer",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 10,
+    "canonical_file": "packages/1-diseases/04-neurology/diseases_neuro.json"
+  },
+  {
+    "id": "dis-copd",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 11,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_resp.json"
+  },
+  {
+    "id": "dis-tb",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 12,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_resp.json"
+  },
+  {
+    "id": "dis-hepatitis-c",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 13,
+    "canonical_file": "packages/1-diseases/03-gastrointestinal/diseases_gi.json"
+  },
+  {
+    "id": "dis-dengue",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 14,
+    "canonical_file": "packages/1-diseases/10-infectious/diseases_infectious.json"
+  },
+  {
+    "id": "dis-malaria",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 15,
+    "canonical_file": "packages/1-diseases/10-infectious/diseases_infectious.json"
+  },
+  {
+    "id": "dis-hypothyroid",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 16,
+    "canonical_file": "packages/1-diseases/05-endocrine/diseases_endo.json"
+  },
+  {
+    "id": "dis-hyperthyroid",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 17,
+    "canonical_file": "packages/1-diseases/05-endocrine/diseases_endo.json"
+  },
+  {
+    "id": "dis-osteoporosis",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 18,
+    "canonical_file": "packages/1-diseases/05-endocrine/diseases_endo.json"
+  },
+  {
+    "id": "dis-osteoarthritis",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 19,
+    "canonical_file": "packages/diseases_v2.json"
+  },
+  {
+    "id": "dis-lupus",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 21,
+    "canonical_file": "packages/1-diseases/07-musculoskeletal/diseases_msk_part1.json"
+  },
+  {
+    "id": "dis-psoriasis",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 22,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_derm_part1.json"
+  },
+  {
+    "id": "dis-acne",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 23,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_derm_part1.json"
+  },
+  {
+    "id": "dis-eczema",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 24,
+    "canonical_file": "packages/1-diseases/01-cardiology/diseases_derm_part1.json"
+  },
+  {
+    "id": "dis-cataract",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 26,
+    "canonical_file": "packages/1-diseases/12-ent_ophthalmology/diseases_ophthal_part1.json"
+  },
+  {
+    "id": "dis-tonsillitis",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 27,
+    "canonical_file": "packages/1-diseases/02-respiratory/diseases_resp.json"
+  },
+  {
+    "id": "dis-bph",
+    "removed_from": "packages/diseases_v3.json",
+    "original_index": 29,
+    "canonical_file": "packages/1-diseases/06-renal/diseases_renal_part2.json"
+  }
+]

@@ -1,0 +1,715 @@
+{
+ "packageId": "diseases-gi-extra-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 24,
+ "records": [
+  {
+   "id": "dis-achalasia",
+   "nameAr": "تعذر الارتخاء المريئي",
+   "nameEn": "Achalasia",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-dysphagia",
+    "sym-vomiting",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-manometry",
+    "test-endoscopy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "فشل ارتخاء الصمام السفلي للمريء.",
+   "treatmentSummary": "توسيع بالبالون أو جراحة هيلر.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض المريء",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-esophagitis",
+   "nameAr": "التهاب المريء",
+   "nameEn": "Esophagitis",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-heartburn",
+    "sym-dysphagia",
+    "sym-chest-pain"
+   ],
+   "testIds": [
+    "test-endoscopy"
+   ],
+   "drugIds": [
+    "drug-omeprazole"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في بطانة المريء (حمضي، فطري، أو دوائي).",
+   "treatmentSummary": "PPIs، مضادات فطرية حسب السبب.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض المريء",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-barrett",
+   "nameAr": "مريء باريت",
+   "nameEn": "Barrett's Esophagus",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-heartburn",
+    "sym-dysphagia"
+   ],
+   "testIds": [
+    "test-endoscopy"
+   ],
+   "drugIds": [
+    "drug-omeprazole"
+   ],
+   "redFlagIds": [],
+   "definition": "تغيرات ما قبل سرطانية في المريء بسبب الارتجاع المزمن.",
+   "treatmentSummary": "PPIs، مراقبة بالمنظار، استئصال.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض المريء",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-gastroparesis",
+   "nameAr": "خزل المعدة",
+   "nameEn": "Gastroparesis",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-nausea",
+    "sym-vomiting",
+    "sym-bloating",
+    "sym-abdominal-pain"
+   ],
+   "testIds": [
+    "test-gastric-emptying",
+    "test-endoscopy"
+   ],
+   "drugIds": [
+    "drug-metoclopramide"
+   ],
+   "redFlagIds": [],
+   "definition": "تأخر إفراغ المعدة دون انسداد ميكانيكي (غالباً سكري).",
+   "treatmentSummary": "محفزات الحركة، وجبات صغيرة.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "اضطرابات وظيفية وحركية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-gastric-outlet-obstruction",
+   "nameAr": "انسداد مخرج المعدة",
+   "nameEn": "Gastric Outlet Obstruction",
+   "specialtyId": "spec-general-surgery",
+   "symptomIds": [
+    "sym-vomiting",
+    "sym-abdominal-pain",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-endoscopy",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [
+    "drug-omeprazole"
+   ],
+   "redFlagIds": [],
+   "definition": "انسداد في مخرج المعدة (قرحة، ورم، التصاقات).",
+   "treatmentSummary": "أنبوب أنفي معدي، تصريف، جراحة.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض المعدة والاثني عشر",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hiatal-hernia",
+   "nameAr": "فتق الحجاب الحاجز",
+   "nameEn": "Hiatal Hernia",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-heartburn",
+    "sym-chest-pain",
+    "sym-dysphagia",
+    "sym-dyspnea",
+    "sym-abdominal-pain"
+   ],
+   "testIds": [
+    "test-endoscopy",
+    "test-barium-swallow",
+    "test-ct-chest",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [
+    "drug-omeprazole"
+   ],
+   "redFlagIds": [],
+   "definition": "انزلاق جزء من المعدة إلى الصدر.",
+   "treatmentSummary": "PPIs، جراحة إذا عرضي.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض الشرج والمستقيم والفتق",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-perforated-ulcer",
+   "nameAr": "قرحة مثقوبة",
+   "nameEn": "Perforated Ulcer",
+   "specialtyId": "spec-general-surgery",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-fever",
+    "sym-vomiting"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone",
+    "drug-metronidazole"
+   ],
+   "redFlagIds": [
+    "rf-belly-rigid"
+   ],
+   "definition": "ثقب في جدار المعدة أو الاثني عشر، حالة طارئة.",
+   "treatmentSummary": "جراحة عاجلة، مضادات حيوية.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض المعدة والاثني عشر",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-gastric-varices",
+   "nameAr": "دوالي المعدة",
+   "nameEn": "Gastric Varices",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-bleeding",
+    "sym-vomiting",
+    "sym-jaundice"
+   ],
+   "testIds": [
+    "test-endoscopy",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-octreotide",
+    "drug-propranolol"
+   ],
+   "redFlagIds": [
+    "rf-vomiting-blood"
+   ],
+   "definition": "أوردة متضخمة في المعدة بسبب ارتفاع ضغط الباب.",
+   "treatmentSummary": "أوكتريوتيد، ربط، TIPS.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض المريء",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-angiodysplasia",
+   "nameAr": "خلل التنسج الوعائي",
+   "nameEn": "Angiodysplasia",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-rectal-bleeding",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-colonoscopy",
+    "test-cbc"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-rectal-bleeding"
+   ],
+   "definition": "أوعية دموية غير طبيعية في القولون تسبب نزيفاً.",
+   "treatmentSummary": "كي بالمنظار.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض الأمعاء والقولون",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ischemic-colitis",
+   "nameAr": "التهاب القولون الإقفاري",
+   "nameEn": "Ischemic Colitis",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-diarrhea",
+    "sym-rectal-bleeding"
+   ],
+   "testIds": [
+    "test-colonoscopy",
+    "test-ct-abdomen",
+    "test-cbc"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-rectal-bleeding"
+   ],
+   "definition": "نقص تروية القولون (غالباً في كبار السن).",
+   "treatmentSummary": "دعم، سوائل، جراحة إذا تليف.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض الأمعاء والقولون",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pseudomembranous-colitis",
+   "nameAr": "التهاب القولون الغشائي (C. diff)",
+   "nameEn": "C. difficile Colitis",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-diarrhea",
+    "sym-fever",
+    "sym-abdominal-pain"
+   ],
+   "testIds": [
+    "test-cdiff-toxin",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-vancomycin",
+    "drug-metronidazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى مطثية عسيرة بعد مضادات حيوية.",
+   "treatmentSummary": "إيقاف المضاد المسبب، فانكومايسين فموي.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-toxic-megacolon",
+   "nameAr": "تضخم القولون السمي",
+   "nameEn": "Toxic Megacolon",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-fever",
+    "sym-bloating"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-metronidazole"
+   ],
+   "redFlagIds": [
+    "rf-belly-rigid"
+   ],
+   "definition": "توسع خطير في القولون (التهاب قولوني).",
+   "treatmentSummary": "مضادات حيوية وريدية، جراحة عاجلة.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض الأمعاء والقولون",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ileus",
+   "nameAr": "الشلل المعوي",
+   "nameEn": "Paralytic Ileus",
+   "specialtyId": "spec-general-surgery",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-vomiting",
+    "sym-constipation",
+    "sym-bloating"
+   ],
+   "testIds": [
+    "test-xray-abdomen",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "توقف حركة الأمعاء دون انسداد ميكانيكي.",
+   "treatmentSummary": "صيام، سوائل، أنبوب أنفي معدي.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض الأمعاء والقولون",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-intussusception",
+   "nameAr": "انغلاف الأمعاء",
+   "nameEn": "Intussusception",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-vomiting",
+    "sym-rectal-bleeding"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-rectal-bleeding"
+   ],
+   "definition": "انزلاق جزء من الأمعاء داخل جزء آخر (شائع عند الأطفال).",
+   "treatmentSummary": "حقنة شرجية هوائية، جراحة.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض الأمعاء والقولون",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-volvulus",
+   "nameAr": "التواء الأمعاء",
+   "nameEn": "Bowel Volvulus",
+   "specialtyId": "spec-general-surgery",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-vomiting",
+    "sym-constipation"
+   ],
+   "testIds": [
+    "test-ct-abdomen"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-belly-rigid"
+   ],
+   "definition": "التواء في الأمعاء يسبب انسداداً ونقص تروية.",
+   "treatmentSummary": "جراحة عاجلة.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض المعدة والاثني عشر",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hernia",
+   "nameAr": "الفتق الإربي",
+   "nameEn": "Inguinal Hernia",
+   "specialtyId": "spec-general-surgery",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-belly-rigid"
+   ],
+   "definition": "بروز الأمعاء عبر جدار البطن.",
+   "treatmentSummary": "إصلاح جراحي (شبكة).",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض الشرج والمستقيم والفتق",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hernia-incarcerated",
+   "nameAr": "الفتق المحتبس",
+   "nameEn": "Incarcerated Hernia",
+   "specialtyId": "spec-general-surgery",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-vomiting",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ct-abdomen"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-belly-rigid"
+   ],
+   "definition": "فتق لا يعود لمكانه، قد يختنق.",
+   "treatmentSummary": "جراحة عاجلة.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض الشرج والمستقيم والفتق",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fistula",
+   "nameAr": "الناسور الشرجي",
+   "nameEn": "Anal Fistula",
+   "specialtyId": "spec-general-surgery",
+   "symptomIds": [
+    "sym-pain",
+    "sym-rectal-bleeding",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-mri-pelvis"
+   ],
+   "drugIds": [
+    "drug-metronidazole"
+   ],
+   "redFlagIds": [],
+   "definition": "قناة غير طبيعية بين الشرج والجلد.",
+   "treatmentSummary": "جراحة، سيتون.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض الشرج والمستقيم والفتق",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pilonidal",
+   "nameAr": "الكيس الناسوري",
+   "nameEn": "Pilonidal Cyst",
+   "specialtyId": "spec-general-surgery",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling",
+    "sym-fever"
+   ],
+   "testIds": [],
+   "drugIds": [
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [],
+   "definition": "كيس ملوث في الشق الأليتي.",
+   "treatmentSummary": "تصريف، جراحة.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض الشرج والمستقيم والفتق",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-gist",
+   "nameAr": "أورام الجهاز الهضمي (GIST)",
+   "nameEn": "GIST",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-bleeding",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-endoscopy",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-imatinib"
+   ],
+   "redFlagIds": [
+    "rf-vomiting-blood"
+   ],
+   "definition": "أورام إنشائية في الجهاز الهضمي.",
+   "treatmentSummary": "استئصال جراحي، إيماتينيب.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-gi",
+   "nameAr": "لمفوما الجهاز الهضمي",
+   "nameEn": "GI Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-weight-loss",
+    "sym-night-sweats"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-biopsy",
+    "test-cbc"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان في الجهاز اللمفي داخل الجهاز الهضمي.",
+   "treatmentSummary": "كيميائي، rituximab.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أورام الجهاز الهضمي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-liver-abscess",
+   "nameAr": "خراج الكبد",
+   "nameEn": "Liver Abscess",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-fever",
+    "sym-abdominal-pain",
+    "sym-night-sweats"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-cbc",
+    "test-crp"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone",
+    "drug-metronidazole"
+   ],
+   "redFlagIds": [],
+   "definition": "تجميع صديدي في الكبد.",
+   "treatmentSummary": "تصريف، مضادات حيوية.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض الكبد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hepatic-encephalopathy",
+   "nameAr": "الاعتلال الدماغي الكبدي",
+   "nameEn": "Hepatic Encephalopathy",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-fatigue",
+    "sym-jaundice",
+    "sym-memory-loss"
+   ],
+   "testIds": [
+    "test-ammonia",
+    "test-lft"
+   ],
+   "drugIds": [
+    "drug-lactulose",
+    "drug-rifaximin"
+   ],
+   "redFlagIds": [],
+   "definition": "تأثير سموم على الدماغ بسبب فشل الكبد.",
+   "treatmentSummary": "لاكتولوز، ريفاكسيمين.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "أمراض الكبد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sbp",
+   "nameAr": "التهاب الصفاق الجرثومي العفوي",
+   "nameEn": "SBP",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-fever",
+    "sym-abdominal-pain",
+    "sym-jaundice"
+   ],
+   "testIds": [
+    "test-ascitic-fluid",
+    "test-cbc",
+    "test-crp"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone",
+    "drug-spironolactone",
+    "drug-albumin-human"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "عدوى في سائل الاستسقاء في تليف الكبد.",
+   "treatmentSummary": "سيفترياكسون، ألبومين، مدرات.",
+   "category": "الجهاز الهضمي والكبد",
+   "categoryAr": "الجهاز الهضمي والكبد",
+   "system": "الجهاز الهضمي والكبد",
+   "bodySystem": "الجهاز الهضمي والكبد",
+   "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "gi",
+   "classificationEmbedded": true
+  }
+ ]
+}

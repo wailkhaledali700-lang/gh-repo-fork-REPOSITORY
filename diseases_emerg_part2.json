@@ -1,0 +1,425 @@
+{
+  "packageId": "diseases-emerg-part2",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 13,
+  "records": [
+    {
+      "id": "dis-emerg-major-trauma",
+      "nameAr": "الرضح الشديد",
+      "nameEn": "Major Trauma",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-hypotension",
+        "sym-unresponsive",
+        "sym-bleeding",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-ct-head",
+        "test-chest-xray",
+        "test-cbc",
+        "test-ultrasound"
+      ],
+      "drugIds": [
+        "drug-norepinephrine-noradrenaline",
+        "drug-tranexamic",
+        "drug-ors"
+      ],
+      "redFlagIds": [
+        "rf-shock",
+        "rf-bleeding-severe"
+      ],
+      "definition": "إصابات متعددة مهددة للحياة.",
+      "treatmentSummary": "منهج ABCDE، سيطرة نزف، حمض الترانيكساميك، نقل دم.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ الإصابات والحروق والبيئة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-head-trauma",
+      "nameAr": "رضح الرأس",
+      "nameEn": "Head Trauma",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-headache",
+        "sym-confusion",
+        "sym-unresponsive",
+        "sym-vomiting"
+      ],
+      "testIds": [
+        "test-ct-head",
+        "test-gcs"
+      ],
+      "drugIds": [
+        "drug-mannitol",
+        "drug-hypertonic-saline"
+      ],
+      "redFlagIds": [
+        "rf-increased-icp"
+      ],
+      "definition": "إصابة دماغية رضحية.",
+      "treatmentSummary": "تقييم GCS، تصوير مقطعي، ضبط ICP، جراحة عند اللزوم.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ الإصابات والحروق والبيئة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-inhalation-injury",
+      "nameAr": "إصابة الاستنشاق",
+      "nameEn": "Inhalation Injury",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-cough",
+        "sym-stridor"
+      ],
+      "testIds": [
+        "test-chest-xray",
+        "test-blood-gas",
+        "test-bronchoscopy"
+      ],
+      "drugIds": [
+        "drug-salbutamol",
+        "drug-hydrocortisone"
+      ],
+      "redFlagIds": [
+        "rf-respiratory-failure"
+      ],
+      "definition": "إصابة المجرى الهوائي بدخان أو حرارة.",
+      "treatmentSummary": "أكسجين، تأمين مجرى هواء، موسعات قصبية.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ التنفس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-drowning",
+      "nameAr": "الغرق",
+      "nameEn": "Drowning",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-unresponsive",
+        "sym-cyanosis-sym"
+      ],
+      "testIds": [
+        "test-blood-gas",
+        "test-chest-xray"
+      ],
+      "drugIds": [
+        "drug-surfactant"
+      ],
+      "redFlagIds": [
+        "rf-respiratory-failure",
+        "rf-cardiac-arrest"
+      ],
+      "definition": "غمر في سائل يسبب ضائقة تنفسية.",
+      "treatmentSummary": "إنعاش، أكسجين، تهوية، معالجة نقص الحرارة.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ الإصابات والحروق والبيئة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-electrocution",
+      "nameAr": "الصعق الكهربائي",
+      "nameEn": "Electrocution",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-unresponsive",
+        "sym-pain",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-ecg",
+        "test-ck",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-morphine"
+      ],
+      "redFlagIds": [
+        "rf-cardiac-arrest"
+      ],
+      "definition": "إصابة ناتجة عن تيار كهربائي.",
+      "treatmentSummary": "فصل المصدر، إنعاش، مراقبة قلبية، معالجة الحروق.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ الإصابات والحروق والبيئة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-acute-poisoning",
+      "nameAr": "التسمم الحاد",
+      "nameEn": "Acute Poisoning",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-vomiting",
+        "sym-confusion",
+        "sym-unresponsive"
+      ],
+      "testIds": [
+        "test-drug-screen",
+        "test-electrolytes",
+        "test-lft"
+      ],
+      "drugIds": [
+        "drug-activated-charcoal",
+        "drug-naloxone",
+        "drug-flumazenil"
+      ],
+      "redFlagIds": [
+        "rf-poisoning"
+      ],
+      "definition": "تعرض حاد لمادة سامة.",
+      "treatmentSummary": "دعم، فحم فعال، ترياق حسب المادة.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ التسمم واللدغات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-organophosphate",
+      "nameAr": "تسمم الفوسفات العضوي",
+      "nameEn": "Organophosphate Poisoning",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-vomiting",
+        "sym-confusion",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-electrolytes"
+      ],
+      "drugIds": [
+        "drug-atropine",
+        "drug-pralidoxime"
+      ],
+      "redFlagIds": [
+        "rf-poisoning",
+        "rf-respiratory-failure"
+      ],
+      "definition": "تسمم بمبيدات الفوسفات العضوي.",
+      "treatmentSummary": "أتروبين، براليدوكسيم، دعم تنفسي.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ التسمم واللدغات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-carbon-monoxide",
+      "nameAr": "تسمم أول أكسيد الكربون",
+      "nameEn": "Carbon Monoxide Poisoning",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-headache",
+        "sym-confusion",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-cohgb",
+        "test-blood-gas"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-poisoning"
+      ],
+      "definition": "تسمم بغاز CO.",
+      "treatmentSummary": "أكسجين عالي التركيز، أكسجين مضغوط عند اللزوم.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ التسمم واللدغات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-scorpion-sting",
+      "nameAr": "لدغة العقرب",
+      "nameEn": "Scorpion Sting",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-pain",
+        "sym-palpitations",
+        "sym-vomiting"
+      ],
+      "testIds": [
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-morphine"
+      ],
+      "redFlagIds": [
+        "rf-shock"
+      ],
+      "definition": "لدغة عقرب سام.",
+      "treatmentSummary": "تسكين، مراقبة قلبية، مضاد سم عند اللزوم.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ التسمم واللدغات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-acute-urticaria",
+      "nameAr": "الشرى الحاد",
+      "nameEn": "Acute Urticaria",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-rash",
+        "sym-itching",
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-diphenhydramine",
+        "drug-hydrocortisone",
+        "drug-adrenaline"
+      ],
+      "redFlagIds": [
+        "rf-anaphylaxis"
+      ],
+      "definition": "طفح جلدي حاد مثير للحكة.",
+      "treatmentSummary": "مضادات هيستامين، كورتيزون، أدرينالين عند التحسس.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ الحساسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-foreign-body-airway",
+      "nameAr": "جسم غريب في المجرى الهوائي",
+      "nameEn": "Foreign Body Airway",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-cough",
+        "sym-dyspnea",
+        "sym-stridor",
+        "sym-unresponsive"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-chest-xray",
+        "test-bronchoscopy"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-respiratory-failure"
+      ],
+      "definition": "انسداد مجرى هوائي بجسم غريب.",
+      "treatmentSummary": "مناورة هايمليك، تنظير عاجل.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ التنفس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-foreign-body-esophagus",
+      "nameAr": "جسم غريب في المريء",
+      "nameEn": "Esophageal Foreign Body",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-dysuria",
+        "sym-vomiting"
+      ],
+      "testIds": [
+        "test-chest-xray",
+        "test-endoscopy"
+      ],
+      "drugIds": [
+        "drug-glucagon"
+      ],
+      "redFlagIds": [],
+      "definition": "جسم غريب محتبس في المريء.",
+      "treatmentSummary": "تنظير علوي للاستخراج.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ البطن والهضم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-raccoon-bite",
+      "nameAr": "عضة الحيوانات",
+      "nameEn": "Animal Bite",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-pain",
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-amoxicillin-clavulanate-augmentin",
+        "drug-rabies-vaccine",
+        "drug-tetanus-ig"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "عضة حيوان قد تنقل داء الكلب.",
+      "treatmentSummary": "غسل، مضادات حيوية، لقاح داء الكلب والتيتانوس.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ التسمم واللدغات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    }
+  ]
+}

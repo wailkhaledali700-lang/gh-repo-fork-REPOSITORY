@@ -1,0 +1,884 @@
+{
+  "packageId": "diseases-peds-part2",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 30,
+  "records": [
+    {
+      "id": "dis-peds-pertussis",
+      "nameAr": "الشاهوق",
+      "nameEn": "Pertussis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cough",
+        "sym-dyspnea",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-pcr",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-azithromycin"
+      ],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "عدوى بكتيرية (البورديتيلة الشاهوقية) تسبب نوبات سعال تشنجي.",
+      "treatmentSummary": "أزيثرومايسين، دعم تنفسي، تطعيم المخالطين.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "التنفسي والأنف والأذن والحنجرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-tuberculosis",
+      "nameAr": "السل — أطفال",
+      "nameEn": "Tuberculosis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cough",
+        "sym-fever",
+        "sym-weight-loss",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-mantoux",
+        "test-chest-xray",
+        "test-igra"
+      ],
+      "drugIds": [
+        "drug-rifampicin-rifampin",
+        "drug-isoniazid"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى المتفطرة السلية، غالباً رئوية.",
+      "treatmentSummary": "نظام مضادات سل متعدد الأشهر.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "التنفسي والأنف والأذن والحنجرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-cystic-fibrosis",
+      "nameAr": "التليف الكيسي — أطفال",
+      "nameEn": "Cystic Fibrosis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cough",
+        "sym-diarrhea",
+        "sym-weight-loss",
+        "sym-bloating"
+      ],
+      "testIds": [
+        "test-sweat-chloride",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-salbutamol",
+        "drug-pancrelipase"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض وراثي يؤثر على الغدد خارجية الإفراز (رئوي وهضمي).",
+      "treatmentSummary": "إنزيمات بنكرياسية، فيزيوثيرابي تنفسي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "التنفسي والأنف والأذن والحنجرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-foreign-body-aspiration",
+      "nameAr": "استنشاق جسم غريب — أطفال",
+      "nameEn": "Foreign Body Aspiration",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cough",
+        "sym-wheezing",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-chest-xray",
+        "test-bronchoscopy"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "دخول جسم غريب إلى المجرى الهوائي.",
+      "treatmentSummary": "استخراج بالتنظير القصبي العاجل.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "التنفسي والأنف والأذن والحنجرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-laryngomalacia",
+      "nameAr": "تلين الحنجرة",
+      "nameEn": "Laryngomalacia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-stridor",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-laryngoscopy"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "رخاوة غضاريف الحنجرة عند الرضع تسبب صريراً.",
+      "treatmentSummary": "مراقبة، جراحة في الحالات الشديدة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "التنفسي والأنف والأذن والحنجرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-rds",
+      "nameAr": "متلازمة الضائقة التنفسية الوليدية",
+      "nameEn": "Respiratory Distress Syndrome",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-cyanosis-sym",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-chest-xray",
+        "test-blood-gas"
+      ],
+      "drugIds": [
+        "drug-surfactant"
+      ],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "نقص السيرفكتانت في الخدج.",
+      "treatmentSummary": "سيرفكتانت، تهوية داعمة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "حديثي الولادة والخدج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-ttn",
+      "nameAr": "تسرع النفس العابر عند الوليد",
+      "nameEn": "Transient Tachypnea of Newborn",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-cyanosis-sym"
+      ],
+      "testIds": [
+        "test-chest-xray"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تأخر امتصاص سائل الرئة عند الوليد.",
+      "treatmentSummary": "أكسجين ودعم، يشفى تلقائياً.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "حديثي الولادة والخدج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-mas",
+      "nameAr": "شفط العقي",
+      "nameEn": "Meconium Aspiration Syndrome",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-cyanosis-sym"
+      ],
+      "testIds": [
+        "test-chest-xray"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "استنشاق العقي قبل أو أثناء الولادة.",
+      "treatmentSummary": "أكسجين، تهوية ميكانيكية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "حديثي الولادة والخدج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-pphn",
+      "nameAr": "فرط ضغط الشريان الرئوي المستمر",
+      "nameEn": "PPHN",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cyanosis-sym",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-blood-gas"
+      ],
+      "drugIds": [
+        "drug-inhaled-no"
+      ],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "فشل انخفاض المقاومة الرئوية بعد الولادة.",
+      "treatmentSummary": "أكسجين، NO مستنشق، تهوية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "حديثي الولادة والخدج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-apnea-prematurity",
+      "nameAr": "انقطاع النفس عند الخدج",
+      "nameEn": "Apnea of Prematurity",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-apnea",
+        "sym-cyanosis-sym"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-caffeine-citrate"
+      ],
+      "redFlagIds": [],
+      "definition": "توقف التنفس >20 ثانية عند الخدج.",
+      "treatmentSummary": "سترات الكافيين، دعم تهوية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "حديثي الولادة والخدج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-bpd",
+      "nameAr": "خلل التنسج القصبي الرئوي",
+      "nameEn": "Bronchopulmonary Dysplasia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-cough",
+        "sym-wheezing"
+      ],
+      "testIds": [
+        "test-chest-xray"
+      ],
+      "drugIds": [
+        "drug-budesonide"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض رئوي مزمن عند الخدج بعد تهوية.",
+      "treatmentSummary": "أكسجين، تغذية، متابعة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "حديثي الولادة والخدج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-vsd",
+      "nameAr": "عيب الحاجز البطيني",
+      "nameEn": "Ventricular Septal Defect",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-murmur",
+        "sym-dyspnea",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-furosemide"
+      ],
+      "redFlagIds": [],
+      "definition": "فتحة في الحاجز بين البطينين.",
+      "treatmentSummary": "مراقبة أو إغلاق جراحي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-asd",
+      "nameAr": "عيب الحاجز الأذيني",
+      "nameEn": "Atrial Septal Defect",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-murmur",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ecg"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "فتحة في الحاجز بين الأذينين.",
+      "treatmentSummary": "إغلاق بالقسطرة أو جراحة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-pda",
+      "nameAr": "القناة الشريانية السالكة",
+      "nameEn": "Patent Ductus Arteriosus",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-murmur",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-ibuprofen"
+      ],
+      "redFlagIds": [],
+      "definition": "بقاء القناة الشريانية مفتوحة بعد الولادة.",
+      "treatmentSummary": "إيبوبروفين أو إغلاق.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-tof",
+      "nameAr": "رباعية فالو — أطفال",
+      "nameEn": "Tetralogy of Fallot",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cyanosis-sym",
+        "sym-dyspnea",
+        "sym-murmur"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-chest-xray"
+      ],
+      "drugIds": [
+        "drug-propranolol"
+      ],
+      "redFlagIds": [
+        "rf-cyanosis"
+      ],
+      "definition": "عيب قلبي خلقي مركّب بأربع مكونات.",
+      "treatmentSummary": "جراحة تصحيحية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-heart-failure",
+      "nameAr": "فشل القلب",
+      "nameEn": "Heart Failure",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-fatigue",
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-bnp"
+      ],
+      "drugIds": [
+        "drug-furosemide",
+        "drug-digoxin-immune-fab"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "قصور القلب في ضخ الدم.",
+      "treatmentSummary": "مدرات، ديجوكسين، دعم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-rheumatic-fever",
+      "nameAr": "الحمى الروماتيزمية",
+      "nameEn": "Rheumatic Fever",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fever",
+        "sym-joint-pain",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-esr",
+        "test-aso",
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-penicillin-g",
+        "drug-aspirin-analgesic"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب مناعي بعد التهاب بلعوم عقدي.",
+      "treatmentSummary": "بنسلين، أسبرين، وقاية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-myocarditis",
+      "nameAr": "التهاب عضلة القلب — أطفال",
+      "nameEn": "Myocarditis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-dyspnea",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-troponin",
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-furosemide"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "التهاب في عضلة القلب (غالباً فيروسي).",
+      "treatmentSummary": "دعم، مدرات، مراقبة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-iron-deficiency-anemia",
+      "nameAr": "فقر الدم بعوز الحديد",
+      "nameEn": "Iron Deficiency Anemia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-pallor"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-ferritin"
+      ],
+      "drugIds": [
+        "drug-ferrous-sulfate"
+      ],
+      "redFlagIds": [],
+      "definition": "نقص الحديد المؤدي إلى فقر دم صغير الكريات.",
+      "treatmentSummary": "حديد فموي، تعديل غذائي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الدم والأورام عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-thalassemia",
+      "nameAr": "الثلاسيميا",
+      "nameEn": "Thalassemia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-pallor",
+        "sym-splenomegaly"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-hb-electrophoresis"
+      ],
+      "drugIds": [
+        "drug-folic-acid"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل وراثي في تصنيع الهيموغلوبين.",
+      "treatmentSummary": "نقل دم، حمض فوليك، استئصال طحال عند اللزوم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الدم والأورام عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-sickle-cell",
+      "nameAr": "فقر الدم المنجلي",
+      "nameEn": "Sickle Cell Disease",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-joint-pain",
+        "sym-pallor"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-hb-electrophoresis"
+      ],
+      "drugIds": [
+        "drug-hydroxyurea",
+        "drug-morphine"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "اعتلال هيموغلوبيني يسبب تكسراً وأزمات ألم.",
+      "treatmentSummary": "هيدروكسي يوريا، مسكنات، وقاية من العدوى.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الدم والأورام عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-g6pd",
+      "nameAr": "عوز إنزيم G6PD",
+      "nameEn": "G6PD Deficiency",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-jaundice",
+        "sym-pallor",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-g6pd"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "نقص إنزيمي يسبب انحلال دم عند المحفزات.",
+      "treatmentSummary": "تجنب المحفزات، نقل دم عند الحاجة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الدم والأورام عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-hemophilia",
+      "nameAr": "الهيموفيليا",
+      "nameEn": "Hemophilia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-bleeding",
+        "sym-joint-pain",
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-aptt",
+        "test-factor-levels"
+      ],
+      "drugIds": [
+        "drug-factor-8"
+      ],
+      "redFlagIds": [
+        "rf-bleeding-severe"
+      ],
+      "definition": "نقص وراثي في عوامل التخثر (VIII أو IX).",
+      "treatmentSummary": "عامل التخثر البديل، وقاية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الدم والأورام عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-itp",
+      "nameAr": "فرفرية نقص الصفيحات المناعية",
+      "nameEn": "Immune Thrombocytopenia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-bleeding",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-ivig",
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [
+        "rf-bleeding-severe"
+      ],
+      "definition": "نقص صفيحات مناعي مع نزوف جلدية.",
+      "treatmentSummary": "IVIG، كورتيزون، مراقبة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الدم والأورام عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-all",
+      "nameAr": "ابيضاض الدم الليمفاوي الحاد — أطفال",
+      "nameEn": "Acute Lymphoblastic Leukemia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-pallor",
+        "sym-fever",
+        "sym-bleeding"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "سرطان خلايا الدم الليمفاوية الأكثر شيوعاً عند الأطفال.",
+      "treatmentSummary": "علاج كيميائي متعدد المراحل.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الدم والأورام عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-nephrotic",
+      "nameAr": "المتلازمة الكلائية — أطفال",
+      "nameEn": "Nephrotic Syndrome",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-localized-swelling",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-urinalysis",
+        "test-24h-urine",
+        "test-albumin"
+      ],
+      "drugIds": [
+        "drug-prednisolone",
+        "drug-furosemide"
+      ],
+      "redFlagIds": [],
+      "definition": "بروتينية شديدة، وذمة، نقص ألبومين.",
+      "treatmentSummary": "كورتيزون، مدرات، نظام غذائي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-agn",
+      "nameAr": "التهاب الكبيبات الحاد",
+      "nameEn": "Acute Glomerulonephritis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-hematuria",
+        "sym-localized-swelling",
+        "sym-headache"
+      ],
+      "testIds": [
+        "test-urinalysis",
+        "test-renal-function",
+        "test-aso"
+      ],
+      "drugIds": [
+        "drug-penicillin-g",
+        "drug-furosemide"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب كبيبي مناعي بعد التهاب عقدي.",
+      "treatmentSummary": "بنسلين، مدرات، ضبط الضغط.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-vur",
+      "nameAr": "الجزر المثاني الحالبي",
+      "nameEn": "Vesicoureteral Reflux",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-dysuria",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-vcug",
+        "test-urine-culture",
+        "test-ultrasound"
+      ],
+      "drugIds": [
+        "drug-trimethoprim-sulfamethoxazole"
+      ],
+      "redFlagIds": [],
+      "definition": "ارتجاع البول من المثانة إلى الحالب.",
+      "treatmentSummary": "وقاية بالمضادات الحيوية، جراحة عند اللزوم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-hypospadias",
+      "nameAr": "الإحليل التحتي",
+      "nameEn": "Hypospadias",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-abnormal-urethral-meatus"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "فتحة الإحليل في الوجه البطني للقضيب.",
+      "treatmentSummary": "تصحيح جراحي بعمر 6-18 شهراً.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-cryptorchidism",
+      "nameAr": "الخصية المعلقة",
+      "nameEn": "Cryptorchidism",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-absent-testicle"
+      ],
+      "testIds": [
+        "test-ultrasound"
+      ],
+      "drugIds": [
+        "drug-hcg"
+      ],
+      "redFlagIds": [],
+      "definition": "عدم نزول الخصية إلى كيس الصفن.",
+      "treatmentSummary": "تثبيت جراحي قبل عمر سنة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    }
+  ]
+}

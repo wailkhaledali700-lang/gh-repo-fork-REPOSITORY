@@ -1,0 +1,579 @@
+{
+  "packageId": "diseases-emerg-part1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 17,
+  "records": [
+    {
+      "id": "dis-emerg-cardiac-arrest",
+      "nameAr": "توقف القلب",
+      "nameEn": "Cardiac Arrest",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-unresponsive",
+        "sym-apnea",
+        "sym-cyanosis-sym"
+      ],
+      "testIds": [
+        "test-ecg",
+        "test-blood-gas"
+      ],
+      "drugIds": [
+        "drug-adrenaline",
+        "drug-amiodarone"
+      ],
+      "redFlagIds": [
+        "rf-cardiac-arrest"
+      ],
+      "definition": "توقف مفاجئ للدوران والتنفس.",
+      "treatmentSummary": "CPR عالي الجودة، إزالة رجفان، أدرينالين، أميودارون.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ الصدمات والإنعاش",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-anaphylaxis",
+      "nameAr": "الصدمة التحسسية",
+      "nameEn": "Anaphylaxis",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-rash",
+        "sym-localized-swelling",
+        "sym-hypotension"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-adrenaline",
+        "drug-hydrocortisone",
+        "drug-diphenhydramine"
+      ],
+      "redFlagIds": [
+        "rf-anaphylaxis",
+        "rf-shock"
+      ],
+      "definition": "تفاعل تحسسي جهازي سريع مهدد للحياة.",
+      "treatmentSummary": "أدرينالين عضلي فوراً، سوائل، أكسجين، مضادات هيستامين.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ الحساسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-septic-shock",
+      "nameAr": "الصدمة الإنتانية",
+      "nameEn": "Septic Shock",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-fever",
+        "sym-hypotension",
+        "sym-confusion",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-blood-culture",
+        "test-lactate",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-norepinephrine-noradrenaline",
+        "drug-ceftriaxone",
+        "drug-vancomycin"
+      ],
+      "redFlagIds": [
+        "rf-sepsis",
+        "rf-shock"
+      ],
+      "definition": "إنتان مع هبوط ضغط مستمر رغم السوائل.",
+      "treatmentSummary": "سوائل، نورأدرينالين، مضادات حيوية خلال ساعة، مصدر السيطرة.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ الصدمات والإنعاش",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-stemi",
+      "nameAr": "احتشاء عضلة القلب ST المرتفع",
+      "nameEn": "STEMI",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-dyspnea",
+        "sym-fatigue",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-ecg",
+        "test-troponin",
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-aspirin-analgesic",
+        "drug-clopidogrel",
+        "drug-heparin-unfractionated-heparin-ufh",
+        "drug-morphine"
+      ],
+      "redFlagIds": [
+        "rf-chest-pain-malignant"
+      ],
+      "definition": "انسداد كامل لشريان تاجي مع ارتفاع ST.",
+      "treatmentSummary": "PCI عاجل، أسبرين، P2Y12، هيبارين، مورفين.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ القلب والأوعية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-nstemi",
+      "nameAr": "متلازمة الشريان التاجي الحادة بدون ST",
+      "nameEn": "NSTEMI/UA",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-dyspnea",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-ecg",
+        "test-troponin"
+      ],
+      "drugIds": [
+        "drug-aspirin-analgesic",
+        "drug-heparin-unfractionated-heparin-ufh",
+        "drug-atorvastatin"
+      ],
+      "redFlagIds": [
+        "rf-chest-pain-malignant"
+      ],
+      "definition": "نقص تروية تاجية دون ارتفاع ST.",
+      "treatmentSummary": "أسبرين، P2Y12، هيبارين، ستاتين، تقييم PCI.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ القلب والأوعية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-dka",
+      "nameAr": "الحُماض الكيتوني السكري",
+      "nameEn": "Diabetic Ketoacidosis",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-vomiting",
+        "sym-abdominal-pain",
+        "sym-confusion",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-glucose",
+        "test-blood-ketones",
+        "test-electrolytes",
+        "test-blood-gas"
+      ],
+      "drugIds": [
+        "drug-insulin-degludec",
+        "drug-ors"
+      ],
+      "redFlagIds": [
+        "rf-dka",
+        "rf-dehydration"
+      ],
+      "definition": "نقص أنسولين مع حُماض كيتوني.",
+      "treatmentSummary": "سوائل، أنسولين وريدي، تصحيح بوتاسيوم.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ الغدد والأيض",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-hhs",
+      "nameAr": "حالة فرط الأسمولية السكرية",
+      "nameEn": "Hyperosmolar Hyperglycemic State",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-fatigue",
+        "sym-vomiting"
+      ],
+      "testIds": [
+        "test-glucose",
+        "test-electrolytes",
+        "test-blood-gas"
+      ],
+      "drugIds": [
+        "drug-insulin-degludec",
+        "drug-ors"
+      ],
+      "redFlagIds": [
+        "rf-dehydration"
+      ],
+      "definition": "فرط سكر شديد مع فرط أسمولية دون كيتونات بارزة.",
+      "treatmentSummary": "سوائل، أنسولين، تصحيح شوارد.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ الغدد والأيض",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-hypoglycemia",
+      "nameAr": "نقص سكر الدم",
+      "nameEn": "Hypoglycemia",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-tremor",
+        "sym-unresponsive",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-glucose"
+      ],
+      "drugIds": [
+        "drug-dextrose",
+        "drug-glucagon"
+      ],
+      "redFlagIds": [
+        "rf-hypoglycemia"
+      ],
+      "definition": "انخفاض سكر الدم مع أعراض عصبية.",
+      "treatmentSummary": "جلوكوز وريدي أو جلوكاجون، وجبة لاحقة.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ الغدد والأيض",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-tension-pneumothorax",
+      "nameAr": "استرواح الصدر الضاغط",
+      "nameEn": "Tension Pneumothorax",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-chest-pain",
+        "sym-cyanosis-sym",
+        "sym-hypotension"
+      ],
+      "testIds": [
+        "test-chest-xray",
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-respiratory-failure",
+        "rf-shock"
+      ],
+      "definition": "تراكم هواء ضاغط في الجنبة يسبب هبوط ضغط.",
+      "treatmentSummary": "تفريغ إبرة عاجل ثم أنبوب صدري.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ التنفس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-tamponade",
+      "nameAr": "الدكاك القلبي",
+      "nameEn": "Cardiac Tamponade",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-hypotension",
+        "sym-dyspnea",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-norepinephrine-noradrenaline"
+      ],
+      "redFlagIds": [
+        "rf-shock",
+        "rf-cardiac-arrest"
+      ],
+      "definition": "تجمّع سائل في التامور يضغط القلب.",
+      "treatmentSummary": "بزل تاموري عاجل، سوائل، نورأدرينالين.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ القلب والأوعية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-aaa-rupture",
+      "nameAr": "تمزق أم الدم الأبهرية البطنية",
+      "nameEn": "Ruptured AAA",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-hypotension",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-ultrasound",
+        "test-ct-angiography",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-norepinephrine-noradrenaline"
+      ],
+      "redFlagIds": [
+        "rf-shock",
+        "rf-bleeding-severe"
+      ],
+      "definition": "تمزق أم دم أبهرية بطنية.",
+      "treatmentSummary": "جراحة وعائية عاجلة، دعم دوران.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ القلب والأوعية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-acute-abdomen",
+      "nameAr": "البطن الحاد",
+      "nameEn": "Acute Abdomen",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-vomiting",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-ct-abdomen",
+        "test-ultrasound"
+      ],
+      "drugIds": [
+        "drug-ceftriaxone",
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "ألم بطني حاد يستدعي تدخلاً جراحياً محتملاً.",
+      "treatmentSummary": "تقييم جراحي عاجل، سوائل، مضادات حيوية.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ البطن والهضم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-appendicitis",
+      "nameAr": "التهاب الزائدة الدودية",
+      "nameEn": "Appendicitis",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-vomiting",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-ultrasound",
+        "test-ct-abdomen"
+      ],
+      "drugIds": [
+        "drug-ceftriaxone",
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "التهاب حاد في الزائدة الدودية.",
+      "treatmentSummary": "استئصال جراحي عاجل + مضادات حيوية.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ البطن والهضم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-cholangitis",
+      "nameAr": "التهاب الأوعية الصفراوية الصاعد",
+      "nameEn": "Acute Cholangitis",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-fever",
+        "sym-abdominal-pain",
+        "sym-jaundice"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-lft",
+        "test-ultrasound"
+      ],
+      "drugIds": [
+        "drug-piperacillin-tazobactam"
+      ],
+      "redFlagIds": [
+        "rf-sepsis",
+        "rf-shock"
+      ],
+      "definition": "عدوى صاعدة في القنوات الصفراوية.",
+      "treatmentSummary": "مضادات حيوية وريدية، تصريف قنوات عاجل.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ البطن والهضم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-pancreatitis",
+      "nameAr": "التهاب البنكرياس الحاد",
+      "nameEn": "Acute Pancreatitis",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-vomiting",
+        "sym-fever",
+        "sym-nausea"
+      ],
+      "testIds": [
+        "test-amylase",
+        "test-lipase",
+        "test-ct-abdomen",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-ors",
+        "drug-morphine",
+        "drug-ondansetron"
+      ],
+      "redFlagIds": [
+        "rf-shock",
+        "rf-dehydration"
+      ],
+      "definition": "التهاب حاد في البنكرياس (غالباً حصوة أو كحول).",
+      "treatmentSummary": "سوائل، مسكنات، تغذية مبكرة، معالجة السبب.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ البطن والهضم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-ectopic-pregnancy",
+      "nameAr": "الحمل خارج الرحم",
+      "nameEn": "Ectopic Pregnancy",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-bleeding",
+        "sym-dizziness",
+        "sym-hypotension"
+      ],
+      "testIds": [
+        "test-pregnancy-test",
+        "test-ultrasound",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-methotrexate",
+        "drug-ors"
+      ],
+      "redFlagIds": [
+        "rf-shock",
+        "rf-bleeding-severe"
+      ],
+      "definition": "انغراس الجنين خارج الرحم.",
+      "treatmentSummary": "جراحة أو ميثوتريكسات حسب الحالة.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ النساء والذكورة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emerg-test-torsion",
+      "nameAr": "التواء الخصية",
+      "nameEn": "Testicular Torsion",
+      "specialtyId": "spec-emergency",
+      "symptomIds": [
+        "sym-scrotal-pain",
+        "sym-vomiting",
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-ultrasound",
+        "test-doppler"
+      ],
+      "drugIds": [
+        "drug-morphine"
+      ],
+      "redFlagIds": [
+        "rf-testicular-torsion"
+      ],
+      "definition": "التواء الحبل المنوي يقطع التروية.",
+      "treatmentSummary": "جراحة عاجلة خلال 6 ساعات.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ النساء والذكورة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true
+    }
+  ]
+}

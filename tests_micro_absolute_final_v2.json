@@ -1,0 +1,202 @@
+{
+  "packageId": "tests-micro-absolute-final-v2",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 8,
+  "records": [
+    {
+      "id": "test-hiv-viral-load",
+      "nameAr": "الحمل الفيروسي HIV (Viral Load)",
+      "nameEn": "HIV Viral Load",
+      "abbreviation": "HIV-VL",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "متابعة فعالية العلاج المضاد للفيروسات لدى مرضى HIV.",
+      "indications": [
+        "متابعة مرضى HIV",
+        "تقييم فعالية العلاج",
+        "الاشتباه في فشل العلاج"
+      ],
+      "referenceRange": {
+        "HIV_Viral_Load": "غير قابل للكشف (< 20 نسخة/مل)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (PCR)."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "3-7 أيام.",
+      "linkedDiseases": [
+        "dis-hiv"
+      ]
+    },
+    {
+      "id": "test-cd4-count",
+      "nameAr": "عدد خلايا CD4",
+      "nameEn": "CD4 Count",
+      "abbreviation": "CD4",
+      "category": "ميكروبيولوجيا - المناعة",
+      "clinicalPurpose": "تقييم حالة المناعة في مرضى HIV.",
+      "indications": [
+        "متابعة مرضى HIV",
+        "تقييم خطر العدوى الانتهازية"
+      ],
+      "referenceRange": {
+        "CD4_Count": "500-1500 خلية/ميكروليتر"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (Flow Cytometry)."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-hiv"
+      ]
+    },
+    {
+      "id": "test-hdv-antibody",
+      "nameAr": "الأجسام المضادة لفيروس الكبد D",
+      "nameEn": "HDV Antibody",
+      "abbreviation": "Anti-HDV",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "الكشف عن فيروس الكبد D (يحدث فقط مع فيروس B).",
+      "indications": [
+        "التهاب كبد B الشديد",
+        "تفاقم مفاجئ في التهاب الكبد B",
+        "الفحص قبل العلاج"
+      ],
+      "referenceRange": {
+        "Anti_HDV": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-cmv-viral-load",
+      "nameAr": "الحمل الفيروسي CMV (Viral Load)",
+      "nameEn": "CMV Viral Load",
+      "abbreviation": "CMV-VL",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "متابعة عدوى CMV في مرضى نقص المناعة (خاصة زرع الأعضاء).",
+      "indications": [
+        "بعد زرع الأعضاء",
+        "مرضى HIV",
+        "عدوى CMV شديدة"
+      ],
+      "referenceRange": {
+        "CMV_Viral_Load": "غير قابل للكشف"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (PCR)."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-ebv-igm",
+      "nameAr": "الأجسام المضادة لفيروس إبشتاين بار",
+      "nameEn": "EBV IgM (VCA)",
+      "abbreviation": "EBV",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "تشخيص كثرة الوحيدات العدوائية (Mononucleosis).",
+      "indications": [
+        "حمى",
+        "التهاب حلق",
+        "تضخم الغدد الليمفاوية",
+        "تضخم الطحال"
+      ],
+      "referenceRange": {
+        "EBV_IgM_VCA": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-enterobius-ova",
+      "nameAr": "فحص بيض الدودة الدبوسية",
+      "nameEn": "Enterobius Ova (Tape Test)",
+      "abbreviation": "Tape Test",
+      "category": "ميكروبيولوجيا - الطفيليات",
+      "clinicalPurpose": "تشخيص عدوى الدودة الدبوسية (Enterobius vermicularis).",
+      "indications": [
+        "حكة شرجية ليلية",
+        "أرق",
+        "ألم بطني",
+        "خاصة عند الأطفال"
+      ],
+      "referenceRange": {
+        "Enterobius_Ova": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (Tape Test)."
+      },
+      "preparation": "لا يحتاج صياماً. يجب أخذ العينة في الصباح قبل التبول أو التغوط.",
+      "sampleType": "شريط لاصق شفاف على منطقة الشرج.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-peds-enterobiasis"
+      ]
+    },
+    {
+      "id": "test-filaria-antibody",
+      "nameAr": "الأجسام المضادة للفيلاريا",
+      "nameEn": "Filaria Antibody",
+      "abbreviation": "Filaria",
+      "category": "ميكروبيولوجيا - الطفيليات",
+      "clinicalPurpose": "تشخيص عدوى الفيلاريا (داء الخيطيات).",
+      "indications": [
+        "تورم في الساقين (Elephantiasis)",
+        "حمى",
+        "سعال ليلي"
+      ],
+      "referenceRange": {
+        "Filaria_Antibody": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-hcv-rna",
+      "nameAr": "الحمل الفيروسي لفيروس الكبد C (HCV RNA)",
+      "nameEn": "HCV RNA",
+      "abbreviation": "HCV-RNA",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "تأكيد عدوى HCV النشطة ومتابعة العلاج.",
+      "indications": [
+        "إيجابية Anti-HCV",
+        "متابعة علاج HCV",
+        "قبل بدء العلاج"
+      ],
+      "referenceRange": {
+        "HCV_RNA": "غير قابل للكشف"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (PCR)."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-hepatitis-c"
+      ]
+    }
+  ]
+}

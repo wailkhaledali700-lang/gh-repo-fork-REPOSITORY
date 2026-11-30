@@ -1,0 +1,1290 @@
+{
+  "packageId": "patch-tests-1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 155,
+  "records": [
+    {
+      "id": "test-biopsy",
+      "nameAr": "خزعة",
+      "nameEn": "Biopsy",
+      "category": "general"
+    },
+    {
+      "id": "test-ebv",
+      "nameAr": "فيروس إبشتاين بار",
+      "nameEn": "EBV",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-ascitic-fluid",
+      "nameAr": "تحليل سائل الاستسقاء",
+      "nameEn": "Ascitic Fluid Analysis",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-afb",
+      "nameAr": "بكتيريا السل (AFB)",
+      "nameEn": "Acid-Fast Bacilli",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-culture",
+      "nameAr": "مزرعة",
+      "nameEn": "Culture",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-manometry",
+      "nameAr": "قياس ضغط المريء",
+      "nameEn": "Esophageal Manometry",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-xray-bone",
+      "nameAr": "أشعة سينية للعظام",
+      "nameEn": "Bone X-Ray",
+      "category": "imaging"
+    },
+    {
+      "id": "test-audiometry",
+      "nameAr": "تخطيط السمع",
+      "nameEn": "Audiometry",
+      "category": "ent"
+    },
+    {
+      "id": "test-zinc",
+      "nameAr": "الزنك في الدم",
+      "nameEn": "Zinc Level",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-biopsy-skin",
+      "nameAr": "خزعة جلدية",
+      "nameEn": "Skin Biopsy",
+      "category": "dermatology"
+    },
+    {
+      "id": "test-ct-chest",
+      "nameAr": "أشعة مقطعية للصدر",
+      "nameEn": "CT Chest",
+      "category": "imaging"
+    },
+    {
+      "id": "test-gh",
+      "nameAr": "هرمون النمو (GH)",
+      "nameEn": "Growth Hormone (GH)",
+      "category": "hormones",
+      "abbreviation": "GH",
+      "clinicalPurpose": "تقييم قصر القامة أو العملقة.",
+      "indications": [
+        "قصر قامة",
+        "عملقة",
+        "تأخر النمو"
+      ],
+      "referenceRange": {
+        "GH": "0-10 ng/mL (حسب الوقت)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "صيام 8-12 ساعة. الفحص صباحاً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-peds-gh-deficiency",
+        "dis-acromegaly"
+      ]
+    },
+    {
+      "id": "test-angiography",
+      "nameAr": "تصوير الأوعية",
+      "nameEn": "Angiography",
+      "category": "imaging"
+    },
+    {
+      "id": "test-vlcfa",
+      "nameAr": "الأحماض الدهنية طويلة السلسلة",
+      "nameEn": "VLCFA",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-htlv",
+      "nameAr": "فيروس HTLV",
+      "nameEn": "HTLV",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-coombs",
+      "nameAr": "اختبار كومبس",
+      "nameEn": "Coombs Test",
+      "category": "hematology"
+    },
+    {
+      "id": "test-kidney",
+      "nameAr": "وظائف الكلى",
+      "nameEn": "Kidney Function",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-ultrasound-kidney",
+      "nameAr": "سونار الكلى",
+      "nameEn": "Kidney Ultrasound",
+      "category": "imaging"
+    },
+    {
+      "id": "test-lft",
+      "nameAr": "وظائف الكبد",
+      "nameEn": "Liver Function Test",
+      "category": "chemistry",
+      "abbreviation": "LFT",
+      "clinicalPurpose": "تقييم كفاءة الكبد وسلامة خلاياه وتشخيص اليرقان.",
+      "indications": [
+        "اصفرار العين والجلد",
+        "ألم في الربع الأيمن العلوي",
+        "الاشتباه في التهاب الكبد الفيروسي",
+        "متابعة الأدوية السامة للكبد"
+      ],
+      "referenceRange": {
+        "ALT": "رجال: 7-55 | نساء: 7-45 U/L",
+        "AST": "8-48 U/L",
+        "ALP": "40-129 U/L",
+        "GGT": "رجال: 8-61 | نساء: 5-36 U/L",
+        "Bilirubin_Total": "0.1-1.2 mg/dL",
+        "Albumin": "3.5-5.0 g/dL"
+      },
+      "rangeVariation": {
+        "labMethod": "طريقة IFCC قد تعطي نتائج أعلى قليلاً.",
+        "populationAge": "الأطفال لديهم ALT و AST أعلى.",
+        "populationSex": "الرجال لديهم ALT و AST و GGT أعلى.",
+        "populationPregnancy": "ALP يرتفع طبيعياً في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "صيام 8-12 ساعة. تجنب الكحول 24 ساعة.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-4 ساعات.",
+      "linkedDiseases": [
+        "dis-hepatitis-b",
+        "dis-hepatitis-c",
+        "dis-cirrhosis"
+      ],
+      "equipment": "جهاز الكيمياء الحيوية الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica",
+        "Abbott Architect"
+      ],
+      "equipmentPrinciple": "القياس الطيفي الضوئي (Spectrophotometry).",
+      "equipmentAdvantages": [
+        "سرعة عالية (800-1000 اختبار/ساعة)",
+        "دقة عالية (CV < 3%)",
+        "حجم عينة صغير"
+      ],
+      "equipmentLimitations": [
+        "يحتاج معايرة يومية",
+        "يتأثر بوجود مواد متداخلة",
+        "تكلفة عالية"
+      ],
+      "limitations": [
+        "لا يشخص سبب التهاب الكبد",
+        "ALT و AST طبيعيان في تليف الكبد المتقدم"
+      ],
+      "safetyNotes": [
+        "تجنب الهيبارين",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "AASLD",
+        "Harrison's"
+      ],
+      "interpretation": "يُفسَّر LFT من خلال تقسيم النتائج إلى: إنزيمات الكبد، البيليروبين، ووظائف التصنيع.",
+      "components": [
+        {
+          "name": "ALT",
+          "range": "رجال: 7-55 | نساء: 7-45 U/L",
+          "highCauses": [
+            "التهاب الكبد الفيروسي",
+            "الكبد الدهني",
+            "الأدوية السامة للكبد",
+            "التهاب الكبد الكحولي"
+          ],
+          "lowCauses": [
+            "نقص فيتامين B6 (نادر)"
+          ]
+        },
+        {
+          "name": "AST",
+          "range": "8-48 U/L",
+          "highCauses": [
+            "التهاب الكبد",
+            "احتشاء عضلة القلب",
+            "التهاب العضلات",
+            "الانحلال الدموي"
+          ],
+          "lowCauses": [
+            "نقص فيتامين B6 (نادر)"
+          ]
+        },
+        {
+          "name": "ALP",
+          "range": "40-129 U/L",
+          "highCauses": [
+            "انسداد القنوات الصفراوية",
+            "أمراض العظام",
+            "الحمل (طبيعي)"
+          ],
+          "lowCauses": [
+            "نقص الزنك",
+            "قصور الغدة الدرقية"
+          ]
+        },
+        {
+          "name": "البيليروبين",
+          "range": "0.1-1.2 mg/dL",
+          "highCauses": [
+            "اليرقان قبل الكبد",
+            "اليرقان الكبدي",
+            "اليرقان الانسدادي",
+            "متلازمة جيلبرت"
+          ],
+          "lowCauses": [
+            "لا يوجد أهمية سريرية"
+          ]
+        },
+        {
+          "name": "الألبومين",
+          "range": "3.5-5.0 g/dL",
+          "highCauses": [
+            "الجفاف"
+          ],
+          "lowCauses": [
+            "تليف الكبد",
+            "سوء التغذية",
+            "المتلازمة الكلائية",
+            "الالتهاب المزمن"
+          ]
+        }
+      ],
+      "falseResults": [
+        "التمارين الشديدة",
+        "تناول الكحول",
+        "انحلال الدم",
+        "الأدوية",
+        "تأخر التحليل"
+      ],
+      "clinicalPearls": [
+        "AST/ALT ratio > 2 = كحولي",
+        "ALT > 1000 = التهاب كبد حاد",
+        "ألبومين منخفض + PT مرتفع = فشل كبدي"
+      ],
+      "commonMistakes": [
+        "تفسير ALT المرتفع قليلاً كمرض",
+        "إهمال PT/INR",
+        "عدم مراجعة الأدوية"
+      ],
+      "relatedTests": [
+        "test-cbc",
+        "test-pt-inr",
+        "test-ultrasound"
+      ]
+    },
+    {
+      "id": "test-inr",
+      "nameAr": "زمن البروثرومبين INR",
+      "nameEn": "INR",
+      "category": "hematology"
+    },
+    {
+      "id": "test-vitamin-b1",
+      "nameAr": "فيتامين ب1",
+      "nameEn": "Vitamin B1",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-homogentisic-acid",
+      "nameAr": "حمض الهوموجنتيزيك",
+      "nameEn": "Homogentisic Acid",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-bcr-abl",
+      "nameAr": "طفرات BCR-ABL",
+      "nameEn": "BCR-ABL",
+      "category": "genetic"
+    },
+    {
+      "id": "test-alpha1",
+      "nameAr": "ألفا-1 أنتيتريبسين",
+      "nameEn": "Alpha-1 Antitrypsin",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-serology",
+      "nameAr": "فحص مصلي",
+      "nameEn": "Serology",
+      "category": "immunology"
+    },
+    {
+      "id": "test-ercp",
+      "nameAr": "تنظير القنوات الصفراوية",
+      "nameEn": "ERCP",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-mri-pelvis",
+      "nameAr": "رنين مغناطيسي للحوض",
+      "nameEn": "MRI Pelvis",
+      "category": "imaging"
+    },
+    {
+      "id": "test-c1-esterase",
+      "nameAr": "مثبط C1 إستراز",
+      "nameEn": "C1 Esterase Inhibitor",
+      "category": "immunology"
+    },
+    {
+      "id": "test-mri-joint",
+      "nameAr": "رنين مغناطيسي للمفصل",
+      "nameEn": "MRI Joint",
+      "category": "imaging"
+    },
+    {
+      "id": "test-ampa-antibodies",
+      "nameAr": "أجسام مضادة AMPA",
+      "nameEn": "AMPA Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-caspr2-antibodies",
+      "nameAr": "أجسام مضادة CASPR2",
+      "nameEn": "CASPR2 Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-gaba-antibodies",
+      "nameAr": "أجسام مضادة GABA",
+      "nameEn": "GABA Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-lgi1-antibodies",
+      "nameAr": "أجسام مضادة LGI1",
+      "nameEn": "LGI1 Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-nmda-antibodies",
+      "nameAr": "أجسام مضادة NMDA",
+      "nameEn": "NMDA Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-anticardiolipin",
+      "nameAr": "أجسام مضادة للكارديوليبين",
+      "nameEn": "Anticardiolipin",
+      "category": "immunology"
+    },
+    {
+      "id": "test-lupus-anticoagulant",
+      "nameAr": "مضاد تخثر الذئبة",
+      "nameEn": "Lupus Anticoagulant",
+      "category": "hematology"
+    },
+    {
+      "id": "test-pml-rara",
+      "nameAr": "طفرات PML-RARA",
+      "nameEn": "PML-RARA",
+      "category": "genetic"
+    },
+    {
+      "id": "test-lipid",
+      "nameAr": "دهون الدم (الملف الدهني)",
+      "nameEn": "Lipid Profile",
+      "category": "chemistry",
+      "abbreviation": "Lipid",
+      "clinicalPurpose": "تقييم خطر أمراض القلب وتشخيص اضطرابات الدهون.",
+      "indications": [
+        "متابعة أمراض القلب",
+        "السمنة",
+        "السكري",
+        "التاريخ العائلي لارتفاع الكوليسترول"
+      ],
+      "referenceRange": {
+        "Total_Cholesterol": "< 200 mg/dL",
+        "LDL": "< 100 mg/dL (أو < 70 لمرضى القلب)",
+        "HDL": "> 40 mg/dL (رجال) | > 50 mg/dL (نساء)",
+        "Triglycerides": "< 150 mg/dL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (إنزيمية أو كيميائية).",
+        "populationAge": "كبار السن لديهم كوليسترول أعلى قليلاً.",
+        "populationSex": "النساء لديهن HDL أعلى قبل انقطاع الطمث.",
+        "populationPregnancy": "الحمل يرفع الدهون طبيعياً.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "صيام 9-12 ساعة (لتقييم دقيق للدهون الثلاثية).",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-4 ساعات.",
+      "linkedDiseases": [
+        "dis-hyperlipidemia",
+        "dis-atherosclerosis"
+      ],
+      "equipment": "جهاز الكيمياء الحيوية الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica",
+        "Abbott Architect"
+      ],
+      "equipmentPrinciple": "القياس الطيفي الضوئي (Spectrophotometry) بعد تفاعل الإنزيمات.",
+      "equipmentAdvantages": [
+        "سرعة عالية",
+        "دقة عالية",
+        "قدرة على قياس جميع أنواع الدهون"
+      ],
+      "equipmentLimitations": [
+        "يحتاج معايرة يومية",
+        "يتأثر بالصيام",
+        "يتأثر بالأدوية"
+      ],
+      "limitations": [
+        "لا يحدد سبب ارتفاع الدهون",
+        "لا يقيس حجم جزيئات LDL"
+      ],
+      "safetyNotes": [
+        "صيام 9-12 ساعة",
+        "تجنب الكحول 24 ساعة",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "NCEP ATP III",
+        "AHA/ACC Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "يُفسَّر الدهون من خلال النظر إلى LDL و HDL والدهون الثلاثية.",
+      "components": [
+        {
+          "name": "Total Cholesterol",
+          "range": "< 200 mg/dL",
+          "highCauses": [
+            "النظام الغذائي الغني بالدهون",
+            "العوامل الوراثية",
+            "قصور الغدة الدرقية",
+            "السكري"
+          ],
+          "lowCauses": [
+            "سوء التغذية",
+            "فرط نشاط الغدة الدرقية",
+            "أمراض الكبد"
+          ]
+        },
+        {
+          "name": "LDL",
+          "range": "< 100 mg/dL",
+          "highCauses": [
+            "النظام الغذائي",
+            "الوراثة",
+            "السمنة"
+          ],
+          "lowCauses": [
+            "سوء التغذية",
+            "فرط الغدة الدرقية"
+          ]
+        },
+        {
+          "name": "HDL",
+          "range": "> 40 (رجال) | > 50 (نساء) mg/dL",
+          "highCauses": [
+            "الرياضة",
+            "الوراثة"
+          ],
+          "lowCauses": [
+            "التدخين",
+            "السمنة",
+            "السكري"
+          ]
+        },
+        {
+          "name": "Triglycerides",
+          "range": "< 150 mg/dL",
+          "highCauses": [
+            "السمنة",
+            "السكري",
+            "الكحول",
+            "الوجبات الدسمة"
+          ],
+          "lowCauses": [
+            "سوء التغذية"
+          ]
+        }
+      ],
+      "falseResults": [
+        "عدم الصيام (يرفع الدهون الثلاثية)",
+        "الوجبات الدسمة قبل الفحص",
+        "تأخر التحليل"
+      ],
+      "clinicalPearls": [
+        "LDL < 70 لمرضى القلب",
+        "HDL المرتفع = وقاية",
+        "الدهون الثلاثية > 500 = خطر التهاب بنكرياس"
+      ],
+      "commonMistakes": [
+        "عدم الصيام قبل الفحص",
+        "إهمال HDL",
+        "تفسير الدهون في مرضى السكري دون مراعاة العوامل الأخرى"
+      ],
+      "relatedTests": [
+        "test-hba1c",
+        "test-lft",
+        "test-renal-function"
+      ]
+    },
+    {
+      "id": "test-mri-cardiac",
+      "nameAr": "رنين مغناطيسي للقلب",
+      "nameEn": "Cardiac MRI",
+      "category": "imaging"
+    },
+    {
+      "id": "test-wood-lamp",
+      "nameAr": "مصباح وود",
+      "nameEn": "Wood Lamp",
+      "category": "dermatology"
+    },
+    {
+      "id": "test-mycoplasma",
+      "nameAr": "المفطورة الرئوية",
+      "nameEn": "Mycoplasma",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-autism-assessment",
+      "nameAr": "تقييم التوحد",
+      "nameEn": "Autism Assessment",
+      "category": "psychiatry"
+    },
+    {
+      "id": "test-ama",
+      "nameAr": "أجسام مضادة للميتوكوندريا",
+      "nameEn": "AMA",
+      "category": "immunology"
+    },
+    {
+      "id": "test-tilt-table",
+      "nameAr": "اختبار طاولة الإمالة",
+      "nameEn": "Tilt Table Test",
+      "category": "cardiology"
+    },
+    {
+      "id": "test-autonomic",
+      "nameAr": "اختبارات الجهاز العصبي اللاإرادي",
+      "nameEn": "Autonomic Tests",
+      "category": "neurology"
+    },
+    {
+      "id": "test-ck",
+      "nameAr": "كرياتين كيناز (CK)",
+      "nameEn": "Creatine Kinase (CK)",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-pathergy",
+      "nameAr": "اختبار التحسس الجلدي",
+      "nameEn": "Pathergy Test",
+      "category": "dermatology"
+    },
+    {
+      "id": "test-dix-hallpike",
+      "nameAr": "اختبار ديكس-هولبايك",
+      "nameEn": "Dix-Hallpike Test",
+      "category": "ent"
+    },
+    {
+      "id": "test-antibodies",
+      "nameAr": "أجسام مضادة",
+      "nameEn": "Antibodies",
+      "category": "immunology"
+    },
+    {
+      "id": "test-sehcat",
+      "nameAr": "SEHCAT",
+      "nameEn": "SEHCAT Scan",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-biotin",
+      "nameAr": "البيوتين",
+      "nameEn": "Biotin",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-biotinidase",
+      "nameAr": "إنزيم البيوتينيداز",
+      "nameEn": "Biotinidase",
+      "category": "genetic"
+    },
+    {
+      "id": "test-hla-a29",
+      "nameAr": "HLA-A29",
+      "nameEn": "HLA-A29",
+      "category": "genetic"
+    },
+    {
+      "id": "test-cystoscopy",
+      "nameAr": "تنظير المثانة",
+      "nameEn": "Cystoscopy",
+      "category": "urology"
+    },
+    {
+      "id": "test-ct-cystography",
+      "nameAr": "تصوير المثانة المقطعي",
+      "nameEn": "CT Cystography",
+      "category": "urology"
+    },
+    {
+      "id": "test-ultrasound-bladder",
+      "nameAr": "سونار المثانة",
+      "nameEn": "Bladder Ultrasound",
+      "category": "urology"
+    },
+    {
+      "id": "test-dermoscopy",
+      "nameAr": "تنظير الجلد",
+      "nameEn": "Dermoscopy",
+      "category": "dermatology"
+    },
+    {
+      "id": "test-esophagogram",
+      "nameAr": "تصوير المريء بالباريوم",
+      "nameEn": "Esophagogram",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-ultrasound-prostate",
+      "nameAr": "سونار البروستاتا",
+      "nameEn": "Prostate Ultrasound",
+      "category": "urology"
+    },
+    {
+      "id": "test-ct-brain",
+      "nameAr": "أشعة مقطعية للدماغ",
+      "nameEn": "CT Brain",
+      "category": "imaging"
+    },
+    {
+      "id": "test-mammogram",
+      "nameAr": "ماموغرام",
+      "nameEn": "Mammogram",
+      "category": "imaging"
+    },
+    {
+      "id": "test-er-pr",
+      "nameAr": "مستقبلات الإستروجين والبروجسترون",
+      "nameEn": "ER/PR",
+      "category": "oncology"
+    },
+    {
+      "id": "test-bp180",
+      "nameAr": "أجسام مضادة BP180",
+      "nameEn": "BP180",
+      "category": "dermatology"
+    },
+    {
+      "id": "test-ldh",
+      "nameAr": "لاكتات ديهيدروجيناز",
+      "nameEn": "LDH",
+      "category": "hematology"
+    },
+    {
+      "id": "test-17-oh-progesterone",
+      "nameAr": "17-هيدروكسي بروجسترون",
+      "nameEn": "17-OH Progesterone",
+      "category": "hormones",
+      "abbreviation": "17-OHP",
+      "clinicalPurpose": "تشخيص فرط تنسج الكظر الخلقي (CAH).",
+      "indications": [
+        "أعضاء تناسلية غامضة عند الوليد",
+        "هبوط ضغط",
+        "نقص صوديوم"
+      ],
+      "referenceRange": {
+        "17_OHP": "< 200 ng/dL (للأطفال)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-cah"
+      ]
+    },
+    {
+      "id": "test-koh",
+      "nameAr": "تحضير KOH",
+      "nameEn": "KOH Prep",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-carboxyhemoglobin",
+      "nameAr": "كاربوكسي هيموغلوبين",
+      "nameEn": "Carboxyhemoglobin",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-5-hiaa",
+      "nameAr": "5-HIAA",
+      "nameEn": "5-HIAA",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-pet",
+      "nameAr": "التصوير المقطعي بالإصدار البوزيتروني",
+      "nameEn": "PET Scan",
+      "category": "imaging"
+    },
+    {
+      "id": "test-carnitine",
+      "nameAr": "ال كارنتين",
+      "nameEn": "Carnitine",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-carotid-doppler",
+      "nameAr": "دوبلر الشريان السباتي",
+      "nameEn": "Carotid Doppler",
+      "category": "imaging"
+    },
+    {
+      "id": "test-mra-brain",
+      "nameAr": "تصوير الأوعية الدماغية بالرنين",
+      "nameEn": "MRA Brain",
+      "category": "imaging"
+    },
+    {
+      "id": "test-cdiff-toxin",
+      "nameAr": "سموم كلوستريديا ديفيسيل",
+      "nameEn": "C. diff Toxin",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-pdgf",
+      "nameAr": "PDGF",
+      "nameEn": "PDGF",
+      "category": "hematology"
+    },
+    {
+      "id": "test-fip1l1",
+      "nameAr": "FIP1L1-PDGFRA",
+      "nameEn": "FIP1L1",
+      "category": "genetic"
+    },
+    {
+      "id": "test-urine-sodium",
+      "nameAr": "صوديوم البول",
+      "nameEn": "Urine Sodium",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-pap-smear",
+      "nameAr": "مسحة عنق الرحم",
+      "nameEn": "Pap Smear",
+      "category": "gynecology"
+    },
+    {
+      "id": "test-hpv",
+      "nameAr": "فيروس الورم الحليمي",
+      "nameEn": "HPV",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-mrcp",
+      "nameAr": "تصوير القنوات الصفراوية بالرنين",
+      "nameEn": "MRCP",
+      "category": "imaging"
+    },
+    {
+      "id": "test-ca199",
+      "nameAr": "CA 19-9",
+      "nameEn": "CA 19-9",
+      "category": "oncology"
+    },
+    {
+      "id": "test-ct-temporal-bone",
+      "nameAr": "أشعة مقطعية للعظم الصدغي",
+      "nameEn": "CT Temporal Bone",
+      "category": "imaging"
+    },
+    {
+      "id": "test-eosinophilia",
+      "nameAr": "كثرة الحمضات",
+      "nameEn": "Eosinophilia",
+      "category": "hematology"
+    },
+    {
+      "id": "test-venous-doppler",
+      "nameAr": "دوبلر الأوردة",
+      "nameEn": "Venous Doppler",
+      "category": "imaging"
+    },
+    {
+      "id": "test-pleural-fluid",
+      "nameAr": "تحليل السائل الجنبي",
+      "nameEn": "Pleural Fluid",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-actigraphy",
+      "nameAr": "قياس الحركة أثناء النوم",
+      "nameEn": "Actigraphy",
+      "category": "neurology"
+    },
+    {
+      "id": "test-melatonin",
+      "nameAr": "الميلاتونين",
+      "nameEn": "Melatonin",
+      "category": "hormones"
+    },
+    {
+      "id": "test-flow-cytometry",
+      "nameAr": "قياس التدفق الخلوي",
+      "nameEn": "Flow Cytometry",
+      "category": "hematology"
+    },
+    {
+      "id": "test-ssa",
+      "nameAr": "أجسام مضادة SSA",
+      "nameEn": "SSA",
+      "category": "immunology"
+    },
+    {
+      "id": "test-cobalt",
+      "nameAr": "الكوبالت",
+      "nameEn": "Cobalt",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-cold-stimulation",
+      "nameAr": "اختبار التحفيز البارد",
+      "nameEn": "Cold Stimulation",
+      "category": "neurology"
+    },
+    {
+      "id": "test-cea",
+      "nameAr": "CEA",
+      "nameEn": "CEA",
+      "category": "oncology"
+    },
+    {
+      "id": "test-xray-spine",
+      "nameAr": "أشعة سينية للعمود الفقري",
+      "nameEn": "X-Ray Spine",
+      "category": "imaging"
+    },
+    {
+      "id": "test-tonometry",
+      "nameAr": "قياس ضغط العين",
+      "nameEn": "Tonometry",
+      "category": "ophthalmology"
+    },
+    {
+      "id": "test-patch-test",
+      "nameAr": "اختبار الرقعة",
+      "nameEn": "Patch Test",
+      "category": "dermatology"
+    },
+    {
+      "id": "test-hormones",
+      "nameAr": "الهرمونات",
+      "nameEn": "Hormones",
+      "category": "hormones"
+    },
+    {
+      "id": "test-centromere",
+      "nameAr": "أجسام مضادة للسنترومير",
+      "nameEn": "Centromere",
+      "category": "immunology"
+    },
+    {
+      "id": "test-abi",
+      "nameAr": "مؤشر الضغط الكاحلي العضدي (ABI)",
+      "nameEn": "Ankle-Brachial Index (ABI)",
+      "category": "cardiology"
+    },
+    {
+      "id": "test-mri-enterography",
+      "nameAr": "تصوير الأمعاء بالرنين",
+      "nameEn": "MRI Enterography",
+      "category": "imaging"
+    },
+    {
+      "id": "test-cryoglobulins",
+      "nameAr": "الغلوبولينات البردية",
+      "nameEn": "Cryoglobulins",
+      "category": "immunology"
+    },
+    {
+      "id": "test-beta2-transferrin",
+      "nameAr": "بيتا-2 ترانسفيرين",
+      "nameEn": "Beta-2 Transferrin",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-ns1",
+      "nameAr": "مستضد NS1 للضنك",
+      "nameEn": "Dengue NS1",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-jo1",
+      "nameAr": "أجسام مضادة Jo-1",
+      "nameEn": "Jo-1",
+      "category": "immunology"
+    },
+    {
+      "id": "test-osmolality",
+      "nameAr": "الأسمولية",
+      "nameEn": "Osmolality",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-microalbumin",
+      "nameAr": "الألبومين المجهري في البول",
+      "nameEn": "Urine Microalbumin",
+      "category": "chemistry",
+      "abbreviation": "MALB",
+      "specimen": "بول",
+      "clinicalPurpose": "كشف تلف الكلى المبكر (السكري).",
+      "preparation": "عينة صباحية."
+    },
+    {
+      "id": "test-xray-foot",
+      "nameAr": "أشعة سينية للقدم",
+      "nameEn": "X-Ray Foot",
+      "category": "imaging"
+    },
+    {
+      "id": "test-fluoroscopy",
+      "nameAr": "التنظير التألقي",
+      "nameEn": "Fluoroscopy",
+      "category": "imaging"
+    },
+    {
+      "id": "test-sigmoidoscopy",
+      "nameAr": "تنظير السيني",
+      "nameEn": "Sigmoidoscopy",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-anti-histone",
+      "nameAr": "أجسام مضادة للهيستون",
+      "nameEn": "Anti-Histone",
+      "category": "immunology"
+    },
+    {
+      "id": "test-xray-abdomen",
+      "nameAr": "أشعة سينية للبطن",
+      "nameEn": "Abdominal X-Ray",
+      "category": "imaging"
+    },
+    {
+      "id": "test-c4-level",
+      "nameAr": "مستوى C4",
+      "nameEn": "C4 Level",
+      "category": "immunology"
+    },
+    {
+      "id": "test-cohgb",
+      "nameAr": "كاربوكسي هيموغلوبين",
+      "nameEn": "COHb",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-blood-gas",
+      "nameAr": "غازات الدم",
+      "nameEn": "Blood Gas",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-blood-ketones",
+      "nameAr": "كيتونات الدم",
+      "nameEn": "Blood Ketones",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-bronchoscopy",
+      "nameAr": "تنظير القصبات",
+      "nameEn": "Bronchoscopy",
+      "category": "respiratory"
+    },
+    {
+      "id": "test-gcs",
+      "nameAr": "مقياس غلاسكو",
+      "nameEn": "GCS",
+      "category": "neurology"
+    },
+    {
+      "id": "test-ammonia",
+      "nameAr": "الأمونيا (مستوى الأمونيا في الدم)",
+      "nameEn": "Ammonia",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-balg",
+      "nameAr": "غسيل القصبات",
+      "nameEn": "BAL",
+      "category": "respiratory"
+    },
+    {
+      "id": "test-ultrasound-scrotum",
+      "nameAr": "سونار الصفن",
+      "nameEn": "Scrotal Ultrasound",
+      "category": "urology"
+    },
+    {
+      "id": "test-oct",
+      "nameAr": "التصوير المقطعي للشبكية",
+      "nameEn": "OCT",
+      "category": "ophthalmology"
+    },
+    {
+      "id": "test-lyme",
+      "nameAr": "مرض لايم",
+      "nameEn": "Lyme",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-barium-swallow",
+      "nameAr": "بلع الباريوم",
+      "nameEn": "Barium Swallow",
+      "category": "imaging"
+    },
+    {
+      "id": "test-fatty-acids",
+      "nameAr": "الأحماض الدهنية",
+      "nameEn": "Fatty Acids",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-jak2",
+      "nameAr": "طفرات JAK2",
+      "nameEn": "JAK2",
+      "category": "genetic"
+    },
+    {
+      "id": "test-alpha-galactosidase",
+      "nameAr": "ألفا-غالاكتوزيداز",
+      "nameEn": "Alpha-Galactosidase",
+      "category": "genetic"
+    },
+    {
+      "id": "test-anal-manometry",
+      "nameAr": "قياس ضغط الشرج",
+      "nameEn": "Anal Manometry",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-afp",
+      "nameAr": "ألفا فيتوبروتين (AFP)",
+      "nameEn": "Alpha-Fetoprotein (AFP)",
+      "category": "oncology"
+    },
+    {
+      "id": "test-mri-abdomen",
+      "nameAr": "رنين مغناطيسي للبطن",
+      "nameEn": "MRI Abdomen",
+      "category": "imaging"
+    },
+    {
+      "id": "test-xray-joint",
+      "nameAr": "أشعة سينية للمفصل",
+      "nameEn": "Joint X-Ray",
+      "category": "imaging"
+    },
+    {
+      "id": "test-fungal-culture",
+      "nameAr": "مزرعة فطريات",
+      "nameEn": "Fungal Culture",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-g6pd",
+      "nameAr": "إنزيم G6PD",
+      "nameEn": "G6PD",
+      "category": "hematology"
+    },
+    {
+      "id": "test-catecholamines",
+      "nameAr": "الكاتيكولامينات",
+      "nameEn": "Catecholamines",
+      "category": "hormones"
+    },
+    {
+      "id": "test-anti-parietal",
+      "nameAr": "أجسام مضادة للخلايا الجدارية",
+      "nameEn": "Anti-Parietal",
+      "category": "immunology"
+    },
+    {
+      "id": "test-gastric-emptying",
+      "nameAr": "تفريغ المعدة",
+      "nameEn": "Gastric Emptying",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-glucocerebrosidase",
+      "nameAr": "غلوكوسيريبروزيداز",
+      "nameEn": "Glucocerebrosidase",
+      "category": "genetic"
+    },
+    {
+      "id": "test-gq1b-antibodies",
+      "nameAr": "أجسام مضادة GQ1b",
+      "nameEn": "GQ1b Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-c3",
+      "nameAr": "C3",
+      "nameEn": "C3 Level",
+      "category": "immunology"
+    },
+    {
+      "id": "test-glucagon",
+      "nameAr": "الجلوكاجون",
+      "nameEn": "Glucagon",
+      "category": "hormones"
+    },
+    {
+      "id": "test-anti-gbm",
+      "nameAr": "أجسام مضادة للغشاء القاعدي",
+      "nameEn": "Anti-GBM",
+      "category": "immunology"
+    },
+    {
+      "id": "test-hcg",
+      "nameAr": "هرمون الحمل HCG",
+      "nameEn": "HCG",
+      "category": "hormones"
+    },
+    {
+      "id": "test-amino-acids",
+      "nameAr": "الأحماض الأمينية",
+      "nameEn": "Amino Acids",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-tpo",
+      "nameAr": "أجسام مضادة TPO",
+      "nameEn": "TPO Antibodies",
+      "category": "hormones"
+    },
+    {
+      "id": "test-heavy-metals",
+      "nameAr": "المعادن الثقيلة",
+      "nameEn": "Heavy Metals",
+      "category": "toxicology"
+    },
+    {
+      "id": "test-ct-kub",
+      "nameAr": "أشعة مقطعية للجهاز البولي",
+      "nameEn": "CT KUB",
+      "category": "imaging"
+    },
+    {
+      "id": "test-transferrin",
+      "nameAr": "ترانسفيرين",
+      "nameEn": "Transferrin",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-factor-8",
+      "nameAr": "عامل VIII",
+      "nameEn": "Factor VIII",
+      "category": "hematology"
+    },
+    {
+      "id": "test-factor-9",
+      "nameAr": "عامل IX",
+      "nameEn": "Factor IX",
+      "category": "hematology"
+    },
+    {
+      "id": "test-hit-antibodies",
+      "nameAr": "أجسام مضادة HIT",
+      "nameEn": "HIT Antibodies",
+      "category": "hematology"
+    },
+    {
+      "id": "test-reticulocyte",
+      "nameAr": "عدد الشبكيات",
+      "nameEn": "Reticulocyte Count",
+      "category": "hematology",
+      "abbreviation": "RETIC",
+      "specimen": "دم EDTA",
+      "clinicalPurpose": "تقييم استجابة نخاع العظم لفقر الدم",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "يفسر مع الهيموغلوبين ومؤشرات كريات الدم",
+      "limitations": "قد يتغير بعد النزف أو العلاج",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "RETIC"
+      ],
+      "legacyGroup": "hematology",
+      "legacySpecimenTypes": [
+        "whole_blood"
+      ],
+      "legacyClinicalUse": "تقييم استجابة نخاع العظم لإنتاج كريات الدم الحمراء",
+      "legacyEvidenceStatus": "needs_review",
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-barium-enema",
+      "nameAr": "حقنة الباريوم",
+      "nameEn": "Barium Enema",
+      "category": "imaging"
+    },
+    {
+      "id": "test-biopsy-rectum",
+      "nameAr": "خزعة المستقيم",
+      "nameEn": "Rectal Biopsy",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-dheas",
+      "nameAr": "DHEA-S",
+      "nameEn": "DHEA-S",
+      "category": "hormones"
+    },
+    {
+      "id": "test-antigen",
+      "nameAr": "اختبار المستضد",
+      "nameEn": "Antigen Test",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-homocysteine",
+      "nameAr": "الهوموسيستين",
+      "nameEn": "Homocysteine",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-complement",
+      "nameAr": "المتمم",
+      "nameEn": "Complement",
+      "category": "immunology"
+    },
+    {
+      "id": "test-phototest",
+      "nameAr": "اختبار الضوء",
+      "nameEn": "Phototest",
+      "category": "dermatology"
+    }
+  ]
+}

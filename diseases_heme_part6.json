@@ -1,0 +1,618 @@
+{
+ "packageId": "diseases-heme-part6",
+ "packageVersion": "6.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 22,
+ "records": [
+  {
+   "id": "dis-neuroblastoma-adult",
+   "nameAr": "الورم الأرومي العصبي عند البالغين",
+   "nameEn": "Adult Neuroblastoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-catecholamines",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم أرومي عصبي نادر عند البالغين.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Neuro",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-malignant-melanoma",
+   "nameAr": "الميلانوما الخبيثة",
+   "nameEn": "Malignant Melanoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-braf"
+   ],
+   "drugIds": [
+    "drug-pembrolizumab",
+    "drug-vemurafenib"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان جلد خبيث.",
+   "treatmentSummary": "جراحة، مناعي، براف.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Derm",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-oral-cancer",
+   "nameAr": "سرطان الفم",
+   "nameEn": "Oral Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-sore-throat",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-ct-neck"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان في الفم.",
+   "treatmentSummary": "جراحة، إشعاع.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - ENT",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-laryngeal-cancer",
+   "nameAr": "سرطان الحنجرة",
+   "nameEn": "Laryngeal Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-speech-difficulty",
+    "sym-dyspnea",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-laryngoscopy",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "سرطان الحنجرة.",
+   "treatmentSummary": "جراحة، إشعاع.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - ENT",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nasopharyngeal",
+   "nameAr": "سرطان البلعوم الأنفي",
+   "nameEn": "Nasopharyngeal Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-nasal-congestion",
+    "sym-hearing-loss"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-ebv"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان البلعوم الأنفي.",
+   "treatmentSummary": "إشعاع، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - ENT",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thyroid-cancer",
+   "nameAr": "سرطان الغدة الدرقية",
+   "nameEn": "Thyroid Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound",
+    "test-fna"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان الغدة الدرقية.",
+   "treatmentSummary": "استئصال، يود مشع.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Endocrine",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-parathyroid-cancer",
+   "nameAr": "سرطان جارات الدرقية",
+   "nameEn": "Parathyroid Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-calcium",
+    "test-pth"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان جارات الدرقية.",
+   "treatmentSummary": "جراحة، سيناكالسيت.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Endocrine",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-adrenocortical",
+   "nameAr": "سرطان قشرة الكظر",
+   "nameEn": "Adrenocortical Carcinoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-cortisol"
+   ],
+   "drugIds": [
+    "drug-mitotane"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان قشرة الكظر.",
+   "treatmentSummary": "جراحة، ميوتوتان.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Endocrine",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-gist-small",
+   "nameAr": "ورم GIST صغير",
+   "nameEn": "Small GIST",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-imatinib"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم إنشائي صغير.",
+   "treatmentSummary": "مراقبة، إيماتينيب.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ileal-carcinoid",
+   "nameAr": "ورم سرطاوي لفيائفي",
+   "nameEn": "Ileal Carcinoid",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-diarrhea"
+   ],
+   "testIds": [
+    "test-5-hiaa",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [
+    "drug-octreotide"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطاوي في اللفائفي.",
+   "treatmentSummary": "استئصال، أوكتريوتيد.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nec-tumor",
+   "nameAr": "ورم عصبي صممي",
+   "nameEn": "Neuroendocrine Tumor",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-diarrhea"
+   ],
+   "testIds": [
+    "test-5-hiaa",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [
+    "drug-octreotide"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم عصبي صممي.",
+   "treatmentSummary": "أوكتريوتيد.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Endocrine",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pancreatic-nets",
+   "nameAr": "أورام البنكرياس العصبية",
+   "nameEn": "Pancreatic NET",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-diarrhea"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-5-hiaa"
+   ],
+   "drugIds": [
+    "drug-octreotide"
+   ],
+   "redFlagIds": [],
+   "definition": "أورام عصبية صممية بنكرياسية.",
+   "treatmentSummary": "استئصال، أوكتريوتيد.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fibrolamellar",
+   "nameAr": "سرطان ليفي صفائحي",
+   "nameEn": "Fibrolamellar HCC",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-jaundice",
+    "sym-abdominal-pain",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-afp",
+    "test-ct-abdomen",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "نوع نادر من سرطان الكبد (الشباب).",
+   "treatmentSummary": "استئصال جراحي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-intrahepatic",
+   "nameAr": "سرطان قنوات صفراوية داخل كبدي",
+   "nameEn": "Intrahepatic Cholangiocarcinoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-jaundice",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-mrcp",
+    "test-ca199"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان قنوات صفراوية داخل كبدي.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ampullary",
+   "nameAr": "سرطان الأمبولة",
+   "nameEn": "Ampullary Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-jaundice",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-ercp",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان الأمبولة.",
+   "treatmentSummary": "جراحة.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-rectal-cancer",
+   "nameAr": "سرطان المستقيم",
+   "nameEn": "Rectal Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rectal-bleeding",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-colonoscopy",
+    "test-mri-pelvis"
+   ],
+   "drugIds": [
+    "drug-oxaliplatin",
+    "drug-fluorouracil"
+   ],
+   "redFlagIds": [
+    "rf-rectal-bleeding"
+   ],
+   "definition": "سرطان المستقيم.",
+   "treatmentSummary": "جراحة، كيميائي، إشعاع.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-anal-cancer",
+   "nameAr": "سرطان الشرج",
+   "nameEn": "Anal Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rectal-bleeding",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-mri-pelvis"
+   ],
+   "drugIds": [
+    "drug-mitomycin",
+    "drug-fluorouracil"
+   ],
+   "redFlagIds": [
+    "rf-rectal-bleeding"
+   ],
+   "definition": "سرطان الشرج.",
+   "treatmentSummary": "كيميائي، إشعاع.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-appendiceal-cancer",
+   "nameAr": "سرطان الزائدة الدودية",
+   "nameEn": "Appendiceal Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-fluorouracil"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان الزائدة.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-small-bowel-cancer",
+   "nameAr": "سرطان الأمعاء الدقيقة",
+   "nameEn": "Small Bowel Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-ct-enterography",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-rectal-bleeding"
+   ],
+   "definition": "سرطان الأمعاء الدقيقة.",
+   "treatmentSummary": "جراحة.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-malignant-pericardial",
+   "nameAr": "انصباب تاموري خبيث",
+   "nameEn": "Malignant Pericardial Effusion",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-chest-pain"
+   ],
+   "testIds": [
+    "test-echo",
+    "test-pericardiocentesis"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "انصباب تاموري خبيث.",
+   "treatmentSummary": "بزل، علاج الورم.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Cardio",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-malignant-pleural",
+   "nameAr": "انصباب جنبي خبيث",
+   "nameEn": "Malignant Pleural Effusion",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-chest-pain",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-pleural-fluid",
+    "test-ct-chest",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "انصباب جنبي بسبب سرطان.",
+   "treatmentSummary": "بزل، تصريف، علاج الورم.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Respiratory",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-malignant-ascites",
+   "nameAr": "استسقاء خبيث",
+   "nameEn": "Malignant Ascites",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-edema"
+   ],
+   "testIds": [
+    "test-ascitic-fluid",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [
+    "drug-spironolactone",
+    "drug-furosemide"
+   ],
+   "redFlagIds": [],
+   "definition": "استسقاء خبيث.",
+   "treatmentSummary": "بزل، مدرات.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  }
+ ]
+}

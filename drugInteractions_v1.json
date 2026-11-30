@@ -1,0 +1,20 @@
+{
+  "packageId": "core-interactions-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "drugInteractions",
+  "recordCount": 10,
+  "dependencies": [],
+  "records": [
+    { "id": "int-1", "nameAr": "الأسبرين مع الوارفارين", "nameEn": "Aspirin + Warfarin", "severity": "عالية", "description": "زيادة كبيرة في خطر النزيف." },
+    { "id": "int-2", "nameAr": "الميتفورمين مع صبغة التباين", "nameEn": "Metformin + Contrast Dye", "severity": "عالية", "description": "خطر الحماض اللبني، يجب إيقاف الميتفورمين قبل الأشعة." },
+    { "id": "int-3", "nameAr": "الباراسيتامول مع الكحول", "nameEn": "Paracetamol + Alcohol", "severity": "عالية", "description": "زيادة خطر تلف الكبد." },
+    { "id": "int-4", "nameAr": "السيلدينافيل مع النترات", "nameEn": "Sildenafil + Nitrates", "severity": "عالية جداً", "description": "انخفاض حاد في ضغط الدم قد يكون مميتاً." },
+    { "id": "int-5", "nameAr": "الإيبوبروفين مع الأسبرين", "nameEn": "Ibuprofen + Aspirin", "severity": "متوسطة", "description": "يقلل من تأثير الأسبرين الواقي للقلب ويزيد خطر النزيف." },
+    { "id": "int-6", "nameAr": "المضادات الحيوية مع حبوب منع الحمل", "nameEn": "Antibiotics + Oral Contraceptives", "severity": "متوسطة", "description": "قد تقلل من فعالية حبوب منع الحمل." },
+    { "id": "int-7", "nameAr": "الأملوديبين مع السيمفاستاتين", "nameEn": "Amlodipine + Simvastatin", "severity": "متوسطة", "description": "زيادة خطر آلام العضلات وتلفها." },
+    { "id": "int-8", "nameAr": "الليفوثيروكسين مع الكالسيوم", "nameEn": "Levothyroxine + Calcium", "severity": "منخفضة", "description": "يقلل من امتصاص هرمون الغدة الدرقية." },
+    { "id": "int-9", "nameAr": "الأوميبرازول مع الكلوبيدوجريل", "nameEn": "Omeprazole + Clopidogrel", "severity": "متوسطة", "description": "يقلل من فعالية الكلوبيدوجريل (مانع تجلط)." },
+    { "id": "int-10", "nameAr": "مضادات الهيستامين مع الكحول", "nameEn": "Antihistamines + Alcohol", "severity": "منخفضة", "description": "زيادة النعاس والخمول." }
+  ]
+}

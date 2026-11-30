@@ -1,0 +1,12 @@
+{
+  "packageId": "procedures-surgical-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "procedures",
+  "recordCount": 3,
+  "records": [
+    { "id": "proc-appendix", "nameAr": "استئصال الزائدة الدودية", "nameEn": "Appendectomy", "category": "جراحي", "clinicalUse": "علاج التهاب الزائدة الدودية الحاد." },
+    { "id": "proc-csection", "nameAr": "الولادة القيصرية", "nameEn": "Cesarean Section", "category": "توليد", "clinicalUse": "ولادة الجنين جراحياً عند وجود خطر." },
+    { "id": "proc-chole", "nameAr": "استئصال المرارة", "nameEn": "Cholecystectomy", "category": "جراحي", "clinicalUse": "إزالة المرارة عند وجود حصوات." }
+  ]
+}

@@ -1,0 +1,1129 @@
+{
+  "packageId": "tests-micro-basic",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 12,
+  "records": [
+    {
+      "id": "test-blood-culture",
+      "nameAr": "مزرعة الدم",
+      "nameEn": "Blood Culture",
+      "abbreviation": "BC",
+      "category": "ميكروبيولوجيا",
+      "clinicalPurpose": "الكشف عن البكتيريا أو الفطريات في الدم (تسمم الدم).",
+      "indications": [
+        "حمى شديدة",
+        "قشعريرة",
+        "اشتباه إنتان",
+        "قبل البدء بمضادات حيوية"
+      ],
+      "referenceRange": {
+        "Result": "سلبي (لا يوجد نمو)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة الحضانة.",
+        "populationAge": "لا يوجد فرق.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "لا يوجد فرق."
+      },
+      "preparation": "لا يحتاج صياماً. يجب سحب الدم قبل المضادات الحيوية.",
+      "sampleType": "دم وريدي (10-20 مل) في قنينة مزرعة (زرقاء/صفراء).",
+      "turnaroundTime": "24-48 ساعة (5 أيام للفطريات).",
+      "linkedDiseases": [
+        "dis-sepsis",
+        "dis-endocarditis",
+        "dis-pneumonia"
+      ],
+      "specimen": "مجموعات دم في قوارير مخصصة",
+      "interpretationNote": "تفسر وفق عدد القوارير والجرثومة واحتمال التلوث",
+      "limitations": [
+        "المضادات وحجم الدم والتلوث تؤثر",
+        "لا يحدد نوع البكتيريا (يحتاج زرعاً)",
+        "يتأثر بالمضادات الحيوية"
+      ],
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "equipment": "جهاز حضانة المزارع الآلي (Automated Blood Culture System)",
+      "equipmentBrands": [
+        "BacT/ALERT (bioMérieux)",
+        "BACTEC (BD)"
+      ],
+      "equipmentPrinciple": "الكشف عن نمو البكتيريا عبر تغير اللون أو الضغط.",
+      "equipmentAdvantages": [
+        "سرعة (24-48 ساعة)",
+        "دقة عالية"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج حضانة"
+      ],
+      "safetyNotes": [
+        "سحب الدم قبل المضادات",
+        "عينتان من مكانين"
+      ],
+      "sources": [
+        "WHO",
+        "CLSI",
+        "Harrison's"
+      ],
+      "interpretation": "نمو بكتيريا في مزرعة الدم = تسمم دم (Sepsis). يجب تحديد نوع البكتيريا والحساسية للمضادات.",
+      "components": [
+        {
+          "name": "Blood Culture",
+          "range": "سلبي",
+          "highCauses": [
+            "إنتان (Sepsis)",
+            "التهاب الشغاف",
+            "التهاب رئوي",
+            "التهاب سحايا"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "تلوث العينة (أكثر من 3% من الحالات)",
+        "سحب الدم بعد المضادات الحيوية",
+        "حجم عينة صغير"
+      ],
+      "clinicalPearls": [
+        "سحب الدم قبل المضادات الحيوية",
+        "يجب سحب عينتين من مكانين مختلفين",
+        "نمو بكتيريا في 24 ساعة = عدوى نشطة"
+      ],
+      "commonMistakes": [
+        "سحب الدم بعد المضادات الحيوية",
+        "عدم سحب عينتين",
+        "إهمال التلوث"
+      ],
+      "relatedTests": [
+        "test-cbc",
+        "test-crp",
+        "test-lactate"
+      ]
+    },
+    {
+      "id": "test-urine-culture",
+      "nameAr": "مزرعة البول",
+      "nameEn": "Urine Culture",
+      "abbreviation": "UC",
+      "category": "ميكروبيولوجيا",
+      "clinicalPurpose": "الكشف عن البكتيريا في المسالك البولية وتحديد المضاد الحيوي المناسب. — تحديد البكتيريا المسببة لالتهاب المسالك البولية.",
+      "indications": [
+        "حرقان بول",
+        "كثرة تبول",
+        "ألم أسفل البطن",
+        "حمى مع ألم في الخاصرة",
+        "حمى",
+        "ألم خاصرة"
+      ],
+      "referenceRange": {
+        "Result": "< 10,000 CFU/mL (لا يوجد نمو)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة الزرع.",
+        "populationAge": "لا يوجد فرق.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "الحمل يزيد خطر الالتهاب."
+      },
+      "preparation": "غسل المنطقة التناسلية جيداً. سحب عينة منتصف التبول (Midstream). — عينة منتصف التبول.",
+      "sampleType": "بول في حاوية معقمة.",
+      "turnaroundTime": "24-48 ساعة.",
+      "linkedDiseases": [
+        "dis-uti",
+        "dis-pyelonephritis"
+      ],
+      "specimen": "بول منتصف المجرى معقم",
+      "interpretationNote": "تفسر مع الأعراض وعدد المستعمرات وطريقة الجمع",
+      "limitations": [
+        "المضادات والتلوث يؤثران",
+        "لا يشخص التهاب المسالك بدون أعراض",
+        "يتأثر بالمضادات"
+      ],
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "equipment": "جهاز زرع البول الآلي",
+      "equipmentBrands": [
+        "BD BACTEC",
+        "bioMérieux"
+      ],
+      "equipmentPrinciple": "زرع البول على أطباق آغار ثم تحديد النوع.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "تحديد الحساسية"
+      ],
+      "equipmentLimitations": [
+        "يحتاج 24-48 ساعة",
+        "يتأثر بالتلوث"
+      ],
+      "safetyNotes": [
+        "عينة معقمة",
+        "منتصف التبول"
+      ],
+      "sources": [
+        "WHO",
+        "IDSA Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "نمو بكتيريا > 100,000 CFU/mL = التهاب مسالك بولية. 10,000-100,000 = قد يكون التهاباً أو تلوثاً.",
+      "components": [
+        {
+          "name": "Urine Culture",
+          "range": "< 10,000 CFU/mL",
+          "highCauses": [
+            "التهاب مسالك بولية (E. coli الأشهر)",
+            "التهاب كلوي",
+            "التهاب مثانة"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "تلوث العينة (قبل التبول)",
+        "شرب ماء كثير قبل الفحص",
+        "المضادات الحيوية"
+      ],
+      "clinicalPearls": [
+        "E. coli هو السبب الأشهر (80% من الحالات)",
+        "الحمل يزيد خطر الالتهاب",
+        "المزرعة تحدد المضاد الحيوي المناسب"
+      ],
+      "commonMistakes": [
+        "سحب عينة غير معقمة",
+        "الاعتماد على تحليل البول وحده",
+        "إهمال المضادات الحيوية"
+      ],
+      "relatedTests": [
+        "test-urinalysis",
+        "test-cbc",
+        "test-ultrasound"
+      ]
+    },
+    {
+      "id": "test-stool-analysis",
+      "nameAr": "تحليل البراز العام",
+      "nameEn": "Stool Analysis",
+      "abbreviation": "Stool Exam",
+      "category": "ميكروبيولوجيا",
+      "clinicalPurpose": "الكشف عن الطفيليات، البكتيريا، والدم في البراز. — فحص الطفيليات والدم.",
+      "indications": [
+        "إسهال مزمن",
+        "دم في البراز",
+        "ألم بطني",
+        "الاشتباه في الطفيليات"
+      ],
+      "referenceRange": {
+        "Result": "لا يوجد طفيليات أو دم"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة الفحص.",
+        "populationAge": "لا يوجد فرق.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "لا يوجد فرق."
+      },
+      "preparation": "لا يحتاج صياماً. تجنب الأدوية المضادة للإسهال قبل الفحص. — عينة حديثة. — عينة طازجة.",
+      "sampleType": "براز في حاوية معقمة.",
+      "turnaroundTime": "24-48 ساعة.",
+      "linkedDiseases": [
+        "dis-peds-gastroenteritis",
+        "dis-peds-amebiasis",
+        "dis-giardiasis"
+      ],
+      "equipment": "مجهر + أطباق زرع",
+      "equipmentBrands": [
+        "Olympus",
+        "Zeiss"
+      ],
+      "equipmentPrinciple": "الفحص المجهري + الزرع.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "كشف الطفيليات"
+      ],
+      "equipmentLimitations": [
+        "يحتاج مجهراً",
+        "يتأثر بالأدوية"
+      ],
+      "limitations": [
+        "لا يشخص البكتيريا",
+        "يتأثر بالعينة"
+      ],
+      "safetyNotes": [
+        "عينة حديثة",
+        "3 عينات في أيام مختلفة"
+      ],
+      "sources": [
+        "WHO",
+        "CDC Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "وجود طفيليات أو دم في البراز = عدوى أو التهاب. يجب فحص المزرعة إذا كان هناك بكتيريا.",
+      "components": [
+        {
+          "name": "Stool Analysis",
+          "range": "لا يوجد طفيليات أو دم",
+          "highCauses": [
+            "الجراثيم (Giardia)",
+            "الأميبات (Entamoeba)",
+            "السالمونيلا",
+            "الشيجلا",
+            "الالتهاب القولوني"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "تناول الأدوية (مضادات الإسهال)",
+        "تلوث العينة",
+        "عدم أخذ عينة كافية"
+      ],
+      "clinicalPearls": [
+        "الجراثيم شائعة في الأطفال",
+        "الأميبات تسبب إسهالاً دموياً",
+        "يجب فحص 3 عينات في أيام مختلفة"
+      ],
+      "commonMistakes": [
+        "عينة واحدة فقط",
+        "عدم فحص 3 عينات",
+        "إهمال التاريخ الغذائي"
+      ],
+      "relatedTests": [
+        "test-stool-culture",
+        "test-cbc",
+        "test-electrolytes"
+      ],
+      "specimen": "براز"
+    },
+    {
+      "id": "test-stool-culture",
+      "nameAr": "مزرعة البراز",
+      "nameEn": "Stool Culture",
+      "abbreviation": "SC",
+      "category": "ميكروبيولوجيا",
+      "clinicalPurpose": "الكشف عن البكتيريا المسببة للإسهال (مثل السالمونيلا والشيجلا). — الكشف عن البكتيريا المسببة للإسهال.",
+      "indications": [
+        "إسهال دموي",
+        "حمى مع إسهال",
+        "بعد السفر"
+      ],
+      "referenceRange": {
+        "Result": "لا يوجد نمو بكتيري ممرض"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة الزرع.",
+        "populationAge": "لا يوجد فرق.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "لا يوجد فرق."
+      },
+      "preparation": "لا يحتاج صياماً. — عينة حديثة.",
+      "sampleType": "براز في حاوية معقمة.",
+      "turnaroundTime": "48-72 ساعة.",
+      "linkedDiseases": [
+        "dis-typhoid"
+      ],
+      "equipment": "أطباق زرع (MacConkey, XLD, TCBS)",
+      "equipmentBrands": [
+        "BD",
+        "bioMérieux"
+      ],
+      "equipmentPrinciple": "زرع البراز على أطباق انتقائية.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "تحديد النوع"
+      ],
+      "equipmentLimitations": [
+        "يحتاج 48-72 ساعة",
+        "يتأثر بالمضادات"
+      ],
+      "limitations": [
+        "لا يكشف الفيروسات",
+        "يتأثر بالمضادات"
+      ],
+      "safetyNotes": [
+        "عينة حديثة",
+        "إبلاغ الصحة العامة"
+      ],
+      "sources": [
+        "WHO",
+        "CDC Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "نمو بكتيريا ممرضة (سالمونيلا، شيجلا، كوليرا) = عدوى بكتيرية.",
+      "components": [
+        {
+          "name": "Stool Culture",
+          "range": "لا يوجد نمو بكتيري ممرض",
+          "highCauses": [
+            "السالمونيلا (التيفوئيد)",
+            "الشيجلا",
+            "الكوليرا",
+            "E. coli O157:H7"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "المضادات الحيوية",
+        "العينة المتأخرة",
+        "عدم أخذ عينة كافية"
+      ],
+      "clinicalPearls": [
+        "السالمونيلا تسبب التيفوئيد",
+        "E. coli O157:H7 يسبب متلازمة انحلال الدم اليوريمي (HUS)",
+        "يجب إبلاغ الصحة العامة"
+      ],
+      "commonMistakes": [
+        "الاعتماد على التحليل بدون مزرعة",
+        "إهمال الأعراض",
+        "عدم تكرار الفحص"
+      ],
+      "relatedTests": [
+        "test-stool-analysis",
+        "test-cbc",
+        "test-blood-culture"
+      ]
+    },
+    {
+      "id": "test-sputum",
+      "nameAr": "تحليل البلغم",
+      "nameEn": "Sputum Analysis",
+      "abbreviation": "Sputum",
+      "category": "ميكروبيولوجيا",
+      "clinicalPurpose": "الكشف عن البكتيريا المسببة للالتهاب الرئوي.",
+      "indications": [
+        "سعال مع بلغم",
+        "حمى",
+        "ضيق نفس",
+        "الاشتباه في السل"
+      ],
+      "referenceRange": {
+        "Result": "لا يوجد نمو بكتيري ممرض"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة الفحص.",
+        "populationAge": "لا يوجد فرق.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "لا يوجد فرق."
+      },
+      "preparation": "شرب ماء كثير. غسل الفم قبل جمع العينة.",
+      "sampleType": "بلغم في حاوية معقمة (عينة صباحية).",
+      "turnaroundTime": "24-48 ساعة.",
+      "linkedDiseases": [
+        "dis-pneumonia",
+        "dis-tb",
+        "dis-bronchiectasis"
+      ],
+      "equipment": "مجهر + أطباق زرع",
+      "equipmentBrands": [
+        "Olympus",
+        "BD"
+      ],
+      "equipmentPrinciple": "الفحص المجهري + الزرع.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "كشف السل"
+      ],
+      "equipmentLimitations": [
+        "يحتاج عينة جيدة",
+        "يتأثر باللعاب"
+      ],
+      "limitations": [
+        "لا يكشف الفيروسات",
+        "يتأثر بالمضادات"
+      ],
+      "safetyNotes": [
+        "عينة صباحية",
+        "غسل الفم"
+      ],
+      "sources": [
+        "WHO",
+        "ATS Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "نمو بكتيريا في البلغم = التهاب رئوي بكتيري. يجب تحديد المضاد الحيوي.",
+      "components": [
+        {
+          "name": "Sputum Culture",
+          "range": "لا يوجد نمو بكتيري ممرض",
+          "highCauses": [
+            "المكورات الرئوية",
+            "المستدمية النزلية",
+            "المتفطرة السلية",
+            "Pseudomonas"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "تلوث البلغم باللعاب",
+        "المضادات الحيوية",
+        "عدم أخذ عينة صباحية"
+      ],
+      "clinicalPearls": [
+        "العينة الصباحية أفضل",
+        "يجب غسل الفم قبل أخذ العينة",
+        "يجب فحص المتفطرة السلية إذا كان هناك شك"
+      ],
+      "commonMistakes": [
+        "عينة لعاب بدلاً من بلغم",
+        "عدم غسل الفم",
+        "إهمال فحص السل"
+      ],
+      "relatedTests": [
+        "test-chest-xray",
+        "test-cbc",
+        "test-mantoux"
+      ]
+    },
+    {
+      "id": "test-throat-swab",
+      "nameAr": "مسحة الحلق",
+      "nameEn": "Throat Swab",
+      "abbreviation": "TS",
+      "category": "ميكروبيولوجيا",
+      "clinicalPurpose": "الكشف عن البكتيريا العقدية المسببة لالتهاب الحلق.",
+      "indications": [
+        "التهاب حلق شديد",
+        "حمى",
+        "بقع بيضاء على اللوزتين",
+        "الاشتباه في الحمى الروماتيزمية"
+      ],
+      "referenceRange": {
+        "Result": "لا يوجد نمو للبكتيريا العقدية"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة الزرع.",
+        "populationAge": "الأطفال أكثر عرضة.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "لا يوجد فرق."
+      },
+      "preparation": "لا يحتاج صياماً. تجنب غسول الفم قبل الفحص.",
+      "sampleType": "مسحة من الحلق واللوزتين.",
+      "turnaroundTime": "24-48 ساعة.",
+      "linkedDiseases": [
+        "dis-peds-pharyngitis",
+        "dis-tonsillitis",
+        "dis-scarlet-fever"
+      ],
+      "equipment": "مسحة + أطباق زرع (Blood Agar)",
+      "equipmentBrands": [
+        "BD",
+        "bioMérieux"
+      ],
+      "equipmentPrinciple": "زرع المسحة على أطباق آغار.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "تحديد العقديات"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بغسول الفم",
+        "يتأثر بالمضادات"
+      ],
+      "limitations": [
+        "لا يكشف الفيروسات",
+        "يتأثر بالعينة"
+      ],
+      "safetyNotes": [
+        "مسحة من الحلق",
+        "تجنب غسول الفم"
+      ],
+      "sources": [
+        "WHO",
+        "IDSA Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "نمو بكتيريا عقدية = التهاب حلق بكتيري (يحتاج بنسلين).",
+      "components": [
+        {
+          "name": "Throat Swab",
+          "range": "لا يوجد نمو للبكتيريا العقدية",
+          "highCauses": [
+            "المكورات العقدية (Streptococcus pyogenes)",
+            "الحمى القرمزية",
+            "الحمى الروماتيزمية"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "غسول الفم",
+        "المضادات الحيوية",
+        "الالتهاب الفيروسي (نتيجة سلبية)"
+      ],
+      "clinicalPearls": [
+        "الالتهاب الفيروسي أكثر شيوعاً من البكتيري",
+        "يجب استخدام بنسلين إذا كانت المزرعة إيجابية",
+        "المزرعة تحدد الحساسية"
+      ],
+      "commonMistakes": [
+        "الاعتماد على الفحص السريري وحده",
+        "إهمال المزرعة",
+        "تناول المضادات الحيوية قبل الفحص"
+      ],
+      "relatedTests": [
+        "test-aso",
+        "test-cbc",
+        "test-esr"
+      ]
+    },
+    {
+      "id": "test-mantoux",
+      "nameAr": "اختبار مانتو (السل)",
+      "nameEn": "Mantoux Test",
+      "abbreviation": "PPD",
+      "category": "ميكروبيولوجيا - السل",
+      "clinicalPurpose": "الكشف عن عدوى السل (Tuberculosis).",
+      "indications": [
+        "سعال مزمن",
+        "تعرق ليلي",
+        "فقدان وزن",
+        "مخالطة مريض سل"
+      ],
+      "referenceRange": {
+        "Result": "سلبي (أقل من 5 مم)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القراءة.",
+        "populationAge": "الأطفال قد يكون لديهم استجابة أقل.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "آمن في الحمل."
+      },
+      "preparation": "لا يحتاج صياماً. حقن في الجلد (Intradermal).",
+      "sampleType": "حقن 0.1 مل من PPD في الساعد.",
+      "turnaroundTime": "48-72 ساعة (لقراءة النتيجة).",
+      "linkedDiseases": [
+        "dis-tb"
+      ],
+      "equipment": "حقنة PPD (Tuberculin)",
+      "equipmentBrands": [
+        "Sanofi",
+        "Statens Serum Institut"
+      ],
+      "equipmentPrinciple": "حقن 0.1 مل من PPD في الجلد.",
+      "equipmentAdvantages": [
+        "رخيص",
+        "بسيط"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بتطعيم BCG",
+        "يحتاج قراءة 48-72 ساعة"
+      ],
+      "limitations": [
+        "سلبية كاذبة في نقص المناعة",
+        "إيجابية كاذبة في BCG"
+      ],
+      "safetyNotes": [
+        "حقن داخل الجلد",
+        "قراءة بعد 48-72 ساعة"
+      ],
+      "sources": [
+        "WHO",
+        "CDC Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "اختبار مانتو إيجابي (> 10 مم) = عدوى سل. > 5 مم = عدوى في مرضى نقص المناعة.",
+      "components": [
+        {
+          "name": "Mantoux",
+          "range": "سلبي (< 5 مم)",
+          "highCauses": [
+            "عدوى السل النشط",
+            "عدوى السل الكامن",
+            "التطعيم BCG (إيجابية كاذبة)"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "التطعيم BCG (إيجابية كاذبة)",
+        "نقص المناعة (سلبية كاذبة)",
+        "الحصبة (سلبية كاذبة)"
+      ],
+      "clinicalPearls": [
+        "يجب قراءته بعد 48-72 ساعة",
+        "BCG قد يسبب إيجابية كاذبة",
+        "الإيجابية تعني عدوى وليس بالضرورة مرضاً نشطاً"
+      ],
+      "commonMistakes": [
+        "قراءة الاختبار بعد 72 ساعة",
+        "إهمال BCG",
+        "عدم فحص الأشعة"
+      ],
+      "relatedTests": [
+        "test-igra",
+        "test-chest-xray",
+        "test-sputum"
+      ]
+    },
+    {
+      "id": "test-igra",
+      "nameAr": "اختبار IGRA (السل)",
+      "nameEn": "IGRA Test",
+      "abbreviation": "IGRA",
+      "category": "ميكروبيولوجيا - السل",
+      "clinicalPurpose": "الكشف عن عدوى السل دون التأثر بالتطعيم (BCG).",
+      "indications": [
+        "الاشتباه في السل",
+        "مخالطة مريض سل",
+        "قبل بدء الأدوية البيولوجية"
+      ],
+      "referenceRange": {
+        "Result": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "لا يوجد فرق كبير.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "آمن في الحمل."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب هيبارين (أخضر).",
+      "turnaroundTime": "24-48 ساعة.",
+      "linkedDiseases": [
+        "dis-tb"
+      ],
+      "equipment": "جهاز ELISA أو ELISPOT",
+      "equipmentBrands": [
+        "Qiagen QuantiFERON",
+        "Oxford T-SPOT"
+      ],
+      "equipmentPrinciple": "ELISA أو ELISPOT.",
+      "equipmentAdvantages": [
+        "لا يتأثر بـ BCG",
+        "دقة عالية"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج مختبراً متخصصاً"
+      ],
+      "limitations": [
+        "لا يفرق بين العدوى النشطة والكامنة",
+        "سلبية كاذبة في نقص المناعة"
+      ],
+      "safetyNotes": [
+        "أنبوب هيبارين",
+        "تحليل العينة خلال 8 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "CDC Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "IGRA إيجابي = عدوى سل (لا يتأثر بتطعيم BCG).",
+      "components": [
+        {
+          "name": "IGRA",
+          "range": "سلبي",
+          "highCauses": [
+            "عدوى السل النشط",
+            "عدوى السل الكامن"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "نقص المناعة (سلبية كاذبة)",
+        "الأدوية (الكورتيزون)"
+      ],
+      "clinicalPearls": [
+        "IGRA أفضل من مانتو فيمن تلقوا BCG",
+        "يحتاج فحص الأشعة للسل النشط",
+        "لا يفرق بين العدوى النشطة والكامنة"
+      ],
+      "commonMistakes": [
+        "تفسير IGRA الإيجابي كسل نشط",
+        "عدم فحص الأشعة",
+        "إهمال نقص المناعة"
+      ],
+      "relatedTests": [
+        "test-mantoux",
+        "test-chest-xray",
+        "test-sputum"
+      ]
+    },
+    {
+      "id": "test-pcr",
+      "nameAr": "تفاعل البوليميراز المتسلسل (PCR)",
+      "nameEn": "Polymerase Chain Reaction",
+      "abbreviation": "PCR",
+      "category": "ميكروبيولوجيا - جزيئي",
+      "clinicalPurpose": "الكشف عن الحمض النووي للفيروسات والبكتيريا بدقة عالية.",
+      "indications": [
+        "كوفيد-19",
+        "الأنفلونزا",
+        "السل",
+        "الهربس",
+        "الالتهاب السحائي"
+      ],
+      "referenceRange": {
+        "Result": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "لا يوجد فرق.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "آمن في الحمل."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "حسب نوع الفحص (مسحة أنف، دم، بلغم، سائل شوكي).",
+      "turnaroundTime": "4-24 ساعة.",
+      "linkedDiseases": [
+        "dis-flu",
+        "dis-tb"
+      ],
+      "equipment": "جهاز PCR الحراري (Thermal Cycler)",
+      "equipmentBrands": [
+        "Roche LightCycler",
+        "Applied Biosystems",
+        "Bio-Rad CFX"
+      ],
+      "equipmentPrinciple": "تفاعل البوليميراز المتسلسل.",
+      "equipmentAdvantages": [
+        "دقة عالية جداً",
+        "سرعة (4-24 ساعة)"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج مختبراً متخصصاً"
+      ],
+      "limitations": [
+        "لا يفرق بين العدوى النشطة والكامنة",
+        "يتأثر بتلوث العينة"
+      ],
+      "safetyNotes": [
+        "عينة معقمة",
+        "تحليل العينة بسرعة"
+      ],
+      "sources": [
+        "WHO",
+        "CDC Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "PCR إيجابي = وجود الحمض النووي للفيروس أو البكتيريا (دقة عالية).",
+      "components": [
+        {
+          "name": "PCR",
+          "range": "سلبي",
+          "highCauses": [
+            "كوفيد-19",
+            "الأنفلونزا",
+            "السل",
+            "الهربس",
+            "الالتهاب السحائي"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "تلوث العينة",
+        "الكمية غير كافية",
+        "الوقت الخاطئ للسحب"
+      ],
+      "clinicalPearls": [
+        "PCR هو الأكثر دقة للكشف عن الفيروسات",
+        "PCR إيجابي لا يعني بالضرورة وجود عدوى نشطة (خاصة في السل)",
+        "يجب تكرار PCR في حالات الشك"
+      ],
+      "commonMistakes": [
+        "تفسير PCR الإيجابي كعدوى نشطة حتمية",
+        "إهمال الأعراض",
+        "عدم تكرار الفحص"
+      ],
+      "relatedTests": [
+        "test-cbc",
+        "test-igm",
+        "test-chest-xray"
+      ]
+    },
+    {
+      "id": "test-igm",
+      "nameAr": "الأجسام المضادة IgM",
+      "nameEn": "IgM Antibodies",
+      "abbreviation": "IgM",
+      "category": "ميكروبيولوجيا - مناعة",
+      "clinicalPurpose": "الكشف عن عدوى حديثة (حادة) لعدة فيروسات وبكتيريا.",
+      "indications": [
+        "حمى",
+        "طفح جلدي",
+        "الاشتباه في عدوى حديثة (حصبة، هربس، CMV)"
+      ],
+      "referenceRange": {
+        "Result": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "لا يوجد فرق.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "قد يسبب نتائج كاذبة نادرة."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-measles",
+        "dis-rubella"
+      ],
+      "equipment": "جهاز ELISA أو التحليل المناعي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Abbott Architect",
+        "Siemens Atellica IM"
+      ],
+      "equipmentPrinciple": "التحليل المناعي (ELISA أو Chemiluminescence).",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "سرعة"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بالأدوية",
+        "إيجابية كاذبة في الحمل"
+      ],
+      "limitations": [
+        "لا يفرق بين العدوى الحادة والمزمنة",
+        "يتأثر بالعوامل الروماتويدية"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "CDC Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "IgM إيجابي = عدوى حديثة (حادة). IgG إيجابي = عدوى سابقة أو مناعة.",
+      "components": [
+        {
+          "name": "IgM",
+          "range": "سلبي",
+          "highCauses": [
+            "الحصبة",
+            "الحصبة الألمانية",
+            "الهربس",
+            "CMV",
+            "التوكسوبلازما"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الحمل (إيجابية كاذبة)",
+        "الأمراض المناعية",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "IgM يرتفع في العدوى الحادة",
+        "IgG يرتفع في العدوى السابقة",
+        "يجب فحص IgG مع IgM"
+      ],
+      "commonMistakes": [
+        "تفسير IgM الإيجابي كعدوى حادة حتمية",
+        "إهمال IgG",
+        "عدم مراعاة الحمل"
+      ],
+      "relatedTests": [
+        "test-pcr",
+        "test-cbc"
+      ]
+    },
+    {
+      "id": "test-drug-screen",
+      "nameAr": "فحص المخدرات",
+      "nameEn": "Drug Screen",
+      "abbreviation": "Tox",
+      "category": "ميكروبيولوجيا - سموم",
+      "clinicalPurpose": "الكشف عن المخدرات في البول أو الدم.",
+      "indications": [
+        "فقدان وعي",
+        "هذيان",
+        "اشتباه تسمم",
+        "قبل الجراحة"
+      ],
+      "referenceRange": {
+        "Result": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "لا يوجد فرق.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "لا يوجد فرق."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "بول أو دم في حاوية معقمة.",
+      "turnaroundTime": "1-24 ساعة.",
+      "linkedDiseases": [
+        "dis-poisoning"
+      ],
+      "equipment": "جهاز التحليل المناعي أو GC-MS",
+      "equipmentBrands": [
+        "Siemens",
+        "Abbott",
+        "Thermo Fisher"
+      ],
+      "equipmentPrinciple": "التحليل المناعي (IA) أو كروماتوغرافيا الغاز (GC-MS).",
+      "equipmentAdvantages": [
+        "سرعة",
+        "دقة"
+      ],
+      "equipmentLimitations": [
+        "إيجابية كاذبة",
+        "يحتاج تأكيداً"
+      ],
+      "limitations": [
+        "الفحص الأولي غير خاص",
+        "يحتاج GC-MS للتأكيد"
+      ],
+      "safetyNotes": [
+        "عينة بول",
+        "إبلاغ عن النتائج"
+      ],
+      "sources": [
+        "WHO",
+        "CLSI",
+        "Harrison's"
+      ],
+      "interpretation": "فحص المخدرات إيجابي = وجود مخدرات في البول أو الدم.",
+      "components": [
+        {
+          "name": "Drug Screen",
+          "range": "سلبي",
+          "highCauses": [
+            "المواد الأفيونية",
+            "الكوكايين",
+            "الأمفيتامينات",
+            "الحشيش",
+            "البنزوديازيبينات"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الأدوية (بعض المضادات الحيوية تسبب إيجابية كاذبة)",
+        "الأطعمة (بذور الخشخاش)",
+        "التلوث"
+      ],
+      "clinicalPearls": [
+        "الفحص الأولي يحتاج تأكيداً (GC-MS)",
+        "بعض الأطعمة تسبب إيجابية كاذبة",
+        "يجب أخذ التاريخ الدوائي"
+      ],
+      "commonMistakes": [
+        "تفسير الفحص الأولي كدليل نهائي",
+        "إهمال الأدوية",
+        "عدم التأكيد"
+      ]
+    },
+    {
+      "id": "test-blood-lead-level",
+      "nameAr": "مستوى الرصاص في الدم",
+      "nameEn": "Blood Lead Level",
+      "abbreviation": "BLL",
+      "category": "ميكروبيولوجيا - سموم",
+      "clinicalPurpose": "الكشف عن تسمم الرصاص.",
+      "indications": [
+        "تأخر النمو",
+        "ألم بطني مزمن",
+        "الاشتباه في تسمم الرصاص",
+        "الأطفال في مناطق ملوثة"
+      ],
+      "referenceRange": {
+        "Blood_Lead": "< 5 mcg/dL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "الأطفال أكثر عرضة.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "يؤثر على الجنين."
+      },
+      "preparation": "لا يحتاج صياماً. تجنب التلوث من الجلد.",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-peds-lead-poisoning"
+      ],
+      "equipment": "جهاز امتصاص ذري (Atomic Absorption Spectrophotometer)",
+      "equipmentBrands": [
+        "PerkinElmer",
+        "Agilent"
+      ],
+      "equipmentPrinciple": "الامتصاص الذري.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "حساسية"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج مختبراً متخصصاً"
+      ],
+      "limitations": [
+        "يتأثر بتلوث العينة",
+        "يحتاج أنبوباً خالياً من الرصاص"
+      ],
+      "safetyNotes": [
+        "أنبوب خالٍ من الرصاص",
+        "تجنب التلوث"
+      ],
+      "sources": [
+        "WHO",
+        "CDC Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "الرصاص > 5 mcg/dL عند الأطفال = تسمم. > 45 = يحتاج علاجاً استخلابياً.",
+      "components": [
+        {
+          "name": "Blood Lead",
+          "range": "< 5 mcg/dL",
+          "highCauses": [
+            "تسمم الرصاص (الدهانات القديمة، البطاريات، أنابيب الماء)",
+            "استنشاق أبخرة الرصاص"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "التلوث من الجلد",
+        "العينة المتأخرة",
+        "الأنبوب الخاطئ"
+      ],
+      "clinicalPearls": [
+        "الرصاص يتراكم في العظام ويسبب تلف الدماغ",
+        "الأطفال أكثر عرضة",
+        "العلاج الاستخلابي للرصاص > 45"
+      ],
+      "commonMistakes": [
+        "تلوث العينة",
+        "إهمال التاريخ البيئي",
+        "عدم فحص الأطفال في المناطق الملوثة"
+      ],
+      "relatedTests": [
+        "test-cbc",
+        "test-ferritin"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "packageId": "core-symptoms-ar-001",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "symptoms",
+  "recordCount": 2,
+  "dependencies": [],
+  "sourceInformation": {
+    "description": "حزمة تأسيسية للأعراض الشائعة. ليست اعتماداً طبياً."
+  },
+  "records": [
+    {
+      "id": "sym-pain",
+      "nameAr": "الألم",
+      "nameEn": "Pain",
+      "category": "أعراض عامة (General)"
+    },
+    {
+      "id": "sym-loss-of-appetite",
+      "nameAr": "فقدان الشهية",
+      "nameEn": "Loss of appetite",
+      "category": "أعراض عامة (General)"
+    }
+  ]
+}

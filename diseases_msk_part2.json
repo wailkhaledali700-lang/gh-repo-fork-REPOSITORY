@@ -1,0 +1,732 @@
+{
+ "packageId": "diseases-msk-part2",
+ "packageVersion": "2.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 27,
+ "records": [
+  {
+   "id": "dis-anterior-cruciate",
+   "nameAr": "تمزق الرباط الصليبي الأمامي",
+   "nameEn": "ACL Tear",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri-joint"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "تمزق في الرباط الصليبي.",
+   "treatmentSummary": "إعادة تأهيل، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-posterior-cruciate",
+   "nameAr": "تمزق الرباط الصليبي الخلفي",
+   "nameEn": "PCL Tear",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-joint"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "تمزق في الرباط الصليبي الخلفي.",
+   "treatmentSummary": "إعادة تأهيل.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mcl-tear",
+   "nameAr": "تمزق الرباط الجانبي الأنسي",
+   "nameEn": "MCL Tear",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri-joint"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "تمزق الرباط الجانبي.",
+   "treatmentSummary": "جبيرة، إعادة تأهيل.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-meniscal-tear",
+   "nameAr": "تمزق الغضروف الهلالي",
+   "nameEn": "Meniscal Tear",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri-joint"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "تمزق في الغضروف الهلالي.",
+   "treatmentSummary": "تنظير، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-rotator-cuff",
+   "nameAr": "تمزق الكفة المدورة",
+   "nameEn": "Rotator Cuff Tear",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-joint",
+    "test-ultrasound-shoulder"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "تمزق الكفة المدورة.",
+   "treatmentSummary": "إعادة تأهيل، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-frozen-shoulder",
+   "nameAr": "الكتف المتجمدة",
+   "nameEn": "Frozen Shoulder",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-joint"
+   ],
+   "drugIds": [
+    "drug-ibuprofen",
+    "drug-methylprednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "تيبس الكتف.",
+   "treatmentSummary": "إعادة تأهيل، حقن.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العضلات والأوتار والجراب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-shoulder-dislocation",
+   "nameAr": "خلع الكتف",
+   "nameEn": "Shoulder Dislocation",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-xray-joint"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "خلع في الكتف.",
+   "treatmentSummary": "إرجاع، إعادة تأهيل.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hip-dislocation",
+   "nameAr": "خلع الورك",
+   "nameEn": "Hip Dislocation",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-xray-joint"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "خلع في الورك.",
+   "treatmentSummary": "إرجاع، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-achilles-rupture",
+   "nameAr": "تمزق وتر أخيل",
+   "nameEn": "Achilles Tendon Rupture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-ultrasound",
+    "test-mri"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "تمزق في وتر أخيل.",
+   "treatmentSummary": "جبيرة، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-achilles-tendinitis",
+   "nameAr": "التهاب وتر أخيل",
+   "nameEn": "Achilles Tendinitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في وتر أخيل.",
+   "treatmentSummary": "راحة، علاج طبيعي.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-plantar-fasciitis",
+   "nameAr": "التهاب اللفافة الأخمصية",
+   "nameEn": "Plantar Fasciitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-morning-stiffness"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في اللفافة الأخمصية.",
+   "treatmentSummary": "جبيرة ليلية، حقن.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العضلات والأوتار والجراب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dup uytren",
+   "nameAr": "داء دوبويتران",
+   "nameEn": "Dupuytren Contracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تليف في راحة اليد.",
+   "treatmentSummary": "جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العضلات والأوتار والجراب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-trigger-finger",
+   "nameAr": "إصبع الزناد",
+   "nameEn": "Trigger Finger",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب غمد الوتر.",
+   "treatmentSummary": "حقن، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العضلات والأوتار والجراب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ganglion-cyst",
+   "nameAr": "كيس عقدي",
+   "nameEn": "Ganglion Cyst",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "كيس حميد.",
+   "treatmentSummary": "مراقبة، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض القدم والكاحل واليد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-bakers-cyst",
+   "nameAr": "كيس بيكر",
+   "nameEn": "Baker's Cyst",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "كيس خلف الركبة.",
+   "treatmentSummary": "مراقبة، تصريف.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض القدم والكاحل واليد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tendinopathy",
+   "nameAr": "اعتلال الأوتار",
+   "nameEn": "Tendinopathy",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب مزمن في الوتر.",
+   "treatmentSummary": "راحة، إعادة تأهيل.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العضلات والأوتار والجراب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-epicondylitis",
+   "nameAr": "التهاب اللقيمة",
+   "nameEn": "Epicondylitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في اللقيمة.",
+   "treatmentSummary": "راحة، حقن.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العضلات والأوتار والجراب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-bursitis",
+   "nameAr": "التهاب الجراب",
+   "nameEn": "Bursitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب الجراب.",
+   "treatmentSummary": "راحة، حقن.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العضلات والأوتار والجراب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-septic-bursitis",
+   "nameAr": "التهاب الجراب الجرثومي",
+   "nameEn": "Septic Bursitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-fever",
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-aspiration-culture"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب جرابي جرثومي.",
+   "treatmentSummary": "مضادات حيوية، تصريف.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العضلات والأوتار والجراب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ganglion-wrist",
+   "nameAr": "كيس عقدي في الرسغ",
+   "nameEn": "Wrist Ganglion",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "كيس عقدي في الرسغ.",
+   "treatmentSummary": "مراقبة، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض القدم والكاحل واليد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hallux-valgus",
+   "nameAr": "إبهام القدم الأروح",
+   "nameEn": "Hallux Valgus",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-joint"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "انحراف إبهام القدم.",
+   "treatmentSummary": "جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض القدم والكاحل واليد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hallux-rigidus",
+   "nameAr": "تيبس إبهام القدم",
+   "nameEn": "Hallux Rigidus",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-morning-stiffness"
+   ],
+   "testIds": [
+    "test-xray-joint"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "تيبس إبهام القدم.",
+   "treatmentSummary": "جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض القدم والكاحل واليد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-flat-foot",
+   "nameAr": "القدم المسطحة",
+   "nameEn": "Flat Foot",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-xray-foot"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "تسطح القدم.",
+   "treatmentSummary": "دعامات، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض القدم والكاحل واليد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-metatarsalgia",
+   "nameAr": "ألم مشط القدم",
+   "nameEn": "Metatarsalgia",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-xray-foot"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "ألم في مشط القدم.",
+   "treatmentSummary": "دعامات، راحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض القدم والكاحل واليد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-stress-fracture",
+   "nameAr": "كسر إجهادي",
+   "nameEn": "Stress Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر إجهادي.",
+   "treatmentSummary": "راحة، تجبير.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العظام والكسور والعدوى العظمية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-osteochondritis",
+   "nameAr": "التهاب العظم والغضروف",
+   "nameEn": "Osteochondritis Dissecans",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-mri-joint"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "انفصال غضروفي.",
+   "treatmentSummary": "راحة، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "التهاب المفاصل وأمراض المفاصل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-leg-length",
+   "nameAr": "اختلاف طول الساقين",
+   "nameEn": "Leg Length Discrepancy",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "اختلاف في طول الساقين.",
+   "treatmentSummary": "أحذية طبية، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض القدم والكاحل واليد",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  }
+ ]
+}

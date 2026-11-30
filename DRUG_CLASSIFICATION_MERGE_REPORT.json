@@ -1,0 +1,6037 @@
+{
+  "sourceVersion": "v3.36",
+  "sourceRecords": 1106,
+  "matchedToExistingIds": 1090,
+  "addedAsNewRecords": 17,
+  "matched": [
+    {
+      "sourceId": 1,
+      "nameAr": "باراسيتامول",
+      "appId": "drug-paracetamol"
+    },
+    {
+      "sourceId": 2,
+      "nameAr": "إيبوبروفين",
+      "appId": "drug-ibuprofen"
+    },
+    {
+      "sourceId": 3,
+      "nameAr": "ديكلوفيناك",
+      "appId": "drug-diclofenac"
+    },
+    {
+      "sourceId": 4,
+      "nameAr": "نابروكسين",
+      "appId": "drug-naproxen"
+    },
+    {
+      "sourceId": 5,
+      "nameAr": "ترامادول",
+      "appId": "drug-tramadol"
+    },
+    {
+      "sourceId": 6,
+      "nameAr": "مورفين",
+      "appId": "drug-morphine"
+    },
+    {
+      "sourceId": 7,
+      "nameAr": "كودايين",
+      "appId": "drug-codeine"
+    },
+    {
+      "sourceId": 8,
+      "nameAr": "سيليكوكسيب",
+      "appId": "drug-celecoxib"
+    },
+    {
+      "sourceId": 9,
+      "nameAr": "بريجابالين",
+      "appId": "drug-pregabalin"
+    },
+    {
+      "sourceId": 10,
+      "nameAr": "بيتاميثازون (لنمو رئة الجنين)",
+      "appId": "drug-betamethasone-antenatal"
+    },
+    {
+      "sourceId": 11,
+      "nameAr": "كبريتات المغنيسيوم",
+      "appId": "dr-magnesium-sulfate"
+    },
+    {
+      "sourceId": 12,
+      "nameAr": "حمض الفوليك (للحمل)",
+      "appId": "drug-folic-acid-pregnancy"
+    },
+    {
+      "sourceId": 13,
+      "nameAr": "سلفات الحديد (للحمل)",
+      "appId": "drug-ferrous-sulfate-pregnancy"
+    },
+    {
+      "sourceId": 14,
+      "nameAr": "كلوتريمازول مهبلي",
+      "appId": "drug-clotrimazole-vaginal"
+    },
+    {
+      "sourceId": 15,
+      "nameAr": "فلوكونازول (حبة المهبل)",
+      "appId": "drug-fluconazole-vaginal"
+    },
+    {
+      "sourceId": 16,
+      "nameAr": "حمض الفالبرويك (فالبروات / مثبت مزاج)",
+      "appId": "drug-valproic-acid"
+    },
+    {
+      "sourceId": 17,
+      "nameAr": "ليفيتيراسيتام",
+      "appId": "drug-levetiracetam"
+    },
+    {
+      "sourceId": 18,
+      "nameAr": "فينيتوين",
+      "appId": "drug-phenytoin"
+    },
+    {
+      "sourceId": 19,
+      "nameAr": "فينوباربيتال",
+      "appId": "drug-phenobarbital"
+    },
+    {
+      "sourceId": 20,
+      "nameAr": "لاموتريجين (مضاد صرع / مثبت مزاج)",
+      "appId": "drug-lamotrigine"
+    },
+    {
+      "sourceId": 21,
+      "nameAr": "أوكسكاربازيبين",
+      "appId": "drug-oxcarbazepine"
+    },
+    {
+      "sourceId": 22,
+      "nameAr": "إيثوسكسيميد",
+      "appId": "drug-ethosuximide"
+    },
+    {
+      "sourceId": 23,
+      "nameAr": "كلونازيبام",
+      "appId": "drug-clonazepam"
+    },
+    {
+      "sourceId": 24,
+      "nameAr": "لاكوساميد",
+      "appId": "drug-lacosamide"
+    },
+    {
+      "sourceId": 25,
+      "nameAr": "زونيساميد",
+      "appId": "drug-zonisamide"
+    },
+    {
+      "sourceId": 26,
+      "nameAr": "فيجاباترين",
+      "appId": "drug-vigabatrin"
+    },
+    {
+      "sourceId": 27,
+      "nameAr": "ميدازولام",
+      "appId": "drug-midazolam"
+    },
+    {
+      "sourceId": 28,
+      "nameAr": "رانبيبيزوماب (حقن العين)",
+      "appId": "drug-ranibizumab"
+    },
+    {
+      "sourceId": 29,
+      "nameAr": "أفليبيرسيبت (حقن العين)",
+      "appId": "drug-aflibercept"
+    },
+    {
+      "sourceId": 30,
+      "nameAr": "بيفاسيزوماب (حقن العين)",
+      "appId": "drug-bevacizumab"
+    },
+    {
+      "sourceId": 31,
+      "nameAr": "تروبيكاميد قطرة",
+      "appId": "drug-tropicamide"
+    },
+    {
+      "sourceId": 32,
+      "nameAr": "سيكلوبنتولات قطرة",
+      "appId": "drug-cyclopentolate"
+    },
+    {
+      "sourceId": 33,
+      "nameAr": "أتروبين قطرة",
+      "appId": "drug-atropine-eye"
+    },
+    {
+      "sourceId": 34,
+      "nameAr": "لاتانوبروست + تيمولول قطرة",
+      "appId": "drug-latanoprost-timolol"
+    },
+    {
+      "sourceId": 35,
+      "nameAr": "بريموبيدين + تيمولول قطرة",
+      "appId": "drug-brimonidine-timolol"
+    },
+    {
+      "sourceId": 36,
+      "nameAr": "جانيسيكلوفير جل للعين",
+      "appId": "drug-ganciclovir-eye"
+    },
+    {
+      "sourceId": 37,
+      "nameAr": "ديكلوفيناك قطرة",
+      "appId": "drug-diclofenac-eye"
+    },
+    {
+      "sourceId": 38,
+      "nameAr": "هيالورونات الصوديوم (دموع صناعية)",
+      "appId": "drug-sodium-hyaluronate"
+    },
+    {
+      "sourceId": 39,
+      "nameAr": "إبيناستين قطرة",
+      "appId": "drug-epinastine"
+    },
+    {
+      "sourceId": 40,
+      "nameAr": "فلوريسين (صبغة للعين)",
+      "appId": "drug-fluorescein"
+    },
+    {
+      "sourceId": 41,
+      "nameAr": "أنتيبيرين + بنزوكايين قطرة أذن",
+      "appId": "drug-otic-antipyrine-benzocaine"
+    },
+    {
+      "sourceId": 42,
+      "nameAr": "كلوتريمازول قطرة أذن",
+      "appId": "drug-clotrimazole-ear"
+    },
+    {
+      "sourceId": 43,
+      "nameAr": "بيكربونات الصوديوم قطرة أذن",
+      "appId": "drug-sodium-bicarbonate-ear"
+    },
+    {
+      "sourceId": 44,
+      "nameAr": "موميتازون بخاخ أنف",
+      "appId": "drug-mometasone-nasal"
+    },
+    {
+      "sourceId": 45,
+      "nameAr": "فلوتيكازون بخاخ أنف",
+      "appId": "drug-fluticasone-nasal"
+    },
+    {
+      "sourceId": 46,
+      "nameAr": "زايلوميتازولين بخاخ أنف",
+      "appId": "drug-xylometazoline-nasal"
+    },
+    {
+      "sourceId": 47,
+      "nameAr": "أوكسي ميتازولين بخاخ أنف",
+      "appId": "drug-oxymetazoline-nasal"
+    },
+    {
+      "sourceId": 48,
+      "nameAr": "أزيلاستين بخاخ أنف",
+      "appId": "drug-azelastine-nasal"
+    },
+    {
+      "sourceId": 49,
+      "nameAr": "محلول ملحي (سيرم) للأنف",
+      "appId": "drug-normal-saline-nasal"
+    },
+    {
+      "sourceId": 50,
+      "nameAr": "ديكسميديتوميدين (بريديكس)",
+      "appId": "drug-dexmedetomidine"
+    },
+    {
+      "sourceId": 51,
+      "nameAr": "سيساتراكوريوم (نيمبكس)",
+      "appId": "drug-cisatracurium"
+    },
+    {
+      "sourceId": 52,
+      "nameAr": "باتيرومر (للبوتاسيوم)",
+      "appId": "drug-patromer"
+    },
+    {
+      "sourceId": 53,
+      "nameAr": "سلفونات البوليسترين (كايكساليت)",
+      "appId": "drug-sodium-polystyrene-sulfonate"
+    },
+    {
+      "sourceId": 54,
+      "nameAr": "بانتوبرازول وريدي (للوقاية من القرحة)",
+      "appId": "drug-pantoprazole-iv"
+    },
+    {
+      "sourceId": 55,
+      "nameAr": "بروبوفول",
+      "appId": "drug-propofol"
+    },
+    {
+      "sourceId": 56,
+      "nameAr": "كيتامين",
+      "appId": "drug-ketamine"
+    },
+    {
+      "sourceId": 57,
+      "nameAr": "إتوميديت",
+      "appId": "drug-etomidate"
+    },
+    {
+      "sourceId": 58,
+      "nameAr": "سوكسينيل كولين",
+      "appId": "drug-suxamethonium"
+    },
+    {
+      "sourceId": 59,
+      "nameAr": "روكورونيوم",
+      "appId": "drug-rocuronium"
+    },
+    {
+      "sourceId": 60,
+      "nameAr": "فيكورونيوم",
+      "appId": "drug-vecuronium"
+    },
+    {
+      "sourceId": 61,
+      "nameAr": "نيوستيجمين (عكس الشلل)",
+      "appId": "drug-neostigmine"
+    },
+    {
+      "sourceId": 62,
+      "nameAr": "بوبيفاكايين",
+      "appId": "drug-bupivacaine"
+    },
+    {
+      "sourceId": 63,
+      "nameAr": "أرتیکائین (تخدير الأسنان)",
+      "appId": "drug-articaine"
+    },
+    {
+      "sourceId": 64,
+      "nameAr": "سيفوفلوران (غاز تخدير)",
+      "appId": "drug-sevoflurane"
+    },
+    {
+      "sourceId": 65,
+      "nameAr": "أكسيد النيتروز (غاز الضحك)",
+      "appId": "drug-nitrous-oxide"
+    },
+    {
+      "sourceId": 66,
+      "nameAr": "هيدروكورتيزون كريم",
+      "appId": "drug-hydrocortisone-cream"
+    },
+    {
+      "sourceId": 67,
+      "nameAr": "بيتاميثازون كريم",
+      "appId": "drug-betamethasone-cream"
+    },
+    {
+      "sourceId": 68,
+      "nameAr": "كلوبيتاسول بروبيونات كريم",
+      "appId": "drug-clobetasol-cream"
+    },
+    {
+      "sourceId": 69,
+      "nameAr": "كلوتريمازول كريم",
+      "appId": "drug-clotrimazole-cream"
+    },
+    {
+      "sourceId": 70,
+      "nameAr": "تيربينافين كريم",
+      "appId": "drug-terbinafine-cream"
+    },
+    {
+      "sourceId": 71,
+      "nameAr": "بيتاميثازون + كلوتريمازول كريم",
+      "appId": "drug-betamethasone-clotrimazole"
+    },
+    {
+      "sourceId": 72,
+      "nameAr": "هيدروكورتيزون + كلوتريمازول كريم",
+      "appId": "drug-hydrocortisone-clotrimazole"
+    },
+    {
+      "sourceId": 73,
+      "nameAr": "كالسيبوتریول + بيتاميثازون دهان",
+      "appId": "drug-calcipotriol-betamethasone"
+    },
+    {
+      "sourceId": 74,
+      "nameAr": "ليفودوبا-كاربيدوبا (ويشمل ليفودوبا)",
+      "appId": "drug-levodopa-carbidopa"
+    },
+    {
+      "sourceId": 75,
+      "nameAr": "براميبيكسول",
+      "appId": "drug-pramipexole"
+    },
+    {
+      "sourceId": 76,
+      "nameAr": "روبينيرول",
+      "appId": "drug-ropinirole"
+    },
+    {
+      "sourceId": 77,
+      "nameAr": "إنتاكابون",
+      "appId": "drug-entacapone"
+    },
+    {
+      "sourceId": 78,
+      "nameAr": "سيليجيلين",
+      "appId": "drug-selegiline"
+    },
+    {
+      "sourceId": 79,
+      "nameAr": "تريهيكسفينيديل",
+      "appId": "drug-trihexyphenidyl"
+    },
+    {
+      "sourceId": 80,
+      "nameAr": "أمانتادين",
+      "appId": "drug-amantadine"
+    },
+    {
+      "sourceId": 81,
+      "nameAr": "دونيبيزيل",
+      "appId": "drug-donepezil"
+    },
+    {
+      "sourceId": 82,
+      "nameAr": "ريفاستيجمين",
+      "appId": "drug-rivastigmine"
+    },
+    {
+      "sourceId": 83,
+      "nameAr": "جالانتامين",
+      "appId": "drug-galantamine"
+    },
+    {
+      "sourceId": 84,
+      "nameAr": "ميمانتين",
+      "appId": "drug-memantine"
+    },
+    {
+      "sourceId": 85,
+      "nameAr": "إنترفيرون بيتا",
+      "appId": "drug-interferon-beta"
+    },
+    {
+      "sourceId": 86,
+      "nameAr": "غلاتيرمر أسيتات",
+      "appId": "drug-glatiramer-acetate"
+    },
+    {
+      "sourceId": 87,
+      "nameAr": "فينغوليمود",
+      "appId": "drug-fingolimod"
+    },
+    {
+      "sourceId": 88,
+      "nameAr": "أتروبين",
+      "appId": "dr-atropine"
+    },
+    {
+      "sourceId": 89,
+      "nameAr": "أوندانسيترون وريدي",
+      "appId": "dr-ondansetron-iv"
+    },
+    {
+      "sourceId": 90,
+      "nameAr": "حمض الترانيكساميك",
+      "appId": "dr-tranexamic"
+    },
+    {
+      "sourceId": 91,
+      "nameAr": "غلوكونات الكالسيوم",
+      "appId": "dr-calcium-gluconate"
+    },
+    {
+      "sourceId": 92,
+      "nameAr": "أنسولين منتظم وريدي",
+      "appId": "dr-insulin-regular"
+    },
+    {
+      "sourceId": 93,
+      "nameAr": "تيبولون",
+      "appId": "drug-tibolone"
+    },
+    {
+      "sourceId": 94,
+      "nameAr": "إستراديول مهبلي",
+      "appId": "drug-estradiol-vaginal"
+    },
+    {
+      "sourceId": 95,
+      "nameAr": "إيكاتيبانت",
+      "appId": "drug-icatibant"
+    },
+    {
+      "sourceId": 96,
+      "nameAr": "كابرجولين (لإدرار الحليب)",
+      "appId": "drug-cabergoline-gyn"
+    },
+    {
+      "sourceId": 97,
+      "nameAr": "ميترونيدازول",
+      "appId": "drug-metronidazole"
+    },
+    {
+      "sourceId": 98,
+      "nameAr": "تامسولوسين",
+      "appId": "drug-tamsulosin"
+    },
+    {
+      "sourceId": 99,
+      "nameAr": "ألفيوزوسين",
+      "appId": "drug-alfuzosin"
+    },
+    {
+      "sourceId": 100,
+      "nameAr": "سيلودوسين",
+      "appId": "drug-silodosin"
+    },
+    {
+      "sourceId": 101,
+      "nameAr": "فيناستيريد (لتضخم البروستاتا)",
+      "appId": "drug-finasteride"
+    },
+    {
+      "sourceId": 102,
+      "nameAr": "دوتاستيريد (لتضخم البروستاتا)",
+      "appId": "drug-dutasteride"
+    },
+    {
+      "sourceId": 103,
+      "nameAr": "أوكسي بوتينين",
+      "appId": "drug-oxybutynin"
+    },
+    {
+      "sourceId": 104,
+      "nameAr": "تولتيرودين",
+      "appId": "drug-tolterodine"
+    },
+    {
+      "sourceId": 105,
+      "nameAr": "سوليفيناسين",
+      "appId": "drug-solifenacin"
+    },
+    {
+      "sourceId": 106,
+      "nameAr": "ميرابيغرون",
+      "appId": "drug-mirabegron"
+    },
+    {
+      "sourceId": 107,
+      "nameAr": "إرغوميترين",
+      "appId": "drug-ergometrine"
+    },
+    {
+      "sourceId": 108,
+      "nameAr": "كاربوبروست",
+      "appId": "drug-carboprost"
+    },
+    {
+      "sourceId": 109,
+      "nameAr": "دينوبروستون",
+      "appId": "drug-dinoprostone"
+    },
+    {
+      "sourceId": 110,
+      "nameAr": "حمض الترانيكساميك (لنزيف الدورة)",
+      "appId": "drug-tranexamic-acid-obgyn"
+    },
+    {
+      "sourceId": 111,
+      "nameAr": "ليوبروليد/جوسيريلين",
+      "appId": "drug-gnrh-agonist"
+    },
+    {
+      "sourceId": 112,
+      "nameAr": "زوبيكلون",
+      "appId": "drug-zopiclone"
+    },
+    {
+      "sourceId": 113,
+      "nameAr": "نورتريبتيلين",
+      "appId": "drug-nortriptyline"
+    },
+    {
+      "sourceId": 114,
+      "nameAr": "إيميبرامين",
+      "appId": "drug-imipramine"
+    },
+    {
+      "sourceId": 115,
+      "nameAr": "أسيتازولاميد",
+      "appId": "drug-acetazolamide"
+    },
+    {
+      "sourceId": 116,
+      "nameAr": "أوكريلزوماب",
+      "appId": "drug-ocrelizumab"
+    },
+    {
+      "sourceId": 117,
+      "nameAr": "ثيامين (فيتامين B1)",
+      "appId": "drug-thiamine"
+    },
+    {
+      "sourceId": 118,
+      "nameAr": "إليتريبتان",
+      "appId": "drug-eletriptan"
+    },
+    {
+      "sourceId": 119,
+      "nameAr": "بيموزيد",
+      "appId": "drug-pimozide"
+    },
+    {
+      "sourceId": 120,
+      "nameAr": "موكلوبيميد",
+      "appId": "drug-moclobemide"
+    },
+    {
+      "sourceId": 121,
+      "nameAr": "بيوتين (فيتامين ب7)",
+      "appId": "drug-biotin"
+    },
+    {
+      "sourceId": 122,
+      "nameAr": "فيتامين ب المركب (حقن/حبوب)",
+      "appId": "drug-vitamin-b-complex"
+    },
+    {
+      "sourceId": 123,
+      "nameAr": "ريبوفلافين (فيتامين ب2)",
+      "appId": "drug-riboflavin"
+    },
+    {
+      "sourceId": 124,
+      "nameAr": "نياسين (فيتامين ب3)",
+      "appId": "drug-niacin"
+    },
+    {
+      "sourceId": 125,
+      "nameAr": "كروميوم بيكولينات",
+      "appId": "drug-chromium-picolinate"
+    },
+    {
+      "sourceId": 126,
+      "nameAr": "يوديد البوتاسيوم (يود)",
+      "appId": "drug-iodine-potassium"
+    },
+    {
+      "sourceId": 127,
+      "nameAr": "زيت زهرة الربيع المسائية",
+      "appId": "drug-evening-primrose-oil"
+    },
+    {
+      "sourceId": 128,
+      "nameAr": "حديد بيسجليسينات (حديد لطيف)",
+      "appId": "drug-iron-bisglycinate"
+    },
+    {
+      "sourceId": 129,
+      "nameAr": "فيتامينات ما قبل الولادة",
+      "appId": "drug-multivitamin-prenatal"
+    },
+    {
+      "sourceId": 130,
+      "nameAr": "ألوفيرا (للجهاز الهضمي/الجلد)",
+      "appId": "drug-aloe-vera"
+    },
+    {
+      "sourceId": 131,
+      "nameAr": "أوميبرازول",
+      "appId": "drug-omeprazole"
+    },
+    {
+      "sourceId": 132,
+      "nameAr": "إيزوميبرازول",
+      "appId": "drug-esomeprazole"
+    },
+    {
+      "sourceId": 133,
+      "nameAr": "بانتوبرازول",
+      "appId": "drug-pantoprazole"
+    },
+    {
+      "sourceId": 134,
+      "nameAr": "لانسوبرازول",
+      "appId": "drug-lansoprazole"
+    },
+    {
+      "sourceId": 135,
+      "nameAr": "رابيبرازول",
+      "appId": "drug-rabeprazole"
+    },
+    {
+      "sourceId": 136,
+      "nameAr": "ديكسلانسوبرازول",
+      "appId": "drug-dexlansoprazole"
+    },
+    {
+      "sourceId": 137,
+      "nameAr": "فاموتيدين",
+      "appId": "drug-famotidine"
+    },
+    {
+      "sourceId": 138,
+      "nameAr": "سيميتيدين",
+      "appId": "drug-cimetidine"
+    },
+    {
+      "sourceId": 139,
+      "nameAr": "رانيتيدين",
+      "appId": "drug-ranitidine"
+    },
+    {
+      "sourceId": 140,
+      "nameAr": "سكرالفات",
+      "appId": "drug-sucralfate"
+    },
+    {
+      "sourceId": 141,
+      "nameAr": "ميزوبروستول",
+      "appId": "drug-misoprostol"
+    },
+    {
+      "sourceId": 142,
+      "nameAr": "بزموث سبساليسيلات",
+      "appId": "drug-bismuth-subsalicylate"
+    },
+    {
+      "sourceId": 143,
+      "nameAr": "هيدروكسيد الألومنيوم والمغنيسيوم",
+      "appId": "drug-aluminum-magnesium-antacid"
+    },
+    {
+      "sourceId": 144,
+      "nameAr": "بيكربونات الصوديوم",
+      "appId": "drug-sodium-bicarbonate"
+    },
+    {
+      "sourceId": 145,
+      "nameAr": "نيميسوليد",
+      "appId": "drug-nimesulide"
+    },
+    {
+      "sourceId": 146,
+      "nameAr": "ديكسكيتوبروفين",
+      "appId": "drug-dexketoprofen"
+    },
+    {
+      "sourceId": 147,
+      "nameAr": "إيتودولاك",
+      "appId": "drug-etodolac"
+    },
+    {
+      "sourceId": 148,
+      "nameAr": "نابيوميتون",
+      "appId": "drug-nabumetone"
+    },
+    {
+      "sourceId": 149,
+      "nameAr": "فلوربيبروفين",
+      "appId": "drug-flurbiprofen"
+    },
+    {
+      "sourceId": 150,
+      "nameAr": "ديكسيبوبروفين",
+      "appId": "drug-dexibuprofen"
+    },
+    {
+      "sourceId": 151,
+      "nameAr": "سلفاسالازين",
+      "appId": "drug-sulfasalazine-msk"
+    },
+    {
+      "sourceId": 152,
+      "nameAr": "أزاثيوبرين",
+      "appId": "drug-azathioprine-msk"
+    },
+    {
+      "sourceId": 153,
+      "nameAr": "جوليموماب",
+      "appId": "drug-golimumab"
+    },
+    {
+      "sourceId": 154,
+      "nameAr": "سيرتوليزوماب",
+      "appId": "drug-certolizumab"
+    },
+    {
+      "sourceId": 155,
+      "nameAr": "أباتاسيبت",
+      "appId": "drug-abatacept"
+    },
+    {
+      "sourceId": 156,
+      "nameAr": "توسيليزوماب",
+      "appId": "drug-tocilizumab"
+    },
+    {
+      "sourceId": 157,
+      "nameAr": "ريتوكسيماب",
+      "appId": "drug-rituximab"
+    },
+    {
+      "sourceId": 158,
+      "nameAr": "بيليموماب",
+      "appId": "drug-belimumab"
+    },
+    {
+      "sourceId": 159,
+      "nameAr": "باريسيتينيب",
+      "appId": "drug-baricitinib"
+    },
+    {
+      "sourceId": 160,
+      "nameAr": "أوباداسيتينيب",
+      "appId": "drug-upadacitinib"
+    },
+    {
+      "sourceId": 161,
+      "nameAr": "سيكلوفوسفاميد",
+      "appId": "drug-cyclophosphamide"
+    },
+    {
+      "sourceId": 162,
+      "nameAr": "ميكوفينولات موفيتيل",
+      "appId": "drug-mycophenolate"
+    },
+    {
+      "sourceId": 163,
+      "nameAr": "إيباندرونات",
+      "appId": "drug-ibandronate"
+    },
+    {
+      "sourceId": 164,
+      "nameAr": "روموسوزوماب",
+      "appId": "drug-romosozumab"
+    },
+    {
+      "sourceId": 165,
+      "nameAr": "ريسپيريدون",
+      "appId": "drug-risperidone"
+    },
+    {
+      "sourceId": 166,
+      "nameAr": "أولانزابين",
+      "appId": "drug-olanzapine"
+    },
+    {
+      "sourceId": 167,
+      "nameAr": "كويتيابين",
+      "appId": "drug-quetiapine"
+    },
+    {
+      "sourceId": 168,
+      "nameAr": "أريبيبرازول",
+      "appId": "drug-aripiprazole"
+    },
+    {
+      "sourceId": 169,
+      "nameAr": "هالوبيريدول",
+      "appId": "drug-haloperidol"
+    },
+    {
+      "sourceId": 170,
+      "nameAr": "كلوزابين",
+      "appId": "drug-clozapine"
+    },
+    {
+      "sourceId": 171,
+      "nameAr": "زكلوبينثيكسول",
+      "appId": "drug-clopixol"
+    },
+    {
+      "sourceId": 172,
+      "nameAr": "سولبيريد",
+      "appId": "drug-sulpiride"
+    },
+    {
+      "sourceId": 173,
+      "nameAr": "فلوفينازين",
+      "appId": "drug-fluphenazine"
+    },
+    {
+      "sourceId": 174,
+      "nameAr": "ليثيوم",
+      "appId": "drug-lithium"
+    },
+    {
+      "sourceId": 175,
+      "nameAr": "كاربامازيبين (مضاد صرع / مثبت مزاج)",
+      "appId": "drug-carbamazepine-mood"
+    },
+    {
+      "sourceId": 176,
+      "nameAr": "تيانبتين",
+      "appId": "drug-tianeptine"
+    },
+    {
+      "sourceId": 177,
+      "nameAr": "بنزيدامين (غرغرة/بخاخ)",
+      "appId": "drug-benzydamine"
+    },
+    {
+      "sourceId": 178,
+      "nameAr": "بوفيدون أيودين غرغرة",
+      "appId": "drug-povidone-iodine-gargle"
+    },
+    {
+      "sourceId": 179,
+      "nameAr": "فلوربيبروفين أقراص استحلاب",
+      "appId": "drug-flurbiprofen-lozenge"
+    },
+    {
+      "sourceId": 180,
+      "nameAr": "بنزوكايين أقراص استحلاب",
+      "appId": "drug-benzocaine-lozenge"
+    },
+    {
+      "sourceId": 181,
+      "nameAr": "ليدوكايين بخاخ الحلق",
+      "appId": "drug-lidocaine-throat-spray"
+    },
+    {
+      "sourceId": 182,
+      "nameAr": "سودوإفدرين فموي",
+      "appId": "drug-pseudoephedrine"
+    },
+    {
+      "sourceId": 183,
+      "nameAr": "برومهيكسين",
+      "appId": "drug-bromhexine"
+    },
+    {
+      "sourceId": 184,
+      "nameAr": "أمبروكسول",
+      "appId": "drug-ambroxol"
+    },
+    {
+      "sourceId": 185,
+      "nameAr": "كاربوسيستين",
+      "appId": "drug-carbocisteine"
+    },
+    {
+      "sourceId": 186,
+      "nameAr": "أسيتيل سيستين فموي",
+      "appId": "drug-acetylcysteine-oral"
+    },
+    {
+      "sourceId": 187,
+      "nameAr": "جوايفينيسين",
+      "appId": "drug-guaifenesin"
+    },
+    {
+      "sourceId": 188,
+      "nameAr": "نيستاتين فموي (للسلاق)",
+      "appId": "drug-nystatin-oral"
+    },
+    {
+      "sourceId": 189,
+      "nameAr": "ميكونازول جل فموي",
+      "appId": "drug-miconazole-oral-gel"
+    },
+    {
+      "sourceId": 190,
+      "nameAr": "سكوبولامين لاصق",
+      "appId": "drug-scopolamine-patch"
+    },
+    {
+      "sourceId": 191,
+      "nameAr": "حمض الترانيكساميك (نزيف الأنف)",
+      "appId": "drug-tranexamic-acid-nasal"
+    },
+    {
+      "sourceId": 192,
+      "nameAr": "أيزونيازيد (INH)",
+      "appId": "drug-isoniazid"
+    },
+    {
+      "sourceId": 193,
+      "nameAr": "نيفوبام",
+      "appId": "drug-nefopam"
+    },
+    {
+      "sourceId": 194,
+      "nameAr": "توبيراميت (للصرع والصداع النصفي)",
+      "appId": "drug-topiramate-epilepsy"
+    },
+    {
+      "sourceId": 195,
+      "nameAr": "دروتافيرين",
+      "appId": "drug-drotaverine"
+    },
+    {
+      "sourceId": 196,
+      "nameAr": "تريميبوتين",
+      "appId": "drug-trimebutine"
+    },
+    {
+      "sourceId": 197,
+      "nameAr": "ساكاروميسيس بولاردي (خميرة)",
+      "appId": "drug-saccharomyces-boulardii"
+    },
+    {
+      "sourceId": 198,
+      "nameAr": "أداليموماب",
+      "appId": "drug-adalimumab"
+    },
+    {
+      "sourceId": 199,
+      "nameAr": "ديفينوكسيلات-أتروبين",
+      "appId": "drug-diphenoxylate-atropine"
+    },
+    {
+      "sourceId": 200,
+      "nameAr": "ليناكليوتيد",
+      "appId": "drug-linaclotide"
+    },
+    {
+      "sourceId": 201,
+      "nameAr": "أبريبيتانت",
+      "appId": "drug-aprepitant"
+    },
+    {
+      "sourceId": 202,
+      "nameAr": "سوفوسبوفير",
+      "appId": "drug-sofosbuvir"
+    },
+    {
+      "sourceId": 203,
+      "nameAr": "إنتيكافير",
+      "appId": "drug-entecavir"
+    },
+    {
+      "sourceId": 204,
+      "nameAr": "لوبيبروستون",
+      "appId": "drug-lubiprostone"
+    },
+    {
+      "sourceId": 205,
+      "nameAr": "حمض الشينوديوكسيكوليك",
+      "appId": "drug-chenodeoxycholic-acid"
+    },
+    {
+      "sourceId": 206,
+      "nameAr": "موميتازون فيوروات كريم",
+      "appId": "drug-mometasone-cream"
+    },
+    {
+      "sourceId": 207,
+      "nameAr": "فلوتيكازون كريم",
+      "appId": "drug-fluticasone-cream"
+    },
+    {
+      "sourceId": 208,
+      "nameAr": "تريامسينولون أسيتونيد كريم",
+      "appId": "drug-triamcinolone-cream"
+    },
+    {
+      "sourceId": 209,
+      "nameAr": "هيدروكورتيزون بوتيرات",
+      "appId": "drug-hydrocortisone-butyrate"
+    },
+    {
+      "sourceId": 210,
+      "nameAr": "فلوكونازول",
+      "appId": "drug-fluconazole"
+    },
+    {
+      "sourceId": 211,
+      "nameAr": "جريزيوفولفين",
+      "appId": "drug-griseofulvin"
+    },
+    {
+      "sourceId": 212,
+      "nameAr": "فالاسيكلوفير",
+      "appId": "drug-valacyclovir"
+    },
+    {
+      "sourceId": 213,
+      "nameAr": "فامسيكلوفير",
+      "appId": "drug-famciclovir"
+    },
+    {
+      "sourceId": 214,
+      "nameAr": "بيرمثرين كريم",
+      "appId": "drug-permethrin-cream"
+    },
+    {
+      "sourceId": 215,
+      "nameAr": "إيفرمكتين حبوب (للجرب)",
+      "appId": "drug-ivermectin-scabies"
+    },
+    {
+      "sourceId": 216,
+      "nameAr": "بنزيل بنزوات",
+      "appId": "drug-benzyl-benzoate"
+    },
+    {
+      "sourceId": 217,
+      "nameAr": "حمض الساليسيليك موضعي",
+      "appId": "drug-salicylic-acid"
+    },
+    {
+      "sourceId": 218,
+      "nameAr": "إيميكيمود كريم",
+      "appId": "drug-imiquimod"
+    },
+    {
+      "sourceId": 219,
+      "nameAr": "دوبيلوماب",
+      "appId": "drug-dupilumab"
+    },
+    {
+      "sourceId": 220,
+      "nameAr": "أوماليزوماب",
+      "appId": "drug-omalizumab"
+    },
+    {
+      "sourceId": 221,
+      "nameAr": "ديسلوراتادين",
+      "appId": "drug-desloratadine"
+    },
+    {
+      "sourceId": 222,
+      "nameAr": "ليفوسيتريزين",
+      "appId": "drug-levocetirizine"
+    },
+    {
+      "sourceId": 223,
+      "nameAr": "بيلاستين",
+      "appId": "drug-bilastine"
+    },
+    {
+      "sourceId": 224,
+      "nameAr": "كيتوكونازول شامبو",
+      "appId": "drug-ketoconazole-shampoo"
+    },
+    {
+      "sourceId": 225,
+      "nameAr": "بيميكروليموس كريم",
+      "appId": "drug-pimecrolimus"
+    },
+    {
+      "sourceId": 226,
+      "nameAr": "يوريا كريم",
+      "appId": "drug-urea-cream"
+    },
+    {
+      "sourceId": 227,
+      "nameAr": "ميثوكسالين (سورالين)",
+      "appId": "drug-methoxsalen"
+    },
+    {
+      "sourceId": 228,
+      "nameAr": "ألوبيورينول",
+      "appId": "drug-allopurinol"
+    },
+    {
+      "sourceId": 229,
+      "nameAr": "كولشيسين",
+      "appId": "drug-colchicine"
+    },
+    {
+      "sourceId": 230,
+      "nameAr": "فيبوكسوستات",
+      "appId": "drug-febuxostat"
+    },
+    {
+      "sourceId": 231,
+      "nameAr": "سيلدينافيل (فياجرا)",
+      "appId": "drug-sildenafil"
+    },
+    {
+      "sourceId": 232,
+      "nameAr": "فيتامين د",
+      "appId": "drug-vitamin-d"
+    },
+    {
+      "sourceId": 233,
+      "nameAr": "سلفات الحديد",
+      "appId": "drug-ferrous-sulfate"
+    },
+    {
+      "sourceId": 234,
+      "nameAr": "حمض الفوليك",
+      "appId": "drug-folic-acid"
+    },
+    {
+      "sourceId": 235,
+      "nameAr": "فيتامين ب12",
+      "appId": "drug-cyanocobalamin"
+    },
+    {
+      "sourceId": 236,
+      "nameAr": "كيتوبروفين",
+      "appId": "drug-ketoprofen"
+    },
+    {
+      "sourceId": 237,
+      "nameAr": "تينوكسيكام",
+      "appId": "drug-tenoxicam"
+    },
+    {
+      "sourceId": 238,
+      "nameAr": "لورنوكسيكام",
+      "appId": "drug-lornoxicam"
+    },
+    {
+      "sourceId": 239,
+      "nameAr": "أسيكلوفيناك",
+      "appId": "drug-aceclofenac"
+    },
+    {
+      "sourceId": 240,
+      "nameAr": "تابنتادول",
+      "appId": "drug-tapentadol"
+    },
+    {
+      "sourceId": 241,
+      "nameAr": "ميثادون",
+      "appId": "drug-methadone"
+    },
+    {
+      "sourceId": 242,
+      "nameAr": "نالبوفين",
+      "appId": "drug-nalbuphine"
+    },
+    {
+      "sourceId": 243,
+      "nameAr": "دولوكستين",
+      "appId": "drug-duloxetine"
+    },
+    {
+      "sourceId": 244,
+      "nameAr": "تيزانيدين",
+      "appId": "drug-tizanidine"
+    },
+    {
+      "sourceId": 245,
+      "nameAr": "باكلوفين",
+      "appId": "drug-baclofen"
+    },
+    {
+      "sourceId": 246,
+      "nameAr": "هيوسين بيوتيل بروميد",
+      "appId": "drug-hyoscine"
+    },
+    {
+      "sourceId": 247,
+      "nameAr": "سوماتريبتان",
+      "appId": "drug-sumatriptan"
+    },
+    {
+      "sourceId": 248,
+      "nameAr": "براليدوكسيم",
+      "appId": "drug-pralidoxime"
+    },
+    {
+      "sourceId": 249,
+      "nameAr": "هيدروكسوكوبالامين (للسيانيد)",
+      "appId": "drug-hydroxocobalamin"
+    },
+    {
+      "sourceId": 250,
+      "nameAr": "أزرق الميثيلين",
+      "appId": "drug-methylene-blue"
+    },
+    {
+      "sourceId": 251,
+      "nameAr": "ديفيروكسامين (للحديد)",
+      "appId": "drug-deferoxamine"
+    },
+    {
+      "sourceId": 252,
+      "nameAr": "دايمركابرول (BAL)",
+      "appId": "drug-dimercaprol"
+    },
+    {
+      "sourceId": 253,
+      "nameAr": "إديتات الكالسيوم (للرصاص)",
+      "appId": "drug-calcium-edetate"
+    },
+    {
+      "sourceId": 254,
+      "nameAr": "فيسوستيجمين",
+      "appId": "drug-physostigmine"
+    },
+    {
+      "sourceId": 255,
+      "nameAr": "مستحلب دهني (للسموم)",
+      "appId": "drug-lipid-emulsion"
+    },
+    {
+      "sourceId": 256,
+      "nameAr": "فيتامين أ (ريتينول)",
+      "appId": "drug-vitamin-a"
+    },
+    {
+      "sourceId": 257,
+      "nameAr": "فيتامين د3 (كوليكالسيفيرول)",
+      "appId": "drug-vitamin-d3"
+    },
+    {
+      "sourceId": 258,
+      "nameAr": "فيتامين هـ (توكوفيرول)",
+      "appId": "drug-vitamin-e"
+    },
+    {
+      "sourceId": 259,
+      "nameAr": "فيتامين ك1 (فايتوناديون)",
+      "appId": "drug-vitamin-k1"
+    },
+    {
+      "sourceId": 260,
+      "nameAr": "فيتامين ج (حمض الأسكوربيك)",
+      "appId": "drug-vitamin-c"
+    },
+    {
+      "sourceId": 261,
+      "nameAr": "فيتامين ب1 (ثيامين)",
+      "appId": "drug-vitamin-b1"
+    },
+    {
+      "sourceId": 262,
+      "nameAr": "فيتامين ب6 (بيريدوكسين)",
+      "appId": "drug-vitamin-b6"
+    },
+    {
+      "sourceId": 263,
+      "nameAr": "فيتامين ب12 (سيانوكوبالامين)",
+      "appId": "drug-vitamin-b12"
+    },
+    {
+      "sourceId": 264,
+      "nameAr": "فيتامينات متعددة",
+      "appId": "drug-multivitamin"
+    },
+    {
+      "sourceId": 265,
+      "nameAr": "فازوبريسين",
+      "appId": "drug-vasopressin"
+    },
+    {
+      "sourceId": 266,
+      "nameAr": "لورازيبام",
+      "appId": "drug-lorazepam"
+    },
+    {
+      "sourceId": 267,
+      "nameAr": "هيدروكورتيزون (للطوارئ)",
+      "appId": "drug-hydrocortisone-emergency"
+    },
+    {
+      "sourceId": 268,
+      "nameAr": "ديفينهيدرامين",
+      "appId": "drug-diphenhydramine"
+    },
+    {
+      "sourceId": 269,
+      "nameAr": "سالبوتامول (نبول)",
+      "appId": "drug-salbutamol-neb"
+    },
+    {
+      "sourceId": 270,
+      "nameAr": "إبراتروبيوم (نبول)",
+      "appId": "drug-ipratropium-neb"
+    },
+    {
+      "sourceId": 271,
+      "nameAr": "كبريتات المغنيسيوم (للطوارئ)",
+      "appId": "drug-magnesium-sulfate-emergency"
+    },
+    {
+      "sourceId": 272,
+      "nameAr": "نالوكسون",
+      "appId": "drug-naloxone"
+    },
+    {
+      "sourceId": 273,
+      "nameAr": "فلومازينيل",
+      "appId": "drug-flumazenil"
+    },
+    {
+      "sourceId": 274,
+      "nameAr": "فحم فعال",
+      "appId": "drug-activated-charcoal"
+    },
+    {
+      "sourceId": 275,
+      "nameAr": "سيرترالين",
+      "appId": "drug-sertraline"
+    },
+    {
+      "sourceId": 276,
+      "nameAr": "فلوكستين",
+      "appId": "drug-fluoxetine"
+    },
+    {
+      "sourceId": 277,
+      "nameAr": "إسيتالوبرام",
+      "appId": "drug-escitalopram"
+    },
+    {
+      "sourceId": 278,
+      "nameAr": "باروكستين",
+      "appId": "drug-paroxetine"
+    },
+    {
+      "sourceId": 279,
+      "nameAr": "فينلافاكسين",
+      "appId": "drug-venlafaxine"
+    },
+    {
+      "sourceId": 280,
+      "nameAr": "ميرتازابين",
+      "appId": "drug-mirtazapine"
+    },
+    {
+      "sourceId": 281,
+      "nameAr": "بوبروبيون",
+      "appId": "drug-bupropion"
+    },
+    {
+      "sourceId": 282,
+      "nameAr": "أميتريبتيلين",
+      "appId": "drug-amitriptyline"
+    },
+    {
+      "sourceId": 283,
+      "nameAr": "ألبرازولام",
+      "appId": "drug-alprazolam"
+    },
+    {
+      "sourceId": 284,
+      "nameAr": "زولبيديم",
+      "appId": "drug-zolpidem"
+    },
+    {
+      "sourceId": 285,
+      "nameAr": "ميلاتونين",
+      "appId": "drug-melatonin"
+    },
+    {
+      "sourceId": 286,
+      "nameAr": "هيدروكسيزين",
+      "appId": "drug-hydroxyzine"
+    },
+    {
+      "sourceId": 287,
+      "nameAr": "ميدروكسي بروجستيرون (حقنة منع الحمل)",
+      "appId": "drug-medroxyprogesterone-contraceptive"
+    },
+    {
+      "sourceId": 288,
+      "nameAr": "نوريثيستيرون (حبوب البروجستين فقط)",
+      "appId": "drug-norethisterone-pop"
+    },
+    {
+      "sourceId": 289,
+      "nameAr": "فوليتروبين ألفا (FSH)",
+      "appId": "drug-follitropin-alfa"
+    },
+    {
+      "sourceId": 290,
+      "nameAr": "سيتروريلكس (مضاد GnRH)",
+      "appId": "drug-cetrorelix"
+    },
+    {
+      "sourceId": 291,
+      "nameAr": "إستروجين مقترن",
+      "appId": "drug-conjugated-estrogens"
+    },
+    {
+      "sourceId": 292,
+      "nameAr": "ميدروكسي بروجستيرون (للعلاج الهرموني)",
+      "appId": "drug-medroxyprogesterone-hrt"
+    },
+    {
+      "sourceId": 293,
+      "nameAr": "إيلاجوليكس",
+      "appId": "drug-elagolix"
+    },
+    {
+      "sourceId": 294,
+      "nameAr": "ميثيل إرغونوفين",
+      "appId": "drug-methylergonovine"
+    },
+    {
+      "sourceId": 295,
+      "nameAr": "تينيدازول",
+      "appId": "drug-tinidazole"
+    },
+    {
+      "sourceId": 296,
+      "nameAr": "نيستاتين مهبلي",
+      "appId": "drug-nystatin-vaginal"
+    },
+    {
+      "sourceId": 297,
+      "nameAr": "كيتورولاك",
+      "appId": "drug-ketorolac"
+    },
+    {
+      "sourceId": 298,
+      "nameAr": "حمض الميفيناميك",
+      "appId": "drug-mefenamic-acid"
+    },
+    {
+      "sourceId": 301,
+      "nameAr": "أسبرين (جرعة مسكنة)",
+      "appId": "drug-aspirin-analgesic"
+    },
+    {
+      "sourceId": 302,
+      "nameAr": "فينتانيل",
+      "appId": "drug-fentanyl"
+    },
+    {
+      "sourceId": 303,
+      "nameAr": "ميتفورمين",
+      "appId": "drug-metformin"
+    },
+    {
+      "sourceId": 304,
+      "nameAr": "جليميبيريد",
+      "appId": "drug-glimepiride"
+    },
+    {
+      "sourceId": 305,
+      "nameAr": "سيتاجليبتين",
+      "appId": "drug-sitagliptin"
+    },
+    {
+      "sourceId": 306,
+      "nameAr": "إمباغليفلوزين",
+      "appId": "drug-empagliflozin"
+    },
+    {
+      "sourceId": 307,
+      "nameAr": "ليراجلوتيد",
+      "appId": "drug-liraglutide"
+    },
+    {
+      "sourceId": 308,
+      "nameAr": "بيوجليتازون",
+      "appId": "drug-pioglitazone"
+    },
+    {
+      "sourceId": 309,
+      "nameAr": "جليكلازيد",
+      "appId": "drug-gliclazide"
+    },
+    {
+      "sourceId": 310,
+      "nameAr": "داباغليفلوزين",
+      "appId": "drug-dapagliflozin"
+    },
+    {
+      "sourceId": 311,
+      "nameAr": "نظام CHOP (كيميائي)",
+      "appId": "drug-chop"
+    },
+    {
+      "sourceId": 312,
+      "nameAr": "بيرازيناميد",
+      "appId": "drug-pyrazinamide"
+    },
+    {
+      "sourceId": 313,
+      "nameAr": "إيثامبوتول",
+      "appId": "drug-ethambutol"
+    },
+    {
+      "sourceId": 314,
+      "nameAr": "كلورهيكسيدين",
+      "appId": "drug-chlorhexidine"
+    },
+    {
+      "sourceId": 315,
+      "nameAr": "بروباميدين",
+      "appId": "drug-propamidine"
+    },
+    {
+      "sourceId": 316,
+      "nameAr": "فوسوريتيد",
+      "appId": "drug-vosoritide"
+    },
+    {
+      "sourceId": 317,
+      "nameAr": "تريامسينولون",
+      "appId": "drug-triamcinolone"
+    },
+    {
+      "sourceId": 318,
+      "nameAr": "زنك",
+      "appId": "drug-zinc-supplement"
+    },
+    {
+      "sourceId": 319,
+      "nameAr": "بيغفيسومانت",
+      "appId": "drug-pegvisomant"
+    },
+    {
+      "sourceId": 320,
+      "nameAr": "كريم فلورويوراسيل",
+      "appId": "drug-fluorouracil-cream"
+    },
+    {
+      "sourceId": 321,
+      "nameAr": "ميتوتان",
+      "appId": "drug-mitotane"
+    },
+    {
+      "sourceId": 322,
+      "nameAr": "زيدوفودين",
+      "appId": "drug-zidovudine"
+    },
+    {
+      "sourceId": 323,
+      "nameAr": "برينتوكسيماب",
+      "appId": "drug-brentuximab"
+    },
+    {
+      "sourceId": 324,
+      "nameAr": "نيتيسينون",
+      "appId": "drug-nitisinone"
+    },
+    {
+      "sourceId": 325,
+      "nameAr": "سيتيريزين",
+      "appId": "drug-cetirizine"
+    },
+    {
+      "sourceId": 326,
+      "nameAr": "باروموميسين",
+      "appId": "drug-paromomycin"
+    },
+    {
+      "sourceId": 327,
+      "nameAr": "دونوروبيسين",
+      "appId": "drug-daunorubicin"
+    },
+    {
+      "sourceId": 328,
+      "nameAr": "أزاسيتيدين",
+      "appId": "drug-azacitidine"
+    },
+    {
+      "sourceId": 329,
+      "nameAr": "فينيتوكلاكس",
+      "appId": "drug-venetoclax"
+    },
+    {
+      "sourceId": 330,
+      "nameAr": "بورتيزوميب",
+      "appId": "drug-bortezomib"
+    },
+    {
+      "sourceId": 331,
+      "nameAr": "ميتوميسين",
+      "appId": "drug-mitomycin"
+    },
+    {
+      "sourceId": 332,
+      "nameAr": "بلازما طازجة مجمدة",
+      "appId": "drug-fresh-frozen-plasma"
+    },
+    {
+      "sourceId": 333,
+      "nameAr": "موبيروسين",
+      "appId": "drug-mupirocin"
+    },
+    {
+      "sourceId": 334,
+      "nameAr": "كلوتريمازول",
+      "appId": "drug-clotrimazole"
+    },
+    {
+      "sourceId": 335,
+      "nameAr": "ليدوكايين",
+      "appId": "drug-lidocaine"
+    },
+    {
+      "sourceId": 337,
+      "nameAr": "ثلاثي أكسيد الزرنيخ",
+      "appId": "drug-arsenic-trioxide"
+    },
+    {
+      "sourceId": 338,
+      "nameAr": "ألبيندازول",
+      "appId": "drug-albendazole"
+    },
+    {
+      "sourceId": 339,
+      "nameAr": "فوريكونازول",
+      "appId": "drug-voriconazole"
+    },
+    {
+      "sourceId": 340,
+      "nameAr": "مرطب",
+      "appId": "drug-moisturizer"
+    },
+    {
+      "sourceId": 341,
+      "nameAr": "تيموزولوميد",
+      "appId": "drug-temozolomide"
+    },
+    {
+      "sourceId": 342,
+      "nameAr": "إيديبينون",
+      "appId": "drug-idebenone"
+    },
+    {
+      "sourceId": 343,
+      "nameAr": "تاكروليمس",
+      "appId": "drug-tacrolimus"
+    },
+    {
+      "sourceId": 344,
+      "nameAr": "إيبروتينيب",
+      "appId": "drug-ibrutinib"
+    },
+    {
+      "sourceId": 345,
+      "nameAr": "تاغراكسوفوسب",
+      "appId": "drug-tagraxofusp"
+    },
+    {
+      "sourceId": 346,
+      "nameAr": "كريم إريثروميسين",
+      "appId": "drug-erythromycin-cream"
+    },
+    {
+      "sourceId": 347,
+      "nameAr": "سيروليموس",
+      "appId": "drug-sirolimus"
+    },
+    {
+      "sourceId": 348,
+      "nameAr": "كلوفازيمين",
+      "appId": "drug-clofazimine"
+    },
+    {
+      "sourceId": 349,
+      "nameAr": "ثيوكبريتات الصوديوم",
+      "appId": "drug-sodium-thiosulfate"
+    },
+    {
+      "sourceId": 350,
+      "nameAr": "أكسيد الزنك",
+      "appId": "drug-zinc-oxide"
+    },
+    {
+      "sourceId": 351,
+      "nameAr": "نيستاتين",
+      "appId": "drug-nystatin"
+    },
+    {
+      "sourceId": 352,
+      "nameAr": "كارنتين",
+      "appId": "drug-carnitine"
+    },
+    {
+      "sourceId": 353,
+      "nameAr": "بينزنيدازول",
+      "appId": "drug-benznidazole"
+    },
+    {
+      "sourceId": 354,
+      "nameAr": "سيفيلامر",
+      "appId": "drug-sevelamer"
+    },
+    {
+      "sourceId": 355,
+      "nameAr": "كلورامبوسيل",
+      "appId": "drug-chlorambucil"
+    },
+    {
+      "sourceId": 356,
+      "nameAr": "جانيسيكلوفير",
+      "appId": "drug-ganciclovir"
+    },
+    {
+      "sourceId": 357,
+      "nameAr": "أمفوتيريسين",
+      "appId": "drug-amphotericin"
+    },
+    {
+      "sourceId": 358,
+      "nameAr": "نيتازوكسانيد",
+      "appId": "drug-nitazoxanide"
+    },
+    {
+      "sourceId": 359,
+      "nameAr": "كيتوكونازول",
+      "appId": "drug-ketoconazole"
+    },
+    {
+      "sourceId": 360,
+      "nameAr": "ستيبوغلوكونات الصوديوم",
+      "appId": "drug-sodium-stibogluconate"
+    },
+    {
+      "sourceId": 361,
+      "nameAr": "ديفلازاكورت",
+      "appId": "drug-deflazacort"
+    },
+    {
+      "sourceId": 362,
+      "nameAr": "أسيكلوفير",
+      "appId": "dr-acyclovir"
+    },
+    {
+      "sourceId": 363,
+      "nameAr": "ميبوليزوماب",
+      "appId": "drug-mepolizumab"
+    },
+    {
+      "sourceId": 364,
+      "nameAr": "محلول معالجة الجفاف",
+      "appId": "drug-ors"
+    },
+    {
+      "sourceId": 365,
+      "nameAr": "سلفاديازين فضي",
+      "appId": "drug-silver-sulfadiazine"
+    },
+    {
+      "sourceId": 366,
+      "nameAr": "سيرفكتانت",
+      "appId": "drug-surfactant"
+    },
+    {
+      "sourceId": 367,
+      "nameAr": "لقاح داء الكلب",
+      "appId": "drug-rabies-vaccine"
+    },
+    {
+      "sourceId": 368,
+      "nameAr": "غلوبيولين التيتانوس",
+      "appId": "drug-tetanus-ig"
+    },
+    {
+      "sourceId": 369,
+      "nameAr": "هيدروكسي يوريا",
+      "appId": "drug-hydroxyurea"
+    },
+    {
+      "sourceId": 370,
+      "nameAr": "أغالسيداز",
+      "appId": "drug-agalsidase"
+    },
+    {
+      "sourceId": 371,
+      "nameAr": "فوسفات",
+      "appId": "drug-phosphate"
+    },
+    {
+      "sourceId": 372,
+      "nameAr": "فينوكسي بنزامين",
+      "appId": "drug-phenoxybenzamine"
+    },
+    {
+      "sourceId": 373,
+      "nameAr": "إيميغلوكيراز",
+      "appId": "drug-imiglucerase"
+    },
+    {
+      "sourceId": 374,
+      "nameAr": "مغنيسيوم",
+      "appId": "drug-magnesium"
+    },
+    {
+      "sourceId": 375,
+      "nameAr": "عامل VIII",
+      "appId": "drug-factor-8"
+    },
+    {
+      "sourceId": 376,
+      "nameAr": "عامل IX",
+      "appId": "drug-factor-9"
+    },
+    {
+      "sourceId": 377,
+      "nameAr": "مثبط C1",
+      "appId": "drug-c1-inhibitor"
+    },
+    {
+      "sourceId": 378,
+      "nameAr": "فينبلاستين",
+      "appId": "drug-vinblastine"
+    },
+    {
+      "sourceId": 379,
+      "nameAr": "بيتين",
+      "appId": "drug-betaine"
+    },
+    {
+      "sourceId": 380,
+      "nameAr": "تيترابينازين",
+      "appId": "drug-tetrabenazine"
+    },
+    {
+      "sourceId": 381,
+      "nameAr": "إيكيوليزوماب",
+      "appId": "drug-eculizumab"
+    },
+    {
+      "sourceId": 382,
+      "nameAr": "كافيين",
+      "appId": "drug-caffeine"
+    },
+    {
+      "sourceId": 383,
+      "nameAr": "ديازوكسيد",
+      "appId": "drug-diazoxide"
+    },
+    {
+      "sourceId": 384,
+      "nameAr": "بينتوستاتين",
+      "appId": "drug-pentostatin"
+    },
+    {
+      "sourceId": 385,
+      "nameAr": "فيتامين K",
+      "appId": "dr-vitamin-k"
+    },
+    {
+      "sourceId": 386,
+      "nameAr": "تيربينافين",
+      "appId": "drug-terbinafine"
+    },
+    {
+      "sourceId": 387,
+      "nameAr": "كريم كيتوكونازول",
+      "appId": "drug-ketoconazole-cream"
+    },
+    {
+      "sourceId": 388,
+      "nameAr": "فيمورافينيب",
+      "appId": "drug-vemurafenib"
+    },
+    {
+      "sourceId": 389,
+      "nameAr": "كرومولين",
+      "appId": "drug-cromolyn"
+    },
+    {
+      "sourceId": 390,
+      "nameAr": "ميدوستاورين",
+      "appId": "drug-midostaurin"
+    },
+    {
+      "sourceId": 391,
+      "nameAr": "ليناليدوميد",
+      "appId": "drug-lenalidomide"
+    },
+    {
+      "sourceId": 392,
+      "nameAr": "أسيتيل سيستين",
+      "appId": "drug-acetylcysteine"
+    },
+    {
+      "sourceId": 393,
+      "nameAr": "أرجينين",
+      "appId": "drug-arginine"
+    },
+    {
+      "sourceId": 394,
+      "nameAr": "نحاس هستيدين",
+      "appId": "drug-copper-histidine"
+    },
+    {
+      "sourceId": 395,
+      "nameAr": "أفيلوماب",
+      "appId": "drug-avelumab"
+    },
+    {
+      "sourceId": 396,
+      "nameAr": "بيميتريكسيد",
+      "appId": "drug-pemetrexed"
+    },
+    {
+      "sourceId": 397,
+      "nameAr": "موغاموليزوماب",
+      "appId": "drug-mogamulizumab"
+    },
+    {
+      "sourceId": 398,
+      "nameAr": "كانثاريدين",
+      "appId": "drug-can tharidin"
+    },
+    {
+      "sourceId": 399,
+      "nameAr": "روكسوليتينيب",
+      "appId": "drug-ruxolitinib"
+    },
+    {
+      "sourceId": 400,
+      "nameAr": "تيكوفيريمات",
+      "appId": "drug-tecovirimat"
+    },
+    {
+      "sourceId": 401,
+      "nameAr": "فانديتانيب",
+      "appId": "drug-vandetanib"
+    },
+    {
+      "sourceId": 402,
+      "nameAr": "كينين",
+      "appId": "drug-quinine"
+    },
+    {
+      "sourceId": 403,
+      "nameAr": "كارفيلزوميب",
+      "appId": "drug-carfilzomib"
+    },
+    {
+      "sourceId": 404,
+      "nameAr": "بوماليدوميد",
+      "appId": "drug-pomalidomide"
+    },
+    {
+      "sourceId": 405,
+      "nameAr": "أوكسيبات الصوديوم",
+      "appId": "drug-sodium-oxybate"
+    },
+    {
+      "sourceId": 406,
+      "nameAr": "سيلوميتينيب",
+      "appId": "drug-selumetinib"
+    },
+    {
+      "sourceId": 407,
+      "nameAr": "ميغلوستات",
+      "appId": "drug-miglustat"
+    },
+    {
+      "sourceId": 408,
+      "nameAr": "كريم ميترونيدازول",
+      "appId": "drug-metronidazole-cream"
+    },
+    {
+      "sourceId": 409,
+      "nameAr": "أورسوديول",
+      "appId": "drug-ursodiol"
+    },
+    {
+      "sourceId": 410,
+      "nameAr": "بيرمثرين",
+      "appId": "drug-permethrin"
+    },
+    {
+      "sourceId": 411,
+      "nameAr": "سترات الكافيين",
+      "appId": "drug-caffeine-citrate"
+    },
+    {
+      "sourceId": 412,
+      "nameAr": "هرمون الحمل HCG",
+      "appId": "drug-hcg"
+    },
+    {
+      "sourceId": 413,
+      "nameAr": "مضاد سم الخناق",
+      "appId": "drug-diphtheria-antitoxin"
+    },
+    {
+      "sourceId": 414,
+      "nameAr": "هرمون النمو",
+      "appId": "drug-gh"
+    },
+    {
+      "sourceId": 415,
+      "nameAr": "تينوفوفير",
+      "appId": "drug-tenofovir"
+    },
+    {
+      "sourceId": 416,
+      "nameAr": "لاميفودين",
+      "appId": "drug-lamivudine"
+    },
+    {
+      "sourceId": 417,
+      "nameAr": "لارونيداز",
+      "appId": "drug-laronidase"
+    },
+    {
+      "sourceId": 418,
+      "nameAr": "أرتيميثر-لوميفانترين",
+      "appId": "drug-artemether-lumefantrine"
+    },
+    {
+      "sourceId": 419,
+      "nameAr": "مرهم إريثروميسين",
+      "appId": "drug-erythromycin-ointment"
+    },
+    {
+      "sourceId": 420,
+      "nameAr": "سابروبتيرين",
+      "appId": "drug-sapropterin"
+    },
+    {
+      "sourceId": 421,
+      "nameAr": "أكسيد النيتريك المستنشق",
+      "appId": "drug-inhaled-no"
+    },
+    {
+      "sourceId": 422,
+      "nameAr": "كالسيوم",
+      "appId": "drug-calcium"
+    },
+    {
+      "sourceId": 423,
+      "nameAr": "إستروجين",
+      "appId": "drug-estrogen"
+    },
+    {
+      "sourceId": 424,
+      "nameAr": "داكتينوميسين",
+      "appId": "drug-dactinomycin"
+    },
+    {
+      "sourceId": 425,
+      "nameAr": "تولفابتان",
+      "appId": "drug-tolvaptan"
+    },
+    {
+      "sourceId": 426,
+      "nameAr": "ألغلوكوزيداز",
+      "appId": "drug-alglucosidase"
+    },
+    {
+      "sourceId": 427,
+      "nameAr": "هيمين",
+      "appId": "drug-hemin"
+    },
+    {
+      "sourceId": 428,
+      "nameAr": "لونافارنيب",
+      "appId": "drug-lonafarnib"
+    },
+    {
+      "sourceId": 429,
+      "nameAr": "ليوبروليد",
+      "appId": "drug-leuprolide"
+    },
+    {
+      "sourceId": 430,
+      "nameAr": "بروموكريبتين",
+      "appId": "drug-bromocriptine"
+    },
+    {
+      "sourceId": 431,
+      "nameAr": "بدائل النيكوتين",
+      "appId": "drug-nicotine-replacement"
+    },
+    {
+      "sourceId": 432,
+      "nameAr": "فارينيكلين",
+      "appId": "drug-varenicline"
+    },
+    {
+      "sourceId": 433,
+      "nameAr": "سايبروهيبتادين",
+      "appId": "drug-cyproheptadine"
+    },
+    {
+      "sourceId": 434,
+      "nameAr": "فالبينازين",
+      "appId": "drug-valbenazine"
+    },
+    {
+      "sourceId": 436,
+      "nameAr": "بيرفينيدون",
+      "appId": "drug-pirfenidone"
+    },
+    {
+      "sourceId": 437,
+      "nameAr": "برازيكوانتيل",
+      "appId": "drug-praziquantel"
+    },
+    {
+      "sourceId": 438,
+      "nameAr": "نوسينيرسين",
+      "appId": "drug-nusinersen"
+    },
+    {
+      "sourceId": 439,
+      "nameAr": "سيميبليماب",
+      "appId": "drug-cemiplimab"
+    },
+    {
+      "sourceId": 440,
+      "nameAr": "أليمتوزوماب",
+      "appId": "drug-alemtuzumab"
+    },
+    {
+      "sourceId": 441,
+      "nameAr": "تيبروتوموماب",
+      "appId": "drug-teprotumumab"
+    },
+    {
+      "sourceId": 442,
+      "nameAr": "كابلاسيزوماب",
+      "appId": "drug-caplacizumab"
+    },
+    {
+      "sourceId": 443,
+      "nameAr": "بنتاميدين",
+      "appId": "drug-pentamidine"
+    },
+    {
+      "sourceId": 444,
+      "nameAr": "بنزوات الصوديوم",
+      "appId": "drug-sodium-benzoate"
+    },
+    {
+      "sourceId": 445,
+      "nameAr": "بازوبانيب",
+      "appId": "drug-pazopanib"
+    },
+    {
+      "sourceId": 446,
+      "nameAr": "أوسيلتاميفير",
+      "appId": "drug-oseltamivir"
+    },
+    {
+      "sourceId": 447,
+      "nameAr": "هرمون ACTH",
+      "appId": "drug-acth"
+    },
+    {
+      "sourceId": 448,
+      "nameAr": "محلول ملحي مفرط التوتر (3% و 23.4%)",
+      "appId": "drug-hypertonic-saline"
+    },
+    {
+      "sourceId": 449,
+      "nameAr": "ريميفنتانيل",
+      "appId": "drug-remifentanil"
+    },
+    {
+      "sourceId": 450,
+      "nameAr": "أتراكوريوم",
+      "appId": "drug-atracurium"
+    },
+    {
+      "sourceId": 451,
+      "nameAr": "تيرليبريسين",
+      "appId": "drug-terlipressin"
+    },
+    {
+      "sourceId": 452,
+      "nameAr": "ثيوبنتال",
+      "appId": "drug-thiopental"
+    },
+    {
+      "sourceId": 453,
+      "nameAr": "مستحلب دهني وريدية (للعلاج الغذائي)",
+      "appId": "drug-tpn-lipids"
+    },
+    {
+      "sourceId": 454,
+      "nameAr": "أوندانسيترون",
+      "appId": "drug-ondansetron"
+    },
+    {
+      "sourceId": 455,
+      "nameAr": "جرانيسيترون",
+      "appId": "drug-granisetron"
+    },
+    {
+      "sourceId": 456,
+      "nameAr": "ميتوكلوبراميد",
+      "appId": "drug-metoclopramide"
+    },
+    {
+      "sourceId": 457,
+      "nameAr": "دومبيريدون",
+      "appId": "drug-domperidone"
+    },
+    {
+      "sourceId": 458,
+      "nameAr": "بروكلوربيرازين",
+      "appId": "drug-prochlorperazine"
+    },
+    {
+      "sourceId": 459,
+      "nameAr": "بروميثازين",
+      "appId": "drug-promethazine"
+    },
+    {
+      "sourceId": 460,
+      "nameAr": "ديمينهيدرينات",
+      "appId": "drug-dimenhydrinate"
+    },
+    {
+      "sourceId": 461,
+      "nameAr": "ميكليزين",
+      "appId": "drug-meclizine"
+    },
+    {
+      "sourceId": 462,
+      "nameAr": "أوتيلونيوم بروميد",
+      "appId": "drug-otilonium-bromide"
+    },
+    {
+      "sourceId": 463,
+      "nameAr": "ألفيرين سترات",
+      "appId": "drug-alverine-citrate"
+    },
+    {
+      "sourceId": 464,
+      "nameAr": "زيت النعناع",
+      "appId": "drug-peppermint-oil"
+    },
+    {
+      "sourceId": 465,
+      "nameAr": "سيميثيكون",
+      "appId": "drug-simethicone"
+    },
+    {
+      "sourceId": 466,
+      "nameAr": "بروكالوبريد",
+      "appId": "drug-prucalopride"
+    },
+    {
+      "sourceId": 467,
+      "nameAr": "سيسبلاتين",
+      "appId": "drug-cisplatin"
+    },
+    {
+      "sourceId": 468,
+      "nameAr": "دوكسوروبيسين",
+      "appId": "drug-doxorubicin"
+    },
+    {
+      "sourceId": 469,
+      "nameAr": "باكليتاكسيل",
+      "appId": "drug-paclitaxel"
+    },
+    {
+      "sourceId": 470,
+      "nameAr": "دوسيتاكسيل",
+      "appId": "drug-docetaxel"
+    },
+    {
+      "sourceId": 471,
+      "nameAr": "فلورويوراسيل (5-FU)",
+      "appId": "drug-fluorouracil"
+    },
+    {
+      "sourceId": 472,
+      "nameAr": "كابيسيتابين",
+      "appId": "drug-capecitabine"
+    },
+    {
+      "sourceId": 473,
+      "nameAr": "إيتوبوسيد",
+      "appId": "drug-etoposide"
+    },
+    {
+      "sourceId": 474,
+      "nameAr": "إرينوتيكان",
+      "appId": "drug-irinotecan"
+    },
+    {
+      "sourceId": 475,
+      "nameAr": "تاموكسيفين",
+      "appId": "drug-tamoxifen"
+    },
+    {
+      "sourceId": 476,
+      "nameAr": "حمض الأزيلايك",
+      "appId": "drug-azelaic-acid"
+    },
+    {
+      "sourceId": 477,
+      "nameAr": "ديوكرافاسيتينيب",
+      "appId": "drug-deucravacitinib"
+    },
+    {
+      "sourceId": 478,
+      "nameAr": "كريسابورول",
+      "appId": "drug-crisaborole"
+    },
+    {
+      "sourceId": 479,
+      "nameAr": "نيستاتين كريم",
+      "appId": "drug-nystatin-topical"
+    },
+    {
+      "sourceId": 480,
+      "nameAr": "ميكونازول كريم",
+      "appId": "drug-miconazole"
+    },
+    {
+      "sourceId": 481,
+      "nameAr": "سيلينيوم سلفايد شامبو",
+      "appId": "drug-selenium-sulfide"
+    },
+    {
+      "sourceId": 482,
+      "nameAr": "دابسون",
+      "appId": "drug-dapsone"
+    },
+    {
+      "sourceId": 483,
+      "nameAr": "ميكوفينولات (للجلد)",
+      "appId": "drug-mycophenolate-derm"
+    },
+    {
+      "sourceId": 484,
+      "nameAr": "مونوبنزون كريم",
+      "appId": "drug-monobenzone"
+    },
+    {
+      "sourceId": 485,
+      "nameAr": "كالامين لوشن",
+      "appId": "drug-calamine-lotion"
+    },
+    {
+      "sourceId": 486,
+      "nameAr": "ليدوكايين + بريلوكايين كريم",
+      "appId": "drug-lidocaine-prilocaine"
+    },
+    {
+      "sourceId": 487,
+      "nameAr": "بنزوكايين موضعي",
+      "appId": "drug-benzocaine"
+    },
+    {
+      "sourceId": 488,
+      "nameAr": "ريتوكسيماب (للجلد)",
+      "appId": "drug-rhituximab-derm"
+    },
+    {
+      "sourceId": 489,
+      "nameAr": "تاكروليمس فموي (للجلد)",
+      "appId": "drug-tacrolimus-oral-derm"
+    },
+    {
+      "sourceId": 490,
+      "nameAr": "حمض اليورسوديوكسيكوليك (UDCA)",
+      "appId": "drug-ursodeoxycholic-acid"
+    },
+    {
+      "sourceId": 491,
+      "nameAr": "أديميتيونين (SAMe)",
+      "appId": "drug-ademetionine"
+    },
+    {
+      "sourceId": 492,
+      "nameAr": "سيليمارين (شوك الحليب)",
+      "appId": "drug-silymarin"
+    },
+    {
+      "sourceId": 493,
+      "nameAr": "أورنيثين أسبارتات",
+      "appId": "drug-ornithine-aspartate"
+    },
+    {
+      "sourceId": 494,
+      "nameAr": "كوليستيرامين",
+      "appId": "drug-cholestyramine"
+    },
+    {
+      "sourceId": 495,
+      "nameAr": "بانكريليبيز (إنزيمات البنكرياس)",
+      "appId": "drug-pancrelipase"
+    },
+    {
+      "sourceId": 496,
+      "nameAr": "أوكتريوتيد",
+      "appId": "drug-octreotide"
+    },
+    {
+      "sourceId": 497,
+      "nameAr": "ميزالامين (5-ASA)",
+      "appId": "drug-mesalamine"
+    },
+    {
+      "sourceId": 498,
+      "nameAr": "بوديسونيد (فموي)",
+      "appId": "drug-budesonide-oral"
+    },
+    {
+      "sourceId": 499,
+      "nameAr": "إنفليكسيماب",
+      "appId": "drug-infliximab"
+    },
+    {
+      "sourceId": 500,
+      "nameAr": "ليدوكايين + بريلوكايين (لسرعة القذف)",
+      "appId": "drug-lidocaine-prilocaine-pe"
+    },
+    {
+      "sourceId": 501,
+      "nameAr": "بوتاسيوم أمينوبنزوات (Potaba)",
+      "appId": "drug-potassium-aminobenzoate"
+    },
+    {
+      "sourceId": 502,
+      "nameAr": "تيوبرونين (لحصوات السيستين)",
+      "appId": "drug-tiopronin"
+    },
+    {
+      "sourceId": 503,
+      "nameAr": "محلول قلوي للبول (بيكربونات)",
+      "appId": "drug-urinary-alkalinizer"
+    },
+    {
+      "sourceId": 504,
+      "nameAr": "حمض الهيالورونيك (داخل المثانة)",
+      "appId": "drug-hyaluronic-acid-bladder"
+    },
+    {
+      "sourceId": 505,
+      "nameAr": "زولميتريبتان",
+      "appId": "drug-zolmitriptan"
+    },
+    {
+      "sourceId": 506,
+      "nameAr": "ميبيفيرين",
+      "appId": "drug-mebeverine"
+    },
+    {
+      "sourceId": 507,
+      "nameAr": "أورفينادرين",
+      "appId": "drug-orphenadrine"
+    },
+    {
+      "sourceId": 508,
+      "nameAr": "ريباجلينيد",
+      "appId": "drug-repaglinide"
+    },
+    {
+      "sourceId": 509,
+      "nameAr": "أكاربوز",
+      "appId": "drug-acarbose"
+    },
+    {
+      "sourceId": 510,
+      "nameAr": "أنسولين ديتيمير",
+      "appId": "drug-insulin-detemir"
+    },
+    {
+      "sourceId": 511,
+      "nameAr": "جلوكاجون",
+      "appId": "drug-glucagon"
+    },
+    {
+      "sourceId": 512,
+      "nameAr": "ميثيمازول",
+      "appId": "drug-methimazole"
+    },
+    {
+      "sourceId": 513,
+      "nameAr": "بيتاميثازون",
+      "appId": "drug-betamethasone"
+    },
+    {
+      "sourceId": 514,
+      "nameAr": "سوماتروبين (هرمون النمو)",
+      "appId": "drug-somatropin"
+    },
+    {
+      "sourceId": 515,
+      "nameAr": "سيناكالسيت",
+      "appId": "drug-cinacalcet"
+    },
+    {
+      "sourceId": 516,
+      "nameAr": "بيجاسبارجاز",
+      "appId": "drug-pegaspargase"
+    },
+    {
+      "sourceId": 517,
+      "nameAr": "أغوميلاتين",
+      "appId": "drug-agomelatine"
+    },
+    {
+      "sourceId": 518,
+      "nameAr": "فلوفوكسامين",
+      "appId": "drug-fluvoxamine"
+    },
+    {
+      "sourceId": 519,
+      "nameAr": "سيتالوبرام",
+      "appId": "drug-citalopram"
+    },
+    {
+      "sourceId": 520,
+      "nameAr": "أميسولبريد",
+      "appId": "drug-amisulpride"
+    },
+    {
+      "sourceId": 521,
+      "nameAr": "باليبيريدون",
+      "appId": "drug-paliperidone"
+    },
+    {
+      "sourceId": 522,
+      "nameAr": "لوراسيدون",
+      "appId": "drug-lurasidone"
+    },
+    {
+      "sourceId": 523,
+      "nameAr": "كلوربرومازين",
+      "appId": "drug-chlorpromazine"
+    },
+    {
+      "sourceId": 524,
+      "nameAr": "رازاجيلين",
+      "appId": "drug-rasagiline"
+    },
+    {
+      "sourceId": 525,
+      "nameAr": "روتيجوتين",
+      "appId": "drug-rotigotine"
+    },
+    {
+      "sourceId": 526,
+      "nameAr": "ليزديكسامفيتامين",
+      "appId": "drug-lisdexamfetamine"
+    },
+    {
+      "sourceId": 527,
+      "nameAr": "تيريفلونومايد",
+      "appId": "drug-teriflunomide"
+    },
+    {
+      "sourceId": 528,
+      "nameAr": "ناتاليزوماب",
+      "appId": "drug-natalizumab"
+    },
+    {
+      "sourceId": 529,
+      "nameAr": "إرغوتامين",
+      "appId": "drug-ergotamine"
+    },
+    {
+      "sourceId": 530,
+      "nameAr": "سيتارابين (آرا-سي)",
+      "appId": "drug-cytarabine"
+    },
+    {
+      "sourceId": 531,
+      "nameAr": "جيمسيتابين",
+      "appId": "drug-gemcitabine"
+    },
+    {
+      "sourceId": 532,
+      "nameAr": "أوكساليبلاتين",
+      "appId": "drug-oxaliplatin"
+    },
+    {
+      "sourceId": 533,
+      "nameAr": "كاربوبلاتين",
+      "appId": "drug-carboplatin"
+    },
+    {
+      "sourceId": 534,
+      "nameAr": "فينكريستين",
+      "appId": "drug-vincristine"
+    },
+    {
+      "sourceId": 535,
+      "nameAr": "بليوميسين",
+      "appId": "drug-bleomycin"
+    },
+    {
+      "sourceId": 536,
+      "nameAr": "داكاربازين",
+      "appId": "drug-dacarbazine"
+    },
+    {
+      "sourceId": 537,
+      "nameAr": "إيفوسفاميد",
+      "appId": "drug-ifosfamide"
+    },
+    {
+      "sourceId": 538,
+      "nameAr": "فورتيوكسيتين",
+      "appId": "drug-vortioxetine"
+    },
+    {
+      "sourceId": 539,
+      "nameAr": "زيبراسيدون",
+      "appId": "drug-ziprasidone"
+    },
+    {
+      "sourceId": 540,
+      "nameAr": "فلوبينتيكسول",
+      "appId": "drug-flupentixol"
+    },
+    {
+      "sourceId": 541,
+      "nameAr": "كلورديازيبوكسيد",
+      "appId": "drug-chlordiazepoxide"
+    },
+    {
+      "sourceId": 542,
+      "nameAr": "ديكستروأمفيتامين",
+      "appId": "drug-dextroamphetamine"
+    },
+    {
+      "sourceId": 543,
+      "nameAr": "غوانفاسين",
+      "appId": "drug-guanfacine"
+    },
+    {
+      "sourceId": 544,
+      "nameAr": "أبومورفين",
+      "appId": "drug-apomorphine"
+    },
+    {
+      "sourceId": 545,
+      "nameAr": "بيرامبانيل",
+      "appId": "drug-perampanel"
+    },
+    {
+      "sourceId": 546,
+      "nameAr": "بريفاراسيتام",
+      "appId": "drug-brivaracetam"
+    },
+    {
+      "sourceId": 547,
+      "nameAr": "ريميغيبانت",
+      "appId": "drug-rimegepant"
+    },
+    {
+      "sourceId": 548,
+      "nameAr": "دانترولين",
+      "appId": "drug-dantrolene"
+    },
+    {
+      "sourceId": 549,
+      "nameAr": "إيدارافون",
+      "appId": "drug-edaravone"
+    },
+    {
+      "sourceId": 550,
+      "nameAr": "محلول ملحي 0.9%",
+      "appId": "drug-normal-saline"
+    },
+    {
+      "sourceId": 551,
+      "nameAr": "رينجر لاكتات",
+      "appId": "drug-ringer-lactate"
+    },
+    {
+      "sourceId": 552,
+      "nameAr": "دكستروز 5%",
+      "appId": "drug-dextrose-5"
+    },
+    {
+      "sourceId": 553,
+      "nameAr": "بلازما-لايت",
+      "appId": "drug-plasma-lyte"
+    },
+    {
+      "sourceId": 554,
+      "nameAr": "ألبومين بشري",
+      "appId": "drug-albumin-human"
+    },
+    {
+      "sourceId": 555,
+      "nameAr": "إريثروبويتين (EPO)",
+      "appId": "drug-erythropoietin"
+    },
+    {
+      "sourceId": 556,
+      "nameAr": "غلوبيولين مناعي وريدي (IVIG)",
+      "appId": "drug-ivig"
+    },
+    {
+      "sourceId": 557,
+      "nameAr": "إلترومبوباغ",
+      "appId": "drug-eltrombopag"
+    },
+    {
+      "sourceId": 558,
+      "nameAr": "روميبلوستيم",
+      "appId": "drug-romiplostim"
+    },
+    {
+      "sourceId": 559,
+      "nameAr": "ليفوثيروكسين (T4)",
+      "appId": "drug-levothyroxine"
+    },
+    {
+      "sourceId": 560,
+      "nameAr": "ليوثيرونين (T3)",
+      "appId": "drug-liothyronine"
+    },
+    {
+      "sourceId": 561,
+      "nameAr": "كاربيمازول",
+      "appId": "drug-carbimazole"
+    },
+    {
+      "sourceId": 562,
+      "nameAr": "بروبيل ثيويوراسيل (PTU)",
+      "appId": "drug-propylthiouracil"
+    },
+    {
+      "sourceId": 563,
+      "nameAr": "يوديد البوتاسيوم",
+      "appId": "drug-potassium-iodide"
+    },
+    {
+      "sourceId": 564,
+      "nameAr": "بريدنيزولون",
+      "appId": "drug-prednisolone"
+    },
+    {
+      "sourceId": 565,
+      "nameAr": "ديكساميثازون",
+      "appId": "drug-dexamethasone"
+    },
+    {
+      "sourceId": 566,
+      "nameAr": "هيدروكورتيزون",
+      "appId": "drug-hydrocortisone"
+    },
+    {
+      "sourceId": 567,
+      "nameAr": "ميثيل بريدنيزولون",
+      "appId": "drug-methylprednisolone"
+    },
+    {
+      "sourceId": 568,
+      "nameAr": "فلودروكورتيزون",
+      "appId": "drug-fludrocortisone"
+    },
+    {
+      "sourceId": 569,
+      "nameAr": "كابرجولين",
+      "appId": "drug-cabergoline"
+    },
+    {
+      "sourceId": 570,
+      "nameAr": "ديسموبريسين",
+      "appId": "drug-desmopressin"
+    },
+    {
+      "sourceId": 571,
+      "nameAr": "فيلجراستيم (محفز الكريات)",
+      "appId": "drug-filgrastim"
+    },
+    {
+      "sourceId": 572,
+      "nameAr": "ليوكوفورين (حمض الفولينيك)",
+      "appId": "drug-leucovorin"
+    },
+    {
+      "sourceId": 573,
+      "nameAr": "ميسنا (حامي المثانة)",
+      "appId": "drug-mesna"
+    },
+    {
+      "sourceId": 574,
+      "nameAr": "أتيوليزوماب (تيسينتريك)",
+      "appId": "drug-atezolizumab"
+    },
+    {
+      "sourceId": 575,
+      "nameAr": "داراتوموماب",
+      "appId": "drug-daratumumab"
+    },
+    {
+      "sourceId": 576,
+      "nameAr": "ديكسرازوكسان (حامي القلب)",
+      "appId": "drug-dexrazoxane"
+    },
+    {
+      "sourceId": 577,
+      "nameAr": "كولاجين (مكمل)",
+      "appId": "drug-collagen"
+    },
+    {
+      "sourceId": 578,
+      "nameAr": "سبيرولينا",
+      "appId": "drug-spirulina"
+    },
+    {
+      "sourceId": 579,
+      "nameAr": "جينسنغ",
+      "appId": "drug-ginseng"
+    },
+    {
+      "sourceId": 580,
+      "nameAr": "غذاء ملكات النحل",
+      "appId": "drug-royal-jelly"
+    },
+    {
+      "sourceId": 581,
+      "nameAr": "مستخلص الشاي الأخضر",
+      "appId": "drug-green-tea-extract"
+    },
+    {
+      "sourceId": 582,
+      "nameAr": "إنوزيتول",
+      "appId": "drug-inositol"
+    },
+    {
+      "sourceId": 583,
+      "nameAr": "مستخلص بذور العنب",
+      "appId": "drug-grape-seed-extract"
+    },
+    {
+      "sourceId": 584,
+      "nameAr": "تيرازوسين",
+      "appId": "drug-terazosin"
+    },
+    {
+      "sourceId": 585,
+      "nameAr": "دوتاستيريد + تامسولوسين",
+      "appId": "drug-dutasteride-tamsulosin"
+    },
+    {
+      "sourceId": 586,
+      "nameAr": "تستوستيرون جل",
+      "appId": "drug-testosterone-gel"
+    },
+    {
+      "sourceId": 587,
+      "nameAr": "تستوستيرون أنديكانوات (حقن)",
+      "appId": "drug-testosterone-undecanoate"
+    },
+    {
+      "sourceId": 588,
+      "nameAr": "كلوميفين (للخصوبة)",
+      "appId": "drug-clomiphene"
+    },
+    {
+      "sourceId": 589,
+      "nameAr": "تادالافيل (موسع)",
+      "appId": "drug-tadalafil-bph"
+    },
+    {
+      "sourceId": 590,
+      "nameAr": "فيسوتيرودين",
+      "appId": "drug-fesoterodine"
+    },
+    {
+      "sourceId": 591,
+      "nameAr": "كلوميفين سترات (منشط إباضة)",
+      "appId": "drug-clomiphene-citrate"
+    },
+    {
+      "sourceId": 592,
+      "nameAr": "ليتروزول (منشط إباضة)",
+      "appId": "drug-letrozole-fertility"
+    },
+    {
+      "sourceId": 593,
+      "nameAr": "أوكسيتوسين (محفز الطلق)",
+      "appId": "drug-oxytocin"
+    },
+    {
+      "sourceId": 594,
+      "nameAr": "ميزوبروستول (للإجهاض/الولادة)",
+      "appId": "drug-misoprostol-obgyn"
+    },
+    {
+      "sourceId": 595,
+      "nameAr": "أتوسيبان (موقف الطلق)",
+      "appId": "drug-atosiban"
+    },
+    {
+      "sourceId": 596,
+      "nameAr": "أنسولين أسبارت",
+      "appId": "drug-insulin-aspart"
+    },
+    {
+      "sourceId": 597,
+      "nameAr": "أنسولين ليسبرو",
+      "appId": "drug-insulin-lispro"
+    },
+    {
+      "sourceId": 598,
+      "nameAr": "أنسولين عادي (ريجولار)",
+      "appId": "drug-insulin-regular"
+    },
+    {
+      "sourceId": 599,
+      "nameAr": "أنسولين NPH (متوسط المفعول)",
+      "appId": "drug-insulin-nph"
+    },
+    {
+      "sourceId": 600,
+      "nameAr": "أنسولين جلارجين",
+      "appId": "drug-insulin-glargine"
+    },
+    {
+      "sourceId": 601,
+      "nameAr": "أنسولين ديجلوديك",
+      "appId": "drug-insulin-degludec"
+    },
+    {
+      "sourceId": 602,
+      "nameAr": "تادالافيل (سياليس)",
+      "appId": "drug-tadalafil"
+    },
+    {
+      "sourceId": 603,
+      "nameAr": "فاردينافيل (ليفيترا)",
+      "appId": "drug-vardenafil"
+    },
+    {
+      "sourceId": 604,
+      "nameAr": "أفانافيل (ستيندرا)",
+      "appId": "drug-avanafil"
+    },
+    {
+      "sourceId": 605,
+      "nameAr": "دابوكستين (لسرعة القذف)",
+      "appId": "drug-dapoxetine"
+    },
+    {
+      "sourceId": 606,
+      "nameAr": "ألبروستاديل (حقن الانتصاب)",
+      "appId": "drug-alprostadil"
+    },
+    {
+      "sourceId": 607,
+      "nameAr": "فينازوبيريدين (مسكن المسالك)",
+      "appId": "drug-phenazopyridine"
+    },
+    {
+      "sourceId": 608,
+      "nameAr": "ميثينامين (مطهر بولي)",
+      "appId": "drug-methenamine"
+    },
+    {
+      "sourceId": 609,
+      "nameAr": "سترات البوتاسيوم (لحصوات الكلى)",
+      "appId": "drug-potassium-citrate"
+    },
+    {
+      "sourceId": 610,
+      "nameAr": "كولاجيناز (لانثناء القضيب)",
+      "appId": "drug-collagenase-peyronie"
+    },
+    {
+      "sourceId": 611,
+      "nameAr": "أيزوتريتينوين",
+      "appId": "drug-isotretinoin"
+    },
+    {
+      "sourceId": 612,
+      "nameAr": "أدابالين جل",
+      "appId": "drug-adapalene"
+    },
+    {
+      "sourceId": 613,
+      "nameAr": "تريتينوين كريم",
+      "appId": "drug-tretinoin"
+    },
+    {
+      "sourceId": 614,
+      "nameAr": "بنزويل بيروكسيد",
+      "appId": "drug-benzoyl-peroxide"
+    },
+    {
+      "sourceId": 615,
+      "nameAr": "أدابالين + بنزويل بيروكسيد",
+      "appId": "drug-adapalene-benzoyl"
+    },
+    {
+      "sourceId": 616,
+      "nameAr": "كليندامايسين + بنزويل بيروكسيد",
+      "appId": "drug-clindamycin-benzoyl"
+    },
+    {
+      "sourceId": 617,
+      "nameAr": "إيتراكونازول",
+      "appId": "drug-itraconazole"
+    },
+    {
+      "sourceId": 618,
+      "nameAr": "تيربينافين حبوب",
+      "appId": "drug-terbinafine-tablet"
+    },
+    {
+      "sourceId": 619,
+      "nameAr": "أسيتريتين",
+      "appId": "drug-acitretin"
+    },
+    {
+      "sourceId": 620,
+      "nameAr": "مينوكسيديل محلول",
+      "appId": "drug-minoxidil"
+    },
+    {
+      "sourceId": 621,
+      "nameAr": "هيدروكينون كريم",
+      "appId": "drug-hydroquinone"
+    },
+    {
+      "sourceId": 622,
+      "nameAr": "تاكروليمس مرهم",
+      "appId": "drug-tacrolimus-ointment"
+    },
+    {
+      "sourceId": 623,
+      "nameAr": "سالبوتامول (فنتولين)",
+      "appId": "drug-salbutamol"
+    },
+    {
+      "sourceId": 624,
+      "nameAr": "فورموتيرول",
+      "appId": "drug-formoterol"
+    },
+    {
+      "sourceId": 625,
+      "nameAr": "بوديسونيد",
+      "appId": "drug-budesonide"
+    },
+    {
+      "sourceId": 626,
+      "nameAr": "فلوتيكازون",
+      "appId": "drug-fluticasone"
+    },
+    {
+      "sourceId": 627,
+      "nameAr": "مونتيلوكاست",
+      "appId": "drug-montelukast"
+    },
+    {
+      "sourceId": 628,
+      "nameAr": "إبراتروبيوم",
+      "appId": "drug-ipratropium"
+    },
+    {
+      "sourceId": 629,
+      "nameAr": "تيوتروبيوم",
+      "appId": "drug-tiotropium"
+    },
+    {
+      "sourceId": 630,
+      "nameAr": "ثيوفيلين",
+      "appId": "drug-theophylline"
+    },
+    {
+      "sourceId": 631,
+      "nameAr": "لوبيراميد",
+      "appId": "drug-loperamide"
+    },
+    {
+      "sourceId": 632,
+      "nameAr": "راسيكادوتريل",
+      "appId": "drug-racecadotril"
+    },
+    {
+      "sourceId": 633,
+      "nameAr": "ديوسمكتيت",
+      "appId": "drug-diosmectite"
+    },
+    {
+      "sourceId": 634,
+      "nameAr": "لاكتولوز",
+      "appId": "drug-lactulose"
+    },
+    {
+      "sourceId": 635,
+      "nameAr": "بولي إيثيلين جلايكول (PEG)",
+      "appId": "drug-polyethylene-glycol"
+    },
+    {
+      "sourceId": 636,
+      "nameAr": "بيساكوديل",
+      "appId": "drug-bisacodyl"
+    },
+    {
+      "sourceId": 637,
+      "nameAr": "سينّا",
+      "appId": "drug-senna"
+    },
+    {
+      "sourceId": 638,
+      "nameAr": "هيدروكسيد المغنيسيوم (حليب المغنيسيا)",
+      "appId": "drug-magnesium-hydroxide"
+    },
+    {
+      "sourceId": 639,
+      "nameAr": "تحاميل الجليسرين",
+      "appId": "drug-glycerin-suppositories"
+    },
+    {
+      "sourceId": 640,
+      "nameAr": "قشور السيلليوم (بذور القاطونة)",
+      "appId": "drug-psyllium-husk"
+    },
+    {
+      "sourceId": 641,
+      "nameAr": "دوكوسات الصوديوم",
+      "appId": "drug-docusate-sodium"
+    },
+    {
+      "sourceId": 642,
+      "nameAr": "نيتارسوديل قطرة",
+      "appId": "drug-netarsudil"
+    },
+    {
+      "sourceId": 643,
+      "nameAr": "لاتانوبروستين بونود قطرة",
+      "appId": "drug-latanoprostene-bunod"
+    },
+    {
+      "sourceId": 644,
+      "nameAr": "ليفتيغراست قطرة",
+      "appId": "drug-lifitegrast"
+    },
+    {
+      "sourceId": 645,
+      "nameAr": "أسيتيل سيستين قطرة",
+      "appId": "drug-acetylcysteine-eye"
+    },
+    {
+      "sourceId": 646,
+      "nameAr": "ناتاميسين قطرة",
+      "appId": "drug-natamycin"
+    },
+    {
+      "sourceId": 647,
+      "nameAr": "فوريكونازول (حقن العين)",
+      "appId": "drug-voriconazole-eye"
+    },
+    {
+      "sourceId": 648,
+      "nameAr": "فيرتيبورفين",
+      "appId": "drug-verteporfin"
+    },
+    {
+      "sourceId": 650,
+      "nameAr": "حمض الهيبوكلوروس (منظف الجفن)",
+      "appId": "drug-hypochlorous-acid"
+    },
+    {
+      "sourceId": 651,
+      "nameAr": "شجرة الشاي (مناديل الجفن)",
+      "appId": "drug-tea-tree-oil"
+    },
+    {
+      "sourceId": 652,
+      "nameAr": "أوكسي ببروكايين قطرة",
+      "appId": "drug-oxybuprocaine"
+    },
+    {
+      "sourceId": 653,
+      "nameAr": "روز بنغال (صبغة للعين)",
+      "appId": "drug-rose-bengal"
+    },
+    {
+      "sourceId": 654,
+      "nameAr": "ريمسكسولون قطرة",
+      "appId": "drug-rimexolone"
+    },
+    {
+      "sourceId": 655,
+      "nameAr": "سيماجلوتايد",
+      "appId": "drug-semaglutide"
+    },
+    {
+      "sourceId": 656,
+      "nameAr": "دولاجلوتايد",
+      "appId": "drug-dulaglutide"
+    },
+    {
+      "sourceId": 657,
+      "nameAr": "تيرزيباتايد",
+      "appId": "drug-tirzepatide"
+    },
+    {
+      "sourceId": 658,
+      "nameAr": "كاناجليفلوزين",
+      "appId": "drug-canagliflozin"
+    },
+    {
+      "sourceId": 659,
+      "nameAr": "ليناجليبتين",
+      "appId": "drug-linagliptin"
+    },
+    {
+      "sourceId": 660,
+      "nameAr": "كريوبريسيبيتات (مشتق دم)",
+      "appId": "drug-cryoprecipitate"
+    },
+    {
+      "sourceId": 661,
+      "nameAr": "حبوب منع الحمل المركبة",
+      "appId": "drug-combined-oral-contraceptive"
+    },
+    {
+      "sourceId": 662,
+      "nameAr": "لولب هرموني (ليفونورجستريل)",
+      "appId": "drug-levonorgestrel-iud"
+    },
+    {
+      "sourceId": 663,
+      "nameAr": "ليفونورجستريل (حبة الصباح التالي)",
+      "appId": "drug-levonorgestrel-ec"
+    },
+    {
+      "sourceId": 664,
+      "nameAr": "أوليبريستال (منع حمل طارئ)",
+      "appId": "drug-ulipristal-ec"
+    },
+    {
+      "sourceId": 665,
+      "nameAr": "إستراديول (علاج هرموني بديل)",
+      "appId": "drug-estradiol-hrt"
+    },
+    {
+      "sourceId": 666,
+      "nameAr": "بروجستيرون ميكرونيز (طبيعي)",
+      "appId": "drug-micronized-progesterone"
+    },
+    {
+      "sourceId": 667,
+      "nameAr": "نيوميسين + بوليميكسين ب + هيدروكورتيزون (أوتوسبورين)",
+      "appId": "drug-neomycin-polymyxin-hydrocortisone-ear"
+    },
+    {
+      "sourceId": 668,
+      "nameAr": "فراميسيتين + جراميسيدين + ديكساميثازون (سوفريدكس)",
+      "appId": "drug-framycetin-gramicidin-dexamethasone"
+    },
+    {
+      "sourceId": 669,
+      "nameAr": "حمض الأسيتيك قطرة أذن",
+      "appId": "drug-acetic-acid-ear"
+    },
+    {
+      "sourceId": 670,
+      "nameAr": "سيرومول قطرة أذن (إذابة الشمع)",
+      "appId": "drug-cerumol-ear"
+    },
+    {
+      "sourceId": 671,
+      "nameAr": "أزيلاستين + فلوتيكازون بخاخ أنف",
+      "appId": "drug-azelastine-fluticasone-nasal"
+    },
+    {
+      "sourceId": 672,
+      "nameAr": "إبراتروبيوم بخاخ أنف",
+      "appId": "drug-ipratropium-nasal"
+    },
+    {
+      "sourceId": 673,
+      "nameAr": "كرومولين صوديوم بخاخ أنف",
+      "appId": "drug-sodium-cromoglycate-nasal"
+    },
+    {
+      "sourceId": 674,
+      "nameAr": "بيتاهيستين (للدوار)",
+      "appId": "drug-betahistine-ent"
+    },
+    {
+      "sourceId": 675,
+      "nameAr": "نترات الفضة (كي الأنف)",
+      "appId": "drug-silver-nitrate"
+    },
+    {
+      "sourceId": 676,
+      "nameAr": "ليدوكايين + كلورهيكسيدين غرغرة",
+      "appId": "drug-lidocaine-chlorhexidine"
+    },
+    {
+      "sourceId": 677,
+      "nameAr": "زيت شجرة الشاي (للأذن)",
+      "appId": "drug-tea-tree-oil-ent"
+    },
+    {
+      "sourceId": 678,
+      "nameAr": "ديسفينلافاكسين",
+      "appId": "drug-desvenlafaxine"
+    },
+    {
+      "sourceId": 679,
+      "nameAr": "ميلناسيبران",
+      "appId": "drug-milnacipran"
+    },
+    {
+      "sourceId": 680,
+      "nameAr": "دوكسيبين",
+      "appId": "drug-doxepin"
+    },
+    {
+      "sourceId": 681,
+      "nameAr": "إسكيتامين",
+      "appId": "drug-esketamine"
+    },
+    {
+      "sourceId": 682,
+      "nameAr": "فينيلزين",
+      "appId": "drug-phenelzine"
+    },
+    {
+      "sourceId": 683,
+      "nameAr": "أوكسازيبام",
+      "appId": "drug-oxazepam"
+    },
+    {
+      "sourceId": 684,
+      "nameAr": "تيمازيبام",
+      "appId": "drug-temazepam"
+    },
+    {
+      "sourceId": 685,
+      "nameAr": "كلورازيبات",
+      "appId": "drug-clorazepate"
+    },
+    {
+      "sourceId": 686,
+      "nameAr": "ميلوكسيكام",
+      "appId": "drug-meloxicam"
+    },
+    {
+      "sourceId": 687,
+      "nameAr": "بيروكسيكام",
+      "appId": "drug-piroxicam"
+    },
+    {
+      "sourceId": 688,
+      "nameAr": "إيتوريكوكسيب",
+      "appId": "drug-etoricoxib"
+    },
+    {
+      "sourceId": 689,
+      "nameAr": "ميتاميزول (ديبيرون)",
+      "appId": "drug-metamizole"
+    },
+    {
+      "sourceId": 690,
+      "nameAr": "أوكسيكودون",
+      "appId": "drug-oxycodone"
+    },
+    {
+      "sourceId": 691,
+      "nameAr": "بيثيدين (ميبيريدين)",
+      "appId": "drug-pethidine"
+    },
+    {
+      "sourceId": 692,
+      "nameAr": "بوبرينورفين",
+      "appId": "drug-buprenorphine"
+    },
+    {
+      "sourceId": 693,
+      "nameAr": "جابابنتين",
+      "appId": "drug-gabapentin"
+    },
+    {
+      "sourceId": 694,
+      "nameAr": "ثيوكولشيكوسيد",
+      "appId": "drug-thiocolchicoside"
+    },
+    {
+      "sourceId": 695,
+      "nameAr": "سيكلوبنزابرين",
+      "appId": "drug-cyclobenzaprine"
+    },
+    {
+      "sourceId": 696,
+      "nameAr": "ديكلوفيناك جل موضعي",
+      "appId": "drug-diclofenac-gel"
+    },
+    {
+      "sourceId": 697,
+      "nameAr": "لصقات ليدوكايين",
+      "appId": "drug-lidocaine-patch"
+    },
+    {
+      "sourceId": 698,
+      "nameAr": "بنسلين ج",
+      "appId": "drug-penicillin-g"
+    },
+    {
+      "sourceId": 699,
+      "nameAr": "بنسلين V",
+      "appId": "drug-penicillin-v"
+    },
+    {
+      "sourceId": 700,
+      "nameAr": "بنسلين بنزاثين طويل المفعول",
+      "appId": "drug-benzathine-penicillin"
+    },
+    {
+      "sourceId": 701,
+      "nameAr": "أمبيسيلين",
+      "appId": "drug-ampicillin"
+    },
+    {
+      "sourceId": 702,
+      "nameAr": "بيبراسيلين-تازوباكتام",
+      "appId": "drug-piperacillin-tazobactam"
+    },
+    {
+      "sourceId": 703,
+      "nameAr": "كلوكساسيلين",
+      "appId": "drug-cloxacillin"
+    },
+    {
+      "sourceId": 704,
+      "nameAr": "فلوكلوكساسيلين",
+      "appId": "drug-flucloxacillin"
+    },
+    {
+      "sourceId": 705,
+      "nameAr": "ميروبينيم",
+      "appId": "drug-meropenem"
+    },
+    {
+      "sourceId": 706,
+      "nameAr": "إيرتابينيم",
+      "appId": "drug-ertapenem"
+    },
+    {
+      "sourceId": 707,
+      "nameAr": "أمبيسيلين-سولباكتام",
+      "appId": "drug-ampicillin-sulbactam"
+    },
+    {
+      "sourceId": 708,
+      "nameAr": "إريثروميسين (فموي / وريدي / جل / مرهم عين)",
+      "appId": "drug-erythromycin"
+    },
+    {
+      "sourceId": 709,
+      "nameAr": "فيداكسوميسين",
+      "appId": "drug-fidaxomicin"
+    },
+    {
+      "sourceId": 710,
+      "nameAr": "موكسيفلوكساسين",
+      "appId": "drug-moxifloxacin"
+    },
+    {
+      "sourceId": 711,
+      "nameAr": "أوفلوكساسين",
+      "appId": "drug-ofloxacin"
+    },
+    {
+      "sourceId": 712,
+      "nameAr": "تتراسيكلين",
+      "appId": "drug-tetracycline"
+    },
+    {
+      "sourceId": 713,
+      "nameAr": "مينوسيكلين",
+      "appId": "drug-minocycline"
+    },
+    {
+      "sourceId": 714,
+      "nameAr": "تيجيسيكلين",
+      "appId": "drug-tigecycline"
+    },
+    {
+      "sourceId": 715,
+      "nameAr": "إيكسيكيزوماب",
+      "appId": "drug-ixekizumab"
+    },
+    {
+      "sourceId": 716,
+      "nameAr": "جوسيلكوماب",
+      "appId": "drug-guselkumab"
+    },
+    {
+      "sourceId": 717,
+      "nameAr": "ريزانكيزوماب",
+      "appId": "drug-risankizumab"
+    },
+    {
+      "sourceId": 718,
+      "nameAr": "فيلجوتينيب",
+      "appId": "drug-filgotinib"
+    },
+    {
+      "sourceId": 719,
+      "nameAr": "برودالوماب",
+      "appId": "drug-brodalumab"
+    },
+    {
+      "sourceId": 720,
+      "nameAr": "سترونشيوم رينيلات",
+      "appId": "drug-strontium-ranelate"
+    },
+    {
+      "sourceId": 721,
+      "nameAr": "أسيميتاسين",
+      "appId": "drug-acemetacin"
+    },
+    {
+      "sourceId": 722,
+      "nameAr": "حمض التيابروفينيك",
+      "appId": "drug-tiaprofenic-acid"
+    },
+    {
+      "sourceId": 723,
+      "nameAr": "ديفلونيسال",
+      "appId": "drug-diflunisal"
+    },
+    {
+      "sourceId": 724,
+      "nameAr": "كابسيسين كريم",
+      "appId": "drug-capsaicin"
+    },
+    {
+      "sourceId": 725,
+      "nameAr": "بيروكسيكام جل",
+      "appId": "drug-piroxicam-gel"
+    },
+    {
+      "sourceId": 726,
+      "nameAr": "بنسيلامين",
+      "appId": "drug-penicillamine"
+    },
+    {
+      "sourceId": 727,
+      "nameAr": "دايدروجيستيرون (دوفاستون)",
+      "appId": "drug-dydrogesterone"
+    },
+    {
+      "sourceId": 728,
+      "nameAr": "دوكسيلامين + بيريدوكسين (للغثيان)",
+      "appId": "drug-doxylamine-pyridoxine"
+    },
+    {
+      "sourceId": 729,
+      "nameAr": "كاربيتوسين",
+      "appId": "drug-carbetocin"
+    },
+    {
+      "sourceId": 730,
+      "nameAr": "غلوبيولين مناعي مضاد لـ D",
+      "appId": "drug-anti-d-immunoglobulin"
+    },
+    {
+      "sourceId": 731,
+      "nameAr": "جانيريليكس (مضاد GnRH)",
+      "appId": "drug-ganirelix"
+    },
+    {
+      "sourceId": 732,
+      "nameAr": "بروجستيرون جل مهبلي",
+      "appId": "drug-progesterone-gel"
+    },
+    {
+      "sourceId": 733,
+      "nameAr": "سيميثيكون (للغازات بعد الولادة)",
+      "appId": "drug-dimethicone-obgyn"
+    },
+    {
+      "sourceId": 734,
+      "nameAr": "راسبوريكاز",
+      "appId": "drug-rasburicase"
+    },
+    {
+      "sourceId": 735,
+      "nameAr": "أورانوفين (أملاح الذهب)",
+      "appId": "drug-auranofin"
+    },
+    {
+      "sourceId": 736,
+      "nameAr": "صوديوم أوروثيومالات (ذهب حقن)",
+      "appId": "drug-sodium-aurothiomalate"
+    },
+    {
+      "sourceId": 737,
+      "nameAr": "بيميكيزوماب",
+      "appId": "drug-bimekizumab"
+    },
+    {
+      "sourceId": 738,
+      "nameAr": "تيلدراكيزوماب",
+      "appId": "drug-tildrakizumab"
+    },
+    {
+      "sourceId": 739,
+      "nameAr": "كبريتات الكينين",
+      "appId": "drug-quinine-sulfate"
+    },
+    {
+      "sourceId": 740,
+      "nameAr": "ناندرولون (ستيرويد ابتنائي)",
+      "appId": "drug-nandrolone"
+    },
+    {
+      "sourceId": 741,
+      "nameAr": "ديكلوفيناك + فيتامين ب1، ب6، ب12",
+      "appId": "drug-diclofenac-vitb"
+    },
+    {
+      "sourceId": 742,
+      "nameAr": "سيراتيوبيبتيداز (إنزيم)",
+      "appId": "drug-serratiopeptidase"
+    },
+    {
+      "sourceId": 743,
+      "nameAr": "ميثيل سلفونيل ميثان (MSM)",
+      "appId": "drug-methylsulfonylmethane"
+    },
+    {
+      "sourceId": 744,
+      "nameAr": "باميدرونات",
+      "appId": "drug-pamidronate"
+    },
+    {
+      "sourceId": 745,
+      "nameAr": "أبالوباراتايد",
+      "appId": "drug-abaloparatide"
+    },
+    {
+      "sourceId": 746,
+      "nameAr": "أناكينرا",
+      "appId": "drug-anakinra"
+    },
+    {
+      "sourceId": 747,
+      "nameAr": "كاناكينوماب",
+      "appId": "drug-canakinumab"
+    },
+    {
+      "sourceId": 748,
+      "nameAr": "ساريلوماب",
+      "appId": "drug-sarilumab"
+    },
+    {
+      "sourceId": 749,
+      "nameAr": "أوستيكينوماب",
+      "appId": "drug-ustekinumab"
+    },
+    {
+      "sourceId": 750,
+      "nameAr": "سيكلوسبورين",
+      "appId": "drug-cyclosporine"
+    },
+    {
+      "sourceId": 751,
+      "nameAr": "بيجلوتيكاز",
+      "appId": "drug-pegloticase"
+    },
+    {
+      "sourceId": 752,
+      "nameAr": "ليسنيوراد",
+      "appId": "drug-lesinurad"
+    },
+    {
+      "sourceId": 753,
+      "nameAr": "أفوكادو وفول الصويا (ASU)",
+      "appId": "drug-avocado-soybean"
+    },
+    {
+      "sourceId": 754,
+      "nameAr": "كالسيتريول (فيتامين د النشط)",
+      "appId": "drug-calcitriol"
+    },
+    {
+      "sourceId": 755,
+      "nameAr": "بازيدوكسيفين",
+      "appId": "drug-bazedoxifene"
+    },
+    {
+      "sourceId": 756,
+      "nameAr": "سكروز الحديد (وريدي)",
+      "appId": "drug-iron-sucrose"
+    },
+    {
+      "sourceId": 757,
+      "nameAr": "كربونات الكالسيوم",
+      "appId": "drug-calcium-carbonate"
+    },
+    {
+      "sourceId": 758,
+      "nameAr": "سلفات الزنك",
+      "appId": "drug-zinc-sulfate"
+    },
+    {
+      "sourceId": 759,
+      "nameAr": "أكسيد المغنيسيوم",
+      "appId": "drug-magnesium-oxide"
+    },
+    {
+      "sourceId": 760,
+      "nameAr": "كلوريد البوتاسيوم",
+      "appId": "drug-potassium-chloride"
+    },
+    {
+      "sourceId": 761,
+      "nameAr": "أوميغا 3 (زيت السمك)",
+      "appId": "drug-omega-3"
+    },
+    {
+      "sourceId": 762,
+      "nameAr": "كو إنزيم Q10",
+      "appId": "drug-coenzyme-q10"
+    },
+    {
+      "sourceId": 763,
+      "nameAr": "إل-كارنتين",
+      "appId": "drug-l-carnitine"
+    },
+    {
+      "sourceId": 764,
+      "nameAr": "سيلينيوم",
+      "appId": "drug-selenium"
+    },
+    {
+      "sourceId": 765,
+      "nameAr": "دكستروز (جلوكوز)",
+      "appId": "drug-dextrose"
+    },
+    {
+      "sourceId": 766,
+      "nameAr": "فيتامين ك (للطوارئ)",
+      "appId": "drug-vitamin-k-emergency"
+    },
+    {
+      "sourceId": 767,
+      "nameAr": "أسيتيل سيستين (ترياق الباراسيتامول)",
+      "appId": "drug-n-acetylcysteine"
+    },
+    {
+      "sourceId": 768,
+      "nameAr": "فوميبيزول",
+      "appId": "drug-fomepizole"
+    },
+    {
+      "sourceId": 769,
+      "nameAr": "أناستروزول",
+      "appId": "drug-anastrozole"
+    },
+    {
+      "sourceId": 770,
+      "nameAr": "ليتروزول (للأورام)",
+      "appId": "drug-letrozole-onc"
+    },
+    {
+      "sourceId": 771,
+      "nameAr": "بيكالوتاميد",
+      "appId": "drug-bicalutamide"
+    },
+    {
+      "sourceId": 772,
+      "nameAr": "أبيراتيرون",
+      "appId": "drug-abiraterone"
+    },
+    {
+      "sourceId": 773,
+      "nameAr": "إنزالوتاميد",
+      "appId": "drug-enzalutamide"
+    },
+    {
+      "sourceId": 774,
+      "nameAr": "سيتوكسيماب",
+      "appId": "drug-cetuximab"
+    },
+    {
+      "sourceId": 775,
+      "nameAr": "أوسيميرتينيب",
+      "appId": "drug-osimertinib"
+    },
+    {
+      "sourceId": 776,
+      "nameAr": "لاباتينيب",
+      "appId": "drug-lapatinib"
+    },
+    {
+      "sourceId": 777,
+      "nameAr": "تروسبيوم",
+      "appId": "drug-trospium"
+    },
+    {
+      "sourceId": 778,
+      "nameAr": "داي ميثيل سلفوكسيد (DMSO)",
+      "appId": "drug-dimethlysulfoxide"
+    },
+    {
+      "sourceId": 779,
+      "nameAr": "بابافيرين (حقن القضيب)",
+      "appId": "drug-papaverine-injection"
+    },
+    {
+      "sourceId": 780,
+      "nameAr": "فلافوكسات",
+      "appId": "drug-flavoxate"
+    },
+    {
+      "sourceId": 781,
+      "nameAr": "داريفيناسين",
+      "appId": "drug-fesoterodine-oab"
+    },
+    {
+      "sourceId": 782,
+      "nameAr": "إيفرمكتين كريم (للوردية)",
+      "appId": "drug-ivermectin-topical"
+    },
+    {
+      "sourceId": 783,
+      "nameAr": "ميترونيدازول جل",
+      "appId": "drug-metronidazole-topical"
+    },
+    {
+      "sourceId": 784,
+      "nameAr": "بريموبيدين جل",
+      "appId": "drug-brimonidine-gel"
+    },
+    {
+      "sourceId": 785,
+      "nameAr": "روكسوليتينيب كريم",
+      "appId": "drug-ruxolitinib-cream"
+    },
+    {
+      "sourceId": 786,
+      "nameAr": "أمورولفين طلاء أظافر",
+      "appId": "drug-amorolfine"
+    },
+    {
+      "sourceId": 787,
+      "nameAr": "سيكلوبيروكس طلاء أظافر",
+      "appId": "drug-ciclopirox"
+    },
+    {
+      "sourceId": 788,
+      "nameAr": "مالاثيون محلول",
+      "appId": "drug-malathion"
+    },
+    {
+      "sourceId": 789,
+      "nameAr": "كروتاميتون كريم",
+      "appId": "drug-crotamiton"
+    },
+    {
+      "sourceId": 790,
+      "nameAr": "أسيكلوفير كريم",
+      "appId": "drug-acyclovir-cream"
+    },
+    {
+      "sourceId": 791,
+      "nameAr": "كلوريد الألومنيوم",
+      "appId": "drug-aluminum-chloride"
+    },
+    {
+      "sourceId": 792,
+      "nameAr": "روباتادين",
+      "appId": "drug-rupatadine"
+    },
+    {
+      "sourceId": 793,
+      "nameAr": "ديسونيد كريم",
+      "appId": "drug-desonide-cream"
+    },
+    {
+      "sourceId": 794,
+      "nameAr": "هالوبيتاسول كريم",
+      "appId": "drug-halobetasol-cream"
+    },
+    {
+      "sourceId": 795,
+      "nameAr": "تازاروتين جل",
+      "appId": "drug-tazarotene"
+    },
+    {
+      "sourceId": 796,
+      "nameAr": "بودوفيلوتوكسين محلول",
+      "appId": "drug-podophyllotoxin"
+    },
+    {
+      "sourceId": 797,
+      "nameAr": "دوكسيبين كريم",
+      "appId": "drug-doxepin-cream"
+    },
+    {
+      "sourceId": 798,
+      "nameAr": "سيبروتيرون أسيتات (لحب الشباب)",
+      "appId": "drug-cyproterone-acne"
+    },
+    {
+      "sourceId": 799,
+      "nameAr": "فيسموديجيب",
+      "appId": "drug-vismodegib"
+    },
+    {
+      "sourceId": 800,
+      "nameAr": "ليفودوبا-بينسيرازيد",
+      "appId": "drug-levodopa-benserazide"
+    },
+    {
+      "sourceId": 801,
+      "nameAr": "سافيناميد",
+      "appId": "drug-safinamide"
+    },
+    {
+      "sourceId": 802,
+      "nameAr": "تولكابون",
+      "appId": "drug-tolcapone"
+    },
+    {
+      "sourceId": 803,
+      "nameAr": "ميانسيرين",
+      "appId": "drug-mianserin"
+    },
+    {
+      "sourceId": 804,
+      "nameAr": "ألموتريبتان",
+      "appId": "drug-almotriptan"
+    },
+    {
+      "sourceId": 805,
+      "nameAr": "فروفاتريبتان",
+      "appId": "drug-frovatriptan"
+    },
+    {
+      "sourceId": 806,
+      "nameAr": "ستيريبنيتول",
+      "appId": "drug-stiripentol"
+    },
+    {
+      "sourceId": 807,
+      "nameAr": "جينكو بيلوبا",
+      "appId": "drug-ginkgo-biloba"
+    },
+    {
+      "sourceId": 808,
+      "nameAr": "بريدنيزون فموي (للجلد)",
+      "appId": "drug-prednisone-oral"
+    },
+    {
+      "sourceId": 809,
+      "nameAr": "فلوكونازول فموي (موسع)",
+      "appId": "drug-fluconazole-oral"
+    },
+    {
+      "sourceId": 810,
+      "nameAr": "بوساكونازول",
+      "appId": "drug-posaconazole"
+    },
+    {
+      "sourceId": 811,
+      "nameAr": "جريزيوفولفين فائق الدقة",
+      "appId": "drug-griseofulvin-ultra"
+    },
+    {
+      "sourceId": 812,
+      "nameAr": "أسيكلوفير وريدي",
+      "appId": "drug-acyclovir-iv"
+    },
+    {
+      "sourceId": 813,
+      "nameAr": "بيكساروتين",
+      "appId": "drug-bexarotene"
+    },
+    {
+      "sourceId": 814,
+      "nameAr": "كلوبيتاسول شامبو",
+      "appId": "drug-clobetasol-shampoo"
+    },
+    {
+      "sourceId": 815,
+      "nameAr": "حمض الساليسيليك شامبو",
+      "appId": "drug-salicylic-acid-shampoo"
+    },
+    {
+      "sourceId": 816,
+      "nameAr": "قطران الفحم",
+      "appId": "drug-coal-tar"
+    },
+    {
+      "sourceId": 817,
+      "nameAr": "أنثرالين",
+      "appId": "drug-anthralin"
+    },
+    {
+      "sourceId": 818,
+      "nameAr": "ديثرانول (مرهم)",
+      "appId": "drug-dithranol"
+    },
+    {
+      "sourceId": 819,
+      "nameAr": "ميثوكسالين فموي (PUVA)",
+      "appId": "drug-methoxsalen-oral"
+    },
+    {
+      "sourceId": 820,
+      "nameAr": "تريامسينولون حقن (للجلد)",
+      "appId": "drug-triamcinolone-injection"
+    },
+    {
+      "sourceId": 821,
+      "nameAr": "بليوميسين حقن (للثآليل)",
+      "appId": "drug-bleomycin-injection"
+    },
+    {
+      "sourceId": 822,
+      "nameAr": "سوجاماديكس (عكس الشلل)",
+      "appId": "drug-sugammadex"
+    },
+    {
+      "sourceId": 823,
+      "nameAr": "ترياق الديجوكسين (DigiFab)",
+      "appId": "drug-digoxin-immune-fab"
+    },
+    {
+      "sourceId": 824,
+      "nameAr": "سوكيمر (DMSA) للرصاص",
+      "appId": "drug-succimer"
+    },
+    {
+      "sourceId": 825,
+      "nameAr": "إيثانول (ترياق الميثانول)",
+      "appId": "drug-ethanol-antidote"
+    },
+    {
+      "sourceId": 826,
+      "nameAr": "مضاد سم الأفاعي",
+      "appId": "drug-snake-antivenom"
+    },
+    {
+      "sourceId": 827,
+      "nameAr": "مضاد سم العقارب",
+      "appId": "drug-scorpion-antivenom"
+    },
+    {
+      "sourceId": 828,
+      "nameAr": "ميثوتريكسات",
+      "appId": "drug-methotrexate"
+    },
+    {
+      "sourceId": 829,
+      "nameAr": "هيدروكسي كلوروكين",
+      "appId": "drug-hydroxychloroquine"
+    },
+    {
+      "sourceId": 830,
+      "nameAr": "ليفلونومايد",
+      "appId": "drug-leflunomide"
+    },
+    {
+      "sourceId": 831,
+      "nameAr": "إيتانرسبت",
+      "appId": "drug-etanercept"
+    },
+    {
+      "sourceId": 832,
+      "nameAr": "أليندرونات",
+      "appId": "drug-alendronate"
+    },
+    {
+      "sourceId": 833,
+      "nameAr": "حمض الزوليدرونيك",
+      "appId": "drug-zoledronic-acid"
+    },
+    {
+      "sourceId": 834,
+      "nameAr": "دينوسوماب",
+      "appId": "drug-denosumab"
+    },
+    {
+      "sourceId": 835,
+      "nameAr": "تيريباراتايد",
+      "appId": "drug-teriparatide"
+    },
+    {
+      "sourceId": 836,
+      "nameAr": "رالوكسيفين",
+      "appId": "drug-raloxifene"
+    },
+    {
+      "sourceId": 837,
+      "nameAr": "كالسيوم + فيتامين د3",
+      "appId": "drug-calcium-vitd"
+    },
+    {
+      "sourceId": 838,
+      "nameAr": "جلوكوزامين + كوندرويتين",
+      "appId": "drug-glucosamine-chondroitin"
+    },
+    {
+      "sourceId": 839,
+      "nameAr": "ترامادول + باراسيتامول",
+      "appId": "drug-tramadol-paracetamol"
+    },
+    {
+      "sourceId": 840,
+      "nameAr": "بيماتوبروست قطرة",
+      "appId": "drug-bimatoprost"
+    },
+    {
+      "sourceId": 841,
+      "nameAr": "ترافوبروست قطرة",
+      "appId": "drug-travoprost"
+    },
+    {
+      "sourceId": 842,
+      "nameAr": "بيتاكسولول قطرة",
+      "appId": "drug-betaxolol"
+    },
+    {
+      "sourceId": 843,
+      "nameAr": "برينزولاميد قطرة",
+      "appId": "drug-brinzolamide"
+    },
+    {
+      "sourceId": 844,
+      "nameAr": "لوتيبريدنول قطرة",
+      "appId": "drug-loteprednol"
+    },
+    {
+      "sourceId": 845,
+      "nameAr": "فلوروميثولون قطرة (FML)",
+      "appId": "drug-fluorometholone"
+    },
+    {
+      "sourceId": 846,
+      "nameAr": "ديفلوبريدنيت قطرة",
+      "appId": "drug-difluprednate"
+    },
+    {
+      "sourceId": 847,
+      "nameAr": "تريفلوريدين قطرة",
+      "appId": "drug-trifluridine"
+    },
+    {
+      "sourceId": 848,
+      "nameAr": "كرومولين قطرة",
+      "appId": "drug-cromolyn-eye"
+    },
+    {
+      "sourceId": 849,
+      "nameAr": "لودوكساميد قطرة",
+      "appId": "drug-lodoxamide"
+    },
+    {
+      "sourceId": 850,
+      "nameAr": "نيبافيناك قطرة",
+      "appId": "drug-nepafenac"
+    },
+    {
+      "sourceId": 851,
+      "nameAr": "برومفيناك قطرة",
+      "appId": "drug-bromfenac"
+    },
+    {
+      "sourceId": 852,
+      "nameAr": "بروباراكايين قطرة",
+      "appId": "drug-proparacaine"
+    },
+    {
+      "sourceId": 853,
+      "nameAr": "دانازول",
+      "appId": "drug-danazol"
+    },
+    {
+      "sourceId": 854,
+      "nameAr": "ديينوجست",
+      "appId": "drug-dienogest"
+    },
+    {
+      "sourceId": 855,
+      "nameAr": "أوليبريستال (للأورام الليفية)",
+      "appId": "drug-ulipristal-fibroids"
+    },
+    {
+      "sourceId": 856,
+      "nameAr": "كليندامايسين مهبلي",
+      "appId": "drug-clindamycin-vaginal"
+    },
+    {
+      "sourceId": 857,
+      "nameAr": "إيتونوجستريل غرسة تحت الجلد",
+      "appId": "drug-etonogestrel-implant"
+    },
+    {
+      "sourceId": 858,
+      "nameAr": "حلقة منع الحمل المهبلية",
+      "appId": "drug-contraceptive-vaginal-ring"
+    },
+    {
+      "sourceId": 859,
+      "nameAr": "لاصقة منع الحمل",
+      "appId": "drug-contraceptive-patch"
+    },
+    {
+      "sourceId": 860,
+      "nameAr": "كوريوجونادوتروبين ألفا (hCG)",
+      "appId": "drug-choriogonadotropin-alfa"
+    },
+    {
+      "sourceId": 861,
+      "nameAr": "مينوتروبين (hMG)",
+      "appId": "drug-menotropin"
+    },
+    {
+      "sourceId": 862,
+      "nameAr": "أوسبيميفين",
+      "appId": "drug-ospemifene"
+    },
+    {
+      "sourceId": 863,
+      "nameAr": "براستيرون (DHEA مهبلي)",
+      "appId": "drug-prasterone"
+    },
+    {
+      "sourceId": 864,
+      "nameAr": "حمض البوريك المهبلي",
+      "appId": "drug-boric-acid-vaginal"
+    },
+    {
+      "sourceId": 865,
+      "nameAr": "لينزاجوليكس",
+      "appId": "drug-linzagolix"
+    },
+    {
+      "sourceId": 866,
+      "nameAr": "ليكانيماب",
+      "appId": "drug-lecanemab"
+    },
+    {
+      "sourceId": 867,
+      "nameAr": "كلادريبين",
+      "appId": "drug-cladribine"
+    },
+    {
+      "sourceId": 868,
+      "nameAr": "سيبونيمود",
+      "appId": "drug-siponimod"
+    },
+    {
+      "sourceId": 869,
+      "nameAr": "أوفاتوموماب",
+      "appId": "drug-ofatumumab"
+    },
+    {
+      "sourceId": 870,
+      "nameAr": "كلوبازام",
+      "appId": "drug-clobazam"
+    },
+    {
+      "sourceId": 871,
+      "nameAr": "روفيناميد",
+      "appId": "drug-rufinamide"
+    },
+    {
+      "sourceId": 872,
+      "nameAr": "بريكسبيبرازول",
+      "appId": "drug-brexpiprazole"
+    },
+    {
+      "sourceId": 873,
+      "nameAr": "كاربرازين",
+      "appId": "drug-cariprazine"
+    },
+    {
+      "sourceId": 874,
+      "nameAr": "الغلوبولين المناعي الوريدي",
+      "appId": "dr-ivig"
+    },
+    {
+      "sourceId": 875,
+      "nameAr": "السرفكتانت",
+      "appId": "dr-surfactant"
+    },
+    {
+      "sourceId": 876,
+      "nameAr": "حمض اليورسوديوكسيكوليك",
+      "appId": "dr-ursodeoxycholic"
+    },
+    {
+      "sourceId": 877,
+      "nameAr": "ميثيلفينيديت",
+      "appId": "drug-methylphenidate"
+    },
+    {
+      "sourceId": 878,
+      "nameAr": "كاريسوبرودول + باراسيتامول + كافيين",
+      "appId": "drug-carisoprodol-paracetamol-caffeine"
+    },
+    {
+      "sourceId": 879,
+      "nameAr": "إبيريسون",
+      "appId": "drug-eperisone"
+    },
+    {
+      "sourceId": 880,
+      "nameAr": "دياسيرين",
+      "appId": "drug-diacerein"
+    },
+    {
+      "sourceId": 881,
+      "nameAr": "توفاسيتينيب",
+      "appId": "drug-tofacitinib"
+    },
+    {
+      "sourceId": 882,
+      "nameAr": "سيكوكينوماب",
+      "appId": "drug-secukinumab"
+    },
+    {
+      "sourceId": 883,
+      "nameAr": "أبريميلاست",
+      "appId": "drug-apremilast"
+    },
+    {
+      "sourceId": 884,
+      "nameAr": "ريزيدرونات",
+      "appId": "drug-risedronate"
+    },
+    {
+      "sourceId": 885,
+      "nameAr": "ديكلوفيناك + باراسيتامول",
+      "appId": "drug-diclofenac-paracetamol"
+    },
+    {
+      "sourceId": 886,
+      "nameAr": "كيتوبروفين جل",
+      "appId": "drug-ketoprofen-gel"
+    },
+    {
+      "sourceId": 887,
+      "nameAr": "ديكلوفيناك حقن",
+      "appId": "drug-diclofenac-injection"
+    },
+    {
+      "sourceId": 888,
+      "nameAr": "كيمورال (إنزيمات)",
+      "appId": "drug-chymoral"
+    },
+    {
+      "sourceId": 889,
+      "nameAr": "سولينداك",
+      "appId": "drug-sulindac"
+    },
+    {
+      "sourceId": 890,
+      "nameAr": "ميلوكسيكام + باراسيتامول",
+      "appId": "drug-meloxicam-paracetamol"
+    },
+    {
+      "sourceId": 891,
+      "nameAr": "ميثيل ساليسيلات + منتول",
+      "appId": "drug-methyl-salicylate-menthol"
+    },
+    {
+      "sourceId": 892,
+      "nameAr": "فيبوكسوستات (موسع)",
+      "appId": "drug-febuxostat-gout"
+    },
+    {
+      "sourceId": 893,
+      "nameAr": "سيناريزين",
+      "appId": "drug-cinnarizine"
+    },
+    {
+      "sourceId": 894,
+      "nameAr": "فلوناريزين",
+      "appId": "drug-flunarizine"
+    },
+    {
+      "sourceId": 895,
+      "nameAr": "بيزوتيفين",
+      "appId": "drug-pizotifen"
+    },
+    {
+      "sourceId": 896,
+      "nameAr": "تيمولول",
+      "appId": "drug-timolol"
+    },
+    {
+      "sourceId": 897,
+      "nameAr": "إرينوماب",
+      "appId": "drug-erenumab"
+    },
+    {
+      "sourceId": 898,
+      "nameAr": "نيموديبين",
+      "appId": "drug-nimodipine"
+    },
+    {
+      "sourceId": 899,
+      "nameAr": "بيريدوستيجمين",
+      "appId": "drug-pyridostigmine"
+    },
+    {
+      "sourceId": 900,
+      "nameAr": "ريلوزول",
+      "appId": "drug-riluzole"
+    },
+    {
+      "sourceId": 901,
+      "nameAr": "حمض الثيوكتيك (ألفا ليبويك)",
+      "appId": "drug-thioctic-acid"
+    },
+    {
+      "sourceId": 902,
+      "nameAr": "ديازيبام",
+      "appId": "drug-diazepam"
+    },
+    {
+      "sourceId": 903,
+      "nameAr": "دايميثيل فومارات",
+      "appId": "drug-dimethyl-fumarate"
+    },
+    {
+      "sourceId": 904,
+      "nameAr": "لاتانوبروست قطرة",
+      "appId": "drug-latanoprost"
+    },
+    {
+      "sourceId": 905,
+      "nameAr": "تيمولول قطرة",
+      "appId": "drug-timolol-eye"
+    },
+    {
+      "sourceId": 906,
+      "nameAr": "بريموبيدين قطرة",
+      "appId": "drug-brimonidine-eye"
+    },
+    {
+      "sourceId": 907,
+      "nameAr": "دورزولاميد قطرة",
+      "appId": "drug-dorzolamide"
+    },
+    {
+      "sourceId": 908,
+      "nameAr": "بيلوكاربين قطرة",
+      "appId": "drug-pilocarpine"
+    },
+    {
+      "sourceId": 909,
+      "nameAr": "أسيتازولاميد حبوب",
+      "appId": "drug-acetazolamide-eye"
+    },
+    {
+      "sourceId": 910,
+      "nameAr": "كلورامفينيكول قطرة عين",
+      "appId": "drug-chloramphenicol-eye"
+    },
+    {
+      "sourceId": 911,
+      "nameAr": "بريدنيزولون أسيتات قطرة",
+      "appId": "drug-prednisolone-acetate-eye"
+    },
+    {
+      "sourceId": 912,
+      "nameAr": "ديكساميثازون قطرة",
+      "appId": "drug-dexamethasone-eye"
+    },
+    {
+      "sourceId": 913,
+      "nameAr": "كيتورولاك قطرة",
+      "appId": "drug-ketorolac-eye"
+    },
+    {
+      "sourceId": 914,
+      "nameAr": "أولوباتادين قطرة",
+      "appId": "drug-olopatadine-eye"
+    },
+    {
+      "sourceId": 915,
+      "nameAr": "سيكلوسبورين قطرة (جفاف العين)",
+      "appId": "drug-cyclosporine-eye"
+    },
+    {
+      "sourceId": 916,
+      "nameAr": "كاربوكسي ميثيل سليلوز (دموع صناعية)",
+      "appId": "drug-carboxymethylcellulose"
+    },
+    {
+      "sourceId": 917,
+      "nameAr": "باراسيتامول + كلورزوكسازون",
+      "appId": "drug-paracetamol-chlorzoxazone"
+    },
+    {
+      "sourceId": 918,
+      "nameAr": "باراسيتامول + أورفينادرين + كافيين",
+      "appId": "drug-paracetamol-orphenadrine-caffeine"
+    },
+    {
+      "sourceId": 919,
+      "nameAr": "ديكلوفيناك + ميزوبروستول",
+      "appId": "drug-diclofenac-misoprostol"
+    },
+    {
+      "sourceId": 920,
+      "nameAr": "نابروكسين + إيزوميبرازول",
+      "appId": "drug-naproxen-esomeprazole"
+    },
+    {
+      "sourceId": 921,
+      "nameAr": "أسيكلوفيناك + باراسيتامول",
+      "appId": "drug-aceclofenac-paracetamol"
+    },
+    {
+      "sourceId": 922,
+      "nameAr": "كلورزوكسازون",
+      "appId": "drug-chlorzoxazone"
+    },
+    {
+      "sourceId": 923,
+      "nameAr": "ميثوكاربامول",
+      "appId": "drug-methocarbamol"
+    },
+    {
+      "sourceId": 924,
+      "nameAr": "بروبينسيد",
+      "appId": "drug-probenecid"
+    },
+    {
+      "sourceId": 925,
+      "nameAr": "بينزبورومارون",
+      "appId": "drug-benzbromarone"
+    },
+    {
+      "sourceId": 926,
+      "nameAr": "كالسيتونين (سلمون)",
+      "appId": "drug-calcitonin"
+    },
+    {
+      "sourceId": 927,
+      "nameAr": "حمض الهيالورونيك (حقن المفاصل)",
+      "appId": "drug-hyaluronic-acid"
+    },
+    {
+      "sourceId": 928,
+      "nameAr": "ثيوكولشيكوسيد + ديكلوفيناك",
+      "appId": "drug-thiocolchicoside-diclofenac"
+    },
+    {
+      "sourceId": 929,
+      "nameAr": "هيدروجين بيروكسيد قطرة أذن",
+      "appId": "drug-hydrogen-peroxide-ear"
+    },
+    {
+      "sourceId": 930,
+      "nameAr": "سيتيل بيريدينيوم كلورايد",
+      "appId": "drug-cetylpyridinium"
+    },
+    {
+      "sourceId": 931,
+      "nameAr": "ديكستروميثورفان (للكحة الجافة)",
+      "appId": "drug-dextromethorphan"
+    },
+    {
+      "sourceId": 932,
+      "nameAr": "بيلوكاربين فموي (لجفاف الفم)",
+      "appId": "drug-pilocarpine-oral"
+    },
+    {
+      "sourceId": 933,
+      "nameAr": "أتوموكسيتين",
+      "appId": "drug-atomoxetine"
+    },
+    {
+      "sourceId": 934,
+      "nameAr": "كلوميبرامين",
+      "appId": "drug-clomipramine"
+    },
+    {
+      "sourceId": 935,
+      "nameAr": "ترازودون",
+      "appId": "drug-trazodone"
+    },
+    {
+      "sourceId": 936,
+      "nameAr": "بوسبيرون",
+      "appId": "drug-buspirone"
+    },
+    {
+      "sourceId": 937,
+      "nameAr": "نالتريكسون",
+      "appId": "drug-naltrexone"
+    },
+    {
+      "sourceId": 938,
+      "nameAr": "دايسلفيرام",
+      "appId": "drug-disulfiram"
+    },
+    {
+      "sourceId": 939,
+      "nameAr": "أكامبروسيت",
+      "appId": "drug-acamprosate"
+    },
+    {
+      "sourceId": 940,
+      "nameAr": "مودافينيل",
+      "appId": "drug-modafinil"
+    },
+    {
+      "sourceId": 941,
+      "nameAr": "بيراسيتام",
+      "appId": "drug-piracetam"
+    },
+    {
+      "sourceId": 942,
+      "nameAr": "سيتيكولين",
+      "appId": "drug-citicoline"
+    },
+    {
+      "sourceId": 943,
+      "nameAr": "توكسين البوتولينوم (بوتوكس)",
+      "appId": "drug-botulinum-toxin"
+    },
+    {
+      "sourceId": 944,
+      "nameAr": "إيزوبيكلون",
+      "appId": "drug-eszopiclone"
+    },
+    {
+      "sourceId": 945,
+      "nameAr": "جابابنتين إنكاربيل",
+      "appId": "drug-gabapentin-enacarbil"
+    },
+    {
+      "sourceId": 946,
+      "nameAr": "تراستوزوماب (هيرسبتين)",
+      "appId": "drug-trastuzumab"
+    },
+    {
+      "sourceId": 947,
+      "nameAr": "إيماتينيب (جليفيك)",
+      "appId": "drug-imatinib"
+    },
+    {
+      "sourceId": 948,
+      "nameAr": "سورافينيب (نيكسافار)",
+      "appId": "drug-sorafenib"
+    },
+    {
+      "sourceId": 949,
+      "nameAr": "سونيتينيب (سوتنت)",
+      "appId": "drug-sunitinib"
+    },
+    {
+      "sourceId": 950,
+      "nameAr": "إيرلوتينيب (تارسيفا)",
+      "appId": "drug-erlotinib"
+    },
+    {
+      "sourceId": 951,
+      "nameAr": "نيفولوماب (أوبديفو)",
+      "appId": "drug-nivolumab"
+    },
+    {
+      "sourceId": 952,
+      "nameAr": "بيمبروليزوماب (كيترودا)",
+      "appId": "drug-pembrolizumab"
+    },
+    {
+      "sourceId": 953,
+      "nameAr": "إيبيليموماب (يرفوي)",
+      "appId": "drug-ipilimumab"
+    },
+    {
+      "sourceId": 954,
+      "nameAr": "أتورفاستاتين",
+      "appId": "drug-atorvastatin"
+    },
+    {
+      "sourceId": 955,
+      "nameAr": "أتينولول",
+      "appId": "drug-atenolol"
+    },
+    {
+      "sourceId": 956,
+      "nameAr": "أدرينالين (إبينفرين)",
+      "appId": "drug-adrenaline"
+    },
+    {
+      "sourceId": 957,
+      "nameAr": "أدينوزين",
+      "appId": "dr-adenosine"
+    },
+    {
+      "sourceId": 958,
+      "nameAr": "أكسيد النيتريك المستنشق (iNO)",
+      "appId": "drug-inhaled-nitric-oxide"
+    },
+    {
+      "sourceId": 961,
+      "nameAr": "أملوديبين",
+      "appId": "drug-amlodipine"
+    },
+    {
+      "sourceId": 962,
+      "nameAr": "أميودارون",
+      "appId": "dr-amiodarone"
+    },
+    {
+      "sourceId": 963,
+      "nameAr": "أنجيوتنسين II (جيابريزا)",
+      "appId": "drug-angiotensin-ii"
+    },
+    {
+      "sourceId": 964,
+      "nameAr": "أولميسارتان",
+      "appId": "drug-olmesartan"
+    },
+    {
+      "sourceId": 965,
+      "nameAr": "إربيسارتان",
+      "appId": "drug-irbesartan"
+    },
+    {
+      "sourceId": 966,
+      "nameAr": "إسمولول",
+      "appId": "drug-esmolol"
+    },
+    {
+      "sourceId": 967,
+      "nameAr": "إيبوبروستينول (فلولان)",
+      "appId": "drug-epoprostenol"
+    },
+    {
+      "sourceId": 968,
+      "nameAr": "إيزوبروتيرينول",
+      "appId": "drug-isoproterenol"
+    },
+    {
+      "sourceId": 970,
+      "nameAr": "إيزيتيميب",
+      "appId": "drug-ezetimibe"
+    },
+    {
+      "sourceId": 972,
+      "nameAr": "إيلوبروست (مستنشق)",
+      "appId": "drug-iloprost"
+    },
+    {
+      "sourceId": 973,
+      "nameAr": "إينالابريل",
+      "appId": "drug-enalapril"
+    },
+    {
+      "sourceId": 974,
+      "nameAr": "برازوسين",
+      "appId": "drug-prazosin"
+    },
+    {
+      "sourceId": 975,
+      "nameAr": "برافاستاتين",
+      "appId": "drug-pravastatin"
+    },
+    {
+      "sourceId": 976,
+      "nameAr": "بروبرانولول",
+      "appId": "drug-propranolol"
+    },
+    {
+      "sourceId": 977,
+      "nameAr": "بوسنتان",
+      "appId": "drug-bosentan"
+    },
+    {
+      "sourceId": 978,
+      "nameAr": "بيريندوبريل",
+      "appId": "drug-perindopril"
+    },
+    {
+      "sourceId": 979,
+      "nameAr": "بيسوبرولول",
+      "appId": "drug-bisoprolol"
+    },
+    {
+      "sourceId": 980,
+      "nameAr": "تريبوستينيل",
+      "appId": "drug-treprostinil"
+    },
+    {
+      "sourceId": 981,
+      "nameAr": "تلميسارتان",
+      "appId": "drug-telmisartan"
+    },
+    {
+      "sourceId": 982,
+      "nameAr": "دوبوتامين",
+      "appId": "drug-dobutamine"
+    },
+    {
+      "sourceId": 983,
+      "nameAr": "دوكسازوسين",
+      "appId": "drug-doxazosin"
+    },
+    {
+      "sourceId": 985,
+      "nameAr": "ديلتيازيم",
+      "appId": "drug-diltiazem"
+    },
+    {
+      "sourceId": 986,
+      "nameAr": "راميبريل",
+      "appId": "drug-ramipril"
+    },
+    {
+      "sourceId": 988,
+      "nameAr": "روسوفاستاتين",
+      "appId": "drug-rosuvastatin"
+    },
+    {
+      "sourceId": 989,
+      "nameAr": "ريوسيغوات",
+      "appId": "drug-riociguat"
+    },
+    {
+      "sourceId": 991,
+      "nameAr": "سوتالول",
+      "appId": "drug-sotalol"
+    },
+    {
+      "sourceId": 992,
+      "nameAr": "سيلكسيباغ",
+      "appId": "drug-selexipag"
+    },
+    {
+      "sourceId": 993,
+      "nameAr": "سيمفاستاتين",
+      "appId": "drug-simvastatin"
+    },
+    {
+      "sourceId": 994,
+      "nameAr": "فالسارتان",
+      "appId": "drug-valsartan"
+    },
+    {
+      "sourceId": 995,
+      "nameAr": "فليكينيد",
+      "appId": "drug-flecainide"
+    },
+    {
+      "sourceId": 996,
+      "nameAr": "فيراباميل",
+      "appId": "drug-verapamil"
+    },
+    {
+      "sourceId": 997,
+      "nameAr": "فيلوديبين",
+      "appId": "drug-felodipine"
+    },
+    {
+      "sourceId": 998,
+      "nameAr": "كابتوبريل",
+      "appId": "drug-captopril"
+    },
+    {
+      "sourceId": 999,
+      "nameAr": "كارفيديلول",
+      "appId": "drug-carvedilol"
+    },
+    {
+      "sourceId": 1000,
+      "nameAr": "كانديسارتان",
+      "appId": "drug-candesartan"
+    },
+    {
+      "sourceId": 1001,
+      "nameAr": "كلونيدين",
+      "appId": "drug-clonidine"
+    },
+    {
+      "sourceId": 1002,
+      "nameAr": "لابيتالول",
+      "appId": "drug-labetalol"
+    },
+    {
+      "sourceId": 1003,
+      "nameAr": "لوسارتان",
+      "appId": "drug-losartan"
+    },
+    {
+      "sourceId": 1004,
+      "nameAr": "ليدوكايين (موضعي/وريدي)",
+      "appId": "drug-lidocaine-local"
+    },
+    {
+      "sourceId": 1005,
+      "nameAr": "ليزينوبريل",
+      "appId": "drug-lisinopril"
+    },
+    {
+      "sourceId": 1006,
+      "nameAr": "ليفوسيميندان",
+      "appId": "drug-levosimendan"
+    },
+    {
+      "sourceId": 1007,
+      "nameAr": "ماسيتينتان",
+      "appId": "drug-macitentan"
+    },
+    {
+      "sourceId": 1008,
+      "nameAr": "ميتوبرولول",
+      "appId": "drug-metoprolol"
+    },
+    {
+      "sourceId": 1009,
+      "nameAr": "ميثيل دوبا",
+      "appId": "drug-methyldopa"
+    },
+    {
+      "sourceId": 1010,
+      "nameAr": "ميدودرين",
+      "appId": "drug-midodrine"
+    },
+    {
+      "sourceId": 1011,
+      "nameAr": "ميكسيليتين",
+      "appId": "drug-mexiletine"
+    },
+    {
+      "sourceId": 1012,
+      "nameAr": "نادولول",
+      "appId": "drug-nadolol"
+    },
+    {
+      "sourceId": 1014,
+      "nameAr": "نيتروبروسيد الصوديوم",
+      "appId": "drug-nitroprusside"
+    },
+    {
+      "sourceId": 1015,
+      "nameAr": "نيتروغليسرين",
+      "appId": "dr-nitroglycerin"
+    },
+    {
+      "sourceId": 1016,
+      "nameAr": "نيفيبولول",
+      "appId": "drug-nebivolol"
+    },
+    {
+      "sourceId": 1017,
+      "nameAr": "نيفيديبين",
+      "appId": "drug-nifedipine"
+    },
+    {
+      "sourceId": 1018,
+      "nameAr": "نيكارديبين",
+      "appId": "drug-nicardipine"
+    },
+    {
+      "sourceId": 1019,
+      "nameAr": "هيدرالازين",
+      "appId": "drug-hydralazine"
+    },
+    {
+      "sourceId": 1020,
+      "nameAr": "ألتيبلاز (tPA)",
+      "appId": "drug-alteplase-emergency"
+    },
+    {
+      "sourceId": 1021,
+      "nameAr": "دوبامين",
+      "appId": "drug-dopamine"
+    },
+    {
+      "sourceId": 1022,
+      "nameAr": "فينيل إفرين",
+      "appId": "drug-phenylephrine"
+    },
+    {
+      "sourceId": 1023,
+      "nameAr": "ميلرينون",
+      "appId": "drug-milrinone"
+    },
+    {
+      "sourceId": 1024,
+      "nameAr": "أميلوريد",
+      "appId": "drug-amiloride"
+    },
+    {
+      "sourceId": 1025,
+      "nameAr": "إبليرينون",
+      "appId": "drug-eplerenone"
+    },
+    {
+      "sourceId": 1026,
+      "nameAr": "تورسيميد",
+      "appId": "drug-torsemide"
+    },
+    {
+      "sourceId": 1027,
+      "nameAr": "سبيرونولاكتون",
+      "appId": "drug-spironolactone"
+    },
+    {
+      "sourceId": 1028,
+      "nameAr": "فوروسيميد (فموي / وريدي / طوارئ)",
+      "appId": "drug-furosemide"
+    },
+    {
+      "sourceId": 1029,
+      "nameAr": "كلوروثاليدون",
+      "appId": "drug-chlorthalidone"
+    },
+    {
+      "sourceId": 1030,
+      "nameAr": "مانيتول",
+      "appId": "drug-mannitol"
+    },
+    {
+      "sourceId": 1031,
+      "nameAr": "هيدروكلوروثيازيد (HCTZ)",
+      "appId": "drug-hydrochlorothiazide"
+    },
+    {
+      "sourceId": 1032,
+      "nameAr": "أبيكسابان",
+      "appId": "drug-apixaban"
+    },
+    {
+      "sourceId": 1033,
+      "nameAr": "أرغاتروبان",
+      "appId": "drug-argatroban"
+    },
+    {
+      "sourceId": 1034,
+      "nameAr": "أسبرين (ويشمل جرعة الطوارئ)",
+      "appId": "drug-aspirin-analgesic"
+    },
+    {
+      "sourceId": 1035,
+      "nameAr": "إيدوكسابان",
+      "appId": "drug-edoxaban"
+    },
+    {
+      "sourceId": 1036,
+      "nameAr": "إينوكسابارين",
+      "appId": "drug-enoxaparin"
+    },
+    {
+      "sourceId": 1037,
+      "nameAr": "براسوغريل",
+      "appId": "drug-prasugrel"
+    },
+    {
+      "sourceId": 1038,
+      "nameAr": "بيفاليرودين",
+      "appId": "drug-bivalirudin"
+    },
+    {
+      "sourceId": 1039,
+      "nameAr": "تيروفيبان",
+      "appId": "drug-tirofiban"
+    },
+    {
+      "sourceId": 1040,
+      "nameAr": "تيكاجريلور",
+      "appId": "drug-ticagrelor"
+    },
+    {
+      "sourceId": 1041,
+      "nameAr": "تيكلوبيدين",
+      "appId": "drug-ticlopidine"
+    },
+    {
+      "sourceId": 1042,
+      "nameAr": "تينيكتيبلاز",
+      "appId": "drug-tenecteplase"
+    },
+    {
+      "sourceId": 1043,
+      "nameAr": "دابيغاتران",
+      "appId": "drug-dabigatran"
+    },
+    {
+      "sourceId": 1044,
+      "nameAr": "دبيريدامول",
+      "appId": "drug-dipyridamole"
+    },
+    {
+      "sourceId": 1045,
+      "nameAr": "ريتيبلاز",
+      "appId": "drug-reteplase"
+    },
+    {
+      "sourceId": 1046,
+      "nameAr": "ريفاروكسابان",
+      "appId": "drug-rivaroxaban"
+    },
+    {
+      "sourceId": 1047,
+      "nameAr": "ستربتوكيناز",
+      "appId": "drug-streptokinase"
+    },
+    {
+      "sourceId": 1048,
+      "nameAr": "سيلوستازول",
+      "appId": "drug-cilostazol"
+    },
+    {
+      "sourceId": 1049,
+      "nameAr": "فوندايبارينوكس",
+      "appId": "drug-fondaparinux"
+    },
+    {
+      "sourceId": 1050,
+      "nameAr": "كلوبيدوغريل",
+      "appId": "drug-clopidogrel"
+    },
+    {
+      "sourceId": 1052,
+      "nameAr": "وارفارين",
+      "appId": "drug-warfarin"
+    },
+    {
+      "sourceId": 1053,
+      "nameAr": "بروتامين سلفات",
+      "appId": "drug-protamine"
+    },
+    {
+      "sourceId": 1054,
+      "nameAr": "تركيز عامل VIII",
+      "appId": "drug-factor-viii-concentrate"
+    },
+    {
+      "sourceId": 1055,
+      "nameAr": "ديسموبريسين (للهيموفيليا)",
+      "appId": "drug-desmopressin-hematology"
+    },
+    {
+      "sourceId": 1056,
+      "nameAr": "مركز البروثرومبين المركب (PCC)",
+      "appId": "drug-pcc"
+    },
+    {
+      "sourceId": 1057,
+      "nameAr": "بنتوسان بوليسلفات",
+      "appId": "drug-pentosan-polysulfate"
+    },
+    {
+      "sourceId": 1058,
+      "nameAr": "أزتريونام",
+      "appId": "drug-aztreonam"
+    },
+    {
+      "sourceId": 1059,
+      "nameAr": "أزيثرومايسين",
+      "appId": "drug-azithromycin"
+    },
+    {
+      "sourceId": 1060,
+      "nameAr": "أموكسيسيلين",
+      "appId": "drug-amoxicillin"
+    },
+    {
+      "sourceId": 1062,
+      "nameAr": "أميكاسين",
+      "appId": "drug-amikacin"
+    },
+    {
+      "sourceId": 1063,
+      "nameAr": "أوفلوكساسين قطرة أذن",
+      "appId": "drug-ofloxacin-ear"
+    },
+    {
+      "sourceId": 1064,
+      "nameAr": "تريميثوبريم-سلفاميثوكسازول (كوتريموكسازول)",
+      "appId": "drug-trimethoprim-sulfamethoxazole"
+    },
+    {
+      "sourceId": 1065,
+      "nameAr": "توبراميسين",
+      "appId": "drug-tobramycin"
+    },
+    {
+      "sourceId": 1066,
+      "nameAr": "تيلافانسين",
+      "appId": "drug-telavancin"
+    },
+    {
+      "sourceId": 1067,
+      "nameAr": "تيكوبلانين",
+      "appId": "drug-teicoplanin"
+    },
+    {
+      "sourceId": 1068,
+      "nameAr": "جنتاميسين",
+      "appId": "drug-gentamicin"
+    },
+    {
+      "sourceId": 1069,
+      "nameAr": "حمض الفيوسيديك كريم",
+      "appId": "drug-fusidic-acid-cream"
+    },
+    {
+      "sourceId": 1070,
+      "nameAr": "دابتوميسين",
+      "appId": "drug-daptomycin"
+    },
+    {
+      "sourceId": 1071,
+      "nameAr": "دوكسيسيكلين",
+      "appId": "drug-doxycycline"
+    },
+    {
+      "sourceId": 1072,
+      "nameAr": "ريفاكسيمين",
+      "appId": "drug-rifaximin"
+    },
+    {
+      "sourceId": 1074,
+      "nameAr": "ستربتومايسين",
+      "appId": "drug-streptomycin"
+    },
+    {
+      "sourceId": 1075,
+      "nameAr": "سيبروفلوكساسين",
+      "appId": "drug-ciprofloxacin"
+    },
+    {
+      "sourceId": 1076,
+      "nameAr": "سيفازولين",
+      "appId": "drug-cefazolin"
+    },
+    {
+      "sourceId": 1077,
+      "nameAr": "سيفاكلور",
+      "appId": "drug-cefaclor"
+    },
+    {
+      "sourceId": 1078,
+      "nameAr": "سيفاليكسين",
+      "appId": "drug-cephalexin"
+    },
+    {
+      "sourceId": 1079,
+      "nameAr": "سيفبودوكسيم",
+      "appId": "drug-cefpodoxime"
+    },
+    {
+      "sourceId": 1080,
+      "nameAr": "سيفتازيديم",
+      "appId": "drug-ceftazidime"
+    },
+    {
+      "sourceId": 1081,
+      "nameAr": "سيفتارولين",
+      "appId": "drug-ceftaroline"
+    },
+    {
+      "sourceId": 1082,
+      "nameAr": "سيفترياكسون",
+      "appId": "drug-ceftriaxone"
+    },
+    {
+      "sourceId": 1083,
+      "nameAr": "سيفدينير",
+      "appId": "drug-cefdinir"
+    },
+    {
+      "sourceId": 1084,
+      "nameAr": "سيفوتاكسيم",
+      "appId": "drug-cefotaxime"
+    },
+    {
+      "sourceId": 1085,
+      "nameAr": "سيفوروكسيم",
+      "appId": "drug-cefuroxime"
+    },
+    {
+      "sourceId": 1086,
+      "nameAr": "سيفيبيم",
+      "appId": "drug-cefepime"
+    },
+    {
+      "sourceId": 1087,
+      "nameAr": "سيفيكسيم",
+      "appId": "drug-cefixime"
+    },
+    {
+      "sourceId": 1088,
+      "nameAr": "فانكومايسين",
+      "appId": "drug-vancomycin"
+    },
+    {
+      "sourceId": 1089,
+      "nameAr": "فوسفوميسين",
+      "appId": "drug-fosfomycin"
+    },
+    {
+      "sourceId": 1090,
+      "nameAr": "كلاريثرومايسين",
+      "appId": "drug-clarithromycin"
+    },
+    {
+      "sourceId": 1091,
+      "nameAr": "كليندامايسين",
+      "appId": "drug-clindamycin"
+    },
+    {
+      "sourceId": 1092,
+      "nameAr": "ليفوفلوكساسين",
+      "appId": "drug-levofloxacin"
+    },
+    {
+      "sourceId": 1093,
+      "nameAr": "لينيزوليد",
+      "appId": "drug-linezolid"
+    },
+    {
+      "sourceId": 1094,
+      "nameAr": "موبيروسين مرهم",
+      "appId": "drug-mupirocin-ointment"
+    },
+    {
+      "sourceId": 1095,
+      "nameAr": "موبيروسين مرهم أنف",
+      "appId": "drug-mupirocin-nasal"
+    },
+    {
+      "sourceId": 1096,
+      "nameAr": "ميترونيدازول مهبلي",
+      "appId": "drug-metronidazole-vaginal"
+    },
+    {
+      "sourceId": 1097,
+      "nameAr": "نورفلوكساسين",
+      "appId": "drug-norfloxacin"
+    },
+    {
+      "sourceId": 1098,
+      "nameAr": "نيتروفورانتوين",
+      "appId": "drug-nitrofurantoin"
+    },
+    {
+      "sourceId": 1099,
+      "nameAr": "نيوميسين + باسيتراسين",
+      "appId": "drug-neomycin-bacitracin"
+    },
+    {
+      "sourceId": 1100,
+      "nameAr": "توبراميسين + ديكساميثازون قطرة",
+      "appId": "drug-tobramycin-dexamethasone"
+    },
+    {
+      "sourceId": 1101,
+      "nameAr": "سيبروفلوكساسين + ديكساميثازون قطرة أذن",
+      "appId": "drug-ciprofloxacin-dexamethasone-ear"
+    },
+    {
+      "sourceId": 1102,
+      "nameAr": "موكسيفلوكساسين + ديكساميثازون قطرة",
+      "appId": "drug-moxifloxacin-dexamethasone"
+    },
+    {
+      "sourceId": 1103,
+      "nameAr": "كلورهيكسيدين غرغرة",
+      "appId": "drug-chlorhexidine-gargle"
+    },
+    {
+      "sourceId": 1104,
+      "nameAr": "هيكسيتيدين غرغرة",
+      "appId": "drug-hexetidine"
+    },
+    {
+      "sourceId": 1105,
+      "nameAr": "زنك بيريثيون شامبو",
+      "appId": "drug-zinc-pyrithione"
+    },
+    {
+      "sourceId": 1106,
+      "nameAr": "لاكتوباسيلس (بروبيوتيك)",
+      "appId": "drug-lactobacillus-probiotic"
+    }
+  ],
+  "added": [
+    {
+      "sourceId": 299,
+      "nameAr": "إندوميتاسين (تحاميل / فموي)",
+      "appId": "drug-class-v336-299"
+    },
+    {
+      "sourceId": 300,
+      "nameAr": "إندوميتاسين وريدي (للقناة الشريانية عند الخدج)",
+      "appId": "drug-class-v336-300"
+    },
+    {
+      "sourceId": 336,
+      "nameAr": "تريتينوين (ATRA)",
+      "appId": "drug-class-v336-336"
+    },
+    {
+      "sourceId": 435,
+      "nameAr": "سارغراموستيم (GM-CSF)",
+      "appId": "drug-class-v336-435"
+    },
+    {
+      "sourceId": 649,
+      "nameAr": "ريمانتادين فموي (للإنفلونزا A)",
+      "appId": "drug-class-v336-649"
+    },
+    {
+      "sourceId": 959,
+      "nameAr": "ألبروستاديل (بروستاجلاندين E1)",
+      "appId": "drug-class-v336-959"
+    },
+    {
+      "sourceId": 960,
+      "nameAr": "أمبريسنتان",
+      "appId": "drug-class-v336-960"
+    },
+    {
+      "sourceId": 969,
+      "nameAr": "إيزوسوربيد ثنائي النترات",
+      "appId": "drug-class-v336-969"
+    },
+    {
+      "sourceId": 971,
+      "nameAr": "إيفابرادين",
+      "appId": "drug-class-v336-971"
+    },
+    {
+      "sourceId": 984,
+      "nameAr": "ديجوكسين",
+      "appId": "drug-class-v336-984"
+    },
+    {
+      "sourceId": 987,
+      "nameAr": "رانولازين",
+      "appId": "drug-class-v336-987"
+    },
+    {
+      "sourceId": 990,
+      "nameAr": "ساكوبيتريل / فالسارتان (إنتريستو)",
+      "appId": "drug-class-v336-990"
+    },
+    {
+      "sourceId": 1013,
+      "nameAr": "نورأدرينالين (نورإبينفرين)",
+      "appId": "drug-class-v336-1013"
+    },
+    {
+      "sourceId": 1034,
+      "nameAr": "أسبرين (ويشمل جرعة الطوارئ)",
+      "appId": "drug-class-v336-1034",
+      "reason": "existing application id collision"
+    },
+    {
+      "sourceId": 1051,
+      "nameAr": "هيبارين غير مجزأ (ويشمل الطوارئ)",
+      "appId": "drug-class-v336-1051"
+    },
+    {
+      "sourceId": 1061,
+      "nameAr": "أموكسيسيلين / كلافولانات (أوغمنتين)",
+      "appId": "drug-class-v336-1061"
+    },
+    {
+      "sourceId": 1073,
+      "nameAr": "ريفامبيسين (ريفامبين)",
+      "appId": "drug-class-v336-1073"
+    }
+  ],
+  "pharmacistDecisions": [
+    {
+      "id": "Q-01",
+      "drug": "ليزر",
+      "decision": "حُذف من الأدوية - نُقل لملف إجراءات",
+      "change": "إجراءات -> ملف الإجراءات الطبية",
+      "status": "يُحذف",
+      "note": "يُنقل إلى ملف الإجراءات الطبية ويزال من قاعدة بيانات الأدوية"
+    },
+    {
+      "id": "Q-02",
+      "drug": "ريمانتادين",
+      "decision": "صُحح إلى فموي للإنفلونزا A",
+      "change": "قطرة عين غير قياسية -> فموي",
+      "status": "موافق (الخيار أ)",
+      "note": "يُصحح إلى ريمانتادين فموي للإنفلونزا A مع اعتماد الرابط الحالي"
+    },
+    {
+      "id": "Q-03",
+      "drug": "بيتاميثازون قبل الولادة",
+      "decision": "يبقى مستقلاً",
+      "change": "الكورتيزونات (بدون تغيير)",
+      "status": "يبقى في مكانه",
+      "note": "إبقاء سطر مستقل لأهمية التمييز السريري والجرعة قبل الولادة"
+    },
+    {
+      "id": "Q-04",
+      "drug": "بريدنيزولون فموي",
+      "decision": "دُمج في بريدنيزولون الجهازي - حُذف السطر",
+      "change": "الكورتيزونات فموي -> الكورتيزونات جهازي",
+      "status": "يُدمج",
+      "note": "يُدمج في بريدنيزولون الجهازي لتجنب التكرار"
+    },
+    {
+      "id": "Q-05",
+      "drug": "ميثيل بريدنيزولون فموي",
+      "decision": "دُمج في ميثيل بريدنيزولون الجهازي - حُذف السطر",
+      "change": "الكورتيزونات فموي -> الكورتيزونات جهازي",
+      "status": "يُدمج",
+      "note": "يُدمج في ميثيل بريدنيزولون الجهازي لتجنب التكرار"
+    },
+    {
+      "id": "Q-06",
+      "drug": "تريامسينولون حقن",
+      "decision": "يبقى مستقلاً",
+      "change": "الكورتيزونات (بدون تغيير)",
+      "status": "يبقى في مكانه",
+      "note": "إبقاء مستقل لاختلاف طريقة الإعطاء الموضعية (Intralesional)"
+    },
+    {
+      "id": "Q-07",
+      "drug": "ديكساميثازون أطفال",
+      "decision": "دُمج في ديكساميثازون الجهازي - حُذف السطر",
+      "change": "الكورتيزونات أطفال -> الكورتيزونات جهازي",
+      "status": "يُدمج",
+      "note": "يُدمج في ديكساميثازون الجهازي لعدم وجود صيغة أو نشرة مستقلة"
+    },
+    {
+      "id": "Q-08",
+      "drug": "ألبروستاديل (سطران)",
+      "decision": "يبقى السطران مستقلين",
+      "change": "الغدد / القلب (بدون تغيير)",
+      "status": "يبقى في مكانه",
+      "note": "إبقاء السطرين مستقلين لاختلاف الاستخدام الجذري والمجموعة العلاجية"
+    },
+    {
+      "id": "Q-09",
+      "drug": "بيكربونات الصوديوم قطرة أذن",
+      "decision": "نُقل",
+      "change": "هضمي -> العيون والأنف والأذن",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الأذن والأنف والحنجرة"
+    },
+    {
+      "id": "Q-10",
+      "drug": "باتيرومر",
+      "decision": "نُقل",
+      "change": "مسكنات -> مدرات البول وأدوية الكلى",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الكلى والشوارد"
+    },
+    {
+      "id": "Q-11",
+      "drug": "سلفونات البوليسترين",
+      "decision": "نُقل",
+      "change": "مسكنات -> مدرات البول وأدوية الكلى",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الكلى والشوارد"
+    },
+    {
+      "id": "Q-12",
+      "drug": "أكسيد النيتروز",
+      "decision": "نُقل",
+      "change": "مسكنات -> أدوية التخدير",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية التخدير"
+    },
+    {
+      "id": "Q-13",
+      "drug": "أتروبين",
+      "decision": "نُقل",
+      "change": "فيتامينات -> الطوارئ والعناية المركزة",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الطوارئ ومضادات الكولين"
+    },
+    {
+      "id": "Q-14",
+      "drug": "ديكساميثازون وريدي",
+      "decision": "دُمج في ديكساميثازون الجهازي - حُذف السطر",
+      "change": "فيتامينات -> الكورتيزونات جهازي",
+      "status": "يُدمج",
+      "note": "يُدمج تحت ديكساميثازون الجهازي في مجموعة الكورتيزونات"
+    },
+    {
+      "id": "Q-15",
+      "drug": "حمض الترانيكساميك",
+      "decision": "نُقل",
+      "change": "فيتامينات -> أدوية الدم والسوائل الوريدية",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الدم ومضادات النزيف"
+    },
+    {
+      "id": "Q-16",
+      "drug": "غلوكونات الكالسيوم",
+      "decision": "نُقل",
+      "change": "فيتامينات -> الطوارئ والعناية المركزة",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الطوارئ والشوارد الوريدية"
+    },
+    {
+      "id": "Q-17",
+      "drug": "أداليموماب",
+      "decision": "نُقل + دُمج فيه (للعين)",
+      "change": "مسكنات -> المناعية والبيولوجية",
+      "status": "يُنقل",
+      "note": "نقل إلى الأدوية المناعية والروماتويد"
+    },
+    {
+      "id": "Q-18",
+      "drug": "ديفينوكسيلات-أتروبين",
+      "decision": "نُقل",
+      "change": "أفيونيات -> الجهاز الهضمي والكبد",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الجهاز الهضمي"
+    },
+    {
+      "id": "Q-19",
+      "drug": "نالوكسون",
+      "decision": "نُقل",
+      "change": "أفيونيات -> الترياقات",
+      "status": "يُنقل",
+      "note": "نقل إلى الترياقات وأدوية الطوارئ"
+    },
+    {
+      "id": "Q-20",
+      "drug": "تينيدازول",
+      "decision": "نُقل",
+      "change": "مسكنات -> مضادات طفيليات",
+      "status": "يُنقل",
+      "note": "نقل إلى مضادات الطفيليات والعدوى"
+    },
+    {
+      "id": "Q-21",
+      "drug": "سيميثيكون",
+      "decision": "نُقل",
+      "change": "مسكنات -> الجهاز الهضمي والكبد",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الجهاز الهضمي"
+    },
+    {
+      "id": "Q-22",
+      "drug": "دابسون",
+      "decision": "نُقل",
+      "change": "مسكنات -> مضادات حيوية",
+      "status": "يُنقل",
+      "note": "نقل إلى المضادات الحيوية والجلدية"
+    },
+    {
+      "id": "Q-23",
+      "drug": "ميزالامين",
+      "decision": "نُقل",
+      "change": "مسكنات -> الجهاز الهضمي والكبد",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الجهاز الهضمي"
+    },
+    {
+      "id": "Q-24",
+      "drug": "بوديسونيد فموي",
+      "decision": "نُقل كسطر مستقل",
+      "change": "مسكنات -> الكورتيزونات",
+      "status": "يُنقل",
+      "note": "نقل إلى الكورتيزونات كسطر مستقل (لا يُدمج مع الاستنشاقي لاختلاف الاستخدام)"
+    },
+    {
+      "id": "Q-25",
+      "drug": "إنفليكسيماب",
+      "decision": "نُقل",
+      "change": "مسكنات -> المناعية والبيولوجية",
+      "status": "يُنقل",
+      "note": "نقل إلى الأدوية المناعية والروماتويد"
+    },
+    {
+      "id": "Q-26",
+      "drug": "ليدوكايين + بريلوكايين (قذف)",
+      "decision": "نُقل",
+      "change": "غدد -> أدوية التخدير",
+      "status": "يُنقل",
+      "note": "نقل إلى المخدرات الموضعية / المسالك"
+    },
+    {
+      "id": "Q-27",
+      "drug": "بيجاسبارجاز",
+      "decision": "نُقل",
+      "change": "غدد -> أدوية الأورام",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الأورام"
+    },
+    {
+      "id": "Q-28",
+      "drug": "سبيرولينا",
+      "decision": "نُقل",
+      "change": "عيون -> الفيتامينات والمكملات",
+      "status": "يُنقل",
+      "note": "نقل إلى الفيتامينات والمكملات الغذائية"
+    },
+    {
+      "id": "Q-29",
+      "drug": "لوبيراميد",
+      "decision": "نُقل",
+      "change": "أفيونيات -> الجهاز الهضمي والكبد",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الجهاز الهضمي"
+    },
+    {
+      "id": "Q-30",
+      "drug": "أداليموماب (للعين)",
+      "decision": "دُمج في أداليموماب - حُذف السطر",
+      "change": "مسكنات -> المناعية والبيولوجية",
+      "status": "يُدمج",
+      "note": "يُدمج مع أداليموماب في المجموعة المناعية (نفس الحقن الجهازي)"
+    },
+    {
+      "id": "Q-31",
+      "drug": "ميثوتريكسات (للعين)",
+      "decision": "دُمج في ميثوتريكسات - حُذف السطر",
+      "change": "مسكنات -> مثبطات مناعة",
+      "status": "يُدمج",
+      "note": "يُدمج مع ميثوتريكسات في مثبطات المناعة"
+    },
+    {
+      "id": "Q-32",
+      "drug": "ميثوتريكسات",
+      "decision": "نُقل + دُمج فيه (للعين)",
+      "change": "مسكنات -> مثبطات مناعة",
+      "status": "يُنقل",
+      "note": "نقل إلى مثبطات المناعة"
+    },
+    {
+      "id": "Q-33",
+      "drug": "حمض الهيبوكلوروس",
+      "decision": "نُقل",
+      "change": "مسكنات -> المطهرات والمعقمات",
+      "status": "يُنقل",
+      "note": "نقل إلى المطهرات والعناية بالعين"
+    },
+    {
+      "id": "Q-34",
+      "drug": "شجرة الشاي",
+      "decision": "نُقل",
+      "change": "مسكنات -> أدوية الجلد",
+      "status": "يُنقل",
+      "note": "نقل إلى العناية والمنتجات الطبيعية"
+    },
+    {
+      "id": "Q-35",
+      "drug": "بابافيرين حقن",
+      "decision": "نُقل",
+      "change": "أفيونيات -> أدوية الضعف الجنسي",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الضعف الجنسي والمسالك"
+    },
+    {
+      "id": "Q-36",
+      "drug": "قطران الفحم",
+      "decision": "نُقل",
+      "change": "مسكنات -> أدوية الجلد",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الجلدية"
+    },
+    {
+      "id": "Q-37",
+      "drug": "برينزولاميد",
+      "decision": "نُقل",
+      "change": "تنفسي -> أدوية العيون",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية العيون (الجلوكوما)"
+    },
+    {
+      "id": "Q-38",
+      "drug": "حمض البوريك المهبلي",
+      "decision": "نُقل",
+      "change": "مسكنات -> أدوية النساء والتوليد",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية النساء والمطهرات"
+    },
+    {
+      "id": "Q-39",
+      "drug": "سيناريزين",
+      "decision": "نُقل",
+      "change": "فيتامينات -> الجهاز العصبي والنفسية",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الأعصاب ومضادات الدوار"
+    },
+    {
+      "id": "Q-40",
+      "drug": "فلوناريزين",
+      "decision": "نُقل",
+      "change": "فيتامينات -> أدوية الصداع النصفي",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية الصداع النصفي والأعصاب"
+    },
+    {
+      "id": "Q-41",
+      "drug": "دورزولاميد",
+      "decision": "نُقل",
+      "change": "تنفسي -> أدوية العيون",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية العيون (الجلوكوما)"
+    },
+    {
+      "id": "Q-42",
+      "drug": "أسيتازولاميد",
+      "decision": "نُقل",
+      "change": "تنفسي -> أدوية العيون",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية العيون / مدرات البول"
+    },
+    {
+      "id": "Q-43",
+      "drug": "نالتريكسون",
+      "decision": "نُقل",
+      "change": "أفيونيات -> الترياقات",
+      "status": "يُنقل",
+      "note": "نقل إلى الترياقات وعلاج الإدمان"
+    },
+    {
+      "id": "Q-44",
+      "drug": "نيميسوليد",
+      "decision": "يبقى + تنبيه سمية كبدية",
+      "change": "مسكنات (بدون تغيير)",
+      "status": "يبقى في مكانه",
+      "note": "إبقاء مع إضافة تنبيه السمية الكبدية الواضح"
+    },
+    {
+      "id": "Q-45",
+      "drug": "إيتوريكوكسيب",
+      "decision": "يبقى + تنبيه EMA فقط",
+      "change": "مسكنات (بدون تغيير)",
+      "status": "يبقى في مكانه",
+      "note": "إبقاء مع الإشارة لاعتماد EMA الأوروبي"
+    },
+    {
+      "id": "Q-46",
+      "drug": "ميتاميزول",
+      "decision": "يبقى + تنبيه ندرة محببات",
+      "change": "مسكنات (بدون تغيير)",
+      "status": "يبقى في مكانه",
+      "note": "إبقاء مع إضافة تحذير ندرة المحببات (Agranulocytosis)"
+    },
+    {
+      "id": "Q-47",
+      "drug": "سيراتيوبيبتيداز",
+      "decision": "نُقل إلى مكملات + تنبيه دليل محدود",
+      "change": "مسكنات -> الفيتامينات والمكملات",
+      "status": "يُنقل",
+      "note": "نقل إلى المكملات مع التنبيه لمحدودية الدليل السريري"
+    },
+    {
+      "id": "Q-48",
+      "drug": "أفوكادو وفول الصويا",
+      "decision": "نُقل إلى مكملات",
+      "change": "مسكنات -> الفيتامينات والمكملات",
+      "status": "يُنقل",
+      "note": "نقل إلى المكملات الغذائية / المفاصل"
+    },
+    {
+      "id": "Q-49",
+      "drug": "كاريسوبرودول تركيبة",
+      "decision": "يبقى + تنبيه تركيبة إقليمية",
+      "change": "مسكنات (بدون تغيير)",
+      "status": "يبقى في مكانه",
+      "note": "إبقاء مع تنبيه أنها تركيبة إقليمية غير معتمدة من FDA"
+    },
+    {
+      "id": "Q-50",
+      "drug": "ميلوكسيكام + باراسيتامول",
+      "decision": "يبقى + تنبيه لا نشرة مدمجة",
+      "change": "مسكنات (بدون تغيير)",
+      "status": "يبقى في مكانه",
+      "note": "إبقاء مع تنبيه عدم توفر نشرة مدمجة (مرجع ميلوكسيكام مفرد)"
+    },
+    {
+      "id": "Q-51",
+      "drug": "باراسيتامول + كلورزوكسازون",
+      "decision": "يبقى + تنبيه لا نشرة مدمجة",
+      "change": "مسكنات (بدون تغيير)",
+      "status": "يبقى في مكانه",
+      "note": "إبقاء مع تنبيه عدم توفر نشرة مدمجة (مرجع كلورزوكسازون مفرد)"
+    },
+    {
+      "id": "Q-52",
+      "drug": "باراسيتامول + أورفينادرين + كافيين",
+      "decision": "يبقى + تنبيه اختلاف تركيبة",
+      "change": "مسكنات (بدون تغيير)",
+      "status": "يبقى في مكانه",
+      "note": "إبقاء مع تنبيه اختلاف التركيبة عن نظير الأسبرين المعتمد في FDA"
+    },
+    {
+      "id": "Q-53",
+      "drug": "أسيكلوفيناك + باراسيتامول",
+      "decision": "يبقى + تنبيه تركيبة إقليمية",
+      "change": "مسكنات (بدون تغيير)",
+      "status": "يبقى في مكانه",
+      "note": "إبقاء مع تنبيه أنها تركيبة إقليمية غير معتمدة من FDA"
+    },
+    {
+      "id": "Q-54",
+      "drug": "ثيوكولشيكوسيد + ديكلوفيناك",
+      "decision": "يبقى + تنبيه تركيبة إقليمية",
+      "change": "مسكنات (بدون تغيير)",
+      "status": "يبقى في مكانه",
+      "note": "إبقاء مع تنبيه أنها تركيبة إقليمية غير معتمدة من FDA"
+    },
+    {
+      "id": "Q-55",
+      "drug": "إيتودولاك",
+      "decision": "يبقى - رابط مباشر موثّق (تم التحقق)",
+      "change": "مسكنات (بدون تغيير)",
+      "status": "موافق",
+      "note": "يبقى ويُستكمل رابط DailyMed setid المباشر لاحقاً - تم التحقق: الرابط مباشر أصلاً في v3.34"
+    },
+    {
+      "id": "Q-56",
+      "drug": "فينازوبيريدين",
+      "decision": "نُقل إلى مسالك + رابط مباشر موثّق",
+      "change": "مسكنات -> الكلى والمسالك",
+      "status": "يُنقل",
+      "note": "نقل إلى أدوية المسالك البولية مع استكمال رابط setid لاحقاً - تم التحقق: الرابط مباشر أصلاً"
+    },
+    {
+      "id": "Q-57",
+      "drug": "حمض التيابروفينيك",
+      "decision": "يبقى - رابط SmPC حقيقي استُبدل بالوهمي",
+      "change": "مسكنات (بدون تغيير)",
+      "status": "موافق",
+      "note": "يبقى ويُستكمل رابط SmPC المباشر لاحقاً - تم الاستبدال في v3.34 بـ SmPC Surgam الحقيقي"
+    },
+    {
+      "id": "Q-58",
+      "drug": "مضاد هيستامين (عام)",
+      "decision": "حُذف - تصنيف عام",
+      "change": "مضادات الحساسية -> حُذف",
+      "status": "يُحذف",
+      "note": "يُحذف لكونه تصنيفاً عاماً وليس مادة فعالة محددة"
+    },
+    {
+      "id": "Q-59",
+      "drug": "حبوب منع الحمل (عام)",
+      "decision": "حُذف - تصنيف عام",
+      "change": "نساء -> حُذف",
+      "status": "يُحذف",
+      "note": "يُحذف لكونه تصنيفاً عاماً وتتوفر البدائل المحددة بالملف"
+    },
+    {
+      "id": "Q-60 (معتمد)",
+      "drug": "إندوميتاسين",
+      "decision": "فصل إلى سطرين في نفس المجموعة + تصحيح الصيغة",
+      "change": "مسكنات (سطر مخلوط) -> مسكنات (تحاميل/فموي + وريدي للقناة)",
+      "status": "معتمد",
+      "note": "السطر كان يخلط تحاميل (رابطها الحالي) مع إغلاق القناة الشريانية (نشرة وريدية منفصلة) ومكتوب عليه خطأً «دخيل - لا يعتبر مسكناً» - اعتُمد الفصل إلى سطرين في v3.35"
+    },
+    {
+      "id": "اعتماد كامل v3.36",
+      "drug": "كل الجدول - 1106 سجل",
+      "decision": "اعتماد كامل لكل السجلات المتبقية",
+      "change": "-",
+      "status": "معتمد",
+      "note": "اعتُمد الجدول كاملاً: 1106 سجل، التصنيف 1106/1106، أكمل التصنيف الدوائي الوحيد الناقص (بروموهيكسين R05CB02). يبقى نقص المكونات/الدواعي والروابط العامة كعمل تكميلي للبيانات، وليس نقصاً في التصنيف."
+    }
+  ],
+  "outputPackage": "packages/2-drugs/00-unified-drug-classification-v3-36.json"
+}

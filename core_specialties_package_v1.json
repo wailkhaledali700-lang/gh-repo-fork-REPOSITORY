@@ -1,0 +1,108 @@
+{
+  "packageId": "core-specialties-ar-001",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "specialties",
+  "recordCount": 19,
+  "dependencies": [],
+  "sourceInformation": {
+    "description": "حزمة تأسيسية لأسماء التخصصات الطبية لتنظيم التنقل والربط داخل المرجع. ليست تصنيفاً تنظيمياً رسمياً ولا محتوى سريرياً معتمداً. يجب مراجعتها وتوسيعها وفق احتياج المشروع قبل اعتمادها."
+  },
+  "records": [
+    {
+      "id": "spec-internal-medicine",
+      "nameAr": "الطب الباطني",
+      "nameEn": "Internal Medicine"
+    },
+    {
+      "id": "spec-general-surgery",
+      "nameAr": "الجراحة العامة",
+      "nameEn": "General Surgery"
+    },
+    {
+      "id": "spec-obstetrics-gynecology",
+      "nameAr": "النساء والتوليد",
+      "nameEn": "Obstetrics and Gynecology"
+    },
+    {
+      "id": "spec-neurosurgery",
+      "nameAr": "جراحة المخ والأعصاب",
+      "nameEn": "Neurosurgery"
+    },
+    {
+      "id": "spec-otorhinolaryngology",
+      "nameAr": "الأنف والأذن والحنجرة",
+      "nameEn": "Otorhinolaryngology"
+    },
+    {
+      "id": "spec-emergency-medicine",
+      "nameAr": "طب الطوارئ",
+      "nameEn": "Emergency Medicine"
+    },
+    {
+      "id": "spec-family-medicine",
+      "nameAr": "طب الأسرة",
+      "nameEn": "Family Medicine"
+    },
+    {
+      "id": "spec-anesthesiology",
+      "nameAr": "التخدير والعناية حول الجراحة",
+      "nameEn": "Anesthesiology"
+    },
+    {
+      "id": "spec-critical-care",
+      "nameAr": "العناية المركزة",
+      "nameEn": "Critical Care Medicine"
+    },
+    {
+      "id": "spec-radiology",
+      "nameAr": "الأشعة والتصوير الطبي",
+      "nameEn": "Radiology"
+    },
+    {
+      "id": "spec-pathology",
+      "nameAr": "علم الأمراض",
+      "nameEn": "Pathology"
+    },
+    {
+      "id": "spec-laboratory-medicine",
+      "nameAr": "طب المختبرات",
+      "nameEn": "Laboratory Medicine"
+    },
+    {
+      "id": "spec-infectious-disease",
+      "nameAr": "الأمراض المعدية",
+      "nameEn": "Infectious Diseases"
+    },
+    {
+      "id": "spec-hematology",
+      "nameAr": "أمراض الدم",
+      "nameEn": "Hematology"
+    },
+    {
+      "id": "spec-oncology",
+      "nameAr": "طب الأورام",
+      "nameEn": "Medical Oncology"
+    },
+    {
+      "id": "spec-urology",
+      "nameAr": "جراحة المسالك البولية",
+      "nameEn": "Urology"
+    },
+    {
+      "id": "spec-rheumatology",
+      "nameAr": "أمراض الروماتيزم والمناعة",
+      "nameEn": "Rheumatology and Clinical Immunology"
+    },
+    {
+      "id": "spec-plastic-surgery",
+      "nameAr": "جراحة التجميل والترميم",
+      "nameEn": "Plastic and Reconstructive Surgery"
+    },
+    {
+      "id": "spec-public-health",
+      "nameAr": "الصحة العامة والطب الوقائي",
+      "nameEn": "Public Health and Preventive Medicine"
+    }
+  ]
+}

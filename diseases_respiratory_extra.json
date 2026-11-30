@@ -1,0 +1,519 @@
+{
+ "packageId": "diseases-respiratory-extra-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 17,
+ "records": [
+  {
+   "id": "dis-pulm-edema",
+   "nameAr": "الوذمة الرئوية القلبية",
+   "nameEn": "Cardiogenic Pulmonary Edema",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-orthopnea",
+    "sym-cough"
+   ],
+   "testIds": [
+    "test-chest-xray",
+    "test-bnp",
+    "test-echo"
+   ],
+   "drugIds": [
+    "drug-furosemide",
+    "drug-nitroglycerin"
+   ],
+   "redFlagIds": [
+    "rf-dyspnea-severe",
+    "rf-cyanosis"
+   ],
+   "definition": "تسرب سوائل إلى الحويصلات الهوائية بسبب فشل القلب الأيسر.",
+   "treatmentSummary": "فوروسيميد وريدي، نترات، أكسجين، CPAP.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الأوعية الرئوية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aspergilloma",
+   "nameAr": "الرشاشية الكيسية (Aspergilloma)",
+   "nameEn": "Aspergilloma",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-cough",
+    "sym-hemoptysis",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-ct-chest"
+   ],
+   "drugIds": [
+    "drug-itraconazole"
+   ],
+   "redFlagIds": [
+    "rf-hemoptysis"
+   ],
+   "definition": "كتلة فطرية تنمو داخل تجويف رئوي قديم (مثل السل).",
+   "treatmentSummary": "مراقبة أو جراحة إذا نزف.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الرشاشيات والحساسية الرئوية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypersensitivity-pneumonitis",
+   "nameAr": "التهاب الرئة بالتحسس",
+   "nameEn": "Hypersensitivity Pneumonitis",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-cough",
+    "sym-fever",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-spirometry"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب رئوي تحسسي بسبب استنشاق مواد عضوية (مثل ريش الطيور).",
+   "treatmentSummary": "تجنب المسبب، كورتيزون.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "التهابات الجهاز التنفسي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-silicosis",
+   "nameAr": "السحار السيليسي",
+   "nameEn": "Silicosis",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-cough",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-chest-xray",
+    "test-spirometry"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تليف رئوي مهني بسبب استنشاق غبار السيليكا.",
+   "treatmentSummary": "دعم، تجنب التعرض، أكسجين.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الرئة الخلالية والمهنية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-asbestosis",
+   "nameAr": "التليف بالأسبستوس",
+   "nameEn": "Asbestosis",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-cough"
+   ],
+   "testIds": [
+    "test-chest-xray",
+    "test-ct-chest"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تليف رئوي مهني بسبب ألياف الأسبستوس.",
+   "treatmentSummary": "دعم، مراقبة أورام (Mesothelioma).",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الرئة الخلالية والمهنية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-obs-hypovent",
+   "nameAr": "نقص التهوية بالسمنة",
+   "nameEn": "Obesity Hypoventilation Syndrome",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-fatigue",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-abg",
+    "test-polysomnography"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "نقص تهوية نهارية بسبب السمنة المفرطة.",
+   "treatmentSummary": "CPAP، إنقاص الوزن.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "اضطرابات التنفس والنوم والطوارئ التنفسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hape",
+   "nameAr": "الوذمة الرئوية بالمرتفعات",
+   "nameEn": "HAPE",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-cough",
+    "sym-headache",
+    "sym-cyanosis"
+   ],
+   "testIds": [
+    "test-chest-xray",
+    "test-abg"
+   ],
+   "drugIds": [
+    "drug-nifedipine"
+   ],
+   "redFlagIds": [
+    "rf-dyspnea-severe",
+    "rf-cyanosis"
+   ],
+   "definition": "وذمة رئوية غير قلبية تحدث عند المرتفعات العالية.",
+   "treatmentSummary": "نزول فوري، أكسجين، نيفيديبين.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الأوعية الرئوية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-smoke-inhalation",
+   "nameAr": "استنشاق الدخان",
+   "nameEn": "Smoke Inhalation",
+   "specialtyId": "spec-emergency-medicine",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-cough",
+    "sym-confusion"
+   ],
+   "testIds": [
+    "test-abg",
+    "test-chest-xray"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "إصابة رئوية من استنشاق نواتج الحريق.",
+   "treatmentSummary": "أكسجين 100%، دعم، قد يحتاج تنبيب.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "اضطرابات التنفس والنوم والطوارئ التنفسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-near-drowning",
+   "nameAr": "الغرق شبه الكامل",
+   "nameEn": "Near-Drowning",
+   "specialtyId": "spec-emergency-medicine",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-confusion",
+    "sym-cough"
+   ],
+   "testIds": [
+    "test-abg",
+    "test-chest-xray"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "نجاة بعد الغرق مع تعرض للاختناق.",
+   "treatmentSummary": "أكسجين، دعم تنفسي، مراقبة.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "اضطرابات التنفس والنوم والطوارئ التنفسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-rib-fracture",
+   "nameAr": "كسر الضلوع",
+   "nameEn": "Rib Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-chest-pain",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-chest-xray",
+    "test-xray-bone",
+    "test-ct-chest"
+   ],
+   "drugIds": [
+    "drug-paracetamol",
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "كسر في ضلع أو أكثر بعد رضح.",
+   "treatmentSummary": "مسكنات، تجنب ضغط الصدر، مراقبة.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "اضطرابات التنفس والنوم والطوارئ التنفسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-flail-chest",
+   "nameAr": "الصدر المتأرجح",
+   "nameEn": "Flail Chest",
+   "specialtyId": "spec-emergency-medicine",
+   "symptomIds": [
+    "sym-chest-pain",
+    "sym-dyspnea",
+    "sym-cyanosis"
+   ],
+   "testIds": [
+    "test-chest-xray"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-dyspnea-severe",
+    "rf-cyanosis"
+   ],
+   "definition": "كسر متعدد للضلوع يسبب حركة متناقضة.",
+   "treatmentSummary": "تهوية ميكانيكية، جراحة.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "اضطرابات التنفس والنوم والطوارئ التنفسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-foreign-body",
+   "nameAr": "استنشاق جسم غريب",
+   "nameEn": "Foreign Body Aspiration",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-cough",
+    "sym-dyspnea",
+    "sym-wheezing"
+   ],
+   "testIds": [
+    "test-chest-xray"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "استنشاق جسم غريب في المسالك الهوائية (شائع عند الأطفال).",
+   "treatmentSummary": "مناورة هيمليك، تنظير قصبات.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "اضطرابات التنفس والنوم والطوارئ التنفسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pulmonary-alveolar-proteinosis",
+   "nameAr": "داء بروتينية الحويصلات الرئوية",
+   "nameEn": "Pulmonary Alveolar Proteinosis",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-cough",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-abg",
+    "test-balg"
+   ],
+   "drugIds": [
+    "drug-sargramostim"
+   ],
+   "redFlagIds": [],
+   "definition": "تراكم بروتين في الحويصلات يمنع تبادل الغازات.",
+   "treatmentSummary": "غسيل رئوي، GM-CSF.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الرئة الخلالية والمهنية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true,
+   "_originalCategory": "",
+   "_originalSubcategory": "",
+   "classificationReviewRequired": true
+  },
+  {
+   "id": "dis-pulmonary-vasculitis",
+   "nameAr": "التهاب الأوعية الرئوية",
+   "nameEn": "Pulmonary Vasculitis (GPA)",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-hemoptysis",
+    "sym-dyspnea",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-anca",
+    "test-ct-chest",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-cyclophosphamide"
+   ],
+   "redFlagIds": [
+    "rf-hemoptysis"
+   ],
+   "definition": "التهاب مناعي للأوعية الرئوية (مثل GPA).",
+   "treatmentSummary": "كورتيزون، سيكلوفوسفاميد، Rituximab.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الأوعية الرئوية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lam",
+   "nameAr": "داء الأورام العضلية اللمعية (LAM)",
+   "nameEn": "Lymphangioleiomyomatosis",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-cough",
+    "sym-pneumothorax"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-spirometry"
+   ],
+   "drugIds": [
+    "drug-sirolimus"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض نادر يصيب النساء ويسبب أكياساً رئوية.",
+   "treatmentSummary": "سيروليموس، زرع رئة.",
+   "_originalCategory": "",
+   "_originalSubcategory": "",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "يحتاج مراجعة تصنيفية",
+   "classificationSource": "embedded-uncovered-review",
+   "classificationEmbedded": true,
+   "classificationReviewRequired": true
+  },
+  {
+   "id": "dis-chylothorax",
+   "nameAr": "انصباب الكيلوس",
+   "nameEn": "Chylothorax",
+   "specialtyId": "spec-pulmonology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-chest-pain"
+   ],
+   "testIds": [
+    "test-pleural-fluid",
+    "test-ct-chest"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تسرب السائل اللمفي إلى التجويف الجنبي.",
+   "treatmentSummary": "تصريف، غذاء خاص، جراحة.",
+   "category": "الجهاز التنفسي",
+   "categoryAr": "الجهاز التنفسي",
+   "system": "الجهاز التنفسي",
+   "bodySystem": "الجهاز التنفسي",
+   "subcategory": "أمراض الجنب والاسترواح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "respiratory",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-goodpasture",
+   "nameAr": "متلازمة غودباستشر",
+   "nameEn": "Goodpasture Syndrome",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-hemoptysis",
+    "sym-hematuria",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-anti-gbm",
+    "test-kidney",
+    "test-ct-chest"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-cyclophosphamide"
+   ],
+   "redFlagIds": [
+    "rf-hemoptysis"
+   ],
+   "definition": "مرض مناعي يهاجم الرئة والكلى معاً.",
+   "treatmentSummary": "بلازمافيريس، كورتيزون، سيكلوفوسفاميد.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  }
+ ]
+}

@@ -1,0 +1,531 @@
+{
+  "packageId": "diseases-cardio-v4-extra",
+  "packageVersion": "4.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 18,
+  "records": [
+    {
+      "id": "dis-atrial-flutter",
+      "nameAr": "الرفرفة الأذينية",
+      "nameEn": "Atrial Flutter",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-palpitations",
+        "sym-dyspnea",
+        "sym-dizziness"
+      ],
+      "testIds": [
+        "test-ecg",
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-metoprolol",
+        "drug-warfarin"
+      ],
+      "redFlagIds": [
+        "rf-stroke"
+      ],
+      "definition": "نظم قلبي سريع ومنتظم في الأذين.",
+      "treatmentSummary": "حاصرات بيتا، مضادات تخثر، كي.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "اضطرابات النظم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-wpw",
+      "nameAr": "متلازمة وولف-باركنسون-وايت",
+      "nameEn": "Wolff-Parkinson-White Syndrome",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-palpitations",
+        "sym-syncope",
+        "sym-dizziness"
+      ],
+      "testIds": [
+        "test-ecg",
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-adenosine"
+      ],
+      "redFlagIds": [],
+      "definition": "مسار كهربائي إضافي في القلب يسبب تسارعاً.",
+      "treatmentSummary": "استئصال بالكي (Ablation).",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "اضطرابات النظم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-long-qt",
+      "nameAr": "متلازمة كيو تي الطويل",
+      "nameEn": "Long QT Syndrome",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-syncope",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-metoprolol"
+      ],
+      "redFlagIds": [
+        "rf-fainting"
+      ],
+      "definition": "اضطراب كهربائي وراثي يسبب تسارعاً خطراً.",
+      "treatmentSummary": "حاصرات بيتا، تجنب الأدوية المطيلة لـ QT.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "اضطرابات النظم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true,
+      "_originalCategory": "",
+      "_originalSubcategory": "",
+      "classificationReviewRequired": true
+    },
+    {
+      "id": "dis-mitral-regurg",
+      "nameAr": "ارتجاع الصمام الميترالي",
+      "nameEn": "Mitral Regurgitation",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-fatigue",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-lisinopril",
+        "drug-furosemide"
+      ],
+      "redFlagIds": [],
+      "definition": "تسرب الدم للخلف من البطين للأذين.",
+      "treatmentSummary": "مثبطات ACE، مدرات، إصلاح الصمام.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الصمامات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tricuspid-regurg",
+      "nameAr": "ارتجاع الصمام ثلاثي الشرف",
+      "nameEn": "Tricuspid Regurgitation",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-edema",
+        "sym-fatigue",
+        "sym-jugular-distension"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-furosemide"
+      ],
+      "redFlagIds": [],
+      "definition": "تسرب الدم في الجانب الأيمن من القلب.",
+      "treatmentSummary": "مدرات، علاج السبب (مثل ارتفاع الضغط الرئوي).",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الصمامات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pulmonary-stenosis",
+      "nameAr": "تضيق الصمام الرئوي",
+      "nameEn": "Pulmonary Stenosis",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-cyanosis"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تضيق الصمام بين البطين الأيمن والشريان الرئوي.",
+      "treatmentSummary": "رأب بالبالون إذا كان شديداً.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الصمامات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-takotsubo",
+      "nameAr": "متلازمة القلب المكسور (تاكوتسوبو)",
+      "nameEn": "Takotsubo Cardiomyopathy",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-chest-pain",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-ecg",
+        "test-troponin",
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-metoprolol",
+        "drug-lisinopril"
+      ],
+      "redFlagIds": [
+        "rf-chest-radiation"
+      ],
+      "definition": "ضعف مفاجئ لعضلة القلب بسبب إجهاد عاطفي/جسدي.",
+      "treatmentSummary": "دعم، حاصرات بيتا، مثبطات ACE.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض عضلة القلب وفشل القلب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hcm",
+      "nameAr": "اعتلال القلب الضخامي",
+      "nameEn": "Hypertrophic Cardiomyopathy",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-syncope",
+        "sym-chest-pain",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-metoprolol"
+      ],
+      "redFlagIds": [
+        "rf-fainting"
+      ],
+      "definition": "تضخم غير طبيعي في عضلة القلب، وراثي.",
+      "treatmentSummary": "حاصرات بيتا، تجنب الرياضة العنيفة.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض عضلة القلب وفشل القلب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-dcm",
+      "nameAr": "اعتلال القلب المتوسع",
+      "nameEn": "Dilated Cardiomyopathy",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-edema",
+        "sym-fatigue",
+        "sym-orthopnea"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-bnp"
+      ],
+      "drugIds": [
+        "drug-lisinopril",
+        "drug-metoprolol",
+        "drug-furosemide"
+      ],
+      "redFlagIds": [],
+      "definition": "توسع وضعف في البطين الأيسر.",
+      "treatmentSummary": "مثبطات ACE، حاصرات بيتا، مدرات.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض عضلة القلب وفشل القلب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-rheumatic-heart",
+      "nameAr": "مرض القلب الروماتيزمي",
+      "nameEn": "Rheumatic Heart Disease",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-fatigue",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-esr",
+        "test-crp"
+      ],
+      "drugIds": [
+        "drug-metoprolol"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف الصمامات بعد حمى روماتيزمية.",
+      "treatmentSummary": "وقاية بالمضادات الحيوية، إصلاح الصمامات.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض الصمامات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pulmonary-htn",
+      "nameAr": "ارتفاع ضغط الشريان الرئوي",
+      "nameEn": "Pulmonary Arterial Hypertension",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-fatigue",
+        "sym-syncope"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-sildenafil"
+      ],
+      "redFlagIds": [],
+      "definition": "ارتفاع الضغط في شرايين الرئة.",
+      "treatmentSummary": "موسعات الأوعية، مضادات تخثر.",
+      "category": "الجهاز التنفسي",
+      "categoryAr": "الجهاز التنفسي",
+      "system": "الجهاز التنفسي",
+      "bodySystem": "الجهاز التنفسي",
+      "subcategory": "أمراض الأوعية الرئوية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "respiratory",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cor-pulmonale",
+      "nameAr": "القلب الرئوي",
+      "nameEn": "Cor Pulmonale",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-edema",
+        "sym-jugular-distension"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-furosemide"
+      ],
+      "redFlagIds": [],
+      "definition": "فشل القلب الأيمن بسبب مرض رئوي مزمن.",
+      "treatmentSummary": "أكسجين، مدرات، علاج المرض الرئوي.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض عضلة القلب وفشل القلب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-asd",
+      "nameAr": "ثقب الحاجز الأذيني",
+      "nameEn": "Atrial Septal Defect",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-ecg"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "فتحة بين الأذينين، عيب خلقي.",
+      "treatmentSummary": "غلق الفتحة (قسطرة أو جراحة).",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-vsd",
+      "nameAr": "ثقب الحاجز البطيني",
+      "nameEn": "Ventricular Septal Defect",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-cyanosis",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-furosemide"
+      ],
+      "redFlagIds": [],
+      "definition": "فتحة بين البطينين، عيب خلقي.",
+      "treatmentSummary": "غلق الفتحة، مدرات للقصور.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pda",
+      "nameAr": "القناة الشريانية المفتوحة",
+      "nameEn": "Patent Ductus Arteriosus",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-cyanosis"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "قناة جنينية تبقى مفتوحة بعد الولادة.",
+      "treatmentSummary": "إندوميثاسين في الخدج، غلق جراحي.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أمراض القلب الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-atrial-myxoma",
+      "nameAr": "الورم المخاطي الأذيني",
+      "nameEn": "Atrial Myxoma",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-syncope",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "ورم حميد في الأذين الأيسر غالباً.",
+      "treatmentSummary": "استئصال جراحي.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "أورام القلب وزراعة القلب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-sick-sinus",
+      "nameAr": "متلازمة العقدة الجيبية المريضة",
+      "nameEn": "Sick Sinus Syndrome",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dizziness",
+        "sym-syncope",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-atropine"
+      ],
+      "redFlagIds": [
+        "rf-fainting"
+      ],
+      "definition": "خلل في الناظم الطبيعي للقلب يسبب بطئاً متقطعاً.",
+      "treatmentSummary": "منظم قلب دائم.",
+      "category": "القلب والأوعية",
+      "categoryAr": "القلب والأوعية",
+      "system": "القلب والأوعية",
+      "bodySystem": "القلب والأوعية",
+      "subcategory": "اضطرابات النظم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "cardio",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-carcinoid-heart",
+      "nameAr": "مرض القلب السرطاوي",
+      "nameEn": "Carcinoid Heart Disease",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-edema"
+      ],
+      "testIds": [
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-furosemide"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف صمامي بسبب متلازمة السرطاويات.",
+      "treatmentSummary": "أوكتريوتيد، إصلاح صمامي.",
+      "category": "الأورام الصلبة",
+      "categoryAr": "الأورام الصلبة",
+      "system": "الأورام الصلبة",
+      "bodySystem": "الأورام الصلبة",
+      "subcategory": "أورام صلبة - Cardio",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "oncology",
+      "classificationEmbedded": true
+    }
+  ]
+}

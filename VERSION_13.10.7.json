@@ -1,0 +1,99 @@
+{
+  "version": "13.10.7",
+  "buildDate": "2026-11-29",
+  "baseVersion": "13.10.6",
+  "operation": "توحيد المعرّفات المكرّرة بين الحزم (cross-package duplicate consolidation)",
+  "summary": {
+    "duplicateIdsResolved": 129,
+    "extraCopiesRemoved": 239,
+    "filesModified": 38,
+    "filesEmptiedAndRemoved": 12,
+    "recordsBefore": 4708,
+    "recordsAfter": 4469,
+    "uniqueIdsBefore": 4469,
+    "uniqueIdsAfter": 4469,
+    "indexedFilesBefore": 178,
+    "indexedFilesAfter": 166,
+    "contentLoss": 0,
+    "uiFixesCount": 1
+  },
+  "problem": {
+    "description": "المعرّف نفسه كان يظهر في أكثر من ملف JSON داخل الحزمة الواحدة (مثل tests_heme_immuno_basic + _equipment + _interpretation، أو symptoms_gi + symptoms_mega_part1 + symptoms_part1). المُحمِّل كان يدمجها وقت التشغيل عبر mergeDuplicateFields، والنتيجة للمستخدم سليمة لكن البيانات مبعثرة.",
+    "secondaryFlaw": "mergeDuplicateFields يعتبر السلسلة الفارغة \"\" قيمة موجودة، فلا يجلب البديل غير الفارغ من النسخة الأخرى.",
+    "distribution": {
+      "idsWith2Copies": 50,
+      "idsWith3Copies": 54,
+      "idsWith4Copies": 21,
+      "idsWith5Copies": 3,
+      "idsWith7Copies": 1
+    }
+  },
+  "method": [
+    "حصر كل المعرّفات المكرّرة داخل الملفات المفهرسة في master-index.files (178 ملفاً).",
+    "لكل معرّف: اختيار نسخة قانونية واحدة بمعيار (ملف تخصّصي غير مجمِّع أولاً، ثم أغنى سجلاً).",
+    "امتصاص كل الحقول غير الفارغة من النسخ الأخرى مع دمج ذكي: القواميس مفتاحاً بمفتاح، القوائم اتحاداً، والنصوص غير المتداخلة دمجاً بـ « — » بدل إسقاطها.",
+    "استثناء حقول التصنيف (category, specialtyId, packageType, type) من الدمج النصّي والإبقاء على التسمية العربية الأغنى.",
+    "حذف السجلات المكرّرة وإعادة ضبط recordCount لكل ملف.",
+    "حذف الملفات التي أُفرغت بالكامل وإزالتها من master-index.files و packages وإضافتها إلى excluded مع سبب.",
+    "التحقّق: لا قيمة واحدة ضاعت (0 content loss) عبر مقارنة كل قيمة في كل نسخة بما احتوته النسخة القانونية."
+  ],
+  "filesEmptied": [
+    "packages/sources_v1.json",
+    "packages/3-symptoms/symptoms_part1.json",
+    "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+    "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+    "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+    "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+    "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+    "packages/04-tests/03-microbiology/tests_micro_interpretation.json",
+    "packages/04-tests/01-hematology/tests_cbc_equipment.json",
+    "packages/04-tests/01-hematology/tests_cbc_interpretation.json",
+    "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+    "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+  ],
+  "recordsByType": {
+    "diseases": 2243,
+    "drugs": 1154,
+    "tests": 521,
+    "symptoms": 176,
+    "questions": 116,
+    "drugInteractions": 97,
+    "redFlags": 58,
+    "specialties": 33,
+    "rules": 25,
+    "procedures": 18,
+    "imaging": 15,
+    "sources": 13
+  },
+  "uiFixes": [
+    {
+      "issue": "عرض الحقول المركّبة (قواميس) كـ JSON خام في بطاقة التفاصيل، مثل {\"hemoglobin_Hb\":\"13.5-17.5 g/dL\"}",
+      "cause": "formatFieldValue في js/app/search.js كان يستخدم JSON.stringify لأي كائن",
+      "fix": "إضافة _formatObjectFlat و _prettySubKey و _formatScalar لعرض القواميس كـ «مفتاح: قيمة» مفصولة بـ « ، »، مع دعم القوائم المتداخلة",
+      "files": ["js/app/search.js", "index.html"],
+      "cacheBuster": "js/app/search.js?v=144",
+      "verified": "بطاقة تعداد الدم الكامل تعرض «hemoglobin Hb: رجال: 13.5-17.5 g/dL ، hematocrit Hct: ...» بلا أي JSON خام"
+    }
+  ],
+  "verified": {
+    "jsonFiles": 180,
+    "parseErrors": 0,
+    "schemaErrors": 0,
+    "duplicateIdsRemaining": 0,
+    "recordsTotal": 4469,
+    "uniqueIds": 4469,
+    "danglingRefs": 14,
+    "danglingNote": "كلها drug2Id في سجلات تداخل غذائي، والاسم مضمّن في السجل نفسه",
+    "masterIndexFiles": 166,
+    "masterIndexMissing": 0,
+    "jsSyntax": "كل الملفات تجتاز node --check",
+    "httpErrors": 0,
+    "browserChecks": {
+      "homeCounts": "2,243 مرض / 1,154 دواء / 176 عرض / 521 فحص / 15 تصوير",
+      "testCbcDetail": "39 حقلاً معروضة، تشمل الجهاز والمكونات والتفسير والأخطاء الشائعة والنتائج الكاذبة",
+      "rawIdLeak": false,
+      "rawJsonLeak": false
+    }
+  },
+  "cache_name": "medical-app-v13.10.7"
+}

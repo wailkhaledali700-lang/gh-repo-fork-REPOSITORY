@@ -1,0 +1,590 @@
+{
+  "packageId": "diseases-neuro-part13",
+  "packageVersion": "13.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 20,
+  "records": [
+    {
+      "id": "dis-neuro-sarcoid-2",
+      "nameAr": "الساركويد العصبي المتقدم",
+      "nameEn": "Advanced Neurosarcoidosis",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-headache",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-prednisolone",
+        "drug-methotrexate"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "شكل متقدم من الساركويد العصبي.",
+      "treatmentSummary": "كورتيزون، ميثوتريكسات.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-anti-lgi1",
+      "nameAr": "التهاب الدماغ بـ LGI1",
+      "nameEn": "Anti-LGI1 Encephalitis",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-memory-loss",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-lgi1-antibodies",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-methylprednisolone",
+        "drug-ivig"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "التهاب دماغي مناعي بـ LGI1.",
+      "treatmentSummary": "كورتيزون، IVIG.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-anti-caspr2",
+      "nameAr": "التهاب الدماغ بـ CASPR2",
+      "nameEn": "Anti-CASPR2 Encephalitis",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-myalgia",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-caspr2-antibodies"
+      ],
+      "drugIds": [
+        "drug-methylprednisolone",
+        "drug-ivig"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "التهاب دماغي مناعي بـ CASPR2.",
+      "treatmentSummary": "كورتيزون، IVIG.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-anti-gaba",
+      "nameAr": "التهاب الدماغ بـ GABA",
+      "nameEn": "Anti-GABA Encephalitis",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-gaba-antibodies",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-methylprednisolone"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "التهاب دماغي مناعي بـ GABA.",
+      "treatmentSummary": "كورتيزون، IVIG.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-anti-ampa",
+      "nameAr": "التهاب الدماغ بـ AMPA",
+      "nameEn": "Anti-AMPA Encephalitis",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-ampa-antibodies"
+      ],
+      "drugIds": [
+        "drug-methylprednisolone"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "التهاب دماغي مناعي بـ AMPA.",
+      "treatmentSummary": "كورتيزون، IVIG.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-neuro-behcet-2",
+      "nameAr": "بهجت العصبي المتقدم",
+      "nameEn": "Advanced Neuro-Behçet",
+      "specialtyId": "spec-rheumatology",
+      "symptomIds": [
+        "sym-headache",
+        "sym-weakness",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-lumbar-puncture"
+      ],
+      "drugIds": [
+        "drug-prednisolone",
+        "drug-azathioprine-msk"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل متقدم من بهجت العصبي.",
+      "treatmentSummary": "كورتيزون، أزاثيوبرين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cns-sjogren",
+      "nameAr": "متلازمة شوغرن العصبية",
+      "nameEn": "CNS Sjögren",
+      "specialtyId": "spec-rheumatology",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-weakness",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-ana",
+        "test-ssa",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "إصابة دماغية بمتلازمة شوغرن.",
+      "treatmentSummary": "كورتيزون.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-neuro-ssc",
+      "nameAr": "التصلب الجهازي العصبي",
+      "nameEn": "Systemic Sclerosis Neuropathy",
+      "specialtyId": "spec-rheumatology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-ana",
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف عصبي بالتصلب الجهازي.",
+      "treatmentSummary": "بريجابالين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-neuro-mctd",
+      "nameAr": "الاعتلال العصبي بمرض النسيج الضام",
+      "nameEn": "MCTD Neuropathy",
+      "specialtyId": "spec-rheumatology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-ana",
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف عصبي في MCTD.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-neuro-psa",
+      "nameAr": "الاعتلال العصبي بالصدفية",
+      "nameEn": "Psoriatic Neuropathy",
+      "specialtyId": "spec-rheumatology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-ana",
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف عصبي بالتهاب المفاصل الصدفي.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cidp-relapse",
+      "nameAr": "انتكاسة CIDP",
+      "nameEn": "CIDP Relapse",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-emg",
+        "test-lumbar-puncture"
+      ],
+      "drugIds": [
+        "drug-ivig",
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "انتكاسة CIDP.",
+      "treatmentSummary": "IVIG، كورتيزون.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-multi-focal-neuropathy",
+      "nameAr": "اعتلال عصبي متعدد البؤر",
+      "nameEn": "Multifocal Neuropathy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-emg",
+        "test-ana"
+      ],
+      "drugIds": [
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "اعتلال عصبي متعدد البؤر.",
+      "treatmentSummary": "بريجابالين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-diabetic-amyotrophy",
+      "nameAr": "الضمور العضلي السكري",
+      "nameEn": "Diabetic Amyotrophy",
+      "specialtyId": "spec-endocrinology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-emg",
+        "test-hba1c"
+      ],
+      "drugIds": [
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "ضمور عضلي بسبب السكري.",
+      "treatmentSummary": "ضبط السكر، بريجابالين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-parkinson-dementia",
+      "nameAr": "باركنسون مع خرف",
+      "nameEn": "Parkinson with Dementia",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-tremor",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-levodopa-benserazide",
+        "drug-donepezil"
+      ],
+      "redFlagIds": [],
+      "definition": "باركنسون مع تدهور معرفي.",
+      "treatmentSummary": "ليفودوبا، دونيبيزيل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ms-burnout",
+      "nameAr": "إعياء التصلب المتعدد",
+      "nameEn": "MS Fatigue",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-modafinil",
+        "drug-amantadine"
+      ],
+      "redFlagIds": [],
+      "definition": "إعياء شديد في التصلب المتعدد.",
+      "treatmentSummary": "مودافينيل، أمانتادين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-trigeminal-post",
+      "nameAr": "التهاب العصب الخامس بعد الجراحة",
+      "nameEn": "Post-Surgical Trigeminal Neuralgia",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-pain",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-carbamazepine-mood",
+        "drug-gabapentin"
+      ],
+      "redFlagIds": [],
+      "definition": "ألم عصبي خامس بعد جراحة.",
+      "treatmentSummary": "كاربامازيبين، جابابنتين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصداع والألم العصبي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-radiation-myelopathy",
+      "nameAr": "اعتلال النخاع الإشعاعي",
+      "nameEn": "Radiation Myelopathy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف الحبل الشوكي بعد إشعاع.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-radiation-neuropathy-2",
+      "nameAr": "اعتلال عصبي إشعاعي متقدم",
+      "nameEn": "Advanced Radiation Neuropathy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل متقدم من التلف العصبي الإشعاعي.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-chemobrain",
+      "nameAr": "ضباب الدماغ الكيميائي",
+      "nameEn": "Chemo Brain",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-memory-loss",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-modafinil"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل معرفي بعد كيميائي.",
+      "treatmentSummary": "مودافينيل، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الخرف والاضطرابات المعرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-post-stroke-epilepsy",
+      "nameAr": "صرع ما بعد السكتة",
+      "nameEn": "Post-Stroke Epilepsy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-eeg",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-levetiracetam",
+        "drug-carbamazepine-mood"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "صرع بعد السكتة الدماغية.",
+      "treatmentSummary": "مضادات اختلاج.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    }
+  ]
+}

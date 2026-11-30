@@ -1,0 +1,737 @@
+{
+ "packageId": "diseases-derm-part16",
+ "packageVersion": "16.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 27,
+ "records": [
+  {
+   "id": "dis-verruca-vulgaris",
+   "nameAr": "الثؤلول الشائع",
+   "nameEn": "Verruca Vulgaris",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-salicylic-acid"
+   ],
+   "redFlagIds": [],
+   "definition": "ثؤلول فيروسي شائع.",
+   "treatmentSummary": "حمض الساليسيليك، كريو.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-verruca-plantaris",
+   "nameAr": "الثؤلول الأخمصي",
+   "nameEn": "Plantar Wart",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-salicylic-acid"
+   ],
+   "redFlagIds": [],
+   "definition": "ثؤلول في أخمص القدم.",
+   "treatmentSummary": "كريو، جراحة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-condyloma",
+   "nameAr": "الثؤلول التناسلي",
+   "nameEn": "Condyloma Acuminatum",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-imiquimod"
+   ],
+   "redFlagIds": [],
+   "definition": "ثؤلول تناسلي HPV.",
+   "treatmentSummary": "إيميكيمود، كريو.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hand-foot-mouth",
+   "nameAr": "مرض اليد والقدم والفم",
+   "nameEn": "Hand-Foot-Mouth Disease",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-pcr"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "عدوى فيروسية.",
+   "treatmentSummary": "دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-herpangina",
+   "nameAr": "الذباح الهربسي",
+   "nameEn": "Herpangina",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-ulcer",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-pcr"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "عدوى فيروسية فموية.",
+   "treatmentSummary": "دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-kaposi-varicelliform",
+   "nameAr": "الطفح الجدري الكابوزي",
+   "nameEn": "Kaposi Varicelliform Eruption",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-pcr"
+   ],
+   "drugIds": [
+    "drug-acyclovir"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى هربسية على جلد ملتهب.",
+   "treatmentSummary": "أسيكلوفير.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-parvovirus-b19",
+   "nameAr": "فيروس ب19 (الخد المصفوع)",
+   "nameEn": "Parvovirus B19",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-igm"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "عدوى فيروسية.",
+   "treatmentSummary": "دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dengue-rash",
+   "nameAr": "طفح حمى الضنك",
+   "nameEn": "Dengue Rash",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-myalgia"
+   ],
+   "testIds": [
+    "test-ns1"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "طفح في حمى الضنك.",
+   "treatmentSummary": "دعم، سوائل.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-zika-rash",
+   "nameAr": "طفح زيكا",
+   "nameEn": "Zika Rash",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-joint-pain"
+   ],
+   "testIds": [
+    "test-pcr"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "طفح في زيكا.",
+   "treatmentSummary": "دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "التهابات وأكزيما والصدفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-chikungunya-rash",
+   "nameAr": "طفح الشيكونغونيا",
+   "nameEn": "Chikungunya Rash",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-joint-pain"
+   ],
+   "testIds": [
+    "test-pcr"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "طفح في الشيكونغونيا.",
+   "treatmentSummary": "دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "التهابات وأكزيما والصدفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-rubella-rash",
+   "nameAr": "طفح الحصبة الألمانية",
+   "nameEn": "Rubella Rash",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-igm"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "طفح في الحصبة الألمانية.",
+   "treatmentSummary": "دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-measles-rash",
+   "nameAr": "طفح الحصبة",
+   "nameEn": "Measles Rash",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-cough"
+   ],
+   "testIds": [
+    "test-igm"
+   ],
+   "drugIds": [
+    "drug-vitamin-a"
+   ],
+   "redFlagIds": [],
+   "definition": "طفح في الحصبة.",
+   "treatmentSummary": "دعم، فيتامين أ.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-roseola",
+   "nameAr": "الحمى الوردية",
+   "nameEn": "Roseola Infantum",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "عدوى فيروسية حميدة.",
+   "treatmentSummary": "دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "حب الشباب والغدد الدهنية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fifth-disease",
+   "nameAr": "المرض الخامس",
+   "nameEn": "Fifth Disease",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-igm"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "عدوى بارفوفيروس.",
+   "treatmentSummary": "دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-gianotti-crosti",
+   "nameAr": "متلازمة جيانوتي-كروستي",
+   "nameEn": "Gianotti-Crosti Syndrome",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "طفح فيروسي حميد.",
+   "treatmentSummary": "دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-erythema-infectiosum",
+   "nameAr": "الحمامى المُعدية",
+   "nameEn": "Erythema Infectiosum",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-igm"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "طفح بارفوفيروس.",
+   "treatmentSummary": "دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الأوعية والفرفرية والحمامى",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-exanthem-subitum",
+   "nameAr": "الطفح المفاجئ",
+   "nameEn": "Exanthem Subitum",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "طفح فيروسي حميد.",
+   "treatmentSummary": "دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "التهابات وأكزيما والصدفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-meningococcemia-rash",
+   "nameAr": "طفح المكورات السحائية",
+   "nameEn": "Meningococcemia Rash",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-blood-culture",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "طفح في إنتان المكورات السحائية.",
+   "treatmentSummary": "سيفترياكسون عاجل.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-purpura-fulminans-meningo",
+   "nameAr": "فرفرية إنتان المكورات",
+   "nameEn": "Meningococcal Purpura Fulminans",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-inr"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "فرفرية خاطفة في الإنتان.",
+   "treatmentSummary": "سيفترياكسون، دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pseudomonas-ecthyma",
+   "nameAr": "إكثيما الزائفة",
+   "nameEn": "Pseudomonas Ecthyma",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-ceftazidime"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية جلدية.",
+   "treatmentSummary": "سيفتازيديم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vibrio-vulnificus",
+   "nameAr": "الضمات الضارية",
+   "nameEn": "Vibrio Vulnificus Skin",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-ulcer"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-doxycycline",
+    "drug-ceftazidime"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "عدوى بكتيرية خطيرة جلدية.",
+   "treatmentSummary": "مضادات حيوية عاجلة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aeromonas",
+   "nameAr": "عدوى الإيروموناس",
+   "nameEn": "Aeromonas Infection",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-ulcer"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-ciprofloxacin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية جلدية.",
+   "treatmentSummary": "سيبروفلوكساسين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-erysipelothrix",
+   "nameAr": "عدوى الحمرة الخنزيرية",
+   "nameEn": "Erysipelothrix Infection",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-penicillin-g"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى من الحيوانات.",
+   "treatmentSummary": "بنسلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tularemia-ulcer",
+   "nameAr": "تولاريميا القرحة",
+   "nameEn": "Ulceroglandular Tularemia",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-ulcer",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-serology"
+   ],
+   "drugIds": [
+    "drug-ciprofloxacin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية جلدية.",
+   "treatmentSummary": "سيبروفلوكساسين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-plague-bubonic",
+   "nameAr": "الطاعون الدملي",
+   "nameEn": "Bubonic Plague",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-fever",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-gentamicin",
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "عدوى بكتيرية.",
+   "treatmentSummary": "جنتاميسين، دوكسيسيكلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cholera-skin",
+   "nameAr": "مظاهر الكوليرا الجلدية",
+   "nameEn": "Cholera Skin",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-stool-culture"
+   ],
+   "drugIds": [
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "مظاهر جلدية للكوليرا.",
+   "treatmentSummary": "دوكسيسيكلين، دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-scarlet-fever",
+   "nameAr": "الحمى القرمزية",
+   "nameEn": "Scarlet Fever",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-sore-throat"
+   ],
+   "testIds": [
+    "test-throat-swab",
+    "test-aso"
+   ],
+   "drugIds": [
+    "drug-penicillin-g"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية من المكورات.",
+   "treatmentSummary": "بنسلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  }
+ ]
+}

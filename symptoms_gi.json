@@ -1,0 +1,69 @@
+{
+ "packageId": "symptoms-gi-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "symptoms",
+ "recordCount": 10,
+ "records": [
+  {
+   "id": "sym-abdominal-pain",
+   "nameAr": "ألم البطن",
+   "nameEn": "Abdominal Pain",
+   "category": "أعراض هضمية (Gastrointestinal)"
+  },
+  {
+   "id": "sym-nausea",
+   "nameAr": "الغثيان",
+   "nameEn": "Nausea",
+   "category": "أعراض هضمية (Gastrointestinal)"
+  },
+  {
+   "id": "sym-vomiting",
+   "nameAr": "القيء",
+   "nameEn": "Vomiting",
+   "category": "أعراض هضمية (Gastrointestinal)"
+  },
+  {
+   "id": "sym-diarrhea",
+   "nameAr": "الإسهال",
+   "nameEn": "Diarrhea",
+   "category": "أعراض هضمية (Gastrointestinal)"
+  },
+  {
+   "id": "sym-constipation",
+   "nameAr": "الإمساك",
+   "nameEn": "Constipation",
+   "category": "أعراض هضمية (Gastrointestinal)"
+  },
+  {
+   "id": "sym-heartburn",
+   "nameAr": "حرقة المعدة",
+   "nameEn": "Heartburn",
+   "category": "أعراض هضمية (Gastrointestinal)"
+  },
+  {
+   "id": "sym-bloating",
+   "nameAr": "الانتفاخ",
+   "nameEn": "Bloating",
+   "category": "أعراض هضمية (Gastrointestinal)"
+  },
+  {
+   "id": "sym-jaundice",
+   "nameAr": "اليرقان (اصفرار العين والجلد)",
+   "nameEn": "Jaundice",
+   "category": "أعراض هضمية (Gastrointestinal)"
+  },
+  {
+   "id": "sym-rectal-bleeding",
+   "nameAr": "نزيف من الشرج",
+   "nameEn": "Rectal Bleeding",
+   "category": "أعراض هضمية (Gastrointestinal)"
+  },
+  {
+   "id": "sym-dysphagia",
+   "nameAr": "صعوبة البلع",
+   "nameEn": "Dysphagia",
+   "category": "أعراض هضمية (Gastrointestinal)"
+  }
+ ]
+}

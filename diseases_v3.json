@@ -1,0 +1,86 @@
+{
+ "packageId": "core-diseases-master-v3",
+ "packageVersion": "3.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 6,
+ "dependencies": [],
+ "records": [
+  {
+   "id": "dis-anemia",
+   "nameAr": "فقر الدم",
+   "nameEn": "Anemia",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-dizziness"
+   ],
+   "definition": "انخفاض في كريات الدم الحمراء.",
+   "diagnosis": "CBC",
+   "treatment": "حسب السبب (حديد، ب12...)."
+  },
+  {
+   "id": "dis-hyperlipidemia",
+   "nameAr": "ارتفاع الدهون",
+   "nameEn": "Hyperlipidemia",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [],
+   "definition": "ارتفاع الكوليسترول والدهون في الدم.",
+   "diagnosis": "Lipid Profile",
+   "treatment": "ستاتين، حميات غذائية."
+  },
+  {
+   "id": "dis-peptic",
+   "nameAr": "قرحة المعدة",
+   "nameEn": "Peptic Ulcer",
+   "specialtyId": "spec-gastroenterology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-heartburn",
+    "sym-nausea"
+   ],
+   "definition": "قرحة في بطانة المعدة أو الاثني عشر.",
+   "diagnosis": "Endoscopy, H. pylori test",
+   "treatment": "PPIs، مضادات حيوية للجرثومة."
+  },
+  {
+   "id": "dis-stroke",
+   "nameAr": "السكتة الدماغية",
+   "nameEn": "Stroke",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-numbness",
+    "sym-visual-disturbance"
+   ],
+   "definition": "توقف تدفق الدم إلى جزء من الدماغ.",
+   "diagnosis": "CT/MRI Brain",
+   "treatment": "مذيبات الجلطة (في حالات محددة)، إعادة تأهيل."
+  },
+  {
+   "id": "dis-glaucoma",
+   "nameAr": "المياه الزرقاء",
+   "nameEn": "Glaucoma",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "definition": "ارتفاع ضغط العين وتلف العصب البصري.",
+   "diagnosis": "قياس ضغط العين",
+   "treatment": "قطرات، جراحة."
+  },
+  {
+   "id": "dis-otitis",
+   "nameAr": "التهاب الأذن الوسطى",
+   "nameEn": "Otitis Media",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-ear-pain",
+    "sym-fever"
+   ],
+   "definition": "عدوى في الأذن الوسطى.",
+   "diagnosis": "Otoscopy",
+   "treatment": "مسكنات، مضادات حيوية."
+  }
+ ]
+}

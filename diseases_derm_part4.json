@@ -1,0 +1,711 @@
+{
+ "packageId": "diseases-derm-part4",
+ "packageVersion": "4.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 26,
+ "records": [
+  {
+   "id": "dis-pemphigus-foliaceus",
+   "nameAr": "الفقاع القرني",
+   "nameEn": "Pemphigus Foliaceus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-biopsy-skin",
+    "test-dsg1"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-dapsone"
+   ],
+   "redFlagIds": [],
+   "definition": "شكل من الفقاع.",
+   "treatmentSummary": "كورتيزون، دابسون.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض مناعية وفقاعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-epidermolysis-bullosa",
+   "nameAr": "انحلال البشرة الفقاعي",
+   "nameEn": "Epidermolysis Bullosa",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-ulcer"
+   ],
+   "testIds": [
+    "test-genetic",
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "مرض وراثي فقاعي.",
+   "treatmentSummary": "عناية جراحية.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض مناعية وفقاعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pemphigoid-gestationis",
+   "nameAr": "الفقاع الغشائي الحملي",
+   "nameEn": "Pemphigoid Gestationis",
+   "specialtyId": "spec-obstetrics-gynecology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "فقاع غشائي في الحمل.",
+   "treatmentSummary": "كورتيزون.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض مناعية وفقاعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-linear-iga",
+   "nameAr": "مرض IgA الخطي",
+   "nameEn": "Linear IgA Disease",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-dapsone"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض فقاعي مناعي.",
+   "treatmentSummary": "دابسون.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض مناعية وفقاعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hailey-hailey",
+   "nameAr": "داء هايلي-هايلي",
+   "nameEn": "Hailey-Hailey Disease",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-hydrocortisone-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض جلدي وراثي.",
+   "treatmentSummary": "كورتيزون موضعي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-darier",
+   "nameAr": "داء دارييه",
+   "nameEn": "Darier Disease",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-acitretin"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض جلدي وراثي.",
+   "treatmentSummary": "أسيتريتين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-xeroderma",
+   "nameAr": "جفاف الجلد المصطبغ",
+   "nameEn": "Xeroderma Pigmentosum",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "مرض وراثي يزيد حساسية الشمس.",
+   "treatmentSummary": "حماية من الشمس.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-albinism",
+   "nameAr": "المهق",
+   "nameEn": "Albinism",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "مرض وراثي.",
+   "treatmentSummary": "حماية من الشمس.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التصبغ",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ichthyosis",
+   "nameAr": "السماك",
+   "nameEn": "Ichthyosis",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-acitretin",
+    "drug-moisturizer"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض جلدي وراثي.",
+   "treatmentSummary": "مرطبات، أسيتريتين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-keratosis-pilaris",
+   "nameAr": "التقران الشعري",
+   "nameEn": "Keratosis Pilaris",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-moisturizer"
+   ],
+   "redFlagIds": [],
+   "definition": "تقران جلدي حميد.",
+   "treatmentSummary": "مرطبات.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lichen-sclerosus",
+   "nameAr": "الحزاز المتصلب",
+   "nameEn": "Lichen Sclerosus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-itching",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-clobetasol-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب جلدي مزمن.",
+   "treatmentSummary": "كورتيزون قوي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض مناعية وجهازية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lichen-simplex",
+   "nameAr": "الحزاز البسيط المزمن",
+   "nameEn": "Lichen Simplex Chronicus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-itching",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical",
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-hydrocortisone-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب جلدي مزمن.",
+   "treatmentSummary": "كورتيزون موضعي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "التهابات وأكزيما والصدفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pruritus",
+   "nameAr": "حكة مزمنة",
+   "nameEn": "Chronic Pruritus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-lft",
+    "test-kidney"
+   ],
+   "drugIds": [
+    "drug-cetirizine",
+    "drug-amitriptyline"
+   ],
+   "redFlagIds": [],
+   "definition": "حكة مزمنة.",
+   "treatmentSummary": "مضادات هيستامين، علاج السبب.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cholinergic-urticaria",
+   "nameAr": "الشرى الكوليني",
+   "nameEn": "Cholinergic Urticaria",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-itching",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-cetirizine"
+   ],
+   "redFlagIds": [],
+   "definition": "شرى بعد الحرارة أو الجهد.",
+   "treatmentSummary": "مضادات هيستامين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cold-urticaria",
+   "nameAr": "الشرى البردي",
+   "nameEn": "Cold Urticaria",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-itching",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-cold-stimulation"
+   ],
+   "drugIds": [
+    "drug-cetirizine"
+   ],
+   "redFlagIds": [],
+   "definition": "شرى بعد البرد.",
+   "treatmentSummary": "مضادات هيستامين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-solar-urticaria",
+   "nameAr": "الشرى الشمسي",
+   "nameEn": "Solar Urticaria",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-itching",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-phototest"
+   ],
+   "drugIds": [
+    "drug-cetirizine"
+   ],
+   "redFlagIds": [],
+   "definition": "شرى بعد الشمس.",
+   "treatmentSummary": "مضادات هيستامين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dermographism",
+   "nameAr": "الشرى الانطباعي",
+   "nameEn": "Dermographism",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-itching",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-cetirizine"
+   ],
+   "redFlagIds": [],
+   "definition": "شرى انطباعي.",
+   "treatmentSummary": "مضادات هيستامين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-erythema-multiforme",
+   "nameAr": "الحمامى عديدة الأشكال",
+   "nameEn": "Erythema Multiforme",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "طفح جلدي تفاعلي.",
+   "treatmentSummary": "كورتيزون، علاج السبب.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الأوعية والفرفرية والحمامى",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sjs",
+   "nameAr": "متلازمة ستيفنز-جونسون",
+   "nameEn": "SJS",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-ulcer"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-ivig",
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "تفاعل دوائي شديد.",
+   "treatmentSummary": "IVIG، كورتيزون، دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ten",
+   "nameAr": "انحلال البشرة السمي",
+   "nameEn": "TEN",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-ulcer"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-ivig",
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "تفاعل دوائي مهدد للحياة.",
+   "treatmentSummary": "IVIG، كورتيزون، دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dress",
+   "nameAr": "متلازمة DRESS",
+   "nameEn": "DRESS Syndrome",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-lft"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "تفاعل دوائي مع حمى وطفح.",
+   "treatmentSummary": "كورتيزون، إيقاف الدواء.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-agep",
+   "nameAr": "بثور معممة حادة",
+   "nameEn": "AGEP",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "تفاعل دوائي بثري.",
+   "treatmentSummary": "كورتيزون، إيقاف الدواء.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fixed-drug",
+   "nameAr": "الطفح الدوائي الثابت",
+   "nameEn": "Fixed Drug Eruption",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "طفح دوائي ثابت.",
+   "treatmentSummary": "إيقاف الدواء.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "التهابات وأكزيما والصدفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-morbilliform",
+   "nameAr": "الطفح الحصبي الدوائي",
+   "nameEn": "Morbilliform Eruption",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-cetirizine",
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "طفح حصبي دوائي.",
+   "treatmentSummary": "إيقاف الدواء، مضادات هيستامين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "التهابات وأكزيما والصدفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-photosensitivity",
+   "nameAr": "الحساسية الضوئية الدوائية",
+   "nameEn": "Photosensitivity",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-phototest"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "حساسية ضوئية دوائية.",
+   "treatmentSummary": "إيقاف الدواء، حماية.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vasculitis-skin",
+   "nameAr": "التهاب الأوعية الجلدي",
+   "nameEn": "Cutaneous Vasculitis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-biopsy-skin",
+    "test-ana"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب أوعية جلدي.",
+   "treatmentSummary": "كورتيزون، علاج السبب.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الأوعية والفرفرية والحمامى",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  }
+ ]
+}

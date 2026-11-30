@@ -1,0 +1,552 @@
+{
+  "packageId": "diseases-neuro-extra-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 19,
+  "records": [
+    {
+      "id": "dis-sleep-paralysis",
+      "nameAr": "شلل النوم",
+      "nameEn": "Sleep Paralysis",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-syncope"
+      ],
+      "testIds": [
+        "test-polysomnography"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "عدم القدرة على الحركة عند الاستيقاظ أو النوم.",
+      "treatmentSummary": "تنظيم النوم، تقليل التوتر.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-narcolepsy",
+      "nameAr": "الخدار (النوم القهري)",
+      "nameEn": "Narcolepsy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-syncope",
+        "sym-insomnia"
+      ],
+      "testIds": [
+        "test-polysomnography",
+        "test-hla",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-modafinil",
+        "drug-methylphenidate"
+      ],
+      "redFlagIds": [],
+      "definition": "نوبات نوم لا تُقاوم خلال النهار.",
+      "treatmentSummary": "منشطات، أوكسيبيت، نوم منتظم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-restless-legs",
+      "nameAr": "متلازمة تململ الساقين",
+      "nameEn": "Restless Legs Syndrome",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-pain",
+        "sym-fatigue",
+        "sym-insomnia"
+      ],
+      "testIds": [
+        "test-ferritin",
+        "test-cbc",
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-pramipexole"
+      ],
+      "redFlagIds": [],
+      "definition": "حاجة ملحّة لتحريك الساقين، غالباً مساءً.",
+      "treatmentSummary": "معالجة نقص الحديد، ناهضات دوبامين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-huntington",
+      "nameAr": "مرض هنتنغتون",
+      "nameEn": "Huntington's Disease",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-tremor",
+        "sym-memory-loss",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض وراثي تنكسي يسبب رقصات وخرفاً.",
+      "treatmentSummary": "دعم، أدوية للأعراض الحركية.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-als",
+      "nameAr": "التصلب الجانبي الضموري",
+      "nameEn": "ALS",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-speech-difficulty",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-emg",
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-riluzole"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "مرض تنكسي يصيب الخلايا العصبية الحركية.",
+      "treatmentSummary": "ريلوزول، دعم تنفسي وتغذوي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mnd-poliomyelitis",
+      "nameAr": "شلل الأطفال الحاد (Polio-like)",
+      "nameEn": "Acute Flaccid Myelitis",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-mri-spine",
+        "test-lumbar-puncture"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "شلل عضلي حاد بعد عدوى فيروسية.",
+      "treatmentSummary": "دعم، تأهيل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-neurosyphilis",
+      "nameAr": "الزهري العصبي",
+      "nameEn": "Neurosyphilis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-memory-loss",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-vdrl",
+        "test-lumbar-puncture"
+      ],
+      "drugIds": [
+        "drug-penicillin-g"
+      ],
+      "redFlagIds": [],
+      "definition": "إصابة الجهاز العصبي بالزُهري.",
+      "treatmentSummary": "بنسلين G وريدي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-neurocysticercosis",
+      "nameAr": "داء المكفنات العصبي",
+      "nameEn": "Neurocysticercosis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-headache",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-ct-brain",
+        "test-mri-brain",
+        "test-serology"
+      ],
+      "drugIds": [
+        "drug-albendazole",
+        "drug-dexamethasone",
+        "drug-levetiracetam"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "عدوى طفيلية في الدماغ من تينيا سوليوم.",
+      "treatmentSummary": "ألبيندازول، كورتيزون، مضادات اختلاج.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-toxoplasmosis-brain",
+      "nameAr": "داء المقوسات الدماغي",
+      "nameEn": "Cerebral Toxoplasmosis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-headache",
+        "sym-fever",
+        "sym-seizure",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-silver-sulfadiazine"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "عدوى طفيلية دماغية (شائعة في HIV).",
+      "treatmentSummary": "بيريميثامين + سلفاديازين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pml",
+      "nameAr": "اعتلال المادة البيضاء المتعدد البؤر",
+      "nameEn": "PML",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-confusion",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-pcr",
+        "test-jc-virus"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "عدوى فيروسية دماغية في حالات نقص المناعة.",
+      "treatmentSummary": "استعادة المناعة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hiv-dementia",
+      "nameAr": "الخرف المرتبط بـ HIV",
+      "nameEn": "HIV Dementia",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-memory-loss",
+        "sym-confusion",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-hiv-elisa",
+        "test-mri-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "خرف بسبب فيروس HIV في المراحل المتقدمة.",
+      "treatmentSummary": "مضادات فيروسية ART.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الخرف والاضطرابات المعرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-brain-metastasis",
+      "nameAr": "نقائل الدماغ",
+      "nameEn": "Brain Metastasis",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-headache",
+        "sym-seizure",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-ct-chest"
+      ],
+      "drugIds": [
+        "drug-dexamethasone"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "انتشار ورم سرطاني للدماغ من عضو آخر.",
+      "treatmentSummary": "كورتيزون، إشعاعي، جراحة إن أمكن.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أورام الجهاز العصبي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-paraneoplastic",
+      "nameAr": "المتلازمة المجاورة للورم",
+      "nameEn": "Paraneoplastic Syndrome",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-confusion",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-onconeural-antibodies"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "اضطراب عصبي ناتج عن استجابة مناعية للورم.",
+      "treatmentSummary": "علاج الورم الأساسي، مثبطات مناعة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-facial-nerve-palsy",
+      "nameAr": "شلل العصب الوجهي المركزي",
+      "nameEn": "Central Facial Palsy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-ct-brain",
+        "test-mri-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-stroke"
+      ],
+      "definition": "شلل في الوجه بسبب إصابة عصبية مركزية (سكتة).",
+      "treatmentSummary": "علاج السبب (سكتة، ورم).",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hemifacial-spasm",
+      "nameAr": "تشنج شق الوجه",
+      "nameEn": "Hemifacial Spasm",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-tremor"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-carbamazepine-mood"
+      ],
+      "redFlagIds": [],
+      "definition": "تشنجات متكررة في عضلات نصف الوجه.",
+      "treatmentSummary": "كاربامازيبين، حقن بوتوكس.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-normal-pressure-hydrocephalus",
+      "nameAr": "استسقاء الدماغ الضغطي الطبيعي",
+      "nameEn": "Normal Pressure Hydrocephalus",
+      "specialtyId": "spec-neurosurgery",
+      "symptomIds": [
+        "sym-memory-loss",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-ct-brain",
+        "test-mri-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "ثلاثي: خرف + اضطراب مشية + سلس بولي.",
+      "treatmentSummary": "تحويلة VP (غالباً تتحسن).",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "السكتات والأوعية الدماغية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ii-h",
+      "nameAr": "ارتفاع ضغط الدماغ الحميد (IIH)",
+      "nameEn": "Idiopathic Intracranial Hypertension",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-headache",
+        "sym-visual-disturbance"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-lumbar-puncture"
+      ],
+      "drugIds": [
+        "drug-acetazolamide"
+      ],
+      "redFlagIds": [],
+      "definition": "ارتفاع ضغط داخل القحف دون سبب واضح (غالباً نساء بدينات).",
+      "treatmentSummary": "أسيتازولاميد، إنقاص وزن.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الحالات الدماغية الحادة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cerebral-aneurysm",
+      "nameAr": "أم دم دماغية",
+      "nameEn": "Cerebral Aneurysm",
+      "specialtyId": "spec-neurosurgery",
+      "symptomIds": [
+        "sym-headache",
+        "sym-visual-disturbance"
+      ],
+      "testIds": [
+        "test-ct-angiography",
+        "test-mra-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-thunderclap"
+      ],
+      "definition": "تمدد في جدار وعاء دموي دماغي، قد يتمزق.",
+      "treatmentSummary": "تقييم وعائي، لف قسطري أو جراحي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "السكتات والأوعية الدماغية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-avm",
+      "nameAr": "التشوه الشرياني الوريدي",
+      "nameEn": "Arteriovenous Malformation",
+      "specialtyId": "spec-neurosurgery",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-headache",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-ct-angiography"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure",
+        "rf-thunderclap"
+      ],
+      "definition": "تشابك غير طبيعي بين الشرايين والأوردة في الدماغ.",
+      "treatmentSummary": "مراقبة أو جراحة/قسطرة/إشعاع جراحي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    }
+  ]
+}

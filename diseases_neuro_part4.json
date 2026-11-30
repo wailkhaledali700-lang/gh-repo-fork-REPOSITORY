@@ -1,0 +1,871 @@
+{
+  "packageId": "diseases-neuro-part4",
+  "packageVersion": "4.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 30,
+  "records": [
+    {
+      "id": "dis-tle",
+      "nameAr": "صرع الفص الصدغي",
+      "nameEn": "Temporal Lobe Epilepsy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-memory-loss",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-eeg",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-carbamazepine-mood",
+        "drug-levetiracetam"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "صرع ينشأ من الفص الصدغي.",
+      "treatmentSummary": "كاربامازيبين، ليفيتيراسيتام.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-jme",
+      "nameAr": "صرع Myoclonic Juvenile",
+      "nameEn": "Juvenile Myoclonic Epilepsy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-tremor"
+      ],
+      "testIds": [
+        "test-eeg"
+      ],
+      "drugIds": [
+        "drug-valproic-acid",
+        "drug-levetiracetam"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "صرع في المراهقين مع رجفات صباحية.",
+      "treatmentSummary": "فالبروات، ليفيتيراسيتام.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-absence-epilepsy",
+      "nameAr": "صرع الغياب",
+      "nameEn": "Absence Epilepsy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-eeg"
+      ],
+      "drugIds": [
+        "drug-ethosuximide",
+        "drug-valproic-acid"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "نوبات غياب قصيرة عند الأطفال.",
+      "treatmentSummary": "إيثوسوكسيميد، فالبروات.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-lennox",
+      "nameAr": "متلازمة لينوكس-غاستو",
+      "nameEn": "Lennox-Gastaut Syndrome",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-eeg",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-valproic-acid",
+        "drug-clobazam",
+        "drug-rufinamide"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "شكل شديد من الصرع عند الأطفال.",
+      "treatmentSummary": "فالبروات، روفيناميد.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-west-syndrome",
+      "nameAr": "متلازمة ويست",
+      "nameEn": "West Syndrome",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-eeg",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-acth",
+        "drug-vigabatrin"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "صرع الطفولة مع تشنجات باسطة.",
+      "treatmentSummary": "ACTH، فيغاباترين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-dravet",
+      "nameAr": "متلازمة درافيت",
+      "nameEn": "Dravet Syndrome",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-eeg",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-valproic-acid",
+        "drug-stiripentol"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "صرع وراثي شديد في الطفولة.",
+      "treatmentSummary": "فالبروات، ستيريبتول.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pnes",
+      "nameAr": "الصرع الجزئي الحميد",
+      "nameEn": "Benign Rolandic Epilepsy",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-eeg"
+      ],
+      "drugIds": [
+        "drug-carbamazepine-mood"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "صرع حميد في الطفولة.",
+      "treatmentSummary": "كاربامازيبين عند الحاجة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pseudoseizure",
+      "nameAr": "النوبات غير الصرعية",
+      "nameEn": "Psychogenic Nonepileptic Seizures",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-eeg"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "نوبات نفسية المنشأ.",
+      "treatmentSummary": "علاج نفسي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ms-rrms",
+      "nameAr": "التصلب المتعدد الناكس الهاجع",
+      "nameEn": "RRMS",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-weakness",
+        "sym-visual-disturbance"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-lumbar-puncture"
+      ],
+      "drugIds": [
+        "drug-interferon-beta",
+        "drug-methylprednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "تصلب متعدد بنوبات وشفاء.",
+      "treatmentSummary": "إنترفيرون، كورتيزون للنوبات.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ms-spms",
+      "nameAr": "التصلب المتعدد التقدمي الثانوي",
+      "nameEn": "SPMS",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-numbness",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-ocrelizumab"
+      ],
+      "redFlagIds": [],
+      "definition": "تصلب متعدد متقدم بلا نوبات واضحة.",
+      "treatmentSummary": "أوكريليزوماب.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ms-ppms",
+      "nameAr": "التصلب المتعدد التقدمي الأولي",
+      "nameEn": "PPMS",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-ocrelizumab"
+      ],
+      "redFlagIds": [],
+      "definition": "تصلب متعدد متقدم من البداية.",
+      "treatmentSummary": "أوكريليزوماب.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-nmosd",
+      "nameAr": "التهاب النخاع والبصريات",
+      "nameEn": "NMOSD",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-visual-disturbance",
+        "sym-weakness",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-aqp4",
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-eculizumab",
+        "drug-azathioprine-msk"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض مناعي يهاجم العصب البصري والنخاع.",
+      "treatmentSummary": "إيكوليزوماب، أزاثيوبرين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mogad",
+      "nameAr": "داء MOGAD",
+      "nameEn": "MOGAD",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-visual-disturbance",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-mog",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض مناعي يهاجم الميالين.",
+      "treatmentSummary": "كورتيزون، مثبطات مناعة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-adhd-adult",
+      "nameAr": "فرط الحركة عند الكبار",
+      "nameEn": "Adult ADHD",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-fatigue"
+      ],
+      "testIds": [],
+      "drugIds": [
+        "drug-methylphenidate",
+        "drug-atomoxetine"
+      ],
+      "redFlagIds": [],
+      "definition": "استمرار ADHD في الكبار.",
+      "treatmentSummary": "ميثيلفينيديت، أتوموكسيتين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النمو والتطور العصبي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-autism",
+      "nameAr": "اضطراب طيف التوحد",
+      "nameEn": "Autism Spectrum Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-speech-difficulty",
+        "sym-social-avoidance",
+        "sym-delayed-development",
+        "sym-impulsivity"
+      ],
+      "testIds": [
+        "test-autism-assessment",
+        "test-clinical",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-risperidone",
+        "drug-aripiprazole"
+      ],
+      "redFlagIds": [],
+      "definition": "قصور في التواصل الاجتماعي وأنماط سلوك متكررة.",
+      "treatmentSummary": "تدخل سلوكي مكثف، دعم تربوي، ريسپيريدون للتهيج.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النمو والتطور العصبي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-asperger",
+      "nameAr": "متلازمة أسبرجر",
+      "nameEn": "Asperger Syndrome",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [],
+      "testIds": [],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "شكل من طيف التوحد (أعلى وظيفياً).",
+      "treatmentSummary": "دعم نفسي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النمو والتطور العصبي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tic-disorder",
+      "nameAr": "اضطراب التيك",
+      "nameEn": "Tic Disorder",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-tremor"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-clonidine",
+        "drug-risperidone"
+      ],
+      "redFlagIds": [],
+      "definition": "حركات أو أصوات لا إرادية.",
+      "treatmentSummary": "كلونيدين، ريسيريدون.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tourette",
+      "nameAr": "متلازمة توريت",
+      "nameEn": "Tourette Syndrome",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-tremor",
+        "sym-tics",
+        "sym-impulsivity"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-risperidone",
+        "drug-clonidine"
+      ],
+      "redFlagIds": [],
+      "definition": "عرات حركية وصوتية متعددة ≥ سنة.",
+      "treatmentSummary": "CBT (HRT)، كلونيدين، ريسپيريدون.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-chorea",
+      "nameAr": "الرقص",
+      "nameEn": "Chorea",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-tremor"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-cbc",
+        "test-tsh"
+      ],
+      "drugIds": [
+        "drug-haloperidol"
+      ],
+      "redFlagIds": [],
+      "definition": "حركات لا إرادية غير منتظمة.",
+      "treatmentSummary": "هالوبيريدول.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-dystonia",
+      "nameAr": "الخلل التوتر",
+      "nameEn": "Dystonia",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-tremor"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-botulinum-toxin",
+        "drug-trihexyphenidyl"
+      ],
+      "redFlagIds": [],
+      "definition": "انقباضات عضلية مستمرة.",
+      "treatmentSummary": "بوتوكس، تريهيكسفينيديل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hemiballismus",
+      "nameAr": "الرمي الشقي",
+      "nameEn": "Hemiballismus",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-tremor"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-haloperidol"
+      ],
+      "redFlagIds": [],
+      "definition": "حركات رمي عنيفة في نصف الجسم.",
+      "treatmentSummary": "هالوبيريدول.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mnd-bulbar",
+      "nameAr": "التصلب الجانبي الضموري البصلي",
+      "nameEn": "Bulbar ALS",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-speech-difficulty",
+        "sym-dysphagia"
+      ],
+      "testIds": [
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-riluzole"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "شكل من ALS يبدأ من البصلة.",
+      "treatmentSummary": "ريلوزول، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hsp",
+      "nameAr": "الشلل التشنجي الوراثي",
+      "nameEn": "Hereditary Spastic Paraplegia",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-dysphagia"
+      ],
+      "testIds": [
+        "test-mri-spine",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-baclofen"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض وراثي يسبب تشنجاً في الساقين.",
+      "treatmentSummary": "باكلوفين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-werdnig-hoffmann",
+      "nameAr": "مرض فيردنيغ-هوفمان",
+      "nameEn": "Werdnig-Hoffmann Disease",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-nusinersen"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "شكل شديد من ضمور العضلات الشوكي.",
+      "treatmentSummary": "نوسينيرسن.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-myasthenia-crisis",
+      "nameAr": "أزمة الوهن العضلي",
+      "nameEn": "Myasthenic Crisis",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-abg",
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-ivig",
+        "drug-pyridostigmine"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "تفاقم خطير للوهن العضلي.",
+      "treatmentSummary": "IVIG، دعم تنفسي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-lems",
+      "nameAr": "متلازمة لامبرت-إيتون",
+      "nameEn": "Lambert-Eaton Syndrome",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-vgcc",
+        "test-emg",
+        "test-ct-chest"
+      ],
+      "drugIds": [
+        "drug-pyridostigmine"
+      ],
+      "redFlagIds": [],
+      "definition": "اضطراب عصبي عضلي (مرتبط بالسرطان).",
+      "treatmentSummary": "بيريدوستيجمين، علاج الورم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-porphyria",
+      "nameAr": "البورفيريا",
+      "nameEn": "Porphyria",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-weakness",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-porphobilinogen",
+        "test-urine-analysis"
+      ],
+      "drugIds": [
+        "drug-hemin"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل في تصنيع الهيم.",
+      "treatmentSummary": "هيمين، تجنب المحفزات.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التسممات والعدوى العصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-wilson-neuro",
+      "nameAr": "داء ويلسون العصبي",
+      "nameEn": "Neuro Wilson Disease",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-tremor",
+        "sym-speech-difficulty",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-ceruloplasmin",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-penicillamine",
+        "drug-zinc-supplement"
+      ],
+      "redFlagIds": [],
+      "definition": "ترسب نحاس في الدماغ.",
+      "treatmentSummary": "بنسيلامين، زنك.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-huntington-juv",
+      "nameAr": "هنتنغتون الطفولي",
+      "nameEn": "Juvenile Huntington",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-tremor",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-tetrabenazine"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "شكل هنتنغتون في الأطفال.",
+      "treatmentSummary": "تترابينازين، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-krabbe",
+      "nameAr": "داء كرابي",
+      "nameEn": "Krabbe Disease",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "مرض وراثي تنكسي في الميالين.",
+      "treatmentSummary": "زرع نخاع.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    }
+  ]
+}

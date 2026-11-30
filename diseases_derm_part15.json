@@ -1,0 +1,814 @@
+{
+  "packageId": "diseases-derm-part15",
+  "packageVersion": "15.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 30,
+  "records": [
+    {
+      "id": "dis-pincer-nail",
+      "nameAr": "الظفر الملقاطي",
+      "nameEn": "Pincer Nail",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-nail-changes",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "انحناء شديد في جانبي الظفر.",
+      "treatmentSummary": "تقليم، جراحة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الأظافر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ingrown-nail",
+      "nameAr": "الظفر الناشب",
+      "nameEn": "Ingrown Toenail",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-nail-changes",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-mupirocin"
+      ],
+      "redFlagIds": [],
+      "definition": "انغراس حافة الظفر في الجلد.",
+      "treatmentSummary": "رفع، مضادات حيوية، جراحة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الأظافر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-onychogryphosis",
+      "nameAr": "تقرن الأظافر",
+      "nameEn": "Onychogryphosis",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-nail-changes"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تضخم وتقوس الأظافر.",
+      "treatmentSummary": "تقليم جراحي.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الأظافر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-leukonychia",
+      "nameAr": "ابيضاض الأظافر",
+      "nameEn": "Leukonychia",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-nail-changes"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "بقع بيضاء في الأظافر.",
+      "treatmentSummary": "مراقبة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الأظافر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-splinter-hemorrhage",
+      "nameAr": "نزف شظوي تحت الظفر",
+      "nameEn": "Splinter Hemorrhage",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-nail-changes"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "خطوط دموية تحت الأظافر.",
+      "treatmentSummary": "علاج السبب.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الأظافر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-beaus-lines",
+      "nameAr": "خطوط بو",
+      "nameEn": "Beau's Lines",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-nail-changes"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "أخاديد أفقية في الأظافر.",
+      "treatmentSummary": "علاج السبب.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الأظافر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-oil-drop",
+      "nameAr": "بقعة الزيت",
+      "nameEn": "Oil Drop Sign",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-nail-changes"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-methotrexate"
+      ],
+      "redFlagIds": [],
+      "definition": "بقعة صفراء في الظفر.",
+      "treatmentSummary": "علاج الصدفية.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الأظافر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-subungual-exostosis",
+      "nameAr": "النامية تحت الظفر",
+      "nameEn": "Subungual Exostosis",
+      "specialtyId": "spec-orthopedics",
+      "symptomIds": [
+        "sym-nail-changes",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-xray-foot"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "نمو عظمي تحت الظفر.",
+      "treatmentSummary": "جراحة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الأظافر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-glomus-nail",
+      "nameAr": "ورم أصم تحت الظفر",
+      "nameEn": "Subungual Glomus Tumor",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-nail-changes",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-mri"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "ورم وعائي مؤلم تحت الظفر.",
+      "treatmentSummary": "جراحة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الأظافر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-melanoma-nail",
+      "nameAr": "ميلانوما تحت الظفر",
+      "nameEn": "Subungual Melanoma",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-nail-changes"
+      ],
+      "testIds": [
+        "test-biopsy-nail"
+      ],
+      "drugIds": [
+        "drug-pembrolizumab"
+      ],
+      "redFlagIds": [],
+      "definition": "ورم ميلانيني تحت الظفر.",
+      "treatmentSummary": "جراحة، مناعي.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الأظافر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-erythema-nodosum-leprosy",
+      "nameAr": "الحمامى العقدية الجذامية",
+      "nameEn": "Leprosy Erythema Nodosum",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-dapsone",
+        "drug-rifampicin-rifampin"
+      ],
+      "redFlagIds": [],
+      "definition": "تفاعل مناعي في الجذام.",
+      "treatmentSummary": "علاج الجذام.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-lucio",
+      "nameAr": "ظاهرة لوسيو",
+      "nameEn": "Lucio Phenomenon",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل نادر من الجذام.",
+      "treatmentSummary": "كورتيزون، علاج الجذام.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-lepromatous",
+      "nameAr": "الجذام الجبي",
+      "nameEn": "Lepromatous Leprosy",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-dapsone",
+        "drug-rifampicin-rifampin",
+        "drug-clofazimine"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل منتشر من الجذام.",
+      "treatmentSummary": "علاج متعدد الأدوية.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tuberculoid",
+      "nameAr": "الجذام السلي",
+      "nameEn": "Tuberculoid Leprosy",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-dapsone",
+        "drug-rifampicin-rifampin"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل محدود من الجذام.",
+      "treatmentSummary": "علاج متعدد الأدوية.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-borderline-leprosy",
+      "nameAr": "الجذام الحدودي",
+      "nameEn": "Borderline Leprosy",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-dapsone",
+        "drug-rifampicin-rifampin",
+        "drug-clofazimine"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل حدودي من الجذام.",
+      "treatmentSummary": "علاج متعدد الأدوية.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cutaneous-leishmaniasis",
+      "nameAr": "الليشمانيا الجلدية",
+      "nameEn": "Cutaneous Leishmaniasis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-ulcer"
+      ],
+      "testIds": [
+        "test-biopsy-skin",
+        "test-pcr"
+      ],
+      "drugIds": [
+        "drug-sodium-stibogluconate"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى طفيلية جلدية.",
+      "treatmentSummary": "أنتيمونيال، كريو.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mucocutaneous-leish",
+      "nameAr": "الليشمانيا المخاطية الجلدية",
+      "nameEn": "Mucocutaneous Leishmaniasis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-ulcer"
+      ],
+      "testIds": [
+        "test-pcr"
+      ],
+      "drugIds": [
+        "drug-amphotericin"
+      ],
+      "redFlagIds": [],
+      "definition": "ليشمانيا مخاطية جلدية.",
+      "treatmentSummary": "أمفوتريسين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-trypanosomiasis-skin",
+      "nameAr": "داء المثقبيات الجلدي",
+      "nameEn": "Cutaneous Trypanosomiasis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-serology"
+      ],
+      "drugIds": [
+        "drug-pentamidine"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى طفيلية جلدية.",
+      "treatmentSummary": "بنتاميدين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cutaneous-amebiasis",
+      "nameAr": "الأميبا الجلدية",
+      "nameEn": "Cutaneous Amebiasis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-ulcer"
+      ],
+      "testIds": [
+        "test-stool-analysis",
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى أميبية جلدية.",
+      "treatmentSummary": "ميترونيدازول.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cutaneous-trichinosis",
+      "nameAr": "داء الشعرينات الجلدي",
+      "nameEn": "Cutaneous Trichinosis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-myalgia"
+      ],
+      "testIds": [
+        "test-serology"
+      ],
+      "drugIds": [
+        "drug-albendazole",
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى طفيلية جلدية عضلية.",
+      "treatmentSummary": "ألبيندازول، كورتيزون.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cutaneous-strongyloides",
+      "nameAr": "الأسطوانيات الجلدية",
+      "nameEn": "Cutaneous Strongyloidiasis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-itching"
+      ],
+      "testIds": [
+        "test-serology"
+      ],
+      "drugIds": [
+        "drug-ivermectin-topical"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى طفيلية جلدية.",
+      "treatmentSummary": "إيفرمكتين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cutaneous-larva-migrans",
+      "nameAr": "هجرة اليرقات الجلدية",
+      "nameEn": "Cutaneous Larva Migrans",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-itching"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-albendazole",
+        "drug-ivermectin-topical"
+      ],
+      "redFlagIds": [],
+      "definition": "هجرة يرقات في الجلد.",
+      "treatmentSummary": "ألبيندازول.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cutaneous-ascariasis",
+      "nameAr": "الأسكاريس الجلدي",
+      "nameEn": "Cutaneous Ascariasis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-stool-analysis"
+      ],
+      "drugIds": [
+        "drug-albendazole"
+      ],
+      "redFlagIds": [],
+      "definition": "مظاهر جلدية للأسكاريس.",
+      "treatmentSummary": "ألبيندازول.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ecthyma",
+      "nameAr": "الإكثيما",
+      "nameEn": "Ecthyma",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-ulcer"
+      ],
+      "testIds": [
+        "test-culture"
+      ],
+      "drugIds": [
+        "drug-cephalexin"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى بكتيرية جلدية عميقة.",
+      "treatmentSummary": "مضادات حيوية.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى البكتيرية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ecthyma-gangrenosum",
+      "nameAr": "الإكثيما الغنغرينية",
+      "nameEn": "Ecthyma Gangrenosum",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fever",
+        "sym-ulcer"
+      ],
+      "testIds": [
+        "test-blood-culture",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-ceftazidime",
+        "drug-vancomycin"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "عدوى خطيرة في نقص المناعة.",
+      "treatmentSummary": "مضادات حيوية وريدية.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى البكتيرية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pseudomonas-skin",
+      "nameAr": "عدوى الزائفة الجلدية",
+      "nameEn": "Pseudomonas Skin Infection",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-culture"
+      ],
+      "drugIds": [
+        "drug-ciprofloxacin",
+        "drug-ceftazidime"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى بكتيرية جلدية.",
+      "treatmentSummary": "سيبروفلوكساسين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى البكتيرية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mrsa-skin",
+      "nameAr": "عدوى المكورات العنقودية المقاومة",
+      "nameEn": "MRSA Skin Infection",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-culture"
+      ],
+      "drugIds": [
+        "drug-vancomycin",
+        "drug-trimethoprim-sulfamethoxazole"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى MRSA جلدية.",
+      "treatmentSummary": "فانكومايسين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى البكتيرية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-herpes-glabrata",
+      "nameAr": "الهربس الحلقي",
+      "nameEn": "Herpes Gladiatorum",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-pcr"
+      ],
+      "drugIds": [
+        "drug-acyclovir"
+      ],
+      "redFlagIds": [],
+      "definition": "هربس جلدي.",
+      "treatmentSummary": "أسيكلوفير.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الفيروسية والثآليل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-eczema-herpeticum",
+      "nameAr": "الأكزيما الهربسية",
+      "nameEn": "Eczema Herpeticum",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-pcr"
+      ],
+      "drugIds": [
+        "drug-acyclovir"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "عدوى هربسية على أكزيما.",
+      "treatmentSummary": "أسيكلوفير وريدي.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الفيروسية والثآليل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mpox",
+      "nameAr": "جدري القرود",
+      "nameEn": "Mpox",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-pcr"
+      ],
+      "drugIds": [
+        "drug-tecovirimat"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى فيروسية جلدية.",
+      "treatmentSummary": "تيكوفيريمات، دعم.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "العدوى الفيروسية والثآليل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    }
+  ]
+}

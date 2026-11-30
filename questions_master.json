@@ -1,0 +1,1152 @@
+{
+  "packageId": "questions-master-v1",
+  "packageVersion": "1.2.0",
+  "schemaVersion": "3.0",
+  "packageType": "questions",
+  "recordCount": 67,
+  "records": [
+    {
+      "id": "q-tr-acs",
+      "questionAr": "هل ألم الصدر ينتشر إلى الذراع أو الفك أو الظهر؟",
+      "questionEn": "Chest pain radiating?",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-chest-pain",
+        "sym-dyspnea",
+        "sym-palpitations"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 احتمالية عالية لمتلازمة الشريان التاجي الحادة. اطلب ECG + Troponin.",
+        "prioritizeDiseases": [
+          "dis-acs",
+          "dis-mi",
+          "dis-angina"
+        ]
+      }
+    },
+    {
+      "id": "q-tr-stroke",
+      "questionAr": "هل هناك ضعف أو تنميل مفاجئ في جانب واحد أو صعوبة في الكلام؟",
+      "questionEn": "Unilateral weakness?",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-weakness",
+        "sym-numbness",
+        "sym-speech-difficulty",
+        "sym-visual-disturbance",
+        "sym-dizziness"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 احتمالية سكتة دماغية. ابدأ FAST، اطلب CT فوري.",
+        "prioritizeDiseases": [
+          "dis-stroke",
+          "dis-stroke-ischemic"
+        ]
+      }
+    },
+    {
+      "id": "q-tr-sah",
+      "questionAr": "هل هناك صداع مفاجئ وشديد جداً (كضربة الرعد)؟",
+      "questionEn": "Thunderclap headache?",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-headache"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 احتمالية نزيف تحت العنكبوتية. اطلب CT فوري.",
+        "prioritizeDiseases": []
+      }
+    },
+    {
+      "id": "q-tr-ana",
+      "questionAr": "هل هناك تورم في الوجه أو الحلق أو صعوبة في التنفس بعد التعرض لمادة؟",
+      "questionEn": "Anaphylaxis signs?",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-rash",
+        "sym-hives",
+        "sym-itching",
+        "sym-localized-swelling"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 صدمة تحسسية. أدرينالين 0.5mg عضلي فوراً.",
+        "prioritizeDiseases": [
+          "dis-anaphylaxis"
+        ]
+      }
+    },
+    {
+      "id": "q-tr-bleed",
+      "questionAr": "هل هناك نزيف نشط، أو تقيؤ دم، أو براز أسود، أو دم في الإسهال؟",
+      "questionEn": "Active bleeding?",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-bleeding",
+        "sym-vomiting",
+        "sym-rectal-bleeding",
+        "sym-diarrhea",
+        "sym-abdominal-pain"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 نزيف هضمي/عام. ابدأ الإنعاش، اطلب CBC + Cross-match.",
+        "prioritizeDiseases": [
+          "dis-ugib"
+        ]
+      }
+    },
+    {
+      "id": "q-demo-age",
+      "questionAr": "الفئة العمرية للمريض؟",
+      "questionEn": "Age group?",
+      "category": "demographic",
+      "type": "single_choice",
+      "options": [
+        {
+          "labelAr": "أقل من 5",
+          "value": "<5"
+        },
+        {
+          "labelAr": "5-17",
+          "value": "5-17"
+        },
+        {
+          "labelAr": "18-44",
+          "value": "18-44"
+        },
+        {
+          "labelAr": "45-64",
+          "value": "45-64"
+        },
+        {
+          "labelAr": "65 أو أكثر",
+          "value": "65+"
+        }
+      ],
+      "linkedSymptoms": []
+    },
+    {
+      "id": "q-demo-gender",
+      "questionAr": "الجنس؟",
+      "questionEn": "Gender?",
+      "category": "demographic",
+      "type": "single_choice",
+      "options": [
+        {
+          "labelAr": "ذكر",
+          "value": "male"
+        },
+        {
+          "labelAr": "أنثى",
+          "value": "female"
+        }
+      ],
+      "linkedSymptoms": []
+    },
+    {
+      "id": "q-demo-duration",
+      "questionAr": "منذ متى بدأت الأعراض؟",
+      "questionEn": "Duration?",
+      "category": "demographic",
+      "type": "single_choice",
+      "options": [
+        {
+          "labelAr": "أقل من 3 أيام",
+          "value": "<3d"
+        },
+        {
+          "labelAr": "3-7 أيام",
+          "value": "3-7d"
+        },
+        {
+          "labelAr": "1-4 أسابيع",
+          "value": "1-4w"
+        },
+        {
+          "labelAr": "أكثر من شهر",
+          "value": ">1m"
+        }
+      ],
+      "linkedSymptoms": []
+    },
+    {
+      "id": "q-demo-preg",
+      "questionAr": "هل المريضة حامل؟",
+      "questionEn": "Pregnant?",
+      "category": "demographic",
+      "type": "yes_no",
+      "linkedSymptoms": []
+    },
+    {
+      "id": "q-demo-chronic",
+      "questionAr": "هل يعاني المريض من أمراض مزمنة؟",
+      "questionEn": "Chronic diseases?",
+      "category": "demographic",
+      "type": "multi_choice",
+      "options": [
+        {
+          "labelAr": "سكري",
+          "value": "dm"
+        },
+        {
+          "labelAr": "ضغط",
+          "value": "htn"
+        },
+        {
+          "labelAr": "ربو",
+          "value": "asthma"
+        },
+        {
+          "labelAr": "قصور كلوي",
+          "value": "ckd"
+        },
+        {
+          "labelAr": "أمراض قلب",
+          "value": "cad"
+        }
+      ],
+      "linkedSymptoms": []
+    },
+    {
+      "id": "q-ch-pleuritic",
+      "questionAr": "هل يزداد ألم الصدر مع الشهيق أو السعال؟",
+      "questionEn": "Pleuritic chest pain?",
+      "category": "chest",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-chest-pain"
+      ],
+      "onYes": {
+        "message": "الألم الجنبي يرجح التهاب الجنبة أو PE.",
+        "excludeDiseases": [
+          "dis-acs",
+          "dis-mi",
+          "dis-angina"
+        ],
+        "prioritizeDiseases": [
+          "dis-pe",
+          "dis-pneumonia",
+          "dis-pleurisy"
+        ]
+      }
+    },
+    {
+      "id": "q-ch-pressure",
+      "questionAr": "هل الألم ضاغط (كأن شيئاً ثقيلاً على الصدر)؟",
+      "questionEn": "Crushing pain?",
+      "category": "chest",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-chest-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-acs",
+          "dis-mi",
+          "dis-angina"
+        ]
+      }
+    },
+    {
+      "id": "q-ch-reproducible",
+      "questionAr": "هل الألم يتكرر عند الضغط على جدار الصدر؟",
+      "questionEn": "Reproducible?",
+      "category": "chest",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-chest-pain"
+      ],
+      "onYes": {
+        "message": "يرجح سبباً عضلياً هيكلياً.",
+        "excludeDiseases": [
+          "dis-acs",
+          "dis-mi",
+          "dis-angina",
+          "dis-pe"
+        ]
+      }
+    },
+    {
+      "id": "q-ch-leg",
+      "questionAr": "هل يوجد تورم أو ألم في الساق؟",
+      "questionEn": "Leg swelling?",
+      "category": "chest",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-chest-pain",
+        "sym-dyspnea"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-pe",
+          "dis-dvt"
+        ]
+      }
+    },
+    {
+      "id": "q-ch-heartburn",
+      "questionAr": "هل يشعر المريض بحرقة في المعدة مع الألم؟",
+      "questionEn": "Heartburn?",
+      "category": "chest",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-chest-pain",
+        "sym-heartburn"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-gerd"
+        ]
+      }
+    },
+    {
+      "id": "q-dy-orthopnea",
+      "questionAr": "هل يزداد ضيق النفس عند الاستلقاء؟",
+      "questionEn": "Orthopnea?",
+      "category": "respiratory",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dyspnea"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-hf",
+          "dis-hf-exac"
+        ]
+      }
+    },
+    {
+      "id": "q-dy-wheeze",
+      "questionAr": "هل هناك أزيز (صفير) في الصدر؟",
+      "questionEn": "Wheezing?",
+      "category": "respiratory",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dyspnea",
+        "sym-wheezing"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-asthma",
+          "dis-copd",
+          "dis-copd-exac"
+        ]
+      }
+    },
+    {
+      "id": "q-dy-sputum",
+      "questionAr": "هل يوجد بلغم مع الحمى؟",
+      "questionEn": "Productive sputum?",
+      "category": "respiratory",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dyspnea",
+        "sym-cough",
+        "sym-fever"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-pneumonia",
+          "dis-cap",
+          "dis-bronchitis"
+        ]
+      }
+    },
+    {
+      "id": "q-dy-edema",
+      "questionAr": "هل يوجد تورم في الساقين؟",
+      "questionEn": "Leg edema?",
+      "category": "respiratory",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dyspnea",
+        "sym-edema"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-hf",
+          "dis-hf-exac"
+        ]
+      }
+    },
+    {
+      "id": "q-dy-sudden",
+      "questionAr": "هل بدأ ضيق النفس بشكل مفاجئ وشديد؟",
+      "questionEn": "Sudden dyspnea?",
+      "category": "respiratory",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dyspnea"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-pe",
+          "dis-pneumothorax"
+        ],
+        "excludeDiseases": [
+          "dis-copd",
+          "dis-asthma"
+        ]
+      }
+    },
+    {
+      "id": "q-co-purulent",
+      "questionAr": "هل البلغم أصفر أو أخضر؟",
+      "questionEn": "Purulent sputum?",
+      "category": "respiratory",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-cough"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-pneumonia",
+          "dis-bronchitis"
+        ]
+      }
+    },
+    {
+      "id": "q-co-blood",
+      "questionAr": "هل يوجد دم مع السعال؟",
+      "questionEn": "Hemoptysis?",
+      "category": "respiratory",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-cough"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-tb",
+          "dis-lung-cancer",
+          "dis-pe"
+        ]
+      }
+    },
+    {
+      "id": "q-co-chronic",
+      "questionAr": "هل السعال مستمر لأكثر من 3 أسابيع؟",
+      "questionEn": "Cough > 3 weeks?",
+      "category": "respiratory",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-cough"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-tb",
+          "dis-copd",
+          "dis-lung-cancer"
+        ]
+      }
+    },
+    {
+      "id": "q-co-nightsweats",
+      "questionAr": "هل يوجد تعرق ليلي؟",
+      "questionEn": "Night sweats?",
+      "category": "respiratory",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-night-sweats"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-tb"
+        ]
+      }
+    },
+    {
+      "id": "q-fe-rash",
+      "questionAr": "هل هناك طفح جلدي مع الحمى؟",
+      "questionEn": "Rash with fever?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-fever",
+        "sym-rash"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-covid",
+          "dis-flu",
+          "dis-hfmd",
+          "dis-dengue",
+          "dis-kawasaki"
+        ]
+      }
+    },
+    {
+      "id": "q-fe-travel",
+      "questionAr": "هل سافر المريض مؤخراً إلى منطقة موبوءة؟",
+      "questionEn": "Recent travel?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-fever"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-malaria",
+          "dis-dengue",
+          "dis-typhoid"
+        ]
+      }
+    },
+    {
+      "id": "q-fe-abd",
+      "questionAr": "هل هناك ألم في البطن مع الحمى؟",
+      "questionEn": "Abdominal pain with fever?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-fever",
+        "sym-abdominal-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-appendicitis",
+          "dis-cholangitis",
+          "dis-uti"
+        ]
+      }
+    },
+    {
+      "id": "q-fe-neck",
+      "questionAr": "هل يوجد تيبس في الرقبة مع الحمى؟",
+      "questionEn": "Neck stiffness?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-fever",
+        "sym-headache"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 احتمالية التهاب سحايا. اطلب بزل قطني + سيفترياكسون.",
+        "prioritizeDiseases": [
+          "dis-meningitis"
+        ]
+      }
+    },
+    {
+      "id": "q-he-unilateral",
+      "questionAr": "هل الصداع في جانب واحد من الرأس؟",
+      "questionEn": "Unilateral headache?",
+      "category": "neurological",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-headache"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-migraine"
+        ]
+      }
+    },
+    {
+      "id": "q-he-photo",
+      "questionAr": "هل يزداد الصداع مع الضوء أو الصوت؟",
+      "questionEn": "Photophobia?",
+      "category": "neurological",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-headache"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-migraine",
+          "dis-meningitis"
+        ]
+      }
+    },
+    {
+      "id": "q-he-aura",
+      "questionAr": "هل هناك اضطراب في الرؤية قبل الصداع؟",
+      "questionEn": "Visual aura?",
+      "category": "neurological",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-headache",
+        "sym-visual-disturbance"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-migraine"
+        ]
+      }
+    },
+    {
+      "id": "q-he-morning",
+      "questionAr": "هل الصداع أسوأ في الصباح؟",
+      "questionEn": "Worse in morning?",
+      "category": "neurological",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-headache"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-pituitary"
+        ],
+        "message": "قد يرجح ارتفاع ضغط داخل القحف."
+      }
+    },
+    {
+      "id": "q-he-fever",
+      "questionAr": "هل هناك حمى مع الصداع؟",
+      "questionEn": "Fever with headache?",
+      "category": "neurological",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-headache",
+        "sym-fever"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-meningitis",
+          "dis-covid"
+        ]
+      }
+    },
+    {
+      "id": "q-ab-rlq",
+      "questionAr": "هل الألم في الربع السفلي الأيمن؟",
+      "questionEn": "RLQ pain?",
+      "category": "gastrointestinal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-abdominal-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-appendicitis",
+          "dis-emerg-appendicitis"
+        ]
+      }
+    },
+    {
+      "id": "q-ab-ruq",
+      "questionAr": "هل الألم في الربع العلوي الأيمن؟",
+      "questionEn": "RUQ pain?",
+      "category": "gastrointestinal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-abdominal-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-gallstones",
+          "dis-cholangitis"
+        ]
+      }
+    },
+    {
+      "id": "q-ab-epigastric",
+      "questionAr": "هل الألم في فم المعدة ويزداد أو يخف مع الأكل؟",
+      "questionEn": "Epigastric pain?",
+      "category": "gastrointestinal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-abdominal-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-peptic",
+          "dis-gastritis",
+          "dis-gerd"
+        ]
+      }
+    },
+    {
+      "id": "q-ab-diarrhea",
+      "questionAr": "هل يوجد إسهال مصاحب؟",
+      "questionEn": "Diarrhea?",
+      "category": "gastrointestinal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-abdominal-pain",
+        "sym-diarrhea"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-ibs",
+          "dis-peds-gastroenteritis",
+          "dis-pseudomembranous-colitis"
+        ]
+      }
+    },
+    {
+      "id": "q-ab-jaundice",
+      "questionAr": "هل يوجد يرقان (اصفرار في العين)؟",
+      "questionEn": "Jaundice?",
+      "category": "gastrointestinal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-abdominal-pain",
+        "sym-jaundice"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-cirrhosis",
+          "dis-cholangitis"
+        ]
+      }
+    },
+    {
+      "id": "q-ab-flank",
+      "questionAr": "هل الألم في الخاصرة وينتشر نحو الأسفل؟",
+      "questionEn": "Flank pain?",
+      "category": "gastrointestinal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-back-pain",
+        "sym-hematuria"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-kidney-stones"
+        ]
+      }
+    },
+    {
+      "id": "q-jo-small",
+      "questionAr": "هل الألم في مفاصل صغيرة متماثلة؟",
+      "questionEn": "Small symmetric joints?",
+      "category": "musculoskeletal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-joint-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-ra"
+        ]
+      }
+    },
+    {
+      "id": "q-jo-hot",
+      "questionAr": "هل المفصل أحمر، ساخن، ومتورم؟",
+      "questionEn": "Hot swollen joint?",
+      "category": "musculoskeletal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-joint-pain",
+        "sym-localized-swelling"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-gout"
+        ]
+      }
+    },
+    {
+      "id": "q-jo-morning",
+      "questionAr": "هل يوجد تيبس صباحي لأكثر من ساعة؟",
+      "questionEn": "Morning stiffness?",
+      "category": "musculoskeletal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-joint-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-ra"
+        ]
+      }
+    },
+    {
+      "id": "q-jo-movement",
+      "questionAr": "هل يزداد الألم بالحركة ويخف بالراحة؟",
+      "questionEn": "Worse with activity?",
+      "category": "musculoskeletal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-joint-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-oa"
+        ]
+      }
+    },
+    {
+      "id": "q-ur-dysuria",
+      "questionAr": "هل يوجد حرقان أثناء التبول؟",
+      "questionEn": "Dysuria?",
+      "category": "urinary",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dysuria"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-uti"
+        ]
+      }
+    },
+    {
+      "id": "q-ur-blood",
+      "questionAr": "هل يوجد دم في البول؟",
+      "questionEn": "Hematuria?",
+      "category": "urinary",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-hematuria"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-kidney-stones",
+          "dis-uti",
+          "dis-glomerulonephritis"
+        ]
+      }
+    },
+    {
+      "id": "q-ur-fever",
+      "questionAr": "هل يوجد ألم في الخاصرة مع الحمى؟",
+      "questionEn": "Flank pain with fever?",
+      "category": "urinary",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-fever",
+        "sym-back-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-pyelonephritis"
+        ]
+      }
+    },
+    {
+      "id": "q-ur-discharge",
+      "questionAr": "هل هناك إفرازات مهبلية/إحليلية؟",
+      "questionEn": "Discharge?",
+      "category": "urinary",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dysuria"
+      ],
+      "onYes": {
+        "message": "يرجح عدوى منقولة جنسياً."
+      }
+    },
+    {
+      "id": "q-ra-fever",
+      "questionAr": "هل يوجد حمى مع الطفح؟",
+      "questionEn": "Fever with rash?",
+      "category": "dermatological",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-rash",
+        "sym-fever"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-covid",
+          "dis-hfmd",
+          "dis-kawasaki",
+          "dis-dengue"
+        ]
+      }
+    },
+    {
+      "id": "q-ra-itchy",
+      "questionAr": "هل الطفح مصحوب بحكة شديدة؟",
+      "questionEn": "Severe itching?",
+      "category": "dermatological",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-rash",
+        "sym-itching"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-eczema",
+          "dis-urticaria",
+          "dis-scabies"
+        ]
+      }
+    },
+    {
+      "id": "q-ra-malar",
+      "questionAr": "هل الطفح على شكل فراشة على الوجه؟",
+      "questionEn": "Malar rash?",
+      "category": "dermatological",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-rash"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-lupus"
+        ]
+      }
+    },
+    {
+      "id": "q-di-positional",
+      "questionAr": "هل تحدث الدوخة عند تغيير الوضعية (الوقوف)؟",
+      "questionEn": "Positional dizziness?",
+      "category": "neurological",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dizziness"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-bppv"
+        ]
+      }
+    },
+    {
+      "id": "q-di-hearing",
+      "questionAr": "هل هناك طنين أو فقدان سمع مع الدوخة؟",
+      "questionEn": "Tinnitus?",
+      "category": "neurological",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dizziness",
+        "sym-hearing-loss"
+      ],
+      "onYes": {
+        "prioritizeDiseases": []
+      }
+    },
+    {
+      "id": "q-di-palp",
+      "questionAr": "هل يوجد خفقان أو تعرق مع الدوخة؟",
+      "questionEn": "Palpitations with dizziness?",
+      "category": "neurological",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dizziness",
+        "sym-palpitations"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-afib"
+        ]
+      }
+    },
+    {
+      "id": "q-ba-radiating",
+      "questionAr": "هل ألم الظهر ينتشر إلى الساق؟",
+      "questionEn": "Radiating to leg?",
+      "category": "musculoskeletal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-back-pain"
+      ],
+      "onYes": {
+        "message": "يرجح ألم عرق النسا."
+      }
+    },
+    {
+      "id": "q-ba-bowel",
+      "questionAr": "هل هناك فقدان سيطرة على البول أو البراز؟",
+      "questionEn": "Incontinence?",
+      "category": "musculoskeletal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-back-pain"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 احتمالية متلازمة ذيل الفرس. جراحة عاجلة!"
+      }
+    },
+    {
+      "id": "q-ba-night",
+      "questionAr": "هل يزداد الألم ليلاً أو مع الحمى؟",
+      "questionEn": "Night pain or fever?",
+      "category": "musculoskeletal",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-back-pain",
+        "sym-fever"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-osteomyelitis"
+        ]
+      }
+    },
+    {
+      "id": "q-st-patches",
+      "questionAr": "هل هناك بقع بيضاء على اللوزتين؟",
+      "questionEn": "White patches?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-sore-throat"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-tonsillitis"
+        ]
+      }
+    },
+    {
+      "id": "q-st-cough",
+      "questionAr": "هل هناك سعال أو سيلان أنف؟",
+      "questionEn": "Cough or runny nose?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-sore-throat"
+      ],
+      "onYes": {
+        "message": "يرجح سبباً فيروسياً."
+      }
+    },
+    {
+      "id": "q-pa-sudden",
+      "questionAr": "هل بدأ الخفقان ويوقف بشكل مفاجئ؟",
+      "questionEn": "Sudden palpitations?",
+      "category": "chest",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-palpitations"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-svt",
+          "dis-afib"
+        ]
+      }
+    },
+    {
+      "id": "q-pa-syncope",
+      "questionAr": "هل هناك إغماء مع الخفقان؟",
+      "questionEn": "Syncope with palpitations?",
+      "category": "chest",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-palpitations",
+        "sym-syncope"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-svt",
+          "dis-afib"
+        ]
+      }
+    },
+    {
+      "id": "q-ge-weightloss",
+      "questionAr": "هل هناك فقدان وزن غير مبرر (>10%) خلال 6 أشهر؟",
+      "questionEn": "Weight loss?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-weight-loss"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-tb",
+          "dis-lung-cancer"
+        ]
+      }
+    },
+    {
+      "id": "q-ge-night",
+      "questionAr": "هل هناك تعرق ليلي غزير؟",
+      "questionEn": "Night sweats?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-night-sweats"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-tb"
+        ]
+      }
+    },
+    {
+      "id": "q-ge-jaundice",
+      "questionAr": "هل يوجد يرقان (اصفرار العين)؟",
+      "questionEn": "Jaundice?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-jaundice"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-cirrhosis",
+          "dis-cholangitis"
+        ]
+      }
+    },
+    {
+      "id": "q-ge-edema",
+      "questionAr": "هل يوجد تورم ثنائي في الساقين؟",
+      "questionEn": "Bilateral edema?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-edema"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-hf",
+          "dis-hf-exac",
+          "dis-nephrotic"
+        ]
+      }
+    },
+    {
+      "id": "q-ge-weak-unilateral",
+      "questionAr": "هل الضعف في جانب واحد من الجسم؟",
+      "questionEn": "Unilateral weakness?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-weakness"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-stroke",
+          "dis-stroke-ischemic"
+        ]
+      }
+    },
+    {
+      "id": "q-ge-seizure-first",
+      "questionAr": "هل هذه أول نوبة تشنج في حياته؟",
+      "questionEn": "First seizure?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-seizure"
+      ],
+      "onYes": {
+        "prioritizeDiseases": []
+      }
+    },
+    {
+      "id": "q-ge-antibiotics",
+      "questionAr": "هل يتناول المريض مضادات حيوية حالياً؟",
+      "questionEn": "On antibiotics?",
+      "category": "general",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-diarrhea",
+        "sym-fever"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-pseudomembranous-colitis"
+        ]
+      }
+    }
+  ]
+}

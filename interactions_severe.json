@@ -1,0 +1,19 @@
+{
+  "packageId": "interactions-severe-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "drugInteractions",
+  "recordCount": 10,
+  "records": [
+    { "id": "int-s1", "nameAr": "الوارفارين مع الأسبرين", "nameEn": "Warfarin + Aspirin", "severity": "عالية جداً (ممنوع)", "description": "زيادة هائلة في خطر النزيف الشديد." },
+    { "id": "int-s2", "nameAr": "الوارفارين مع الإيبوبروفين", "nameEn": "Warfarin + Ibuprofen", "severity": "عالية جداً (ممنوع)", "description": "خطر نزيف الجهاز الهضمي." },
+    { "id": "int-s3", "nameAr": "الترامادول مع السيرترالين", "nameEn": "Tramadol + Sertraline", "severity": "عالية جداً", "description": "خطر متلازمة السيروتونين (قد تكون قاتلة)." },
+    { "id": "int-s4", "nameAr": "السيبروفلوكساسين مع التيزانيدين", "nameEn": "Ciprofloxacin + Tizanidine", "severity": "عالية جداً (ممنوع)", "description": "انخفاض حاد في ضغط الدم والنعاس الشديد." },
+    { "id": "int-s5", "nameAr": "الليسينوبريل مع السبيرونولاكتون", "nameEn": "Lisinopril + Spironolactone", "severity": "عالية جداً", "description": "خطر ارتفاع البوتاسيوم الشديد (Hyperkalemia) واضطراب القلب." },
+    { "id": "int-s6", "nameAr": "الفوروسيميد مع الليثيوم", "nameEn": "Furosemide + Lithium", "severity": "عالية جداً", "description": "زيادة سمية الليثيوم بسبب الجفاف." },
+    { "id": "int-s7", "nameAr": "البريدنيزولون مع الإيبوبروفين", "nameEn": "Prednisolone + Ibuprofen", "severity": "عالية", "description": "خطر قرحة ونزيف المعدة." },
+    { "id": "int-s8", "nameAr": "الألوبيورينول مع الأزاثيوبرين", "nameEn": "Allopurinol + Azathioprine", "severity": "عالية جداً (ممنوع)", "description": "تثبيط نخاع العظم الشديد." },
+    { "id": "int-s9", "nameAr": "الميتوبرولول مع الفيراباميل", "nameEn": "Metoprolol + Verapamil", "severity": "عالية", "description": "خطر بطء القلب الشديد أو توقفه." },
+    { "id": "int-s10", "nameAr": "الأنسولين مع الميتوبرولول", "nameEn": "Insulin + Metoprolol", "severity": "عالية", "description": "قد يحجب أعراض هبوط السكر (الرجفة والتعرق)." }
+  ]
+}

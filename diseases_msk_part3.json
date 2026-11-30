@@ -1,0 +1,523 @@
+{
+ "packageId": "diseases-msk-part3",
+ "packageVersion": "3.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 19,
+ "records": [
+  {
+   "id": "dis-scoliosis",
+   "nameAr": "الجنف",
+   "nameEn": "Scoliosis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-xray-spine"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "انحراف في العمود الفقري.",
+   "treatmentSummary": "دعامات، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العمود الفقري",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-kyphosis",
+   "nameAr": "الحداب",
+   "nameEn": "Kyphosis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-xray-spine"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "تحدب في العمود الفقري.",
+   "treatmentSummary": "دعامات، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العمود الفقري",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-whiplash",
+   "nameAr": "إصابة السوط",
+   "nameEn": "Whiplash",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-mri-spine"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "إصابة رقبية بعد حادث.",
+   "treatmentSummary": "إعادة تأهيل.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العمود الفقري",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-osteoporotic-fracture",
+   "nameAr": "كسر هشاشة",
+   "nameEn": "Osteoporotic Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-xray-spine",
+    "test-dexa"
+   ],
+   "drugIds": [
+    "drug-paracetamol",
+    "drug-zoledronic-acid"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر بسبب الهشاشة.",
+   "treatmentSummary": "تثبيت، بايفوسفونات.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العظام والكسور والعدوى العظمية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-compression-fracture",
+   "nameAr": "كسر انضغاطي",
+   "nameEn": "Compression Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-xray-spine",
+    "test-mri-spine"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر انضغاطي للفقرة.",
+   "treatmentSummary": "دعم، رأب فقري.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العظام والكسور والعدوى العظمية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tailbone-fracture",
+   "nameAr": "كسر العصعص",
+   "nameEn": "Coccyx Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر العصعص.",
+   "treatmentSummary": "راحة، دعم.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العمود الفقري",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-osteitis-pubis",
+   "nameAr": "التهاب العانة",
+   "nameEn": "Osteitis Pubis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-mri"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب عظم العانة.",
+   "treatmentSummary": "راحة، إعادة تأهيل.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العمود الفقري",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pelvic-fracture",
+   "nameAr": "كسر الحوض",
+   "nameEn": "Pelvic Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-hematuria"
+   ],
+   "testIds": [
+    "test-xray-bone",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [
+    "rf-hypotension-shock"
+   ],
+   "definition": "كسر في الحوض.",
+   "treatmentSummary": "جراحة عاجلة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العظام والكسور والعدوى العظمية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-avulsion-fracture",
+   "nameAr": "كسر انقلاعي",
+   "nameEn": "Avulsion Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر انقلاعي.",
+   "treatmentSummary": "تجبير، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العظام والكسور والعدوى العظمية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-femoral-shaft",
+   "nameAr": "كسر ساق الفخذ",
+   "nameEn": "Femoral Shaft Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-paracetamol",
+    "drug-morphine"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر في ساق الفخذ.",
+   "treatmentSummary": "جراحة عاجلة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العظام والكسور والعدوى العظمية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tibial-plateau",
+   "nameAr": "كسر الصفيحة الظنبوبية",
+   "nameEn": "Tibial Plateau Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone",
+    "test-ct-bone"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر في الصفيحة الظنبوبية.",
+   "treatmentSummary": "جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العظام والكسور والعدوى العظمية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ankle-sprain",
+   "nameAr": "التواء الكاحل",
+   "nameEn": "Ankle Sprain",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التواء في الكاحل.",
+   "treatmentSummary": "راحة، إعادة تأهيل.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-shoulder-impingement",
+   "nameAr": "التصادم الكتفي",
+   "nameEn": "Shoulder Impingement",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-joint"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التصادم الكتفي.",
+   "treatmentSummary": "إعادة تأهيل، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-biceps-tendinitis",
+   "nameAr": "التهاب وتر العضلة ذات الرأسين",
+   "nameEn": "Biceps Tendinitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب وتر العضلة ذات الرأسين.",
+   "treatmentSummary": "راحة، حقن.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العضلات والأوتار والجراب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-trochanteric-bursitis",
+   "nameAr": "التهاب الجراب المدوري",
+   "nameEn": "Trochanteric Bursitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب جراب الورك.",
+   "treatmentSummary": "راحة، حقن.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العضلات والأوتار والجراب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-patellofemoral",
+   "nameAr": "متلازمة الفخذ الرضفي",
+   "nameEn": "Patellofemoral Syndrome",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-mri-joint"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "ألم في الرضفة.",
+   "treatmentSummary": "إعادة تأهيل.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "التهاب المفاصل وأمراض المفاصل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-patellar-dislocation",
+   "nameAr": "خلع الرضفة",
+   "nameEn": "Patellar Dislocation",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-joint"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "خلع الرضفة.",
+   "treatmentSummary": "إرجاع، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "إصابات رياضية وتمزقات الأربطة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-osgood-schlatter",
+   "nameAr": "داء أوزغود-شلاتر",
+   "nameEn": "Osgood-Schlatter",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-joint"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في الحدبة الظنبوبية.",
+   "treatmentSummary": "راحة، إعادة تأهيل.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "التهاب المفاصل وأمراض المفاصل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sever",
+   "nameAr": "داء سيفر",
+   "nameEn": "Sever's Disease",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-xray-foot"
+   ],
+   "drugIds": [
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في كعب الأطفال.",
+   "treatmentSummary": "راحة، دعامات.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "التهاب المفاصل وأمراض المفاصل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  }
+ ]
+}

@@ -1,0 +1,586 @@
+{
+  "version": "13.10.6",
+  "buildDate": "2026-11-29",
+  "baseVersion": "13.10.5",
+  "operation": "same_concept_test_consolidation",
+  "summary": {
+    "candidatePairsReviewed": 30,
+    "pairsMerged": 30,
+    "trueDuplicates": 22,
+    "underscoreIdVariants": 8,
+    "loserRecordCopiesDeleted": 36,
+    "uniqueIdsBefore": 4499,
+    "uniqueIdsAfter": 4469,
+    "uniqueIdsDelta": -30,
+    "totalRecordsBefore": 4744,
+    "totalRecordsAfter": 4708,
+    "totalRecordsDelta": -36,
+    "referenceListsRewritten": 34,
+    "packagesRecordCountSynced": 14,
+    "filesTouched": 41,
+    "staticTranslationKeysCleaned": 9,
+    "uiFixesCount": 1
+  },
+  "merges": [
+    {
+      "loser": "test-17-ohp",
+      "survivor": "test-17-oh-progesterone",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 9,
+      "absorbedFieldNames": [
+        "abbreviation",
+        "clinicalPurpose",
+        "indications",
+        "linkedDiseases",
+        "preparation",
+        "rangeVariation",
+        "referenceRange",
+        "sampleType",
+        "turnaroundTime"
+      ],
+      "canonical": {
+        "nameAr": "17-هيدروكسي بروجسترون",
+        "nameEn": "17-OH Progesterone"
+      }
+    },
+    {
+      "loser": "test-24h-urine-protein",
+      "survivor": "test-24h-urine",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 0,
+      "absorbedFieldNames": [],
+      "canonical": {
+        "nameAr": "بروتين البول 24 ساعة",
+        "nameEn": "24h Urine Protein"
+      }
+    },
+    {
+      "loser": "test-abdominal-xray",
+      "survivor": "test-xray-abdomen",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 0,
+      "absorbedFieldNames": [],
+      "canonical": {
+        "nameAr": "أشعة سينية للبطن",
+        "nameEn": "Abdominal X-Ray"
+      }
+    },
+    {
+      "loser": "test-doppler-abi",
+      "survivor": "test-abi",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 0,
+      "absorbedFieldNames": [],
+      "canonical": {
+        "nameAr": "مؤشر الضغط الكاحلي العضدي (ABI)",
+        "nameEn": "Ankle-Brachial Index (ABI)"
+      }
+    },
+    {
+      "loser": "test-alpha-fetoprotein",
+      "survivor": "test-afp",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 0,
+      "absorbedFieldNames": [],
+      "canonical": {
+        "nameAr": "ألفا فيتوبروتين (AFP)",
+        "nameEn": "Alpha-Fetoprotein (AFP)"
+      }
+    },
+    {
+      "loser": "test-alk",
+      "survivor": "test-alp",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 0,
+      "absorbedFieldNames": [],
+      "canonical": {
+        "nameAr": "الفوسفاتاز القلوي",
+        "nameEn": "Alkaline Phosphatase"
+      }
+    },
+    {
+      "loser": "test-ammonia-level",
+      "survivor": "test-ammonia",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 0,
+      "absorbedFieldNames": [],
+      "canonical": {
+        "nameAr": "الأمونيا (مستوى الأمونيا في الدم)",
+        "nameEn": "Ammonia"
+      }
+    },
+    {
+      "loser": "test-bilirubin_total",
+      "survivor": "test-bilirubin",
+      "type": "UNDERSCORE_VARIANT",
+      "absorbedFields": 15,
+      "absorbedFieldNames": [
+        "abbreviation",
+        "abbreviations",
+        "clinicalPurpose",
+        "clinicalStatus",
+        "interpretationNote",
+        "legacyClinicalUse",
+        "legacyEvidenceStatus",
+        "legacyGroup",
+        "legacySpecimenTypes",
+        "limitations",
+        "mergedFromPackage",
+        "preparation",
+        "referenceRangeNote",
+        "reviewStatus",
+        "specimen"
+      ],
+      "canonical": {
+        "nameAr": "البيليروبين الكلي",
+        "nameEn": "Total Bilirubin"
+      }
+    },
+    {
+      "loser": "test-brucella",
+      "survivor": "test-brucella-serology",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 9,
+      "absorbedFieldNames": [
+        "abbreviation",
+        "clinicalPurpose",
+        "indications",
+        "linkedDiseases",
+        "preparation",
+        "rangeVariation",
+        "referenceRange",
+        "sampleType",
+        "turnaroundTime"
+      ],
+      "canonical": {
+        "nameAr": "مصل البروسيلا",
+        "nameEn": "Brucella Serology"
+      }
+    },
+    {
+      "loser": "test-creatine-kinase",
+      "survivor": "test-ck",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 0,
+      "absorbedFieldNames": [],
+      "canonical": {
+        "nameAr": "كرياتين كيناز (CK)",
+        "nameEn": "Creatine Kinase (CK)"
+      }
+    },
+    {
+      "loser": "test-blood_culture",
+      "survivor": "test-blood-culture",
+      "type": "UNDERSCORE_VARIANT",
+      "absorbedFields": 6,
+      "absorbedFieldNames": [
+        "clinicalStatus",
+        "interpretationNote",
+        "limitations",
+        "referenceRangeNote",
+        "reviewStatus",
+        "specimen"
+      ],
+      "canonical": {
+        "nameAr": "مزرعة الدم",
+        "nameEn": "Blood Culture"
+      }
+    },
+    {
+      "loser": "test-ddimer",
+      "survivor": "test-d-dimer",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 6,
+      "absorbedFieldNames": [
+        "clinicalStatus",
+        "interpretationNote",
+        "limitations",
+        "referenceRangeNote",
+        "reviewStatus",
+        "specimen"
+      ],
+      "canonical": {
+        "nameAr": "دي-دايمر",
+        "nameEn": "D-Dimer"
+      }
+    },
+    {
+      "loser": "test-occult_blood",
+      "survivor": "test-fobt",
+      "type": "UNDERSCORE_VARIANT",
+      "absorbedFields": 5,
+      "absorbedFieldNames": [
+        "clinicalStatus",
+        "interpretationNote",
+        "limitations",
+        "referenceRangeNote",
+        "reviewStatus"
+      ],
+      "canonical": {
+        "nameAr": "الدم الخفي في البراز (FOBT)",
+        "nameEn": "Fecal Occult Blood Test (FOBT)"
+      }
+    },
+    {
+      "loser": "test-growth-hormone",
+      "survivor": "test-gh",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 9,
+      "absorbedFieldNames": [
+        "abbreviation",
+        "clinicalPurpose",
+        "indications",
+        "linkedDiseases",
+        "preparation",
+        "rangeVariation",
+        "referenceRange",
+        "sampleType",
+        "turnaroundTime"
+      ],
+      "canonical": {
+        "nameAr": "هرمون النمو (GH)",
+        "nameEn": "Growth Hormone (GH)"
+      }
+    },
+    {
+      "loser": "test-h_pylori_stool",
+      "survivor": "test-h-pylori-stool",
+      "type": "UNDERSCORE_VARIANT",
+      "absorbedFields": 6,
+      "absorbedFieldNames": [
+        "clinicalStatus",
+        "interpretationNote",
+        "limitations",
+        "referenceRangeNote",
+        "reviewStatus",
+        "specimen"
+      ],
+      "canonical": {
+        "nameAr": "مستضد جرثومة المعدة في البراز",
+        "nameEn": "H. pylori Stool Antigen"
+      }
+    },
+    {
+      "loser": "test-hemoglobin-electrophoresis",
+      "survivor": "test-hb-electrophoresis",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 0,
+      "absorbedFieldNames": [],
+      "canonical": {
+        "nameAr": "رحلان الهيموغلوبين",
+        "nameEn": "Hemoglobin Electrophoresis"
+      }
+    },
+    {
+      "loser": "test-lead-level",
+      "survivor": "test-blood-lead-level",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 0,
+      "absorbedFieldNames": [],
+      "canonical": {
+        "nameAr": "مستوى الرصاص في الدم",
+        "nameEn": "Blood Lead Level"
+      }
+    },
+    {
+      "loser": "test-lipid-profile",
+      "survivor": "test-lipid",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 23,
+      "absorbedFieldNames": [
+        "abbreviation",
+        "clinicalPearls",
+        "clinicalPurpose",
+        "commonMistakes",
+        "components",
+        "equipment",
+        "equipmentAdvantages",
+        "equipmentBrands",
+        "equipmentLimitations",
+        "equipmentPrinciple",
+        "falseResults",
+        "indications",
+        "interpretation",
+        "limitations",
+        "linkedDiseases",
+        "preparation",
+        "rangeVariation",
+        "referenceRange",
+        "relatedTests",
+        "safetyNotes",
+        "sampleType",
+        "sources",
+        "turnaroundTime"
+      ],
+      "canonical": {
+        "nameAr": "دهون الدم (الملف الدهني)",
+        "nameEn": "Lipid Profile"
+      }
+    },
+    {
+      "loser": "test-liver-function",
+      "survivor": "test-lft",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 23,
+      "absorbedFieldNames": [
+        "abbreviation",
+        "clinicalPearls",
+        "clinicalPurpose",
+        "commonMistakes",
+        "components",
+        "equipment",
+        "equipmentAdvantages",
+        "equipmentBrands",
+        "equipmentLimitations",
+        "equipmentPrinciple",
+        "falseResults",
+        "indications",
+        "interpretation",
+        "limitations",
+        "linkedDiseases",
+        "preparation",
+        "rangeVariation",
+        "referenceRange",
+        "relatedTests",
+        "safetyNotes",
+        "sampleType",
+        "sources",
+        "turnaroundTime"
+      ],
+      "canonical": {
+        "nameAr": "وظائف الكبد",
+        "nameEn": "Liver Function Test"
+      }
+    },
+    {
+      "loser": "test-urine-microalbumin",
+      "survivor": "test-microalbumin",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 4,
+      "absorbedFieldNames": [
+        "abbreviation",
+        "clinicalPurpose",
+        "preparation",
+        "specimen"
+      ],
+      "canonical": {
+        "nameAr": "الألبومين المجهري في البول",
+        "nameEn": "Urine Microalbumin"
+      }
+    },
+    {
+      "loser": "test-retic",
+      "survivor": "test-reticulocyte",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 15,
+      "absorbedFieldNames": [
+        "abbreviation",
+        "abbreviations",
+        "clinicalPurpose",
+        "clinicalStatus",
+        "interpretationNote",
+        "legacyClinicalUse",
+        "legacyEvidenceStatus",
+        "legacyGroup",
+        "legacySpecimenTypes",
+        "limitations",
+        "mergedFromPackage",
+        "preparation",
+        "referenceRangeNote",
+        "reviewStatus",
+        "specimen"
+      ],
+      "canonical": {
+        "nameAr": "عدد الشبكيات",
+        "nameEn": "Reticulocyte Count"
+      }
+    },
+    {
+      "loser": "test-rheumatoid-factor",
+      "survivor": "test-rf",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 19,
+      "absorbedFieldNames": [
+        "clinicalPearls",
+        "commonMistakes",
+        "components",
+        "equipment",
+        "equipmentAdvantages",
+        "equipmentBrands",
+        "equipmentLimitations",
+        "equipmentPrinciple",
+        "falseResults",
+        "indications",
+        "interpretation",
+        "linkedDiseases",
+        "rangeVariation",
+        "referenceRange",
+        "relatedTests",
+        "safetyNotes",
+        "sampleType",
+        "sources",
+        "turnaroundTime"
+      ],
+      "canonical": {
+        "nameAr": "العامل الروماتويدي (RF)",
+        "nameEn": "Rheumatoid Factor"
+      }
+    },
+    {
+      "loser": "test-semen_analysis",
+      "survivor": "test-semen-analysis",
+      "type": "UNDERSCORE_VARIANT",
+      "absorbedFields": 6,
+      "absorbedFieldNames": [
+        "clinicalStatus",
+        "interpretationNote",
+        "limitations",
+        "referenceRangeNote",
+        "reviewStatus",
+        "specimen"
+      ],
+      "canonical": {
+        "nameAr": "تحليل السائل المنوي",
+        "nameEn": "Semen Analysis"
+      }
+    },
+    {
+      "loser": "test-skin-biopsy",
+      "survivor": "test-biopsy-skin",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 0,
+      "absorbedFieldNames": [],
+      "canonical": {
+        "nameAr": "خزعة جلدية",
+        "nameEn": "Skin Biopsy"
+      }
+    },
+    {
+      "loser": "test-tTG-IgA",
+      "survivor": "test-ttg-iga",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 0,
+      "absorbedFieldNames": [],
+      "canonical": {
+        "nameAr": "أجسام مضادة tTG-IgA",
+        "nameEn": "tTG-IgA Antibody"
+      }
+    },
+    {
+      "loser": "test-uric_acid",
+      "survivor": "test-uric-acid",
+      "type": "UNDERSCORE_VARIANT",
+      "absorbedFields": 6,
+      "absorbedFieldNames": [
+        "clinicalStatus",
+        "interpretationNote",
+        "limitations",
+        "referenceRangeNote",
+        "reviewStatus",
+        "specimen"
+      ],
+      "canonical": {
+        "nameAr": "حمض اليوريك",
+        "nameEn": "Uric Acid"
+      }
+    },
+    {
+      "loser": "test-urine_culture",
+      "survivor": "test-urine-culture",
+      "type": "UNDERSCORE_VARIANT",
+      "absorbedFields": 6,
+      "absorbedFieldNames": [
+        "clinicalStatus",
+        "interpretationNote",
+        "limitations",
+        "referenceRangeNote",
+        "reviewStatus",
+        "specimen"
+      ],
+      "canonical": {
+        "nameAr": "مزرعة البول",
+        "nameEn": "Urine Culture"
+      }
+    },
+    {
+      "loser": "test-vitamin_b12",
+      "survivor": "test-vitamin-b12",
+      "type": "UNDERSCORE_VARIANT",
+      "absorbedFields": 6,
+      "absorbedFieldNames": [
+        "clinicalStatus",
+        "interpretationNote",
+        "limitations",
+        "referenceRangeNote",
+        "reviewStatus",
+        "specimen"
+      ],
+      "canonical": {
+        "nameAr": "فيتامين ب12",
+        "nameEn": "Vitamin B12"
+      }
+    },
+    {
+      "loser": "test-vit-d",
+      "survivor": "test-vitamin-d",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 1,
+      "absorbedFieldNames": [
+        "specimen"
+      ],
+      "canonical": {
+        "nameAr": "فيتامين د (25-OH)",
+        "nameEn": "Vitamin D (25-OH)"
+      }
+    },
+    {
+      "loser": "test-zinc-level",
+      "survivor": "test-zinc",
+      "type": "TRUE_DUPLICATE",
+      "absorbedFields": 0,
+      "absorbedFieldNames": [],
+      "canonical": {
+        "nameAr": "الزنك في الدم",
+        "nameEn": "Zinc Level"
+      }
+    }
+  ],
+  "recordsByType": {
+    "diseases": 2243,
+    "drugs": 1154,
+    "tests": 646,
+    "symptoms": 276,
+    "questions": 116,
+    "drugInteractions": 97,
+    "redFlags": 59,
+    "specialties": 40,
+    "rules": 25,
+    "procedures": 19,
+    "imaging": 18,
+    "sources": 15
+  },
+  "verified": {
+    "jsonFiles": 192,
+    "parseErrors": 0,
+    "schemaErrors": 0,
+    "duplicateIdsRemaining": 0,
+    "sameNameTestGroupsRemaining": 0,
+    "danglingRefs": 14,
+    "danglingRefsNote": "all 14 are drug2Id on food/herb interaction records; the food/herb name is embedded in the record itself, so these are intentional",
+    "jsSyntaxCheck": "all files pass node --check"
+  },
+  "cache_name": "medical-app-v13.10.6",
+  "uiFixes": [
+    {
+      "issue": "عرض المعرّفات الخامّة (مثل dis-hepatitis-b) في بطاقة تفاصيل الفحص بدل الأسماء العربية",
+      "cause": "renderDetailsFallback كان يعرض كل الحقول بلا استثناء، بما فيها حقول الإشارات",
+      "fix": "إضافة خريطة DETAIL_REF_LIST_KEYS في js/app/search.js لاستثناء حقول الإشارات من العرض الخامّ",
+      "files": [
+        "js/app/search.js",
+        "index.html"
+      ],
+      "cacheBuster": "js/app/search.js?v=143",
+      "verified": "بطاقة «وظائف الكبد» لا تحتوي على dis-hepatitis-b نصّاً؛ قسم «سجلات مرتبطة» يعمل بالأسماء"
+    }
+  ]
+}

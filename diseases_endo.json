@@ -1,0 +1,212 @@
+{
+ "packageId": "diseases-endo-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 9,
+ "records": [
+  {
+   "id": "dis-dm1",
+   "nameAr": "السكري النوع الأول",
+   "nameEn": "Type 1 Diabetes",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-weight-loss",
+    "sym-frequency",
+    "sym-fatigue"
+   ],
+   "definition": "فقدان خلايا بيتا في البنكرياس.",
+   "diagnosis": "HbA1c, C-peptide",
+   "treatment": "أنسولين مدى الحياة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "السكري",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dm2",
+   "nameAr": "السكري النوع الثاني",
+   "nameEn": "Type 2 Diabetes",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-weight-gain",
+    "sym-frequency",
+    "sym-fatigue",
+    "sym-weight-loss"
+   ],
+   "definition": "اضطراب في استقلاب السكر بسبب مقاومة الأنسولين.",
+   "diagnosis": "HbA1c",
+   "treatment": "ميتفورمين، حمية.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "السكري",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypothyroid",
+   "nameAr": "قصور الغدة الدرقية",
+   "nameEn": "Hypothyroidism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-weight-gain",
+    "sym-constipation"
+   ],
+   "definition": "عدم إنتاج الغدة الدرقية لكميات كافية من الهرمون.",
+   "diagnosis": "TSH, FT4",
+   "treatment": "ليفوثيروكسين.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hyperthyroid",
+   "nameAr": "فرط نشاط الغدة الدرقية",
+   "nameEn": "Hyperthyroidism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-weight-loss",
+    "sym-palpitations"
+   ],
+   "definition": "زيادة إنتاج هرمونات الغدة.",
+   "diagnosis": "TSH, FT4",
+   "treatment": "مضادات الغدة، يود مشع.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pcos",
+   "nameAr": "تكيس المبايض",
+   "nameEn": "PCOS",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-weight-gain",
+    "sym-fatigue"
+   ],
+   "definition": "اضطراب هرموني شائع لدى النساء.",
+   "diagnosis": "Ultrasound, Labs",
+   "treatment": "حبوب منع حمل، ميتفورمين.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد التناسلية والهرمونات الجنسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cushing",
+   "nameAr": "متلازمة كوشينغ",
+   "nameEn": "Cushing's Syndrome",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-weight-gain",
+    "sym-fatigue"
+   ],
+   "definition": "زيادة هرمون الكورتيزول.",
+   "diagnosis": "Cortisol tests",
+   "treatment": "جراحة، أدوية.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-addison",
+   "nameAr": "مرض أديسون",
+   "nameEn": "Addison's Disease",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-weight-loss",
+    "sym-nausea"
+   ],
+   "definition": "نقص هرمونات الكظرية.",
+   "diagnosis": "Cortisol, ACTH",
+   "treatment": "كورتيزون، فلودروكورتيزون.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pituitary",
+   "nameAr": "ورم الغدة النخامية",
+   "nameEn": "Pituitary Adenoma",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-visual-disturbance"
+   ],
+   "definition": "ورم حميد في الغدة النخامية.",
+   "diagnosis": "MRI Brain",
+   "treatment": "أدوية، جراحة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true,
+   "testIds": [
+    "test-mri-brain",
+    "test-prolactin"
+   ],
+   "drugIds": [
+    "drug-cabergoline"
+   ],
+   "redFlagIds": [],
+   "treatmentSummary": "كابرجولين، جراحة."
+  },
+  {
+   "id": "dis-hyperpara",
+   "nameAr": "فرط جارات الدرقية",
+   "nameEn": "Hyperparathyroidism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-back-pain"
+   ],
+   "definition": "زيادة هرمون جارات الدرق.",
+   "diagnosis": "Calcium, PTH",
+   "treatment": "جراحة، أدوية.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "جارات الدرقية والكالسيوم والعظام الأيضية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  }
+ ]
+}

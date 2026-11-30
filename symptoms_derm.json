@@ -1,0 +1,57 @@
+{
+ "packageId": "symptoms-derm-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "symptoms",
+ "recordCount": 8,
+ "records": [
+  {
+   "id": "sym-rash",
+   "nameAr": "الطفح الجلدي",
+   "nameEn": "Rash",
+   "category": "أعراض جلدية (Dermatological)"
+  },
+  {
+   "id": "sym-itching",
+   "nameAr": "الحكة",
+   "nameEn": "Itching",
+   "category": "أعراض جلدية (Dermatological)"
+  },
+  {
+   "id": "sym-hives",
+   "nameAr": "الشرى (أرتيكاريا)",
+   "nameEn": "Urticaria (Hives)",
+   "category": "أعراض جلدية (Dermatological)"
+  },
+  {
+   "id": "sym-hair-loss",
+   "nameAr": "تساقط الشعر",
+   "nameEn": "Hair loss",
+   "category": "أعراض جلدية (Dermatological)"
+  },
+  {
+   "id": "sym-skin-discoloration",
+   "nameAr": "تغير لون الجلد",
+   "nameEn": "Skin discoloration",
+   "category": "أعراض جلدية (Dermatological)"
+  },
+  {
+   "id": "sym-dry-skin",
+   "nameAr": "جفاف الجلد",
+   "nameEn": "Dry skin",
+   "category": "أعراض جلدية (Dermatological)"
+  },
+  {
+   "id": "sym-nail-changes",
+   "nameAr": "تغيرات في الأظافر",
+   "nameEn": "Nail changes",
+   "category": "أعراض جلدية (Dermatological)"
+  },
+  {
+   "id": "sym-ulcer",
+   "nameAr": "تقرحات جلدية",
+   "nameEn": "Skin Ulcers",
+   "category": "أعراض جلدية (Dermatological)"
+  }
+ ]
+}

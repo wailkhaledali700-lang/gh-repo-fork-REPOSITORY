@@ -1,0 +1,11 @@
+{
+  "packageId": "redflags-chest-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "redFlags",
+  "recordCount": 2,
+  "records": [
+    { "id": "rf-chest-radiation", "nameAr": "ألم في الصدر ينتشر للذراع أو الفك", "nameEn": "Chest pain radiating to arm/jaw", "urgency": "طوارئ قصوى", "description": "علامة كلاسيكية لاحتشاء عضلة القلب (الجلطة)." },
+    { "id": "rf-chest-tearing", "nameAr": "ألم صدر مفاجئ وشديد جداً (كأنه تمزق)", "nameEn": "Sudden tearing chest pain", "urgency": "طوارئ قصوى", "description": "قد يشير إلى تسلخ الشريان الأورطي." }
+  ]
+}

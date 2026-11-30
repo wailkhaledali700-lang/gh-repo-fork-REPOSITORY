@@ -1,0 +1,265 @@
+{
+  "packageId": "tests-hormones-comprehensive",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 10,
+  "records": [
+    {
+      "id": "test-thyroid-profile",
+      "nameAr": "وظائف الغدة الدرقية (TSH, FT4, FT3)",
+      "nameEn": "Thyroid Profile",
+      "abbreviation": "TFT",
+      "category": "الهرمونات - الدرقية",
+      "clinicalPurpose": "تقييم وظائف الغدة الدرقية (فرط أو قصور).",
+      "indications": [
+        "تعب مزمن",
+        "زيادة أو نقص الوزن",
+        "تساقط الشعر",
+        "برودة أو حرارة"
+      ],
+      "referenceRange": {
+        "TSH": "0.4-4.0 mIU/L",
+        "Free_T4": "0.8-1.8 ng/dL",
+        "Free_T3": "2.3-4.2 pg/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "الجيل الثالث من TSH أكثر دقة."
+      },
+      "preparation": "لا يحتاج صياماً. يفضل الفحص صباحاً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "4-6 ساعات.",
+      "linkedDiseases": [
+        "dis-hypothyroid",
+        "dis-hyperthyroid"
+      ]
+    },
+    {
+      "id": "test-anti-tpo",
+      "nameAr": "الأجسام المضادة للغدة الدرقية (Anti-TPO)",
+      "nameEn": "Anti-Thyroid Peroxidase",
+      "abbreviation": "Anti-TPO",
+      "category": "الهرمونات - الدرقية",
+      "clinicalPurpose": "تشخيص التهاب الغدة الدرقية لهاشيموتو.",
+      "indications": [
+        "قصور الغدة الدرقية",
+        "تضخم الغدة",
+        "تاريخ عائلي لأمراض الغدة"
+      ],
+      "referenceRange": {
+        "Anti_TPO": "سلبي (< 35 IU/mL)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-hashimoto",
+        "dis-hypothyroid"
+      ]
+    },
+    {
+      "id": "test-acth",
+      "nameAr": "هرمون ACTH",
+      "nameEn": "Adrenocorticotropic Hormone",
+      "abbreviation": "ACTH",
+      "category": "الهرمونات - الكظر",
+      "clinicalPurpose": "تقييم وظائف الغدة النخامية والكظرية.",
+      "indications": [
+        "الاشتباه في كوشينغ",
+        "الاشتباه في أديسون"
+      ],
+      "referenceRange": {
+        "ACTH": "10-60 pg/mL (صباحاً)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "أخذ العينة صباحاً (8 صباحاً).",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-cushing",
+        "dis-addison"
+      ]
+    },
+    {
+      "id": "test-aldosterone",
+      "nameAr": "الألدوستيرون",
+      "nameEn": "Aldosterone",
+      "abbreviation": "Aldo",
+      "category": "الهرمونات - الكظر",
+      "clinicalPurpose": "تقييم فرط الألدوستيرونية (ارتفاع ضغط مقاوم).",
+      "indications": [
+        "ارتفاع ضغط مقاوم",
+        "نقص بوتاسيوم غير مبرر"
+      ],
+      "referenceRange": {
+        "Aldosterone": "حسب الوضعية"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "تجنب الملح والأدوية قبل الفحص.",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-renin",
+      "nameAr": "الرينين",
+      "nameEn": "Renin",
+      "abbreviation": "Renin",
+      "category": "الهرمونات - الكظر",
+      "clinicalPurpose": "تقييم نظام الرينين-أنجيوتنسين.",
+      "indications": [
+        "ارتفاع ضغط مقاوم",
+        "نقص بوتاسيوم"
+      ],
+      "referenceRange": {
+        "Renin": "حسب الوضعية"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "تجنب الملح والأدوية قبل الفحص.",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-hypertension"
+      ]
+    },
+    {
+      "id": "test-igf1",
+      "nameAr": "عامل النمو الشبيه بالأنسولين (IGF-1)",
+      "nameEn": "Insulin-like Growth Factor 1",
+      "abbreviation": "IGF-1",
+      "category": "الهرمونات - النخامية",
+      "clinicalPurpose": "تقييم إفراز هرمون النمو (أدق من GH).",
+      "indications": [
+        "قصر قامة",
+        "عملقة",
+        "متابعة علاج هرمون النمو"
+      ],
+      "referenceRange": {
+        "IGF_1": "حسب العمر والجنس"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-peds-gh-deficiency",
+        "dis-acromegaly"
+      ]
+    },
+    {
+      "id": "test-progesterone",
+      "nameAr": "البروجستيرون",
+      "nameEn": "Progesterone",
+      "abbreviation": "P4",
+      "category": "الهرمونات - الأنوثة",
+      "clinicalPurpose": "تقييم التبويض وصحة الحمل.",
+      "indications": [
+        "العقم",
+        "الإجهاض المتكرر",
+        "متابعة الحمل"
+      ],
+      "referenceRange": {
+        "P4": "حسب مرحلة الدورة"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "أخذ العينة في اليوم 21 من الدورة.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-lh-fsh",
+      "nameAr": "هرمونات الخصوبة (LH/FSH)",
+      "nameEn": "LH & FSH",
+      "abbreviation": "LH/FSH",
+      "category": "الهرمونات - الخصوبة",
+      "clinicalPurpose": "تقييم الخصوبة واضطرابات الدورة.",
+      "indications": [
+        "العقم",
+        "انقطاع الطمث",
+        "تكيس المبايض",
+        "عقم",
+        "انقطاع طمث"
+      ],
+      "referenceRange": {
+        "LH": "حسب مرحلة الدورة — 2-15 mIU/mL",
+        "FSH": "حسب مرحلة الدورة — 3-12 mIU/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس. — حسب مرحلة الدورة."
+      },
+      "preparation": "أخذ العينة في اليوم 2-5 من الدورة.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر). — دم.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-pcos"
+      ]
+    },
+    {
+      "id": "test-amh",
+      "nameAr": "هرمون مضاد مولر (AMH)",
+      "nameEn": "Anti-Mullerian Hormone",
+      "abbreviation": "AMH",
+      "category": "الهرمونات - الخصوبة",
+      "clinicalPurpose": "تقييم مخزون المبيض (احتياطي الخصوبة).",
+      "indications": [
+        "تقييم الخصوبة",
+        "قبل أطفال الأنابيب",
+        "تكيس المبايض"
+      ],
+      "referenceRange": {
+        "AMH": "1.0-4.0 ng/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-pcos"
+      ]
+    },
+    {
+      "id": "test-insulin-c-peptide",
+      "nameAr": "الأنسولين والببتيد C",
+      "nameEn": "Insulin & C-Peptide",
+      "abbreviation": "Insulin",
+      "category": "الهرمونات - البنكرياس",
+      "clinicalPurpose": "تقييم مقاومة الأنسولين ونوع السكري.",
+      "indications": [
+        "مقاومة الأنسولين",
+        "تحديد نوع السكري",
+        "تقييم ورم الأنسولين"
+      ],
+      "referenceRange": {
+        "Fasting_Insulin": "2-25 mIU/L",
+        "C_Peptide": "0.5-2.0 ng/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "صيام 8-12 ساعة.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-dm1",
+        "dis-dm2",
+        "dis-pcos"
+      ]
+    }
+  ]
+}

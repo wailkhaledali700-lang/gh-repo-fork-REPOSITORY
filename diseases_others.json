@@ -1,0 +1,251 @@
+{
+  "packageId": "diseases-others-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 9,
+  "records": [
+    {
+      "id": "dis-anaphylaxis",
+      "nameAr": "الصدمة التحسسية (الحساسية المفرطة)",
+      "nameEn": "Anaphylaxis",
+      "specialtyId": "spec-emergency-medicine",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-rash",
+        "sym-localized-swelling"
+      ],
+      "definition": "رد فعل تحسسي شديد يهدد الحياة.",
+      "diagnosis": "Clinical",
+      "treatment": "أدرينالين فوري.",
+      "_originalCategory": "",
+      "_originalSubcategory": "",
+      "category": "الطوارئ",
+      "categoryAr": "الطوارئ",
+      "system": "الطوارئ",
+      "bodySystem": "الطوارئ",
+      "subcategory": "يحتاج مراجعة تصنيفية",
+      "classificationSource": "embedded-uncovered-review",
+      "classificationEmbedded": true,
+      "classificationReviewRequired": true
+    },
+    {
+      "id": "dis-sepsis",
+      "nameAr": "الإنتان (تسمم الدم)",
+      "nameEn": "Sepsis",
+      "specialtyId": "spec-critical-care",
+      "symptomIds": [
+        "sym-fever",
+        "sym-palpitations",
+        "sym-dyspnea"
+      ],
+      "definition": "استجابة الجسم الخطيرة للعدوى.",
+      "diagnosis": "Blood cultures, Lactate",
+      "treatment": "سوائل، مضادات حيوية فورية.",
+      "category": "العدوى",
+      "categoryAr": "العدوى",
+      "system": "العدوى",
+      "bodySystem": "العدوى",
+      "subcategory": "إنتان عام",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "infectious",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-heatstroke",
+      "nameAr": "ضربة الشمس",
+      "nameEn": "Heat Stroke",
+      "specialtyId": "spec-emergency-medicine",
+      "symptomIds": [
+        "sym-fever",
+        "sym-dizziness",
+        "sym-fatigue",
+        "sym-confusion",
+        "sym-unresponsive"
+      ],
+      "definition": "ارتفاع حرارة الجسم الشديد بسبب الحر.",
+      "diagnosis": "Core temp > 40",
+      "treatment": "تبريد فوري، سوائل.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ الإصابات والحروق والبيئة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true,
+      "testIds": [
+        "test-electrolytes",
+        "test-ck",
+        "test-blood-gas"
+      ],
+      "drugIds": [
+        "drug-ors"
+      ],
+      "redFlagIds": [
+        "rf-hyperthermia"
+      ],
+      "treatmentSummary": "تبريد سريع، سوائل، تصحيح شوارد."
+    },
+    {
+      "id": "dis-hypothermia",
+      "nameAr": "انخفاض حرارة الجسم",
+      "nameEn": "Hypothermia",
+      "specialtyId": "spec-emergency-medicine",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-syncope",
+        "sym-confusion",
+        "sym-unresponsive",
+        "sym-tremor"
+      ],
+      "definition": "انخفاض حرارة الجسم < 35 مئوية.",
+      "diagnosis": "Core temp",
+      "treatment": "تدفئة تدريجية.",
+      "_originalCategory": "",
+      "_originalSubcategory": "",
+      "category": "الطوارئ",
+      "categoryAr": "الطوارئ",
+      "system": "الطوارئ",
+      "bodySystem": "الطوارئ",
+      "subcategory": "يحتاج مراجعة تصنيفية",
+      "classificationSource": "embedded-uncovered-review",
+      "classificationEmbedded": true,
+      "classificationReviewRequired": true,
+      "testIds": [
+        "test-ecg",
+        "test-electrolytes"
+      ],
+      "drugIds": [
+        "drug-dextrose"
+      ],
+      "redFlagIds": [
+        "rf-hypothermia"
+      ],
+      "treatmentSummary": "تدفئة تدريجية، سوائل دافئة، معالجة اضطراب النظم.",
+      "classificationSystemCode": "emergency"
+    },
+    {
+      "id": "dis-obesity",
+      "nameAr": "السمنة المفرطة",
+      "nameEn": "Obesity",
+      "specialtyId": "spec-family-medicine",
+      "symptomIds": [
+        "sym-weight-gain",
+        "sym-fatigue"
+      ],
+      "definition": "زيادة غير طبيعية في دهون الجسم.",
+      "diagnosis": "BMI > 30",
+      "treatment": "حمية، رياضة، جراحة.",
+      "category": "الغدد الصماء",
+      "categoryAr": "الغدد الصماء",
+      "system": "الغدد الصماء",
+      "bodySystem": "الغدد الصماء",
+      "subcategory": "اضطرابات الدهون والتمثيل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "endocrine",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-dehydration",
+      "nameAr": "الجفاف",
+      "nameEn": "Dehydration",
+      "specialtyId": "spec-family-medicine",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-dizziness"
+      ],
+      "definition": "فقدان سوائل الجسم.",
+      "diagnosis": "Clinical",
+      "treatment": "محاليل وريدية أو فموية.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-malnutrition",
+      "nameAr": "سوء التغذية",
+      "nameEn": "Malnutrition",
+      "specialtyId": "spec-family-medicine",
+      "symptomIds": [
+        "sym-weight-loss",
+        "sym-fatigue"
+      ],
+      "definition": "نقص العناصر الغذائية.",
+      "diagnosis": "Albumin, BMI",
+      "treatment": "دعم غذائي.",
+      "category": "الغدد الصماء",
+      "categoryAr": "الغدد الصماء",
+      "system": "الغدد الصماء",
+      "bodySystem": "الغدد الصماء",
+      "subcategory": "اضطرابات الدهون والتمثيل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "endocrine",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-snakebite",
+      "nameAr": "لدغة الأفعى",
+      "nameEn": "Snake Bite",
+      "specialtyId": "spec-emergency-medicine",
+      "symptomIds": [
+        "sym-pain",
+        "sym-bleeding",
+        "sym-localized-swelling"
+      ],
+      "definition": "تسمم بسبب لدغة أفعى سامة.",
+      "diagnosis": "Clinical",
+      "treatment": "مضاد سم، دعم حيوي.",
+      "category": "طب الطوارئ",
+      "categoryAr": "طب الطوارئ",
+      "system": "طب الطوارئ",
+      "bodySystem": "طب الطوارئ",
+      "subcategory": "طوارئ التسمم واللدغات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "emergency",
+      "classificationEmbedded": true,
+      "testIds": [
+        "test-pt-inr",
+        "test-cbc",
+        "test-ck"
+      ],
+      "drugIds": [
+        "drug-snake-antivenom"
+      ],
+      "redFlagIds": [
+        "rf-anaphylaxis",
+        "rf-bleeding-severe"
+      ],
+      "treatmentSummary": "تثبيت، مضاد سم، معالجة تحسس."
+    },
+    {
+      "id": "dis-poisoning",
+      "nameAr": "التسمم الدوائي",
+      "nameEn": "Drug Poisoning",
+      "specialtyId": "spec-emergency-medicine",
+      "symptomIds": [
+        "sym-nausea",
+        "sym-vomiting",
+        "sym-syncope"
+      ],
+      "definition": "تناول جرعة زائدة من دواء.",
+      "diagnosis": "Tox screen",
+      "treatment": "فحم نباتي، ترياق.",
+      "_originalCategory": "",
+      "_originalSubcategory": "",
+      "category": "الطوارئ",
+      "categoryAr": "الطوارئ",
+      "system": "الطوارئ",
+      "bodySystem": "الطوارئ",
+      "subcategory": "يحتاج مراجعة تصنيفية",
+      "classificationSource": "embedded-uncovered-review",
+      "classificationEmbedded": true,
+      "classificationReviewRequired": true
+    }
+  ]
+}

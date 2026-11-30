@@ -1,0 +1,563 @@
+{
+ "packageId": "diseases-msk-part1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 27,
+ "records": [
+  {
+   "id": "dis-oa-knee",
+   "nameAr": "خشونة الركبة",
+   "nameEn": "Knee OA",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-morning-stiffness"
+   ],
+   "testIds": [
+    "test-xray-joint"
+   ],
+   "drugIds": [
+    "drug-paracetamol",
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "خشونة في الركبة.",
+   "treatmentSummary": "مسكنات، حقن، جراحة."
+  },
+  {
+   "id": "dis-oa-hip",
+   "nameAr": "خشونة الورك",
+   "nameEn": "Hip OA",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-xray-joint"
+   ],
+   "drugIds": [
+    "drug-paracetamol",
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "خشونة في الورك.",
+   "treatmentSummary": "مسكنات، جراحة."
+  },
+  {
+   "id": "dis-oa-hand",
+   "nameAr": "خشونة اليد",
+   "nameEn": "Hand OA",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-joint"
+   ],
+   "drugIds": [
+    "drug-paracetamol",
+    "drug-diclofenac-gel"
+   ],
+   "redFlagIds": [],
+   "definition": "خشونة مفاصل اليد.",
+   "treatmentSummary": "مسكنات، جبيرة."
+  },
+  {
+   "id": "dis-ra",
+   "nameAr": "الروماتويد",
+   "nameEn": "Rheumatoid Arthritis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-morning-stiffness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-rf",
+    "test-anti-ccp",
+    "test-esr",
+    "test-crp"
+   ],
+   "drugIds": [
+    "drug-methotrexate",
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض مناعي ذاتي يهاجم المفاصل.",
+   "treatmentSummary": "ميثوتريكسات، بيولوجيكس.",
+   "diagnosis": "RF, Anti-CCP",
+   "treatment": "أدوية معدلة للمناعة (DMARDs)."
+  },
+  {
+   "id": "dis-ra-early",
+   "nameAr": "روماتويد مبكر",
+   "nameEn": "Early RA",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-rf",
+    "test-anti-ccp"
+   ],
+   "drugIds": [
+    "drug-methotrexate"
+   ],
+   "redFlagIds": [],
+   "definition": "مرحلة مبكرة من الروماتويد.",
+   "treatmentSummary": "ميثوتريكسات."
+  },
+  {
+   "id": "dis-psoriatic-arthritis",
+   "nameAr": "التهاب المفاصل الصدفي",
+   "nameEn": "Psoriatic Arthritis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-rf",
+    "test-xray-joint"
+   ],
+   "drugIds": [
+    "drug-methotrexate",
+    "drug-adalimumab"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب مفاصل مع صدفية.",
+   "treatmentSummary": "ميثوتريكسات، بيولوجيكس."
+  },
+  {
+   "id": "dis-reactive-arthritis",
+   "nameAr": "التهاب المفاصل التفاعلي",
+   "nameEn": "Reactive Arthritis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-dysuria"
+   ],
+   "testIds": [
+    "test-hla-b27",
+    "test-crp"
+   ],
+   "drugIds": [
+    "drug-naproxen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب مفاصل بعد عدوى.",
+   "treatmentSummary": "NSAIDs."
+  },
+  {
+   "id": "dis-gout",
+   "nameAr": "النقرس",
+   "nameEn": "Gout",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-uric-acid",
+    "test-joint-aspiration"
+   ],
+   "drugIds": [
+    "drug-colchicine",
+    "drug-allopurinol",
+    "drug-indomethacin-oral-suppository"
+   ],
+   "redFlagIds": [],
+   "definition": "ترسب بلورات اليوريك أسيد.",
+   "treatmentSummary": "كولشيسين، ألوبيورينول."
+  },
+  {
+   "id": "dis-pseudogout",
+   "nameAr": "النقرس الكاذب",
+   "nameEn": "Pseudogout",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-joint-aspiration",
+    "test-xray-joint"
+   ],
+   "drugIds": [
+    "drug-colchicine",
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "ترسب بلورات بيروفوسفات.",
+   "treatmentSummary": "كولشيسين، NSAIDs."
+  },
+  {
+   "id": "dis-septic-arthritis",
+   "nameAr": "التهاب المفصل الجرثومي",
+   "nameEn": "Septic Arthritis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-fever",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-joint-aspiration",
+    "test-cbc",
+    "test-crp"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone",
+    "drug-vancomycin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى في المفصل.",
+   "treatmentSummary": "مضادات حيوية وريدية، تصريف."
+  },
+  {
+   "id": "dis-osteomyelitis",
+   "nameAr": "التهاب العظم والنقي",
+   "nameEn": "Osteomyelitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-fever",
+    "sym-pain",
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-biopsy",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-vancomycin",
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى في العظام.",
+   "treatmentSummary": "مضادات حيوية طويلة، جراحة."
+  },
+  {
+   "id": "dis-osteomyelitis-chronic",
+   "nameAr": "التهاب العظم المزمن",
+   "nameEn": "Chronic Osteomyelitis",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-esr"
+   ],
+   "drugIds": [
+    "drug-vancomycin"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب عظمي مزمن.",
+   "treatmentSummary": "جراحة، مضادات حيوية."
+  },
+  {
+   "id": "dis-diabetic-foot",
+   "nameAr": "قدم السكري",
+   "nameEn": "Diabetic Foot",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-ulcer",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-xray-foot",
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-amoxicillin-clavulanate-augmentin"
+   ],
+   "redFlagIds": [],
+   "definition": "تقرحات في قدم السكري.",
+   "treatmentSummary": "مضادات حيوية، ترميم."
+  },
+  {
+   "id": "dis-pressure-ulcer",
+   "nameAr": "قرحة الفراش",
+   "nameEn": "Pressure Ulcer",
+   "specialtyId": "spec-plastic-surgery",
+   "symptomIds": [
+    "sym-ulcer",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تقرحات في المناطق الضاغطة.",
+   "treatmentSummary": "عناية، جراحة."
+  },
+  {
+   "id": "dis-fracture-femur",
+   "nameAr": "كسر عنق الفخذ",
+   "nameEn": "Femoral Neck Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone",
+    "test-ct-bone"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر في عنق الفخذ.",
+   "treatmentSummary": "جراحة."
+  },
+  {
+   "id": "dis-fracture-hip",
+   "nameAr": "كسر الورك",
+   "nameEn": "Hip Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر في الورك.",
+   "treatmentSummary": "جراحة عاجلة."
+  },
+  {
+   "id": "dis-fracture-wrist",
+   "nameAr": "كسر الرسغ",
+   "nameEn": "Wrist Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر في الرسغ.",
+   "treatmentSummary": "تجبير، جراحة."
+  },
+  {
+   "id": "dis-fracture-ankle",
+   "nameAr": "كسر الكاحل",
+   "nameEn": "Ankle Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر في الكاحل.",
+   "treatmentSummary": "تجبير، جراحة."
+  },
+  {
+   "id": "dis-fracture-humerus",
+   "nameAr": "كسر العضد",
+   "nameEn": "Humerus Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر في العضد.",
+   "treatmentSummary": "تجبير، جراحة."
+  },
+  {
+   "id": "dis-fracture-tibia",
+   "nameAr": "كسر الساق",
+   "nameEn": "Tibia Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر في الساق.",
+   "treatmentSummary": "تجبير، جراحة."
+  },
+  {
+   "id": "dis-fracture-clavicle",
+   "nameAr": "كسر الترقوة",
+   "nameEn": "Clavicle Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [],
+   "definition": "كسر الترقوة.",
+   "treatmentSummary": "جبيرة، جراحة."
+  },
+  {
+   "id": "dis-fracture-vertebra",
+   "nameAr": "كسر الفقرة",
+   "nameEn": "Vertebral Fracture",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-xray-spine",
+    "test-mri-spine"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [
+    "rf-incontinence"
+   ],
+   "definition": "كسر في فقرة.",
+   "treatmentSummary": "تثبيت، جراحة."
+  },
+  {
+   "id": "dis-osteoporosis",
+   "nameAr": "هشاشة العظام",
+   "nameEn": "Osteoporosis",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-dexa",
+    "test-calcium",
+    "test-vitamin-d"
+   ],
+   "drugIds": [
+    "drug-alendronate",
+    "drug-calcium-carbonate"
+   ],
+   "redFlagIds": [],
+   "definition": "ضعف العظام وزيادة خطر الكسور.",
+   "treatmentSummary": "بايفوسفونات، كالسيوم.",
+   "diagnosis": "DEXA Scan",
+   "treatment": "كالسيوم، فيتامين د، بايفوسفونات."
+  },
+  {
+   "id": "dis-osteopenia",
+   "nameAr": "نقص كثافة العظام",
+   "nameEn": "Osteopenia",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-dexa"
+   ],
+   "drugIds": [
+    "drug-calcium-carbonate",
+    "drug-vitamin-d"
+   ],
+   "redFlagIds": [],
+   "definition": "كثافة عظمية منخفضة.",
+   "treatmentSummary": "كالسيوم، فيتامين د."
+  },
+  {
+   "id": "dis-osteomalacia",
+   "nameAr": "تلين العظام",
+   "nameEn": "Osteomalacia",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-myalgia",
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-vitamin-d",
+    "test-calcium",
+    "test-phosphate"
+   ],
+   "drugIds": [
+    "drug-vitamin-d",
+    "drug-calcium-carbonate"
+   ],
+   "redFlagIds": [],
+   "definition": "تلين العظام.",
+   "treatmentSummary": "فيتامين د، كالسيوم."
+  },
+  {
+   "id": "dis-rickets",
+   "nameAr": "الكساح",
+   "nameEn": "Rickets",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-vitamin-d",
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-vitamin-d",
+    "drug-calcium-carbonate"
+   ],
+   "redFlagIds": [],
+   "definition": "تلين عظام الأطفال.",
+   "treatmentSummary": "فيتامين د."
+  },
+  {
+   "id": "dis-paget-bone",
+   "nameAr": "داء باجيت",
+   "nameEn": "Paget's Disease",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-joint-pain"
+   ],
+   "testIds": [
+    "test-alp",
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-zoledronic-acid"
+   ],
+   "redFlagIds": [],
+   "definition": "خلل في تجديد العظام.",
+   "treatmentSummary": "بايفوسفونات."
+  }
+ ]
+}

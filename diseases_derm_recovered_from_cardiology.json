@@ -1,0 +1,241 @@
+{
+  "packageId": "diseases-derm-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 10,
+  "records": [
+    {
+      "id": "dis-eczema",
+      "nameAr": "الأكزيما",
+      "nameEn": "Eczema",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-itching",
+        "sym-rash"
+      ],
+      "definition": "التهاب جلدي يسبب الحكة.",
+      "diagnosis": "Clinical",
+      "treatment": "مرطبات، كورتيزون.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "التهابات وأكزيما والصدفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psoriasis",
+      "nameAr": "الصدفية",
+      "nameEn": "Psoriasis",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-itching"
+      ],
+      "definition": "مرض جلدي التهابي مزمن.",
+      "diagnosis": "Clinical",
+      "treatment": "كورتيزون، بيولوجيكس.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "التهابات وأكزيما والصدفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-acne",
+      "nameAr": "حب الشباب",
+      "nameEn": "Acne",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "definition": "التهاب الغدد الدهنية.",
+      "diagnosis": "Clinical",
+      "treatment": "بنزويل بيروكسيد.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "حب الشباب والغدد الدهنية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-melanoma",
+      "nameAr": "سرطان الجلد (ميلانوما)",
+      "nameEn": "Melanoma",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "definition": "أخطر أنواع سرطان الجلد.",
+      "diagnosis": "Biopsy",
+      "treatment": "استئصال جراحي.",
+      "category": "الأورام الصلبة",
+      "categoryAr": "الأورام الصلبة",
+      "system": "الأورام الصلبة",
+      "bodySystem": "الأورام الصلبة",
+      "subcategory": "أورام صلبة - Derm",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "oncology",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-bcc",
+      "nameAr": "سرطان الخلايا القاعدية",
+      "nameEn": "Basal Cell Carcinoma",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "definition": "نوع شائع من سرطان الجلد.",
+      "diagnosis": "Biopsy",
+      "treatment": "استئصال جراحي.",
+      "category": "الأورام الصلبة",
+      "categoryAr": "الأورام الصلبة",
+      "system": "الأورام الصلبة",
+      "bodySystem": "الأورام الصلبة",
+      "subcategory": "أورام صلبة - Derm",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "oncology",
+      "classificationEmbedded": true,
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-vismodegib"
+      ],
+      "redFlagIds": [],
+      "treatmentSummary": "استئصال جراحي."
+    },
+    {
+      "id": "dis-cellulitis",
+      "nameAr": "التهاب النسيج الخلوي",
+      "nameEn": "Cellulitis",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fever",
+        "sym-localized-swelling"
+      ],
+      "definition": "عدوى بكتيرية في الجلد.",
+      "diagnosis": "Clinical",
+      "treatment": "مضادات حيوية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الجلد والحساسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-urticaria",
+      "nameAr": "الشرى (الأرتيكاريا)",
+      "nameEn": "Urticaria",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-itching",
+        "sym-rash"
+      ],
+      "definition": "طفح جلدي تحسسي.",
+      "diagnosis": "Clinical",
+      "treatment": "مضادات هيستامين.",
+      "_originalCategory": "",
+      "_originalSubcategory": "",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "يحتاج مراجعة تصنيفية",
+      "classificationSource": "embedded-uncovered-review",
+      "classificationEmbedded": true,
+      "classificationReviewRequired": true
+    },
+    {
+      "id": "dis-fungal",
+      "nameAr": "الفطريات الجلدية",
+      "nameEn": "Fungal Infection",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-itching",
+        "sym-rash"
+      ],
+      "definition": "عدوى فطرية في الجلد.",
+      "diagnosis": "KOH test",
+      "treatment": "مضادات فطريات.",
+      "_originalCategory": "",
+      "_originalSubcategory": "",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "يحتاج مراجعة تصنيفية",
+      "classificationSource": "embedded-uncovered-review",
+      "classificationEmbedded": true,
+      "classificationReviewRequired": true
+    },
+    {
+      "id": "dis-scabies",
+      "nameAr": "الجرب",
+      "nameEn": "Scabies",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-itching",
+        "sym-rash"
+      ],
+      "definition": "عدوى طفيلية تسبب حكة شديدة.",
+      "diagnosis": "Clinical",
+      "treatment": "بريثرويد، إيفرمكتين.",
+      "_originalCategory": "",
+      "_originalSubcategory": "",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "يحتاج مراجعة تصنيفية",
+      "classificationSource": "embedded-uncovered-review",
+      "classificationEmbedded": true,
+      "classificationReviewRequired": true
+    },
+    {
+      "id": "dis-alopecia",
+      "nameAr": "الثعلبة",
+      "nameEn": "Alopecia Areata",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-weight-loss",
+        "sym-rash"
+      ],
+      "definition": "فقدان مفاجئ للشعر.",
+      "diagnosis": "Clinical",
+      "treatment": "كورتيزون موضعي.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض الشعر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true,
+      "testIds": [
+        "test-clinical",
+        "test-tsh"
+      ],
+      "drugIds": [
+        "drug-hydrocortisone-cream",
+        "drug-minoxidil"
+      ],
+      "redFlagIds": [],
+      "treatmentSummary": "كورتيزون، مينوكسيديل."
+    }
+  ]
+}

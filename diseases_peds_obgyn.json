@@ -1,0 +1,318 @@
+{
+  "packageId": "diseases-peds-obgyn-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 14,
+  "records": [
+    {
+      "id": "dis-pyloric",
+      "nameAr": "تضيق البواب",
+      "nameEn": "Pyloric Stenosis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-vomiting",
+        "sym-weight-loss"
+      ],
+      "definition": "تضخم عضلة البواب تسبب قيء نافث.",
+      "diagnosis": "سونار (عضلة البواب > 3 مم).",
+      "treatment": "جراحة (Pyloromyotomy).",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الهضمي والجراحة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-febrile-seizure",
+      "nameAr": "تشنج حراري",
+      "nameEn": "Febrile Seizure",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fever",
+        "sym-seizure"
+      ],
+      "definition": "نوبة صرع مرتبطة بالحمى (6 أشهر - 5 سنوات).",
+      "diagnosis": "استبعاد التهاب السحايا.",
+      "treatment": "طمأنة الأهل، مضادات حرارة.",
+      "_originalCategory": "",
+      "_originalSubcategory": "",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "يحتاج مراجعة تصنيفية",
+      "classificationSource": "embedded-uncovered-review",
+      "classificationEmbedded": true,
+      "classificationReviewRequired": true
+    },
+    {
+      "id": "dis-neonatal-jaundice",
+      "nameAr": "اليرقان الوليدي — حديثي الولادة",
+      "nameEn": "Neonatal Jaundice",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-jaundice",
+        "sym-fatigue"
+      ],
+      "definition": "ارتفاع البيليروبين في حديثي الولادة.",
+      "diagnosis": "قياس البيليروبين عبر الجلد أو الدم.",
+      "treatment": "العلاج الضوئي (Phototherapy).",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "حديثي الولادة والخدج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-preeclampsia",
+      "nameAr": "ما قبل تسمم الحمل",
+      "nameEn": "Preeclampsia",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-headache",
+        "sym-visual-disturbance",
+        "sym-edema"
+      ],
+      "definition": "ارتفاع ضغط الدم وبروتين في البول بعد الأسبوع 20.",
+      "diagnosis": "ضغط > 140/90 + بروتينية.",
+      "treatment": "كبريتات المغنيسيوم، توليد مبكر.",
+      "category": "النساء والتوليد",
+      "categoryAr": "النساء والتوليد",
+      "system": "النساء والتوليد",
+      "bodySystem": "النساء والتوليد",
+      "subcategory": "مضاعفات الحمل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "obgyn",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-eclampsia",
+      "nameAr": "تسمم الحمل (الإرجاج)",
+      "nameEn": "Eclampsia",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-headache"
+      ],
+      "definition": "نوبات تشنج لدى الحامل المصابة بما قبل تسمم الحمل.",
+      "diagnosis": "سريري.",
+      "treatment": "كبريتات المغنيسيوم وريدياً، توليد فوري.",
+      "category": "النساء والتوليد",
+      "categoryAr": "النساء والتوليد",
+      "system": "النساء والتوليد",
+      "bodySystem": "النساء والتوليد",
+      "subcategory": "مضاعفات الحمل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "obgyn",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ectopic",
+      "nameAr": "الحمل خارج الرحم",
+      "nameEn": "Ectopic Pregnancy",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-bleeding",
+        "sym-dizziness"
+      ],
+      "definition": "انغراس البويضة خارج الرحم (غالباً قناة فالوب).",
+      "diagnosis": "موجات فوق صوتية + hCG.",
+      "treatment": "ميثوتريكسات أو جراحة.",
+      "category": "النساء والتوليد",
+      "categoryAr": "النساء والتوليد",
+      "system": "النساء والتوليد",
+      "bodySystem": "النساء والتوليد",
+      "subcategory": "مضاعفات الحمل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "obgyn",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-placenta-previa",
+      "nameAr": "المشيمة المنزاحة",
+      "nameEn": "Placenta Previa",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-bleeding"
+      ],
+      "definition": "انغراس المشيمة في الجزء السفلي من الرحم.",
+      "diagnosis": "سونار مهبلي.",
+      "treatment": "ولادة قيصرية.",
+      "category": "النساء والتوليد",
+      "categoryAr": "النساء والتوليد",
+      "system": "النساء والتوليد",
+      "bodySystem": "النساء والتوليد",
+      "subcategory": "مضاعفات الحمل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "obgyn",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-abruption",
+      "nameAr": "انفصال المشيمة المبكر",
+      "nameEn": "Placental Abruption",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-bleeding"
+      ],
+      "definition": "انفصال المشيمة عن جدار الرحم قبل الولادة.",
+      "diagnosis": "سريري (رحم متيبس، ألم شديد).",
+      "treatment": "توليد عاجل.",
+      "category": "النساء والتوليد",
+      "categoryAr": "النساء والتوليد",
+      "system": "النساء والتوليد",
+      "bodySystem": "النساء والتوليد",
+      "subcategory": "مضاعفات الحمل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "obgyn",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-gdm",
+      "nameAr": "سكري الحمل",
+      "nameEn": "Gestational Diabetes",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-frequency",
+        "sym-fatigue"
+      ],
+      "definition": "ارتفاع سكر الدم أثناء الحمل.",
+      "diagnosis": "OGTT بين 24-28 أسبوع.",
+      "treatment": "حمية، أنسولين إذا لزم.",
+      "category": "النساء والتوليد",
+      "categoryAr": "النساء والتوليد",
+      "system": "النساء والتوليد",
+      "bodySystem": "النساء والتوليد",
+      "subcategory": "مضاعفات الحمل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "obgyn",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-endometriosis",
+      "nameAr": "بطانة الرحم المهاجرة",
+      "nameEn": "Endometriosis",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-back-pain"
+      ],
+      "definition": "نمو نسيج الرحم خارج الرحم.",
+      "diagnosis": "منظار الحوض.",
+      "treatment": "مسكنات، هرمونات، جراحة.",
+      "category": "النساء والتوليد",
+      "categoryAr": "النساء والتوليد",
+      "system": "النساء والتوليد",
+      "bodySystem": "النساء والتوليد",
+      "subcategory": "أمراض الرحم والمبيض والدورة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "obgyn",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mastitis",
+      "nameAr": "التهاب الثدي",
+      "nameEn": "Mastitis",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-localized-swelling",
+        "sym-pain"
+      ],
+      "definition": "عدوى في نسيج الثدي (غالباً أثناء الرضاعة).",
+      "diagnosis": "سريري.",
+      "treatment": "مضادات حيوية (ديكلوكساسيلين) + تفريغ الحليب.",
+      "category": "النساء والتوليد",
+      "categoryAr": "النساء والتوليد",
+      "system": "النساء والتوليد",
+      "bodySystem": "النساء والتوليد",
+      "subcategory": "أمراض الثدي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "obgyn",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ovarian-torsion",
+      "nameAr": "التواء المبيض",
+      "nameEn": "Ovarian Torsion",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-nausea",
+        "sym-vomiting"
+      ],
+      "definition": "التواء المبيض يقطع التروية.",
+      "diagnosis": "سونار دوبلر.",
+      "treatment": "جراحة طارئة.",
+      "category": "النساء والتوليد",
+      "categoryAr": "النساء والتوليد",
+      "system": "النساء والتوليد",
+      "bodySystem": "النساء والتوليد",
+      "subcategory": "أمراض الرحم والمبيض والدورة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "obgyn",
+      "classificationEmbedded": true,
+      "testIds": [
+        "test-ultrasound",
+        "test-doppler"
+      ],
+      "drugIds": [
+        "drug-morphine"
+      ],
+      "redFlagIds": [],
+      "treatmentSummary": "جراحة عاجلة لفك الالتواء."
+    },
+    {
+      "id": "dis-menorrhagia",
+      "nameAr": "نزيف الرحم الشديد",
+      "nameEn": "Menorrhagia",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-bleeding",
+        "sym-fatigue"
+      ],
+      "definition": "نزيف حيضي غزير أو طويل.",
+      "diagnosis": "سونار، CBC.",
+      "treatment": "مضادات التهاب، هرمونات، لولب.",
+      "category": "النساء والتوليد",
+      "categoryAr": "النساء والتوليد",
+      "system": "النساء والتوليد",
+      "bodySystem": "النساء والتوليد",
+      "subcategory": "أمراض الرحم والمبيض والدورة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "obgyn",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-fibroids",
+      "nameAr": "الأورام الليفية الرحمية",
+      "nameEn": "Uterine Fibroids",
+      "specialtyId": "spec-obstetrics-gynecology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-bleeding",
+        "sym-frequency"
+      ],
+      "definition": "أورام حميدة في الرحم.",
+      "diagnosis": "سونار.",
+      "treatment": "متابعة، هرمونات، جراحة.",
+      "category": "النساء والتوليد",
+      "categoryAr": "النساء والتوليد",
+      "system": "النساء والتوليد",
+      "bodySystem": "النساء والتوليد",
+      "subcategory": "أمراض الرحم والمبيض والدورة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "obgyn",
+      "classificationEmbedded": true
+    }
+  ]
+}
