@@ -1,0 +1,502 @@
+{
+ "packageId": "diseases-ophthal-part7",
+ "packageVersion": "7.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 19,
+ "records": [
+  {
+   "id": "dis-rp-x-linked",
+   "nameAr": "التهاب الشبكية الصباغي المرتبط بـ X",
+   "nameEn": "X-linked Retinitis Pigmentosa",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-genetic",
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "شكل وراثي من RP.",
+   "treatmentSummary": "دعم، مكملات.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الشبكية والبقعة والجسم الزجاجي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-rp-autosomal",
+   "nameAr": "التهاب الشبكية الصباغي الجسدي",
+   "nameEn": "Autosomal RP",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "شكل وراثي من RP.",
+   "treatmentSummary": "دعم.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الشبكية والبقعة والجسم الزجاجي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-usher",
+   "nameAr": "متلازمة أوشر",
+   "nameEn": "Usher Syndrome",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-hearing-loss"
+   ],
+   "testIds": [
+    "test-genetic",
+    "test-audiometry"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "RP مع صمم.",
+   "treatmentSummary": "زرع قوقعة، دعم.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض عينية وراثية ومتلازمات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-bardet-biedl",
+   "nameAr": "متلازمة بارديت-بيدل",
+   "nameEn": "Bardet-Biedl Syndrome",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-weight-gain"
+   ],
+   "testIds": [
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "RP مع سمنة وأصابع زائدة.",
+   "treatmentSummary": "دعم.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض عينية وراثية ومتلازمات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-refsum",
+   "nameAr": "داء ريفسوم",
+   "nameEn": "Refsum Disease",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-phytanic-acid"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "RP مع اضطراب عصبي.",
+   "treatmentSummary": "حمية، بلازمافيريس.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض عينية وراثية ومتلازمات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-achromatopsia",
+   "nameAr": "انعدام الألوان",
+   "nameEn": "Achromatopsia",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "غياب رؤية الألوان.",
+   "treatmentSummary": "نظارات حماية.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "اضطرابات الانكسار والرؤية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-congenital-stationary-night",
+   "nameAr": "العمى الليلي الخلقي المستقر",
+   "nameEn": "CSNB",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "عمى ليلي خلقي مستقر.",
+   "treatmentSummary": "دعم.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "اضطرابات الانكسار والرؤية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fundus-albipunctatus",
+   "nameAr": "قاع منقط بالبياض",
+   "nameEn": "Fundus Albipunctatus",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "مرض وراثي في الشبكية.",
+   "treatmentSummary": "دعم.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض عينية وراثية ومتلازمات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-kearns-sayre",
+   "nameAr": "متلازمة كيرنز-ساير",
+   "nameEn": "Kearns-Sayre Syndrome",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-genetic",
+    "test-emg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "مرض متقدري يصيب العين.",
+   "treatmentSummary": "CoQ10، دعم.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض عينية وراثية ومتلازمات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-melas-eye",
+   "nameAr": "مظاهر MELAS العينية",
+   "nameEn": "MELAS Eye",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-arginine"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "مظاهر عينية لـ MELAS.",
+   "treatmentSummary": "أرجينين.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض عينية وراثية ومتلازمات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-opsoclonus-eye",
+   "nameAr": "الرمع العيني",
+   "nameEn": "Opsoclonus",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "حركات عينية سريعة.",
+   "treatmentSummary": "كورتيزون.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nystagmus",
+   "nameAr": "رأرأة العين",
+   "nameEn": "Nystagmus",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-dizziness"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-mri-brain"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "حركات عينية لا إرادية.",
+   "treatmentSummary": "علاج السبب.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ocular-flutter",
+   "nameAr": "رفرفة العين",
+   "nameEn": "Ocular Flutter",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-mri-brain"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "رفرفة عينية سريعة.",
+   "treatmentSummary": "علاج السبب.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ocular-bobbing",
+   "nameAr": "اهتزاز العين",
+   "nameEn": "Ocular Bobbing",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-mri-brain"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "اهتزاز عيني في الغيبوبة.",
+   "treatmentSummary": "علاج السبب.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sylvian-aqueduct",
+   "nameAr": "متلازمة سيلفيان",
+   "nameEn": "Sylvian Syndrome",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-brain"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "أعراض عينية عصبية.",
+   "treatmentSummary": "علاج السبب.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض عينية وراثية ومتلازمات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-oculogyric-crisis",
+   "nameAr": "أزمة تدوير العين",
+   "nameEn": "Oculogyric Crisis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-neurology"
+   ],
+   "drugIds": [
+    "drug-trihexyphenidyl"
+   ],
+   "redFlagIds": [],
+   "definition": "تشنج في عضلات العين.",
+   "treatmentSummary": "تريهيكسفينيديل.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-parinaud",
+   "nameAr": "متلازمة بارينو",
+   "nameEn": "Parinaud Syndrome",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-mri-brain"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "شلل نظرة علوي.",
+   "treatmentSummary": "علاج السبب.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-horner-congenital",
+   "nameAr": "هورنر الخلقي",
+   "nameEn": "Congenital Horner",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-ct-chest"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "هورنر خلقي.",
+   "treatmentSummary": "علاج السبب.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ocular-ischemia",
+   "nameAr": "نقص تروية العين",
+   "nameEn": "Ocular Ischemic Syndrome",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-carotid-doppler"
+   ],
+   "drugIds": [
+    "drug-aspirin-analgesic",
+    "drug-atorvastatin"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "نقص تروية شامل للعين.",
+   "treatmentSummary": "أسبرين، ستاتين، جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  }
+ ]
+}

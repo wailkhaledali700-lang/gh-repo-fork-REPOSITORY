@@ -1,0 +1,674 @@
+{
+ "packageId": "diseases-derm-part11",
+ "packageVersion": "11.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 27,
+ "records": [
+  {
+   "id": "dis-pityriasis-rubra-pilaris",
+   "nameAr": "النخالية الحمراء الشعرية",
+   "nameEn": "Pityriasis Rubra Pilaris",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-acitretin",
+    "drug-methotrexate"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض جلدي مزمن نادر.",
+   "treatmentSummary": "أسيتريتين، ميثوتريكسات.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الشعر",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-erythroderma",
+   "nameAr": "الحمامي الجلدية",
+   "nameEn": "Erythroderma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-biopsy-skin",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "احمرار شامل في الجلد.",
+   "treatmentSummary": "كورتيزون، دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "التهابات وأكزيما والصدفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-acne-inversa",
+   "nameAr": "حب الشباب المعكوس",
+   "nameEn": "Acne Inversa",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-isotretinoin",
+    "drug-adalimumab"
+   ],
+   "redFlagIds": [],
+   "definition": "شكل شديد من HS.",
+   "treatmentSummary": "أيزوتريتينوين، بيولوجيكس.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "حب الشباب والغدد الدهنية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nevus-sebaceus",
+   "nameAr": "الوحمة الدهنية",
+   "nameEn": "Nevus Sebaceus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "وحمة دهنية حميدة.",
+   "treatmentSummary": "مراقبة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nevus-flammeus",
+   "nameAr": "الوحمة النارية",
+   "nameEn": "Nevus Flammeus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "وحمة وعائية خلقيّة.",
+   "treatmentSummary": "ليزر.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nevus-aran eus",
+   "nameAr": "الوحمة العنكبوتية",
+   "nameEn": "Nevus Araneus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-lft"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "توسع شعري عنكبوتي.",
+   "treatmentSummary": "ليزر.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sebaceous-carcinoma",
+   "nameAr": "سرطان الغدد الدهنية",
+   "nameEn": "Sebaceous Carcinoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان جلدي نادر.",
+   "treatmentSummary": "استئصال.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-microcystic-adnexal",
+   "nameAr": "السرطان الغدي الدقيق الكيسي",
+   "nameEn": "Microcystic Adnexal Carcinoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان جلدي نادر.",
+   "treatmentSummary": "استئصال جراحي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-apocrine-carcinoma",
+   "nameAr": "سرطان الغدد المفرزة",
+   "nameEn": "Apocrine Carcinoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان جلدي نادر.",
+   "treatmentSummary": "جراحة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-eccrine-poroma",
+   "nameAr": "الورم المسامي المفرز",
+   "nameEn": "Eccrine Poroma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم جلدي حميد.",
+   "treatmentSummary": "استئصال.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-syringoma",
+   "nameAr": "الورم المقرن",
+   "nameEn": "Syringoma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم جلدي حميد.",
+   "treatmentSummary": "مراقبة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-trichilemmoma",
+   "nameAr": "الورم الشعري",
+   "nameEn": "Trichilemmoma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم جلدي حميد.",
+   "treatmentSummary": "استئصال.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pilomatricoma",
+   "nameAr": "الورم الشعري المصفوفي",
+   "nameEn": "Pilomatricoma",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم جلدي حميد.",
+   "treatmentSummary": "استئصال جراحي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cylindroma",
+   "nameAr": "الورم الأسطواني",
+   "nameEn": "Cylindroma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم جلدي حميد.",
+   "treatmentSummary": "استئصال.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-spiradenoma",
+   "nameAr": "الورم الحلزوني",
+   "nameEn": "Spiradenoma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم جلدي حميد.",
+   "treatmentSummary": "استئصال.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-supernumerary-nipple",
+   "nameAr": "الحلمة الزائدة",
+   "nameEn": "Supernumerary Nipple",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "حلمة زائدة خلقية.",
+   "treatmentSummary": "استئصال تجميلي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-accessory-tragus",
+   "nameAr": "الزائدة الأذنية",
+   "nameEn": "Accessory Tragus",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "زائدة خلقية.",
+   "treatmentSummary": "استئصال.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-preauricular-pit",
+   "nameAr": "النغرة الأذنية",
+   "nameEn": "Preauricular Pit",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "نغرة خلقية.",
+   "treatmentSummary": "مراقبة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-branchial-cleft-cyst",
+   "nameAr": "كيس الشق الغلصمي",
+   "nameEn": "Branchial Cleft Cyst",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound",
+    "test-mri"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [],
+   "definition": "كيس خلقي في العنق.",
+   "treatmentSummary": "جراحة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thyroglossal-duct",
+   "nameAr": "كيس القناة الدرقية",
+   "nameEn": "Thyroglossal Duct Cyst",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "كيس خلقي في العنق.",
+   "treatmentSummary": "استئصال جراحي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dermoid-cyst",
+   "nameAr": "الكيس الأدري",
+   "nameEn": "Dermoid Cyst",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "كيس خلقي.",
+   "treatmentSummary": "استئصال جراحي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-epidermal-nevus",
+   "nameAr": "الوحمة البشروية",
+   "nameEn": "Epidermal Nevus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "وحمة بشرية.",
+   "treatmentSummary": "مراقبة، جراحة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-verrucous-nevus",
+   "nameAr": "الوحمة الثؤلولية",
+   "nameEn": "Verrucous Nevus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "وحمة ثؤلولية.",
+   "treatmentSummary": "جراحة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-becker-nevus",
+   "nameAr": "وحمة بيكر",
+   "nameEn": "Becker Nevus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "وحمة جلدية حميدة.",
+   "treatmentSummary": "مراقبة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-blue-nevus",
+   "nameAr": "الوحمة الزرقاء",
+   "nameEn": "Blue Nevus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-dermoscopy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "وحمة مصطبغة حميدة.",
+   "treatmentSummary": "مراقبة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-spitz-nevus",
+   "nameAr": "وحمة سبيتز",
+   "nameEn": "Spitz Nevus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-dermoscopy",
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "وحمة سبيتز.",
+   "treatmentSummary": "استئصال إن لزم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-reed-nevus",
+   "nameAr": "وحمة ريد",
+   "nameEn": "Reed Nevus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "وحمة مصطبغة حميدة.",
+   "treatmentSummary": "استئصال إن لزم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  }
+ ]
+}

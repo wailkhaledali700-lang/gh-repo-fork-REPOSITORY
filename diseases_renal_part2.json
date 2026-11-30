@@ -1,0 +1,801 @@
+{
+ "packageId": "diseases-renal-part2",
+ "packageVersion": "2.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 28,
+ "records": [
+  {
+   "id": "dis-renal-tubular-acidosis",
+   "nameAr": "الحماض الأنبوبي الكلوي",
+   "nameEn": "Renal Tubular Acidosis",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-abg",
+    "test-electrolytes",
+    "test-urine-ph"
+   ],
+   "drugIds": [
+    "drug-sodium-bicarbonate",
+    "drug-potassium-citrate"
+   ],
+   "redFlagIds": [],
+   "definition": "خلل في أنابيب الكلى.",
+   "treatmentSummary": "بيكربونات، بوتاسيوم.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fanconi",
+   "nameAr": "متلازمة فانكوني",
+   "nameEn": "Fanconi Syndrome",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-weakness",
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-urinalysis",
+    "test-electrolytes",
+    "test-phosphate"
+   ],
+   "drugIds": [
+    "drug-sodium-bicarbonate",
+    "drug-phosphate"
+   ],
+   "redFlagIds": [],
+   "definition": "خلل في الأنابيب الدانية.",
+   "treatmentSummary": "بيكربونات، فوسفات.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-bartter",
+   "nameAr": "متلازمة بارتر",
+   "nameEn": "Bartter Syndrome",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-electrolytes",
+    "test-renin",
+    "test-aldosterone"
+   ],
+   "drugIds": [
+    "drug-potassium-chloride",
+    "drug-spironolactone"
+   ],
+   "redFlagIds": [],
+   "definition": "خلل وراثي في الأنابيب.",
+   "treatmentSummary": "بوتاسيوم، سبيرونولاكتون.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-gitelman",
+   "nameAr": "متلازمة جيتلمان",
+   "nameEn": "Gitelman Syndrome",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-myalgia"
+   ],
+   "testIds": [
+    "test-electrolytes",
+    "test-magnesium"
+   ],
+   "drugIds": [
+    "drug-potassium-chloride",
+    "drug-magnesium"
+   ],
+   "redFlagIds": [],
+   "definition": "خلل وراثي في الأنابيب.",
+   "treatmentSummary": "بوتاسيوم، مغنيسيوم.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-liddle",
+   "nameAr": "متلازمة ليدل",
+   "nameEn": "Liddle Syndrome",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-electrolytes",
+    "test-renin"
+   ],
+   "drugIds": [
+    "drug-amiloride"
+   ],
+   "redFlagIds": [],
+   "definition": "فرط ضغط وراثي.",
+   "treatmentSummary": "أميلوريد.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-siadh-renal",
+   "nameAr": "SIADH الكلوي",
+   "nameEn": "Renal SIADH",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-seizure"
+   ],
+   "testIds": [
+    "test-electrolytes",
+    "test-osmolality"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "SIADH بسبب كلوي.",
+   "treatmentSummary": "تقييد سوائل.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hyperkalemia-renal",
+   "nameAr": "فرط بوتاسيوم الدم الكلوي",
+   "nameEn": "Renal Hyperkalemia",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-electrolytes",
+    "test-ecg"
+   ],
+   "drugIds": [
+    "drug-calcium-gluconate",
+    "drug-insulin-aspart"
+   ],
+   "redFlagIds": [],
+   "definition": "فرط بوتاسيوم بسبب فشل كلوي.",
+   "treatmentSummary": "كالسيوم، أنسولين.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypokalemia-renal",
+   "nameAr": "نقص بوتاسيوم الدم الكلوي",
+   "nameEn": "Renal Hypokalemia",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-palpitations"
+   ],
+   "testIds": [
+    "test-electrolytes",
+    "test-ecg"
+   ],
+   "drugIds": [
+    "drug-potassium-chloride"
+   ],
+   "redFlagIds": [],
+   "definition": "نقص بوتاسيوم بسبب كلوي.",
+   "treatmentSummary": "بوتاسيوم بديل.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hyponatremia-renal",
+   "nameAr": "نقص صوديوم الدم الكلوي",
+   "nameEn": "Renal Hyponatremia",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-seizure"
+   ],
+   "testIds": [
+    "test-electrolytes",
+    "test-osmolality"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "نقص صوديوم بسبب كلوي.",
+   "treatmentSummary": "تصحيح تدريجي.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypercalcemia-renal",
+   "nameAr": "فرط كالسيوم الدم الكلوي",
+   "nameEn": "Renal Hypercalcemia",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-confusion",
+    "sym-constipation"
+   ],
+   "testIds": [
+    "test-calcium",
+    "test-pth"
+   ],
+   "drugIds": [
+    "drug-zoledronic-acid"
+   ],
+   "redFlagIds": [],
+   "definition": "فرط كالسيوم بسبب كلوي.",
+   "treatmentSummary": "سوائل، زوليدرونيك.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypocalcemia-renal",
+   "nameAr": "نقص كالسيوم الدم الكلوي",
+   "nameEn": "Renal Hypocalcemia",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-seizure"
+   ],
+   "testIds": [
+    "test-calcium",
+    "test-vitamin-d"
+   ],
+   "drugIds": [
+    "drug-calcium-carbonate",
+    "drug-calcitriol"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "نقص كالسيوم بسبب كلوي.",
+   "treatmentSummary": "كالسيوم، كالسيتريول.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hyperphosphatemia",
+   "nameAr": "فرط فوسفات الدم",
+   "nameEn": "Hyperphosphatemia",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-itching",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-phosphate",
+    "test-kidney"
+   ],
+   "drugIds": [
+    "drug-sevelamer"
+   ],
+   "redFlagIds": [],
+   "definition": "فرط فوسفات الدم في الفشل الكلوي.",
+   "treatmentSummary": "سيفيلامر، حمية.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypophosphatemia",
+   "nameAr": "نقص فوسفات الدم",
+   "nameEn": "Hypophosphatemia",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-phosphate"
+   ],
+   "drugIds": [
+    "drug-phosphate"
+   ],
+   "redFlagIds": [],
+   "definition": "نقص فوسفات الدم.",
+   "treatmentSummary": "فوسفات بديل.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypermagnesemia",
+   "nameAr": "فرط مغنيسيوم الدم",
+   "nameEn": "Hypermagnesemia",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-confusion"
+   ],
+   "testIds": [
+    "test-magnesium"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "فرط مغنيسيوم في الفشل الكلوي.",
+   "treatmentSummary": "إيقاف المكملات، غسيل.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypomagnesemia",
+   "nameAr": "نقص مغنيسيوم الدم",
+   "nameEn": "Hypomagnesemia",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-tremor"
+   ],
+   "testIds": [
+    "test-magnesium"
+   ],
+   "drugIds": [
+    "drug-magnesium"
+   ],
+   "redFlagIds": [],
+   "definition": "نقص مغنيسيوم.",
+   "treatmentSummary": "مغنيسيوم بديل.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأنابيب والسوائل والأملاح",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-renal-vein-thrombosis",
+   "nameAr": "خثار الوريد الكلوي",
+   "nameEn": "Renal Vein Thrombosis",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-hematuria"
+   ],
+   "testIds": [
+    "test-doppler",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [
+    "drug-heparin-unfractionated-heparin-ufh",
+    "drug-warfarin"
+   ],
+   "redFlagIds": [],
+   "definition": "جلطة في الوريد الكلوي.",
+   "treatmentSummary": "مضادات تخثر.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأوعية الكلوية والنخر والإصابات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-renal-infarction",
+   "nameAr": "احتشاء الكلية",
+   "nameEn": "Renal Infarction",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-fever",
+    "sym-hematuria"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-d-dimer"
+   ],
+   "drugIds": [
+    "drug-heparin-unfractionated-heparin-ufh"
+   ],
+   "redFlagIds": [],
+   "definition": "احتشاء في نسيج الكلية.",
+   "treatmentSummary": "مضادات تخثر، دعم.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأوعية الكلوية والنخر والإصابات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cortical-necrosis",
+   "nameAr": "النخر القشري الكلوي",
+   "nameEn": "Renal Cortical Necrosis",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-oliguria",
+    "sym-hematuria",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-kidney",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "نخر في قشرة الكلية.",
+   "treatmentSummary": "دعم، غسيل.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأوعية الكلوية والنخر والإصابات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-papillary-necrosis",
+   "nameAr": "نخر الحليمات الكلوية",
+   "nameEn": "Renal Papillary Necrosis",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-hematuria",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-ct-kub",
+    "test-urinalysis"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "نخر حليمات الكلية.",
+   "treatmentSummary": "دعم، علاج السبب.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الأوعية الكلوية والنخر والإصابات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-bladder-cancer",
+   "nameAr": "سرطان المثانة",
+   "nameEn": "Bladder Cancer",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-hematuria",
+    "sym-dysuria",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-urinalysis",
+    "test-ct-abdomen",
+    "test-cystoscopy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-hematuria"
+   ],
+   "definition": "سرطان في المثانة.",
+   "treatmentSummary": "استئصال، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Renal",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-kidney-cancer",
+   "nameAr": "سرطان الكلى",
+   "nameEn": "Renal Cell Carcinoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-hematuria",
+    "sym-back-pain",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-sunitinib"
+   ],
+   "redFlagIds": [
+    "rf-hematuria"
+   ],
+   "definition": "سرطان في الكلية.",
+   "treatmentSummary": "استئصال، سونيتينيب.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Renal",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-prostate-cancer",
+   "nameAr": "سرطان البروستاتا",
+   "nameEn": "Prostate Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-dysuria",
+    "sym-weight-loss",
+    "sym-back-pain"
+   ],
+   "testIds": [
+    "test-psa",
+    "test-biopsy",
+    "test-bone-scan"
+   ],
+   "drugIds": [
+    "drug-leuprolide"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان في البروستاتا.",
+   "treatmentSummary": "علاج هرموني، جراحة.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Renal",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-bph",
+   "nameAr": "تضخم البروستاتا الحميد",
+   "nameEn": "Benign Prostatic Hyperplasia",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-frequency",
+    "sym-dysuria",
+    "sym-nocturia"
+   ],
+   "testIds": [
+    "test-psa",
+    "test-ultrasound-prostate"
+   ],
+   "drugIds": [
+    "drug-tamsulosin",
+    "drug-finasteride"
+   ],
+   "redFlagIds": [],
+   "definition": "تضخم حميد في البروستاتا.",
+   "treatmentSummary": "تامسولوسين، فيناستريد.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات المسالك والبروستاتا",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hydrocele",
+   "nameAr": "القيلة المائية",
+   "nameEn": "Hydrocele",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound-scrotum"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تجميع سوائل حول الخصية.",
+   "treatmentSummary": "جراحة إذا عرضي.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الذكورة والخصية والقضيب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-varicocele",
+   "nameAr": "القيلة الدوالية",
+   "nameEn": "Varicocele",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound-scrotum"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "توسع الأوردة المحيطة بالخصية.",
+   "treatmentSummary": "جراحة إذا عرضي.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الذكورة والخصية والقضيب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-urethritis",
+   "nameAr": "التهاب الإحليل",
+   "nameEn": "Urethritis",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-dysuria",
+    "sym-frequency"
+   ],
+   "testIds": [
+    "test-urinalysis",
+    "test-pcr"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone",
+    "drug-azithromycin"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في الإحليل.",
+   "treatmentSummary": "مضادات حيوية.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض المثانة والإحليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-urethral-stricture",
+   "nameAr": "تضيق الإحليل",
+   "nameEn": "Urethral Stricture",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-dysuria",
+    "sym-frequency",
+    "sym-oliguria"
+   ],
+   "testIds": [
+    "test-urethrography"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تضيق في الإحليل.",
+   "treatmentSummary": "توسيع، جراحة.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض المثانة والإحليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neurogenic-bladder",
+   "nameAr": "المثانة العصبية",
+   "nameEn": "Neurogenic Bladder",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-incontinence",
+    "sym-frequency"
+   ],
+   "testIds": [
+    "test-urodynamics"
+   ],
+   "drugIds": [
+    "drug-oxybutynin"
+   ],
+   "redFlagIds": [],
+   "definition": "خلل في المثانة بسبب عصبي.",
+   "treatmentSummary": "أوكسيبوتينين، قسطرة.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض المثانة والإحليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  }
+ ]
+}

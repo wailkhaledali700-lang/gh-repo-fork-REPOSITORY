@@ -1,0 +1,140 @@
+{
+  "packageId": "diseases-infectious-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 6,
+  "records": [
+    {
+      "id": "dis-malaria",
+      "nameAr": "الملاريا",
+      "nameEn": "Malaria",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-fever",
+        "sym-myalgia",
+        "sym-headache"
+      ],
+      "definition": "عدوى طفيلية عبر البعوض.",
+      "diagnosis": "Blood smear",
+      "treatment": "أرتيميسينين.",
+      "category": "العدوى",
+      "categoryAr": "العدوى",
+      "system": "العدوى",
+      "bodySystem": "العدوى",
+      "subcategory": "عدوى طفيلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "infectious",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-typhoid",
+      "nameAr": "التيفوئيد",
+      "nameEn": "Typhoid Fever",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-fever",
+        "sym-abdominal-pain",
+        "sym-constipation"
+      ],
+      "definition": "عدوى بكتيرية عبر الطعام الملوث.",
+      "diagnosis": "Blood culture",
+      "treatment": "سيبروفلوكساسين.",
+      "category": "العدوى",
+      "categoryAr": "العدوى",
+      "system": "العدوى",
+      "bodySystem": "العدوى",
+      "subcategory": "عدوى بكتيرية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "infectious",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hiv",
+      "nameAr": "نقص المناعة البشري (HIV)",
+      "nameEn": "HIV",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-fever",
+        "sym-weight-loss",
+        "sym-fatigue"
+      ],
+      "definition": "فيروس يهاجم جهاز المناعة.",
+      "diagnosis": "ELISA, Western blot",
+      "treatment": "مضادات فيروسية (ART).",
+      "category": "العدوى",
+      "categoryAr": "العدوى",
+      "system": "العدوى",
+      "bodySystem": "العدوى",
+      "subcategory": "عدوى فيروسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "infectious",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tetanus",
+      "nameAr": "الكزاز",
+      "nameEn": "Tetanus",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-seizure"
+      ],
+      "definition": "عدوى بكتيرية تصيب الجهاز العصبي.",
+      "diagnosis": "Clinical",
+      "treatment": "غلوبيولين مناعي، لقاح.",
+      "category": "العدوى",
+      "categoryAr": "العدوى",
+      "system": "العدوى",
+      "bodySystem": "العدوى",
+      "subcategory": "عدوى بكتيرية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "infectious",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-brucellosis",
+      "nameAr": "الحمى المالطية",
+      "nameEn": "Brucellosis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-fever",
+        "sym-night-sweats",
+        "sym-myalgia"
+      ],
+      "definition": "عدوى من الحيوانات (حليب غير مبستر).",
+      "diagnosis": "Serology",
+      "treatment": "دوكسيسيكلين وريفامبيسين.",
+      "category": "العدوى",
+      "categoryAr": "العدوى",
+      "system": "العدوى",
+      "bodySystem": "العدوى",
+      "subcategory": "عدوى بكتيرية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "infectious",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-dengue",
+      "nameAr": "حمى الضنك",
+      "nameEn": "Dengue Fever",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-fever",
+        "sym-headache",
+        "sym-myalgia",
+        "sym-rash"
+      ],
+      "definition": "عدوى فيروسية عبر البعوض.",
+      "diagnosis": "NS1 antigen",
+      "treatment": "سوائل، باراسيتامول.",
+      "category": "العدوى",
+      "categoryAr": "العدوى",
+      "system": "العدوى",
+      "bodySystem": "العدوى",
+      "subcategory": "عدوى فيروسية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "infectious",
+      "classificationEmbedded": true
+    }
+  ]
+}

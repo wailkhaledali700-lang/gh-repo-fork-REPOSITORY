@@ -1,0 +1,11 @@
+{
+  "packageId": "redflags-infectious-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "redFlags",
+  "recordCount": 2,
+  "records": [
+    { "id": "rf-meningitis", "nameAr": "حمى مع تيبس في الرقبة", "nameEn": "Fever with neck stiffness", "urgency": "طوارئ قصوى", "description": "قد يشير إلى التهاب السحايا." },
+    { "id": "rf-sepsis", "nameAr": "حمى مع هبوط في الضغط وتشوش", "nameEn": "Fever with hypotension", "urgency": "طوارئ قصوى", "description": "قد يشير إلى إنتان (تسمم الدم)." }
+  ]
+}

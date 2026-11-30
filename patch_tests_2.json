@@ -1,0 +1,859 @@
+{
+  "packageId": "patch-tests-2",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 135,
+  "records": [
+    {
+      "id": "test-muscle-biopsy",
+      "nameAr": "خزعة عضلية",
+      "nameEn": "Muscle Biopsy",
+      "category": "neurology"
+    },
+    {
+      "id": "test-insulin",
+      "nameAr": "الأنسولين",
+      "nameEn": "Insulin",
+      "category": "hormones"
+    },
+    {
+      "id": "test-c-peptide",
+      "nameAr": "الببتيد C",
+      "nameEn": "C-Peptide",
+      "category": "hormones"
+    },
+    {
+      "id": "test-doppler-mesenteric",
+      "nameAr": "دوبلر الشريان المساريقي",
+      "nameEn": "Mesenteric Doppler",
+      "category": "imaging"
+    },
+    {
+      "id": "test-ct-orbit",
+      "nameAr": "أشعة مقطعية للحجاج",
+      "nameEn": "CT Orbit",
+      "category": "imaging"
+    },
+    {
+      "id": "test-selenium",
+      "nameAr": "السيلينيوم",
+      "nameEn": "Selenium",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-vgcc",
+      "nameAr": "أجسام مضادة VGCC",
+      "nameEn": "VGCC Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-newborn-screen",
+      "nameAr": "فحص المولودين",
+      "nameEn": "Newborn Screen",
+      "category": "pediatrics"
+    },
+    {
+      "id": "test-abdominal-doppler",
+      "nameAr": "دوبلر البطن",
+      "nameEn": "Abdominal Doppler",
+      "category": "imaging"
+    },
+    {
+      "id": "test-ultrasound-doppler",
+      "nameAr": "سونار دوبلر",
+      "nameEn": "Ultrasound Doppler",
+      "category": "imaging"
+    },
+    {
+      "id": "test-borrelia",
+      "nameAr": "البوريليا",
+      "nameEn": "Borrelia",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-chlamydia",
+      "nameAr": "الكلاميديا",
+      "nameEn": "Chlamydia",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-hhv8",
+      "nameAr": "فيروس HHV-8",
+      "nameEn": "HHV-8",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-cyclin-d1",
+      "nameAr": "سايكلين D1",
+      "nameEn": "Cyclin D1",
+      "category": "oncology"
+    },
+    {
+      "id": "test-ct-neck",
+      "nameAr": "أشعة مقطعية للرقبة",
+      "nameEn": "CT Neck",
+      "category": "imaging"
+    },
+    {
+      "id": "test-viscosity",
+      "nameAr": "لزوجة الدم",
+      "nameEn": "Blood Viscosity",
+      "category": "hematology"
+    },
+    {
+      "id": "test-braf",
+      "nameAr": "طفرات BRAF",
+      "nameEn": "BRAF",
+      "category": "genetic"
+    },
+    {
+      "id": "test-pericardiocentesis",
+      "nameAr": "بزل التامور",
+      "nameEn": "Pericardiocentesis",
+      "category": "cardiology"
+    },
+    {
+      "id": "test-upper-gi-series",
+      "nameAr": "تصوير الجهاز الهضمي العلوي",
+      "nameEn": "Upper GI Series",
+      "category": "imaging"
+    },
+    {
+      "id": "test-tryptase",
+      "nameAr": "التريبتاز",
+      "nameEn": "Tryptase",
+      "category": "immunology"
+    },
+    {
+      "id": "test-u1rnp",
+      "nameAr": "أجسام مضادة U1RNP",
+      "nameEn": "U1RNP",
+      "category": "immunology"
+    },
+    {
+      "id": "test-scintigraphy",
+      "nameAr": "التصوير النووي",
+      "nameEn": "Scintigraphy",
+      "category": "imaging"
+    },
+    {
+      "id": "test-biopsy-nail",
+      "nameAr": "خزعة الظفر",
+      "nameEn": "Nail Biopsy",
+      "category": "dermatology"
+    },
+    {
+      "id": "test-anti-pla2r",
+      "nameAr": "أجسام مضادة PLA2R",
+      "nameEn": "Anti-PLA2R",
+      "category": "immunology"
+    },
+    {
+      "id": "test-copper",
+      "nameAr": "النحاس",
+      "nameEn": "Copper",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-achr-antibodies",
+      "nameAr": "أجسام مضادة AChR",
+      "nameEn": "AChR Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-schistocytes",
+      "nameAr": "الكرات المشقوقة",
+      "nameEn": "Schistocytes",
+      "category": "hematology"
+    },
+    {
+      "id": "test-mog",
+      "nameAr": "أجسام مضادة MOG",
+      "nameEn": "MOG Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-mri-foot",
+      "nameAr": "رنين مغناطيسي للقدم",
+      "nameEn": "MRI Foot",
+      "category": "imaging"
+    },
+    {
+      "id": "test-epo",
+      "nameAr": "الإريثروبويتين",
+      "nameEn": "EPO",
+      "category": "hematology"
+    },
+    {
+      "id": "test-ret-mutation",
+      "nameAr": "طفرات RET",
+      "nameEn": "RET Mutation",
+      "category": "genetic"
+    },
+    {
+      "id": "test-gm1-antibodies",
+      "nameAr": "أجسام مضادة GM1",
+      "nameEn": "GM1 Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-hla",
+      "nameAr": "HLA",
+      "nameEn": "HLA Typing",
+      "category": "genetic"
+    },
+    {
+      "id": "test-urodynamics",
+      "nameAr": "دراسة ديناميكا البول",
+      "nameEn": "Urodynamics",
+      "category": "urology"
+    },
+    {
+      "id": "test-onconeural-antibodies",
+      "nameAr": "أجسام مضادة عصبية سرطانية",
+      "nameEn": "Onconeural Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-vdrl",
+      "nameAr": "VDRL",
+      "nameEn": "VDRL",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-sphingomyelinase",
+      "nameAr": "سفينغوميليناز",
+      "nameEn": "Sphingomyelinase",
+      "category": "genetic"
+    },
+    {
+      "id": "test-aqp4",
+      "nameAr": "أجسام مضادة AQP4",
+      "nameEn": "AQP4 Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-urine-analysis",
+      "nameAr": "تحليل البول",
+      "nameEn": "Urine Analysis",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-neurology",
+      "nameAr": "فحص عصبي",
+      "nameEn": "Neurology Exam",
+      "category": "neurology"
+    },
+    {
+      "id": "test-mumps",
+      "nameAr": "النكاف",
+      "nameEn": "Mumps",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-cholinesterase",
+      "nameAr": "الكولينستراز",
+      "nameEn": "Cholinesterase",
+      "category": "toxicology"
+    },
+    {
+      "id": "test-ct-bone",
+      "nameAr": "أشعة مقطعية للعظام",
+      "nameEn": "CT Bone",
+      "category": "imaging"
+    },
+    {
+      "id": "test-phosphatase",
+      "nameAr": "الفوسفاتيز",
+      "nameEn": "Phosphatase",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-dexa",
+      "nameAr": "قياس كثافة العظام",
+      "nameEn": "DEXA Scan",
+      "category": "imaging"
+    },
+    {
+      "id": "test-otoscopy",
+      "nameAr": "تنظير الأذن",
+      "nameEn": "Otoscopy",
+      "category": "ent"
+    },
+    {
+      "id": "test-ca125",
+      "nameAr": "CA 125",
+      "nameEn": "CA 125",
+      "category": "oncology"
+    },
+    {
+      "id": "test-elastase",
+      "nameAr": "الإيلاستاز",
+      "nameEn": "Elastase",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-ctpa",
+      "nameAr": "أشعة مقطعية للشريان الرئوي",
+      "nameEn": "CTPA",
+      "category": "imaging"
+    },
+    {
+      "id": "test-xray-skeletal",
+      "nameAr": "أشعة سينية للهيكل العظمي",
+      "nameEn": "Skeletal X-Ray",
+      "category": "imaging"
+    },
+    {
+      "id": "test-brucella-serology",
+      "nameAr": "مصل البروسيلا",
+      "nameEn": "Brucella Serology",
+      "category": "microbiology",
+      "abbreviation": "Brucella",
+      "clinicalPurpose": "الكشف عن حمى مالطية (Brucellosis).",
+      "indications": [
+        "حمى متكررة",
+        "ألم مفاصل",
+        "تعرق ليلي",
+        "شرب حليب غير مبستر"
+      ],
+      "referenceRange": {
+        "Brucella_Agglutination": "سلبي (< 1:160)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (Wright أو Rose Bengal)."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-brucellosis"
+      ]
+    },
+    {
+      "id": "test-celiac-serology",
+      "nameAr": "مصل السيلياك",
+      "nameEn": "Celiac Serology",
+      "category": "immunology"
+    },
+    {
+      "id": "test-biopsy-intestine",
+      "nameAr": "خزعة الأمعاء",
+      "nameEn": "Intestinal Biopsy",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-newborn-screening",
+      "nameAr": "فحص المولودين",
+      "nameEn": "Newborn Screening",
+      "category": "pediatrics"
+    },
+    {
+      "id": "test-lateral-neck",
+      "nameAr": "أشعة جانبية للرقبة",
+      "nameEn": "Lateral Neck",
+      "category": "imaging"
+    },
+    {
+      "id": "test-skin-prick",
+      "nameAr": "اختبار وخز الجلد",
+      "nameEn": "Skin Prick",
+      "category": "immunology"
+    },
+    {
+      "id": "test-galactose",
+      "nameAr": "الغالاكتوز",
+      "nameEn": "Galactose",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-bone-age",
+      "nameAr": "عمر العظام",
+      "nameEn": "Bone Age",
+      "category": "imaging"
+    },
+    {
+      "id": "test-bilirubin",
+      "nameAr": "البيليروبين الكلي",
+      "nameEn": "Total Bilirubin",
+      "category": "chemistry",
+      "abbreviation": "TBIL",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم اليرقان واضطرابات الكبد أو انحلال الدم",
+      "preparation": "حسب تعليمات المختبر",
+      "interpretationNote": "يفسر مع المباشر وغير المباشر ووظائف الكبد",
+      "limitations": "الضوء وتأخر معالجة العينة قد يؤثران",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "TBIL"
+      ],
+      "legacyGroup": "liver",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم اضطرابات استقلاب البيليروبين واليرقان",
+      "legacyEvidenceStatus": "needs_review",
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-direct-coombs",
+      "nameAr": "كومبس المباشر",
+      "nameEn": "Direct Coombs",
+      "category": "hematology"
+    },
+    {
+      "id": "test-factor-levels",
+      "nameAr": "مستويات عوامل التخثر",
+      "nameEn": "Factor Levels",
+      "category": "hematology"
+    },
+    {
+      "id": "test-urine-gags",
+      "nameAr": "الغليكوزأمينوغليكان",
+      "nameEn": "Urine GAGs",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-blood-smear",
+      "nameAr": "مسحة الدم",
+      "nameEn": "Blood Smear",
+      "category": "hematology"
+    },
+    {
+      "id": "test-mibg-scan",
+      "nameAr": "مسح MIBG",
+      "nameEn": "MIBG Scan",
+      "category": "imaging"
+    },
+    {
+      "id": "test-eye-culture",
+      "nameAr": "مزرعة العين",
+      "nameEn": "Eye Culture",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-phenylalanine",
+      "nameAr": "الفينيل ألانين",
+      "nameEn": "Phenylalanine",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-vitamin-c",
+      "nameAr": "فيتامين C",
+      "nameEn": "Vitamin C",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-joint-aspiration",
+      "nameAr": "سحب سائل المفصل",
+      "nameEn": "Joint Aspiration",
+      "category": "rheumatology"
+    },
+    {
+      "id": "test-vcug",
+      "nameAr": "تصوير المسالك VCUG",
+      "nameEn": "VCUG",
+      "category": "urology"
+    },
+    {
+      "id": "test-niacin",
+      "nameAr": "النياسين",
+      "nameEn": "Niacin",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-dsg1",
+      "nameAr": "أجسام مضادة DSG1",
+      "nameEn": "DSG1",
+      "category": "dermatology"
+    },
+    {
+      "id": "test-dsg3",
+      "nameAr": "أجسام مضادة DSG3",
+      "nameEn": "DSG3",
+      "category": "dermatology"
+    },
+    {
+      "id": "test-ultrasound-penis",
+      "nameAr": "سونار القضيب",
+      "nameEn": "Penile Ultrasound",
+      "category": "urology"
+    },
+    {
+      "id": "test-jc-virus",
+      "nameAr": "فيروس JC",
+      "nameEn": "JC Virus",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-vegf",
+      "nameAr": "عامل نمو الأوعية",
+      "nameEn": "VEGF",
+      "category": "oncology"
+    },
+    {
+      "id": "test-hepatitis-b",
+      "nameAr": "التهاب الكبد B",
+      "nameEn": "Hepatitis B",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-porphobilinogen",
+      "nameAr": "بورفوبيلينوجين",
+      "nameEn": "Porphobilinogen",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-porphyrins",
+      "nameAr": "البورفيرينات",
+      "nameEn": "Porphyrins",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-urine-output",
+      "nameAr": "إدرار البول",
+      "nameEn": "Urine Output",
+      "category": "urology"
+    },
+    {
+      "id": "test-corpus-cavernosum-blood-gas",
+      "nameAr": "غازات دم الجسم الكهفي",
+      "nameEn": "Corpus Cavernosum Blood Gas",
+      "category": "urology"
+    },
+    {
+      "id": "test-bone-scan",
+      "nameAr": "مسح العظام",
+      "nameEn": "Bone Scan",
+      "category": "imaging"
+    },
+    {
+      "id": "test-p-anca",
+      "nameAr": "أجسام مضادة P-ANCA",
+      "nameEn": "P-ANCA",
+      "category": "immunology"
+    },
+    {
+      "id": "test-lithium-level",
+      "nameAr": "مستوى الليثيوم",
+      "nameEn": "Lithium Level",
+      "category": "toxicology"
+    },
+    {
+      "id": "test-rhc",
+      "nameAr": "Rh C",
+      "nameEn": "RhC",
+      "category": "hematology"
+    },
+    {
+      "id": "test-saliva-pcr",
+      "nameAr": "PCR للعاب",
+      "nameEn": "Saliva PCR",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-capillaroscopy",
+      "nameAr": "تنظير الشعيرات",
+      "nameEn": "Capillaroscopy",
+      "category": "rheumatology"
+    },
+    {
+      "id": "test-phytanic-acid",
+      "nameAr": "حمض الفيتانيك",
+      "nameEn": "Phytanic Acid",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-renal-doppler",
+      "nameAr": "دوبلر الكلى",
+      "nameEn": "Renal Doppler",
+      "category": "imaging"
+    },
+    {
+      "id": "test-urine-ph",
+      "nameAr": "حموضة البول",
+      "nameEn": "Urine pH",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-ultrasound-shoulder",
+      "nameAr": "سونار الكتف",
+      "nameEn": "Shoulder Ultrasound",
+      "category": "imaging"
+    },
+    {
+      "id": "test-hla-b27",
+      "nameAr": "HLA-B27",
+      "nameEn": "HLA-B27",
+      "category": "genetic"
+    },
+    {
+      "id": "test-ace",
+      "nameAr": "الإنزيم المحول للأنجيوتنسين",
+      "nameEn": "ACE",
+      "category": "immunology"
+    },
+    {
+      "id": "test-scl70",
+      "nameAr": "أجسام مضادة SCL-70",
+      "nameEn": "SCL-70",
+      "category": "immunology"
+    },
+    {
+      "id": "test-aspiration-culture",
+      "nameAr": "مزرعة الشفط",
+      "nameEn": "Aspiration Culture",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-breath-test",
+      "nameAr": "اختبار التنفس",
+      "nameEn": "Breath Test",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-hb-electrophoresis",
+      "nameAr": "رحلان الهيموغلوبين",
+      "nameEn": "Hemoglobin Electrophoresis",
+      "category": "hematology"
+    },
+    {
+      "id": "test-stress",
+      "nameAr": "اختبار الإجهاد",
+      "nameEn": "Stress Test",
+      "category": "cardiology"
+    },
+    {
+      "id": "test-ssb",
+      "nameAr": "أجسام مضادة SSB",
+      "nameEn": "SSB",
+      "category": "immunology"
+    },
+    {
+      "id": "test-ct-enterography",
+      "nameAr": "تصوير الأمعاء المقطعي",
+      "nameEn": "CT Enterography",
+      "category": "imaging"
+    },
+    {
+      "id": "test-capsule-endoscopy",
+      "nameAr": "كبسولة التنظير",
+      "nameEn": "Capsule Endoscopy",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-somatostatin",
+      "nameAr": "السوماتوستاتين",
+      "nameEn": "Somatostatin",
+      "category": "hormones"
+    },
+    {
+      "id": "test-manometry-biliary",
+      "nameAr": "قياس ضغط القنوات الصفراوية",
+      "nameEn": "Biliary Manometry",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-gad-antibodies",
+      "nameAr": "أجسام مضادة GAD",
+      "nameEn": "GAD Antibodies",
+      "category": "neurology"
+    },
+    {
+      "id": "test-treponema",
+      "nameAr": "التريبونيما",
+      "nameEn": "Treponema",
+      "category": "microbiology"
+    },
+    {
+      "id": "test-mra",
+      "nameAr": "تصوير الأوعية بالرنين",
+      "nameEn": "MRA",
+      "category": "imaging"
+    },
+    {
+      "id": "test-factor-v-leiden",
+      "nameAr": "عامل V لايدن",
+      "nameEn": "Factor V Leiden",
+      "category": "genetic"
+    },
+    {
+      "id": "test-protein-c-s",
+      "nameAr": "البروتين C و S",
+      "nameEn": "Protein C & S",
+      "category": "hematology"
+    },
+    {
+      "id": "test-adamts13",
+      "nameAr": "ADAMTS13",
+      "nameEn": "ADAMTS13",
+      "category": "hematology"
+    },
+    {
+      "id": "test-fna",
+      "nameAr": "الشفط بالإبرة الدقيقة",
+      "nameEn": "FNA",
+      "category": "oncology"
+    },
+    {
+      "id": "test-thyroglobulin",
+      "nameAr": "الثيروغلوبيولين",
+      "nameEn": "Thyroglobulin",
+      "category": "hormones"
+    },
+    {
+      "id": "test-trab",
+      "nameAr": "أجسام مضادة TRAB",
+      "nameEn": "TRAB",
+      "category": "hormones"
+    },
+    {
+      "id": "test-toxicology",
+      "nameAr": "علم السموم",
+      "nameEn": "Toxicology",
+      "category": "toxicology"
+    },
+    {
+      "id": "test-retrograde-urethrography",
+      "nameAr": "تصوير الإحليل الرجوعي",
+      "nameEn": "Retrograde Urethrography",
+      "category": "urology"
+    },
+    {
+      "id": "test-urethrography",
+      "nameAr": "تصوير الإحليل",
+      "nameEn": "Urethrography",
+      "category": "urology"
+    },
+    {
+      "id": "test-ecog",
+      "nameAr": "مقياس الحالة الوظيفية",
+      "nameEn": "ECOG",
+      "category": "oncology"
+    },
+    {
+      "id": "test-voiding-cystourethrogram",
+      "nameAr": "تصوير المثانة والإحليل",
+      "nameEn": "Voiding Cystourethrogram",
+      "category": "urology"
+    },
+    {
+      "id": "test-vip",
+      "nameAr": "الببتيد المعوي الفعال وعائياً",
+      "nameEn": "VIP",
+      "category": "hormones"
+    },
+    {
+      "id": "test-vitamin-k",
+      "nameAr": "فيتامين K",
+      "nameEn": "Vitamin K",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-vwf",
+      "nameAr": "عامل فون ويلبراند",
+      "nameEn": "vWF",
+      "category": "hematology"
+    },
+    {
+      "id": "test-ceruloplasmin",
+      "nameAr": "السيرولوبلازمين",
+      "nameEn": "Ceruloplasmin",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-copper-urine",
+      "nameAr": "نحاس البول",
+      "nameEn": "Urine Copper",
+      "category": "chemistry"
+    },
+    {
+      "id": "test-ecg-stress",
+      "nameAr": "تخطيط القلب مع الإجهاد",
+      "nameEn": "ECG Stress",
+      "category": "cardiology"
+    },
+    {
+      "id": "test-tumor-markers",
+      "nameAr": "علامات الأورام",
+      "nameEn": "Tumor Markers",
+      "category": "oncology"
+    },
+    {
+      "id": "test-c-anca",
+      "nameAr": "أجسام مضادة C-ANCA",
+      "nameEn": "C-ANCA",
+      "category": "immunology"
+    },
+    {
+      "id": "test-sma",
+      "nameAr": "أجسام مضادة SMA",
+      "nameEn": "SMA",
+      "category": "immunology"
+    },
+    {
+      "id": "test-lkm",
+      "nameAr": "أجسام مضادة LKM",
+      "nameEn": "LKM",
+      "category": "immunology"
+    },
+    {
+      "id": "test-anti-ttg",
+      "nameAr": "أجسام مضادة ضد tTG",
+      "nameEn": "Anti-tTG",
+      "category": "immunology"
+    },
+    {
+      "id": "test-anti-ema",
+      "nameAr": "أجسام مضادة EMA",
+      "nameEn": "Anti-EMA",
+      "category": "immunology"
+    },
+    {
+      "id": "test-anti-gliadin",
+      "nameAr": "أجسام مضادة Gliadin",
+      "nameEn": "Anti-Gliadin",
+      "category": "immunology"
+    },
+    {
+      "id": "test-anti-ia2",
+      "nameAr": "أجسام مضادة IA-2",
+      "nameEn": "Anti-IA2",
+      "category": "immunology"
+    },
+    {
+      "id": "test-anti-ia2a",
+      "nameAr": "أجسام مضادة IA-2A",
+      "nameEn": "Anti-IA2A",
+      "category": "immunology"
+    },
+    {
+      "id": "test-anti-zn",
+      "nameAr": "أجسام مضادة ZnT8",
+      "nameEn": "Anti-ZnT8",
+      "category": "immunology"
+    },
+    {
+      "id": "test-anti-ica",
+      "nameAr": "أجسام مضادة ICA",
+      "nameEn": "Anti-ICA",
+      "category": "immunology"
+    },
+    {
+      "id": "test-thyroglobulin-antibody",
+      "nameAr": "أجسام مضادة للثيروغلوبيولين",
+      "nameEn": "Thyroglobulin Antibody",
+      "category": "immunology"
+    },
+    {
+      "id": "test-anti-gad",
+      "nameAr": "أجسام مضادة GAD",
+      "nameEn": "Anti-GAD",
+      "category": "immunology"
+    }
+  ]
+}

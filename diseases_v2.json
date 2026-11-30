@@ -1,0 +1,58 @@
+{
+ "packageId": "core-diseases-master-v2",
+ "packageVersion": "2.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 3,
+ "dependencies": [
+  "core-specialties-ar-001",
+  "core-symptoms-ar-001"
+ ],
+ "sourceInformation": {
+  "description": "حزمة أمراض تفاعلية مرتبطة بالتخصصات والأعراض"
+ },
+ "records": [
+  {
+   "id": "dis-hypertension",
+   "nameAr": "ارتفاع ضغط الدم",
+   "nameEn": "Hypertension",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-dizziness",
+    "sym-fatigue"
+   ],
+   "definition": "ارتفاع مزمن في ضغط الدم الشرياني.",
+   "diagnosis": "قياس ضغط الدم بشكل متكرر، تحليل وظائف الكلى، تخطيط القلب.",
+   "treatment": "تعديل نمط الحياة (الغذاء والرياضة) والأدوية الخافضة للضغط."
+  },
+  {
+   "id": "dis-anemia-iron",
+   "nameAr": "فقر الدم (نقص الحديد)",
+   "nameEn": "Iron Deficiency Anemia",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-dizziness",
+    "sym-dyspnea"
+   ],
+   "definition": "نقص في كريات الدم الحمراء بسبب نقص الحديد.",
+   "diagnosis": "صورة الدم الكاملة (CBC)، مخزون الحديد (Ferritin).",
+   "treatment": "مكملات الحديد وتناول الأغذية الغنية به."
+  },
+  {
+   "id": "dis-allergy",
+   "nameAr": "الحساسية",
+   "nameEn": "Allergy",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching",
+    "sym-wheezing"
+   ],
+   "definition": "رد فعل مفرط من جهاز المناعة تجاه مواد غير ضارة.",
+   "diagnosis": "اختبارات الحساسية الجلدية أو فحص IgE.",
+   "treatment": "مضادات الهيستامين، وتجنب مسببات الحساسية."
+  }
+ ]
+}

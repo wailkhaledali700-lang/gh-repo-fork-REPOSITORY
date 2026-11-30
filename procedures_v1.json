@@ -1,0 +1,38 @@
+{
+  "packageId": "core-procedures-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "procedures",
+  "recordCount": 4,
+  "dependencies": [],
+  "records": [
+    {
+      "id": "proc-cath",
+      "nameAr": "قسطرة القلب",
+      "nameEn": "Cardiac Catheterization",
+      "category": "قلبي",
+      "clinicalUse": "تشخيص وعلاج انسداد الشرايين التاجية."
+    },
+    {
+      "id": "proc-dialysis",
+      "nameAr": "غسيل الكلى",
+      "nameEn": "Dialysis",
+      "category": "كلوي",
+      "clinicalUse": "تنقية الدم للمرضى الذين يعانون من فشل كلوي."
+    },
+    {
+      "id": "proc-angiogram",
+      "nameAr": "تصوير الأوعية التاجية",
+      "nameEn": "Coronary Angiogram",
+      "category": "قلبي",
+      "clinicalUse": "تحديد مكان ودرجة تضيق الشرايين."
+    },
+    {
+      "id": "proc-arthro",
+      "nameAr": "تنظير المفاصل",
+      "nameEn": "Arthroscopy",
+      "category": "عظام",
+      "clinicalUse": "إصلاح الأربطة والغضاريف وإزالة الشظايا."
+    }
+  ]
+}

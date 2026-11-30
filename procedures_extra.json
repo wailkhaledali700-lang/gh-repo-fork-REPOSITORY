@@ -1,0 +1,15 @@
+{
+  "packageId": "procedures-extra-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "procedures",
+  "recordCount": 6,
+  "records": [
+    { "id": "proc-ex-1", "nameAr": "بزل السائل البريتوني", "nameEn": "Paracentesis", "category": "تشخيصي/علاجي", "clinicalUse": "سحب سائل من البطن للتحليل أو تخفيف الضغط." },
+    { "id": "proc-ex-2", "nameAr": "بزل الصدر", "nameEn": "Thoracentesis", "category": "تشخيصي/علاجي", "clinicalUse": "سحب سائل من التجويف الجنبي." },
+    { "id": "proc-ex-3", "nameAr": "قسطرة القلب", "nameEn": "Cardiac Catheterization", "category": "تشخيصي/علاجي", "clinicalUse": "تصوير الشرايين التاجية ووضع الدعامات." },
+    { "id": "proc-ex-4", "nameAr": "منظار القولون", "nameEn": "Colonoscopy", "category": "تشخيصي", "clinicalUse": "فحص القولون واستئصال السلائل." },
+    { "id": "proc-ex-5", "nameAr": "تنظير القصبات", "nameEn": "Bronchoscopy", "category": "تشخيصي", "clinicalUse": "فحص الشعب الهوائية وأخذ خزعة." },
+    { "id": "proc-ex-6", "nameAr": "غسيل الكلى (الديلزة)", "nameEn": "Dialysis", "category": "علاجي", "clinicalUse": "تنقية الدم في الفشل الكلوي." }
+  ]
+}

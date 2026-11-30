@@ -1,0 +1,19 @@
+{
+  "packageId": "rules-diagnostic-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "rules",
+  "recordCount": 10,
+  "records": [
+    { "id": "rule-curb65", "nameAr": "معيار CURB-65 للالتهاب الرئوي", "nameEn": "CURB-65 Criteria", "ruleType": "تشخيصي", "description": "يقيّم شدة الالتهاب الرئوي بناءً على: Confusion, Urea, Respiratory rate, Blood pressure, Age ≥ 65." },
+    { "id": "rule-wells-pe", "nameAr": "معيار Wells للانصمام الرئوي", "nameEn": "Wells Criteria for PE", "ruleType": "تشخيصي", "description": "يقيّم احتمالية الجلطة الرئوية بناءً على العلامات السريرية." },
+    { "id": "rule-timi", "nameAr": "معيار TIMI للمتلازمة التاجية", "nameEn": "TIMI Risk Score", "ruleType": "تشخيصي", "description": "يقيّم خطر الوفاة أو الجلطة لدى مرضى ألم الصدر." },
+    { "id": "rule-cha2ds2", "nameAr": "معيار CHA2DS2-VASc للرجفان الأذيني", "nameEn": "CHA2DS2-VASc Score", "ruleType": "علاجي", "description": "يحدد الحاجة لمضادات التخثر في مرضى الرجفان الأذيني." },
+    { "id": "rule-alvarado", "nameAr": "معيار Alvarado لالتهاب الزائدة", "nameEn": "Alvarado Score", "ruleType": "تشخيصي", "description": "يقيّم احتمالية التهاب الزائدة الدودية (MANTRELS)." },
+    { "id": "rule-centor", "nameAr": "معيار Centor لالتهاب الحلق", "nameEn": "Centor Criteria", "ruleType": "تشخيصي", "description": "يميز بين التهاب الحلق البكتيري والفيروسي (وجود حمى، غياب كحة، تضخم لوزتين، غدد مؤلمة)." },
+    { "id": "rule-child-pugh", "nameAr": "معيار Child-Pugh للتليف الكبدي", "nameEn": "Child-Pugh Score", "ruleType": "تشخيصي", "description": "يقيّم شدة تليف الكبد بناءً على البيليروبين، الألبومين، INR، الاستسقاء، والاعتلال الدماغي." },
+    { "id": "rule-gcs", "nameAr": "مقياس غلاسكو للوعي", "nameEn": "Glasgow Coma Scale", "ruleType": "تشخيصي", "description": "يقيّم مستوى الوعي من 3 إلى 15 بناءً على فتح العين، الاستجابة الكلامية، والحركية." },
+    { "id": "rule-apgar", "nameAr": "مقياس أبغار للمواليد", "nameEn": "APGAR Score", "ruleType": "تشخيصي", "description": "يقيّم حالة المولود بعد الولادة (اللون، النبض، التنفس، التوتر العضلي، الانعكاس)." },
+    { "id": "rule-ottawa", "nameAr": "قاعدة أوتاوا للكاحل", "nameEn": "Ottawa Ankle Rules", "ruleType": "تشخيصي", "description": "تحدد الحاجة للأشعة السينية بعد إصابة الكاحل لتجنب التعرض الإشعاعي غير الضروري." }
+  ]
+}

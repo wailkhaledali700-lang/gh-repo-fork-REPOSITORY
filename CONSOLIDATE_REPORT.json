@@ -1,0 +1,3967 @@
+{
+  "duplicateIds": 129,
+  "extraCopiesRemoved": 239,
+  "filesModified": 38,
+  "filesEmptied": [
+    "packages/sources_v1.json",
+    "packages/3-symptoms/symptoms_part1.json",
+    "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+    "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+    "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+    "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+    "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+    "packages/04-tests/03-microbiology/tests_micro_interpretation.json",
+    "packages/04-tests/01-hematology/tests_cbc_equipment.json",
+    "packages/04-tests/01-hematology/tests_cbc_interpretation.json",
+    "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+    "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+  ],
+  "merges": [
+    {
+      "id": "img-ct",
+      "canonicalFile": "packages/06-imaging/01- xray_ct/imaging_xray_ct.json",
+      "canonicalFields": 5,
+      "absorbedFields": {
+        "clinicalUse": [
+          "packages/imaging_v1.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/imaging_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "img-echo",
+      "canonicalFile": "packages/06-imaging/02- mri_ ultrasound/imaging_mri_us.json",
+      "canonicalFields": 5,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/imaging_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "img-us",
+      "canonicalFile": "packages/06-imaging/02- mri_ ultrasound/imaging_mri_us.json",
+      "canonicalFields": 5,
+      "absorbedFields": {
+        "clinicalUse": [
+          "packages/imaging_v1.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/imaging_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "proc-lumbar",
+      "canonicalFile": "packages/07-procedures/02- diagnostic/procedures_diagnostic.json",
+      "canonicalFields": 5,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/procedures_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "rf-stroke",
+      "canonicalFile": "packages/08- red flags/02- nuorological/redflags_neuro.json",
+      "canonicalFields": 5,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/redFlags_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "spec-dermatology",
+      "canonicalFile": "packages/09-specialties/specialties_v2.json",
+      "canonicalFields": 3,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/core_specialties_package_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "spec-endocrinology",
+      "canonicalFile": "packages/09-specialties/specialties_v2.json",
+      "canonicalFields": 3,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/core_specialties_package_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "spec-gastroenterology",
+      "canonicalFile": "packages/09-specialties/specialties_v2.json",
+      "canonicalFields": 3,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/core_specialties_package_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "spec-neurology",
+      "canonicalFile": "packages/09-specialties/specialties_v2.json",
+      "canonicalFields": 3,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/core_specialties_package_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "spec-ophthalmology",
+      "canonicalFile": "packages/09-specialties/specialties_v2.json",
+      "canonicalFields": 3,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/core_specialties_package_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "spec-orthopedics",
+      "canonicalFile": "packages/09-specialties/specialties_v2.json",
+      "canonicalFields": 3,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/core_specialties_package_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "spec-pulmonology",
+      "canonicalFile": "packages/09-specialties/specialties_v2.json",
+      "canonicalFields": 3,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/core_specialties_package_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "src-nice",
+      "canonicalFile": "packages/11-source/sources_v2.json",
+      "canonicalFields": 5,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/sources_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "src-who",
+      "canonicalFile": "packages/11-source/sources_v2.json",
+      "canonicalFields": 5,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/sources_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-abdominal-pain",
+      "canonicalFile": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-back-pain",
+      "canonicalFile": "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-bleeding",
+      "canonicalFile": "packages/3-symptoms/symptoms_mega_part2.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_part1.json",
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-bloating",
+      "canonicalFile": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-bone-pain",
+      "canonicalFile": "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-chest-pain",
+      "canonicalFile": "packages/3-symptoms/04-cardiovascular/symptoms_cardio.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-chills",
+      "canonicalFile": "packages/3-symptoms/01-general/symptoms_general.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-claudication",
+      "canonicalFile": "packages/3-symptoms/04-cardiovascular/symptoms_cardio.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-confusion",
+      "canonicalFile": "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-constipation",
+      "canonicalFile": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-cough",
+      "canonicalFile": "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json",
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "sym-cyanosis",
+      "canonicalFile": "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-diarrhea",
+      "canonicalFile": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-dizziness",
+      "canonicalFile": "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-dysphagia",
+      "canonicalFile": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-dyspnea",
+      "canonicalFile": "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-dysuria",
+      "canonicalFile": "packages/3-symptoms/08-urinary/symptoms_urinary.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json",
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "sym-ear-pain",
+      "canonicalFile": "packages/3-symptoms/symptoms_mega_part2.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-edema",
+      "canonicalFile": "packages/3-symptoms/01-general/symptoms_general.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json",
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "sym-fatigue",
+      "canonicalFile": "packages/3-symptoms/01-general/symptoms_general.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-fever",
+      "canonicalFile": "packages/3-symptoms/01-general/symptoms_general.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json",
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "sym-headache",
+      "canonicalFile": "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-hearing-loss",
+      "canonicalFile": "packages/3-symptoms/symptoms_mega_part2.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-heartburn",
+      "canonicalFile": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-hematuria",
+      "canonicalFile": "packages/3-symptoms/08-urinary/symptoms_urinary.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-hemoptysis",
+      "canonicalFile": "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-hives",
+      "canonicalFile": "packages/3-symptoms/07-dermatological/symptoms_derm.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-itching",
+      "canonicalFile": "packages/3-symptoms/07-dermatological/symptoms_derm.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-jaundice",
+      "canonicalFile": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json",
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "sym-joint-pain",
+      "canonicalFile": "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-localized-swelling",
+      "canonicalFile": "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-malaise",
+      "canonicalFile": "packages/3-symptoms/01-general/symptoms_general.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-memory-loss",
+      "canonicalFile": "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-morning-stiffness",
+      "canonicalFile": "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/patch_symptoms.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-muscle-spasm",
+      "canonicalFile": "packages/3-symptoms/symptoms_mega_part2.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-muscle-weakness",
+      "canonicalFile": "packages/3-symptoms/symptoms_mega_part2.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-nasal-congestion",
+      "canonicalFile": "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-nausea",
+      "canonicalFile": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-night-sweats",
+      "canonicalFile": "packages/3-symptoms/01-general/symptoms_general.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-orthopnea",
+      "canonicalFile": "packages/3-symptoms/04-cardiovascular/symptoms_cardio.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-pallor",
+      "canonicalFile": "packages/3-symptoms/symptoms_mega_part2.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-palpitations",
+      "canonicalFile": "packages/3-symptoms/04-cardiovascular/symptoms_cardio.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-pnd",
+      "canonicalFile": "packages/3-symptoms/04-cardiovascular/symptoms_cardio.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-poor-feeding",
+      "canonicalFile": "packages/3-symptoms/symptoms_mega_part1.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-rash",
+      "canonicalFile": "packages/3-symptoms/07-dermatological/symptoms_derm.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-rectal-bleeding",
+      "canonicalFile": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-runny-nose",
+      "canonicalFile": "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-seizure",
+      "canonicalFile": "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-sore-throat",
+      "canonicalFile": "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json",
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "sym-syncope",
+      "canonicalFile": "packages/3-symptoms/01-general/symptoms_general.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-tremor",
+      "canonicalFile": "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-ulcer",
+      "canonicalFile": "packages/3-symptoms/07-dermatological/symptoms_derm.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part2.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-visual-disturbance",
+      "canonicalFile": "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "sym-vomiting",
+      "canonicalFile": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-weakness",
+      "canonicalFile": "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-weight-gain",
+      "canonicalFile": "packages/3-symptoms/01-general/symptoms_general.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-weight-loss",
+      "canonicalFile": "packages/3-symptoms/01-general/symptoms_general.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "sym-wheezing",
+      "canonicalFile": "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "canonicalFields": 4,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/3-symptoms/symptoms_mega_part1.json",
+        "packages/3-symptoms/symptoms_part1.json",
+        "packages/core_symptoms_package_v1.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-abg",
+      "canonicalFile": "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-ana",
+      "canonicalFile": "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "canonicalFields": 32,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "specimen": [
+          "packages/04-tests/06-immunology/tests_immunology.json"
+        ],
+        "clinicalPurpose": [
+          "packages/04-tests/06-immunology/tests_immunology.json",
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "preparation": [
+          "packages/04-tests/06-immunology/tests_immunology.json",
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+        "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+        "packages/04-tests/06-immunology/tests_immunology.json",
+        "packages/core_medical_tests_master_v3_merged.json"
+      ],
+      "copies": 5
+    },
+    {
+      "id": "test-anca",
+      "canonicalFile": "packages/04-tests/06-immunology/tests_immunology.json",
+      "canonicalFields": 8,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/04-tests/patch_tests_2.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-anti-ccp",
+      "canonicalFile": "packages/04-tests/06-immunology/tests_immunology.json",
+      "canonicalFields": 8,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/04-tests/patch_tests_2.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-anti-dsdna",
+      "canonicalFile": "packages/04-tests/06-immunology/tests_immunology.json",
+      "canonicalFields": 8,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/04-tests/patch_tests_2.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-aptt",
+      "canonicalFile": "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "canonicalFields": 32,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "specimen": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalPurpose": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+        "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+        "packages/core_medical_tests_master_v3_merged.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-aso",
+      "canonicalFile": "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+        "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-beta-hcg",
+      "canonicalFile": "packages/04-tests/05-hormones/tests_hormones_absolute_final.json",
+      "canonicalFields": 13,
+      "absorbedFields": {
+        "referenceRange": [
+          "packages/04-tests/tests_psych_pregnancy_comprehensive.json"
+        ],
+        "sampleType": [
+          "packages/04-tests/tests_psych_pregnancy_comprehensive.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/tests_psych_pregnancy_comprehensive.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-blood-culture",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "canonicalFields": 32,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+        "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-blood-lead-level",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+        "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-bnp",
+      "canonicalFile": "packages/core_medical_tests_master_v3_merged.json",
+      "canonicalFields": 31,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "indications": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "referenceRange": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "rangeVariation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "preparation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "sampleType": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "turnaroundTime": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-calcium",
+      "canonicalFile": "packages/core_medical_tests_master_v3_merged.json",
+      "canonicalFields": 38,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "indications": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "referenceRange": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "rangeVariation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "preparation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "sampleType": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "turnaroundTime": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "linkedDiseases": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-cbc",
+      "canonicalFile": "packages/04-tests/01-hematology/tests_cbc_basic.json",
+      "canonicalFields": 39,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/01-hematology/tests_cbc_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/01-hematology/tests_cbc_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/01-hematology/tests_cbc_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/01-hematology/tests_cbc_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/01-hematology/tests_cbc_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/01-hematology/tests_cbc_equipment.json",
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/01-hematology/tests_cbc_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/01-hematology/tests_cbc_equipment.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/01-hematology/tests_cbc_equipment.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/01-hematology/tests_cbc_equipment.json",
+          "packages/04-tests/01-hematology/tests_cbc_interpretation.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/01-hematology/tests_cbc_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/01-hematology/tests_cbc_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/01-hematology/tests_cbc_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/01-hematology/tests_cbc_interpretation.json"
+        ],
+        "specimen": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalPurpose": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "abbreviations": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "legacyGroup": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "legacySpecimenTypes": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "legacyClinicalUse": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "legacyEvidenceStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "mergedFromPackage": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/01-hematology/tests_cbc_equipment.json",
+        "packages/04-tests/01-hematology/tests_cbc_interpretation.json",
+        "packages/core_medical_tests_master_v3_merged.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-clostridium-difficile",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_genuine_final.json",
+      "canonicalFields": 13,
+      "absorbedFields": {
+        "rangeVariation": [
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+        ],
+        "preparation": [
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-cortisol",
+      "canonicalFile": "packages/04-tests/05-hormones/tests_hormones.json",
+      "canonicalFields": 19,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json",
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "indications": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "referenceRange": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "rangeVariation": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "preparation": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json",
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "sampleType": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "turnaroundTime": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "linkedDiseases": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "specimen": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "limitations": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/05-hormones/tests_hormones_comprehensive.json",
+        "packages/core_medical_tests_master_v3_merged.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-crp",
+      "canonicalFile": "packages/04-tests/06-immunology/tests_immunology.json",
+      "canonicalFields": 38,
+      "absorbedFields": {
+        "specimen": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalPurpose": [
+          "packages/core_medical_tests_master_v3_merged.json",
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json",
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "limitations": [
+          "packages/core_medical_tests_master_v3_merged.json",
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "abbreviations": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "legacyGroup": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "legacySpecimenTypes": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "legacyClinicalUse": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "legacyEvidenceStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "mergedFromPackage": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "indications": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "referenceRange": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "rangeVariation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "sampleType": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "turnaroundTime": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "linkedDiseases": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/core_medical_tests_master_v3_merged.json",
+        "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 5
+    },
+    {
+      "id": "test-d-dimer",
+      "canonicalFile": "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "canonicalFields": 32,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-drug-screen",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "canonicalFields": 26,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+        "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-electrolytes",
+      "canonicalFile": "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-esr",
+      "canonicalFile": "packages/core_medical_tests_master_v3_merged.json",
+      "canonicalFields": 38,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "indications": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "referenceRange": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "rangeVariation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "preparation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "sampleType": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "turnaroundTime": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "linkedDiseases": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-estradiol",
+      "canonicalFile": "packages/04-tests/05-hormones/tests_hormones.json",
+      "canonicalFields": 14,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "indications": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "referenceRange": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "rangeVariation": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "preparation": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "sampleType": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "turnaroundTime": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "linkedDiseases": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-ferritin",
+      "canonicalFile": "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "canonicalFields": 32,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "specimen": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+        "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+        "packages/core_medical_tests_master_v3_merged.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-folic-acid",
+      "canonicalFile": "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+        "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-ft3",
+      "canonicalFile": "packages/04-tests/05-hormones/tests_hormones.json",
+      "canonicalFields": 13,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "limitations": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/core_medical_tests_master_v3_merged.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-ft4",
+      "canonicalFile": "packages/04-tests/05-hormones/tests_hormones.json",
+      "canonicalFields": 13,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "limitations": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/core_medical_tests_master_v3_merged.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-glucose",
+      "canonicalFile": "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-hba1c",
+      "canonicalFile": "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "canonicalFields": 38,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/04-tests/02-chemistry/tests_organs_basic.json",
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "indications": [
+          "packages/04-tests/02-chemistry/tests_organs_basic.json"
+        ],
+        "referenceRange": [
+          "packages/04-tests/02-chemistry/tests_organs_basic.json"
+        ],
+        "rangeVariation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic.json"
+        ],
+        "preparation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic.json"
+        ],
+        "equipment": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "specimen": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "abbreviations": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "legacyGroup": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "legacySpecimenTypes": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "legacyClinicalUse": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "legacyEvidenceStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "mergedFromPackage": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_organs_basic.json",
+        "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+        "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+        "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+        "packages/04-tests/02-chemistry/tests_rft_interpretation.json",
+        "packages/core_medical_tests_master_v3_merged.json"
+      ],
+      "copies": 7
+    },
+    {
+      "id": "test-hbsag",
+      "canonicalFile": "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "canonicalFields": 32,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "specimen": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalPurpose": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+        "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+        "packages/core_medical_tests_master_v3_merged.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-hiv-elisa",
+      "canonicalFile": "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+        "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-ige",
+      "canonicalFile": "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "canonicalFields": 28,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "specimen": [
+          "packages/04-tests/06-immunology/tests_immunology.json"
+        ],
+        "clinicalPurpose": [
+          "packages/04-tests/06-immunology/tests_immunology.json"
+        ],
+        "preparation": [
+          "packages/04-tests/06-immunology/tests_immunology.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+        "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+        "packages/04-tests/06-immunology/tests_immunology.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-igm",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+        "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-igra",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+        "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-lactate",
+      "canonicalFile": "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "canonicalFields": 32,
+      "absorbedFields": {
+        "specimen": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalPurpose": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "limitations": [
+          "packages/core_medical_tests_master_v3_merged.json",
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/core_medical_tests_master_v3_merged.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-lh-fsh",
+      "canonicalFile": "packages/04-tests/05-hormones/tests_hormones_comprehensive.json",
+      "canonicalFields": 13,
+      "absorbedFields": {
+        "indications": [
+          "packages/04-tests/tests_psych_pregnancy_comprehensive.json"
+        ],
+        "referenceRange": [
+          "packages/04-tests/tests_psych_pregnancy_comprehensive.json"
+        ],
+        "rangeVariation": [
+          "packages/04-tests/tests_psych_pregnancy_comprehensive.json"
+        ],
+        "sampleType": [
+          "packages/04-tests/tests_psych_pregnancy_comprehensive.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/tests_psych_pregnancy_comprehensive.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-magnesium",
+      "canonicalFile": "packages/core_medical_tests_master_v3_merged.json",
+      "canonicalFields": 38,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "indications": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "referenceRange": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "rangeVariation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "preparation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "sampleType": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "turnaroundTime": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "linkedDiseases": [
+          "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+        ],
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-mantoux",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+        "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-pancreatic-enzymes",
+      "canonicalFile": "packages/04-tests/02-chemistry/tests_organs_basic.json",
+      "canonicalFields": 26,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+        "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-pcr",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+        "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-phosphorus",
+      "canonicalFile": "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-procalcitonin",
+      "canonicalFile": "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-prolactin",
+      "canonicalFile": "packages/04-tests/05-hormones/tests_hormones.json",
+      "canonicalFields": 18,
+      "absorbedFields": {
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json",
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "limitations": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalPurpose": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "indications": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "referenceRange": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "rangeVariation": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "sampleType": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "turnaroundTime": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/core_medical_tests_master_v3_merged.json",
+        "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-pt-inr",
+      "canonicalFile": "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+        "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-renal-function",
+      "canonicalFile": "packages/04-tests/02-chemistry/tests_organs_interpretation.json",
+      "canonicalFields": 28,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/04-tests/02-chemistry/tests_organs_basic.json"
+        ],
+        "indications": [
+          "packages/04-tests/02-chemistry/tests_organs_basic.json"
+        ],
+        "referenceRange": [
+          "packages/04-tests/02-chemistry/tests_organs_basic.json"
+        ],
+        "rangeVariation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic.json"
+        ],
+        "preparation": [
+          "packages/04-tests/02-chemistry/tests_organs_basic.json"
+        ],
+        "sampleType": [
+          "packages/04-tests/02-chemistry/tests_organs_basic.json"
+        ],
+        "turnaroundTime": [
+          "packages/04-tests/02-chemistry/tests_organs_basic.json"
+        ],
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_organs_basic.json",
+        "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+        "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-rf",
+      "canonicalFile": "packages/04-tests/06-immunology/tests_immunology.json",
+      "canonicalFields": 32,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "limitations": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRange": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "indications": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "rangeVariation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "sampleType": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "turnaroundTime": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "linkedDiseases": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "equipment": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "equipmentBrands": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "equipmentLimitations": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "safetyNotes": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "sources": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "components": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "falseResults": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalPearls": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "commonMistakes": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "relatedTests": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/core_medical_tests_master_v3_merged.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-sputum",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+        "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-stool-analysis",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "canonicalFields": 28,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "preparation": [
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json",
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive1.json"
+        ],
+        "abbreviation": [
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive1.json"
+        ],
+        "specimen": [
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive1.json"
+        ],
+        "clinicalPurpose": [
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive1.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+        "packages/04-tests/03-microbiology/tests_micro_interpretation.json",
+        "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json",
+        "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive1.json"
+      ],
+      "copies": 5
+    },
+    {
+      "id": "test-stool-culture",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPurpose": [
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+        ],
+        "preparation": [
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+        "packages/04-tests/03-microbiology/tests_micro_interpretation.json",
+        "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-testosterone",
+      "canonicalFile": "packages/04-tests/05-hormones/tests_hormones.json",
+      "canonicalFields": 13,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "indications": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "referenceRange": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "rangeVariation": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "preparation": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "sampleType": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ],
+        "turnaroundTime": [
+          "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-throat-swab",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+        "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-thyroid-function",
+      "canonicalFile": "packages/04-tests/02-chemistry/tests_organs_basic.json",
+      "canonicalFields": 27,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_rft_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+        "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-thyroid-ultrasound",
+      "canonicalFile": "packages/04-tests/05-hormones/tests_special_comprehensive.json",
+      "canonicalFields": 13,
+      "absorbedFields": {},
+      "removedFrom": [
+        "packages/04-tests/patch_tests_2.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-troponin",
+      "canonicalFile": "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "canonicalFields": 32,
+      "absorbedFields": {
+        "abbreviation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "specimen": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalPurpose": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "limitations": [
+          "packages/core_medical_tests_master_v3_merged.json",
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/core_medical_tests_master_v3_merged.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-tsh",
+      "canonicalFile": "packages/04-tests/05-hormones/tests_hormones.json",
+      "canonicalFields": 13,
+      "absorbedFields": {
+        "clinicalPurpose": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "limitations": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/core_medical_tests_master_v3_merged.json"
+      ],
+      "copies": 2
+    },
+    {
+      "id": "test-uric-acid",
+      "canonicalFile": "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "canonicalFields": 32,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "limitations": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "sources": [
+          "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "components": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+        "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-urinalysis",
+      "canonicalFile": "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json",
+      "canonicalFields": 19,
+      "absorbedFields": {
+        "specimen": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalPurpose": [
+          "packages/core_medical_tests_master_v3_merged.json",
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive1.json"
+        ],
+        "preparation": [
+          "packages/core_medical_tests_master_v3_merged.json",
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive1.json"
+        ],
+        "interpretationNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "limitations": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "referenceRangeNote": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "clinicalStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ],
+        "reviewStatus": [
+          "packages/core_medical_tests_master_v3_merged.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/core_medical_tests_master_v3_merged.json",
+        "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive1.json"
+      ],
+      "copies": 3
+    },
+    {
+      "id": "test-urine-culture",
+      "canonicalFile": "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "canonicalFields": 32,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/03-microbiology/tests_micro_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+        ],
+        "clinicalPurpose": [
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+        ],
+        "indications": [
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+        ],
+        "preparation": [
+          "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+        "packages/04-tests/03-microbiology/tests_micro_interpretation.json",
+        "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+      ],
+      "copies": 4
+    },
+    {
+      "id": "test-vitamin-b12",
+      "canonicalFile": "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "canonicalFields": 32,
+      "absorbedFields": {
+        "equipment": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentBrands": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentPrinciple": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentAdvantages": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "equipmentLimitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "limitations": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "safetyNotes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "sources": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json"
+        ],
+        "interpretation": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "components": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "falseResults": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "clinicalPearls": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "commonMistakes": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ],
+        "relatedTests": [
+          "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+        ]
+      },
+      "removedFrom": [
+        "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+        "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+      ],
+      "copies": 3
+    }
+  ]
+}

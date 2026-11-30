@@ -1,0 +1,325 @@
+{
+  "packageId": "tests-imaging-comprehensive",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 12,
+  "records": [
+    {
+      "id": "test-chest-xray",
+      "nameAr": "أشعة سينية للصدر",
+      "nameEn": "Chest X-Ray",
+      "abbreviation": "CXR",
+      "category": "الأشعة",
+      "clinicalPurpose": "تقييم الرئتين والقلب (الالتهاب الرئوي، الكسور، القلب).",
+      "indications": [
+        "سعال",
+        "ضيق نفس",
+        "ألم صدر",
+        "حمى"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي (لا توجد علامات مرضية)"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب وضعية التصوير (AP أو PA)."
+      },
+      "preparation": "خلع المعادن والملابس المزخرفة.",
+      "sampleType": "صورة إشعاعية.",
+      "turnaroundTime": "15-30 دقيقة.",
+      "linkedDiseases": [
+        "dis-pneumonia",
+        "dis-tb"
+      ]
+    },
+    {
+      "id": "test-ct-head",
+      "nameAr": "أشعة مقطعية للدماغ",
+      "nameEn": "CT Head",
+      "abbreviation": "CT Brain",
+      "category": "الأشعة",
+      "clinicalPurpose": "تقييم الدماغ (الجلطات، النزيف، الكسور).",
+      "indications": [
+        "صداع شديد مفاجئ",
+        "إصابة رأس",
+        "فقدان وعي",
+        "ضعف في جانب واحد"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز CT."
+      },
+      "preparation": "خلع المعادن. الصيام إذا كان هناك صبغة.",
+      "sampleType": "صورة مقطعية.",
+      "turnaroundTime": "30-60 دقيقة.",
+      "linkedDiseases": [
+        "dis-stroke-ischemic",
+        "dis-stroke-hemorrhagic",
+        "dis-emerg-head-trauma"
+      ]
+    },
+    {
+      "id": "test-ct-abdomen",
+      "nameAr": "أشعة مقطعية للبطن",
+      "nameEn": "CT Abdomen",
+      "abbreviation": "CT Abd",
+      "category": "الأشعة",
+      "clinicalPurpose": "تقييم أعضاء البطن (الالتهاب، الأورام، الحصوات).",
+      "indications": [
+        "ألم بطني شديد",
+        "كتلة بطنية",
+        "حمى"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "مع أو بدون صبغة."
+      },
+      "preparation": "صيام 4-6 ساعات (إذا كان مع صبغة).",
+      "sampleType": "صورة مقطعية.",
+      "turnaroundTime": "30-60 دقيقة.",
+      "linkedDiseases": [
+        "dis-appendicitis",
+        "dis-bowel-obstruction"
+      ]
+    },
+    {
+      "id": "test-mri-brain",
+      "nameAr": "رنين مغناطيسي للدماغ",
+      "nameEn": "MRI Brain",
+      "abbreviation": "MRI Brain",
+      "category": "الأشعة",
+      "clinicalPurpose": "تقييم الدماغ بدقة عالية (الأورام، التصلب المتعدد، السكتة).",
+      "indications": [
+        "صداع مزمن",
+        "تشنجات",
+        "ضعف عصبي",
+        "الاشتباه في MS"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب شدة المجال المغناطيسي."
+      },
+      "preparation": "خلع كل المعادن (ممنوع لمرضى المنظمات القلبية).",
+      "sampleType": "صورة رنين.",
+      "turnaroundTime": "30-60 دقيقة.",
+      "linkedDiseases": [
+        "dis-ms",
+        "dis-brain-tumor",
+        "dis-epilepsy"
+      ]
+    },
+    {
+      "id": "test-mri-spine",
+      "nameAr": "رنين مغناطيسي للعمود الفقري",
+      "nameEn": "MRI Spine",
+      "abbreviation": "MRI Spine",
+      "category": "الأشعة",
+      "clinicalPurpose": "تقييم الفقرات والأقراص (الانزلاق الغضروفي، الكسور).",
+      "indications": [
+        "ألم ظهر مزمن",
+        "تنميل في الساقين",
+        "ضعف عضلي"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز MRI."
+      },
+      "preparation": "خلع المعادن.",
+      "sampleType": "صورة رنين.",
+      "turnaroundTime": "30-60 دقيقة.",
+      "linkedDiseases": [
+        "dis-spinal-stenosis"
+      ]
+    },
+    {
+      "id": "test-ultrasound-abdomen",
+      "nameAr": "سونار البطن",
+      "nameEn": "Abdominal Ultrasound",
+      "abbreviation": "US Abd",
+      "category": "الأشعة",
+      "clinicalPurpose": "تقييم الكبد، المرارة، الكلى، والطحال.",
+      "indications": [
+        "ألم في الربع الأيمن العلوي",
+        "حصوات المرارة",
+        "تقييم الكلى"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز السونار."
+      },
+      "preparation": "صيام 6-8 ساعات (لتقليل الغازات).",
+      "sampleType": "صورة سونار.",
+      "turnaroundTime": "15-30 دقيقة.",
+      "linkedDiseases": [
+        "dis-gallstones",
+        "dis-kidney-stones"
+      ]
+    },
+    {
+      "id": "test-ultrasound-pelvis",
+      "nameAr": "سونار الحوض",
+      "nameEn": "Pelvic Ultrasound",
+      "abbreviation": "US Pelvis",
+      "category": "الأشعة",
+      "clinicalPurpose": "تقييم الرحم، المبيضين، والحمل.",
+      "indications": [
+        "ألم حوضي",
+        "نزيف غير طبيعي",
+        "تأخر الحمل",
+        "متابعة الحمل"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز السونار."
+      },
+      "preparation": "شرب ماء كثير قبل الفحص (للمثانة).",
+      "sampleType": "صورة سونار.",
+      "turnaroundTime": "15-30 دقيقة.",
+      "linkedDiseases": [
+        "dis-fibroids"
+      ]
+    },
+    {
+      "id": "test-echo",
+      "nameAr": "إيكو القلب",
+      "nameEn": "Echocardiography",
+      "abbreviation": "Echo",
+      "category": "الأشعة",
+      "clinicalPurpose": "تقييم عضلة القلب، الصمامات، والوظيفة الانقباضية.",
+      "indications": [
+        "ضيق نفس",
+        "ألم صدر",
+        "لغط قلبي",
+        "متابعة فشل القلب"
+      ],
+      "referenceRange": {
+        "EF": "55-70% (طبيعي)"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز الإيكو."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "صورة إيكو.",
+      "turnaroundTime": "30-45 دقيقة.",
+      "linkedDiseases": [
+        "dis-pericarditis"
+      ]
+    },
+    {
+      "id": "test-ecg",
+      "nameAr": "تخطيط القلب الكهربائي",
+      "nameEn": "Electrocardiogram",
+      "abbreviation": "ECG",
+      "category": "الأشعة (تشخيصي)",
+      "clinicalPurpose": "تقييم النشاط الكهربائي للقلب.",
+      "indications": [
+        "ألم صدر",
+        "خفقان",
+        "توقف قلب",
+        "فقدان وعي"
+      ],
+      "referenceRange": {
+        "Result": "إيقاع جيبي طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب عدد الأقطاب."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "تخطيط.",
+      "turnaroundTime": "5-10 دقائق.",
+      "linkedDiseases": [
+        "dis-emerg-stemi",
+        "dis-afib"
+      ]
+    },
+    {
+      "id": "test-doppler",
+      "nameAr": "دوبلر الأوعية",
+      "nameEn": "Doppler Ultrasound",
+      "abbreviation": "Doppler",
+      "category": "الأشعة",
+      "clinicalPurpose": "تقييم تدفق الدم في الأوعية (الجلطات، تضيق الشرايين).",
+      "indications": [
+        "تورم ساق",
+        "ألم ساق",
+        "تقييم الشرايين السباتية"
+      ],
+      "referenceRange": {
+        "Result": "تدفق دم طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز الدوبلر."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "صورة دوبلر.",
+      "turnaroundTime": "30 دقيقة.",
+      "linkedDiseases": [
+        "dis-dvt",
+        "dis-carotid-stenosis"
+      ]
+    },
+    {
+      "id": "test-ct-pulmonary-angiography",
+      "nameAr": "أشعة مقطعية للشريان الرئوي",
+      "nameEn": "CT Pulmonary Angiography",
+      "abbreviation": "CTPA",
+      "category": "الأشعة",
+      "clinicalPurpose": "تشخيص الانسداد الرئوي.",
+      "indications": [
+        "ضيق نفس مفاجئ",
+        "ألم صدر",
+        "تسرع قلب",
+        "D-Dimer مرتفع"
+      ],
+      "referenceRange": {
+        "Result": "لا يوجد انسداد"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز CT."
+      },
+      "preparation": "صيام 4 ساعات (للصبغة).",
+      "sampleType": "صورة مقطعية.",
+      "turnaroundTime": "30-60 دقيقة.",
+      "linkedDiseases": [
+        "dis-pe"
+      ]
+    },
+    {
+      "id": "test-mammography",
+      "nameAr": "ماموغرام (أشعة الثدي)",
+      "nameEn": "Mammography",
+      "abbreviation": "Mammo",
+      "category": "الأشعة",
+      "clinicalPurpose": "الكشف المبكر عن سرطان الثدي.",
+      "indications": [
+        "فحص روتيني للنساء > 40 سنة",
+        "كتلة ثدي",
+        "إفرازات حلمية"
+      ],
+      "referenceRange": {
+        "Result": "BI-RADS 1 (طبيعي)"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز الماموغرام."
+      },
+      "preparation": "تجنب مضادات التعرق. الفحص في الأسبوع الأول من الدورة.",
+      "sampleType": "صورة إشعاعية.",
+      "turnaroundTime": "30 دقيقة.",
+      "linkedDiseases": [
+        "dis-breast-cancer"
+      ]
+    }
+  ]
+}

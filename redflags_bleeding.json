@@ -1,0 +1,11 @@
+{
+  "packageId": "redflags-bleeding-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "redFlags",
+  "recordCount": 2,
+  "records": [
+    { "id": "rf-vomiting-blood", "nameAr": "تقيؤ دم أو مادة بلون القهوة", "nameEn": "Vomiting blood", "urgency": "طوارئ قصوى", "description": "قد يشير إلى نزيف في الجهاز الهضمي العلوي." },
+    { "id": "rf-black-stool", "nameAr": "براز أسود مثل القار", "nameEn": "Melena", "urgency": "طوارئ", "description": "علامة على نزيف هضمي علوي." }
+  ]
+}

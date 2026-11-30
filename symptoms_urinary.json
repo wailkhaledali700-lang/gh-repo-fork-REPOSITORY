@@ -1,0 +1,57 @@
+{
+ "packageId": "symptoms-urinary-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "symptoms",
+ "recordCount": 8,
+ "records": [
+  {
+   "id": "sym-dysuria",
+   "nameAr": "عسر التبول (حرقان)",
+   "nameEn": "Dysuria",
+   "category": "أعراض بولية (Urinary)"
+  },
+  {
+   "id": "sym-frequency",
+   "nameAr": "كثرة التبول",
+   "nameEn": "Urinary frequency",
+   "category": "أعراض بولية (Urinary)"
+  },
+  {
+   "id": "sym-hematuria",
+   "nameAr": "دم في البول",
+   "nameEn": "Hematuria",
+   "category": "أعراض بولية (Urinary)"
+  },
+  {
+   "id": "sym-urgency",
+   "nameAr": "الإلحاح البولي",
+   "nameEn": "Urinary urgency",
+   "category": "أعراض بولية (Urinary)"
+  },
+  {
+   "id": "sym-flank-pain",
+   "nameAr": "ألم في الخاصرة",
+   "nameEn": "Flank pain",
+   "category": "أعراض بولية (Urinary)"
+  },
+  {
+   "id": "sym-nocturia",
+   "nameAr": "التبول الليلي المتكرر",
+   "nameEn": "Nocturia",
+   "category": "أعراض بولية (Urinary)"
+  },
+  {
+   "id": "sym-oliguria",
+   "nameAr": "قلة إدرار البول",
+   "nameEn": "Oliguria",
+   "category": "أعراض بولية (Urinary)"
+  },
+  {
+   "id": "sym-incontinence",
+   "nameAr": "سلس البول",
+   "nameEn": "Urinary incontinence",
+   "category": "أعراض بولية (Urinary)"
+  }
+ ]
+}

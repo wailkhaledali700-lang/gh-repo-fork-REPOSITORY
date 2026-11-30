@@ -1,0 +1,169 @@
+{
+  "packageId": "tests-hormones-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 7,
+  "records": [
+    {
+      "id": "test-tsh",
+      "nameAr": "الهرمون المنبه للدرقية (TSH)",
+      "nameEn": "Thyroid-Stimulating Hormone",
+      "abbreviation": "TSH",
+      "category": "hormones",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم الغدة الدرقية. — فحص أولي شائع لتقييم وظيفة الغدة الدرقية",
+      "preparation": "أبلغ عن أدوية الغدة. — أبلغ عن أدوية الغدة والبيوتين؛ لا توقف دواء دون توجيه",
+      "interpretationNote": "يفسر مع FT4 والسياق والحمل",
+      "limitations": "المرض الحاد والبيوتين وبعض الأدوية تؤثر",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-ft4",
+      "nameAr": "الثيروكسين الحر (FT4)",
+      "nameEn": "Free T4",
+      "abbreviation": "FT4",
+      "category": "hormones",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم الغدة الدرقية. — تقييم وظيفة الدرقية مع TSH",
+      "preparation": "لا يحتاج صيام. — أبلغ عن الأدوية والمكملات",
+      "interpretationNote": "يفسر مع TSH ولا يعتمد منفرداً في كل الحالات",
+      "limitations": "البيوتين وبعض الأدوية تؤثر",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-ft3",
+      "nameAr": "ثلاثي يودوثيرونين الحر (FT3)",
+      "nameEn": "Free T3",
+      "abbreviation": "FT3",
+      "category": "hormones",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم الغدة الدرقية. — يساعد في تقييم حالات مختارة من اضطراب الدرقية",
+      "preparation": "لا يحتاج صيام. — أبلغ عن الأدوية والمكملات",
+      "interpretationNote": "ليس اختباراً أولياً لكل اضطرابات الدرقية",
+      "limitations": "المرض الحاد والبيوتين يؤثران",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-cortisol",
+      "nameAr": "الكورتيزول (هرمون الكظر)",
+      "nameEn": "Cortisol",
+      "abbreviation": "Cortisol",
+      "category": "hormones",
+      "specimen": "مصل أو لعاب أو بول حسب البروتوكول",
+      "clinicalPurpose": "تقييم الغدة الكظرية. — تقييم وظائف الغدة الكظرية. — تقييم محور الكظر وفق توقيت وطريقة محددين",
+      "preparation": "سحب صباحي (8 صباحاً). — أخذ العينة صباحاً (8 صباحاً) أو مساءً (4 عصراً). — وقت السحب أساسي؛ اتبع بروتوكول الطبيب",
+      "indications": [
+        "تعب مزمن",
+        "زيادة وزن مركزية",
+        "اسمرار الجلد",
+        "هبوط ضغط"
+      ],
+      "referenceRange": {
+        "Morning": "5-23 mcg/dL",
+        "Evening": "3-15 mcg/dL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-cushing",
+        "dis-addison"
+      ],
+      "interpretationNote": "لا تفسر النتيجة دون معرفة وقت السحب وطريقة الاختبار",
+      "limitations": "التوتر والنوم والستيرويدات تؤثر",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-prolactin",
+      "nameAr": "البرولاكتين",
+      "nameEn": "Prolactin",
+      "abbreviation": "PRL",
+      "category": "hormones",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم اضطرابات البرولاكتين. — تقييم إفراز الحليب ووظائف الغدة النخامية.",
+      "preparation": "راحة قبل السحب. — قد يحدد وقت صباحي وراحة قبل السحب؛ اتبع تعليمات الطبيب — لا يحتاج صياماً. تجنب التوتر.",
+      "interpretationNote": "يفسر مع الأعراض والحمل والأدوية وTSH",
+      "limitations": "التوتر والنوم والأدوية تؤثر",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "indications": [
+        "إفراز حليب",
+        "انقطاع الطمث",
+        "العقم",
+        "ضعف الانتصاب"
+      ],
+      "referenceRange": {
+        "Men": "4-15 ng/mL",
+        "Women": "4-23 ng/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم."
+    },
+    {
+      "id": "test-testosterone",
+      "nameAr": "التستوستيرون",
+      "nameEn": "Testosterone",
+      "abbreviation": "Testo",
+      "category": "hormones",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم الهرمونات الذكورية. — تقييم وظائف الخصية والخصوبة.",
+      "preparation": "سحب صباحي. — أخذ العينة صباحاً (8-10 صباحاً).",
+      "indications": [
+        "ضعف الانتصاب",
+        "فقدان الرغبة",
+        "العقم",
+        "تأخر البلوغ"
+      ],
+      "referenceRange": {
+        "Total_Testosterone": "رجال: 300-1000 ng/dL | نساء: 15-70 ng/dL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم."
+    },
+    {
+      "id": "test-estradiol",
+      "nameAr": "الإستراديول (E2)",
+      "nameEn": "Estradiol",
+      "abbreviation": "E2",
+      "category": "hormones",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم الهرمونات الأنثوية. — تقييم وظائف المبيض.",
+      "preparation": "أخذ العينة حسب مرحلة الدورة.",
+      "indications": [
+        "انقطاع الطمث",
+        "العقم",
+        "تأخر البلوغ",
+        "تكيس المبايض"
+      ],
+      "referenceRange": {
+        "E2": "حسب مرحلة الدورة"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-pcos"
+      ]
+    }
+  ]
+}

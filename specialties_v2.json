@@ -1,0 +1,79 @@
+{
+ "packageId": "specialties-part1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "specialties",
+ "recordCount": 14,
+ "records": [
+  {
+   "id": "spec-cardiology",
+   "nameAr": "أمراض القلب",
+   "nameEn": "Cardiology"
+  },
+  {
+   "id": "spec-pulmonology",
+   "nameAr": "الأمراض الصدرية والتنفسية",
+   "nameEn": "Pulmonology"
+  },
+  {
+   "id": "spec-gastroenterology",
+   "nameAr": "أمراض الجهاز الهضمي والكبد",
+   "nameEn": "Gastroenterology and Hepatology"
+  },
+  {
+   "id": "spec-neurology",
+   "nameAr": "طب الأعصاب",
+   "nameEn": "Neurology"
+  },
+  {
+   "id": "spec-endocrinology",
+   "nameAr": "الغدد الصماء والسكري",
+   "nameEn": "Endocrinology"
+  },
+  {
+   "id": "spec-nephrology",
+   "nameAr": "أمراض الكلى",
+   "nameEn": "Nephrology"
+  },
+  {
+   "id": "spec-hematology-oncology",
+   "nameAr": "الدم والأورام",
+   "nameEn": "Hematology & Oncology"
+  },
+  {
+   "id": "spec-orthopedics",
+   "nameAr": "جراحة العظام",
+   "nameEn": "Orthopedics"
+  },
+  {
+   "id": "spec-dermatology",
+   "nameAr": "الأمراض الجلدية",
+   "nameEn": "Dermatology"
+  },
+  {
+   "id": "spec-ophthalmology",
+   "nameAr": "طب وجراحة العيون",
+   "nameEn": "Ophthalmology"
+  },
+  {
+   "id": "spec-ent",
+   "nameAr": "الأنف والأذن والحنجرة",
+   "nameEn": "ENT"
+  },
+  {
+   "id": "spec-pediatrics",
+   "nameAr": "طب الأطفال",
+   "nameEn": "Pediatrics"
+  },
+  {
+   "id": "spec-psychiatry",
+   "nameAr": "الطب النفسي",
+   "nameEn": "Psychiatry"
+  },
+  {
+   "id": "spec-emergency",
+   "nameAr": "الطوارئ",
+   "nameEn": "Emergency Medicine"
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "packageId": "diseases-heme-part3",
+ "packageVersion": "3.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 17,
+ "records": [
+  {
+   "id": "dis-testicular-cancer",
+   "nameAr": "سرطان الخصية",
+   "nameEn": "Testicular Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ultrasound-scrotum",
+    "test-afp",
+    "test-hcg"
+   ],
+   "drugIds": [
+    "drug-cisplatin",
+    "drug-bleomycin"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان الخصية.",
+   "treatmentSummary": "استئصال، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Renal",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ovarian-cancer",
+   "nameAr": "سرطان المبيض",
+   "nameEn": "Ovarian Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-bloating",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-ultrasound-pelvis",
+    "test-ca125",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-carboplatin",
+    "drug-paclitaxel"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان المبيض.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - OBGYN",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-uterine-cancer",
+   "nameAr": "سرطان الرحم",
+   "nameEn": "Uterine Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-bleeding",
+    "sym-abdominal-pain"
+   ],
+   "testIds": [
+    "test-ultrasound-pelvis",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-carboplatin",
+    "drug-paclitaxel"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان بطانة الرحم.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - OBGYN",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cervical-cancer",
+   "nameAr": "سرطان عنق الرحم",
+   "nameEn": "Cervical Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-bleeding",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-pap-smear",
+    "test-hpv",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-cisplatin"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان عنق الرحم.",
+   "treatmentSummary": "جراحة، إشعاع.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - OBGYN",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vulvar-cancer",
+   "nameAr": "سرطان الفرج",
+   "nameEn": "Vulvar Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-itching",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان الفرج.",
+   "treatmentSummary": "جراحة، إشعاع.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - OBGYN",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vaginal-cancer",
+   "nameAr": "سرطان المهبل",
+   "nameEn": "Vaginal Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-bleeding",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان المهبل.",
+   "treatmentSummary": "جراحة، إشعاع.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - OBGYN",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-endometrial-cancer",
+   "nameAr": "سرطان بطانة الرحم",
+   "nameEn": "Endometrial Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-ultrasound-pelvis",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-carboplatin"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان بطانة الرحم.",
+   "treatmentSummary": "جراحة.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - OBGYN",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neuroendocrine-tumor",
+   "nameAr": "أورام عصبية صممية",
+   "nameEn": "NET",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-diarrhea",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-5-hiaa",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [
+    "drug-octreotide"
+   ],
+   "redFlagIds": [],
+   "definition": "أورام عصبية صممية.",
+   "treatmentSummary": "أوكتريوتيد.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Endocrine",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-carcinoid-lung",
+   "nameAr": "ورم سرطاوي رئوي",
+   "nameEn": "Lung Carcinoid",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-cough",
+    "sym-hemoptysis"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-octreotide"
+   ],
+   "redFlagIds": [
+    "rf-hemoptysis"
+   ],
+   "definition": "ورم سرطاوي في الرئة.",
+   "treatmentSummary": "استئصال.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Respiratory",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-carcinoid-gi",
+   "nameAr": "ورم سرطاوي هضمي",
+   "nameEn": "GI Carcinoid",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-diarrhea"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-5-hiaa"
+   ],
+   "drugIds": [
+    "drug-octreotide"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم سرطاوي هضمي.",
+   "treatmentSummary": "استئصال، أوكتريوتيد.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - GI",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-adrenal-cancer",
+   "nameAr": "سرطان الغدة الكظرية",
+   "nameEn": "Adrenal Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-cortisol"
+   ],
+   "drugIds": [
+    "drug-mitotane"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان الكظر.",
+   "treatmentSummary": "جراحة، ميوتوتان.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Endocrine",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-osteosarcoma",
+   "nameAr": "الورم العظمي الغضروفي",
+   "nameEn": "Osteosarcoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone",
+    "test-mri",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-methotrexate",
+    "drug-doxorubicin"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم عظمي حميد.",
+   "treatmentSummary": "استئصال إن عرضي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - MSK",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ewing",
+   "nameAr": "ورم يوينغ",
+   "nameEn": "Ewing Sarcoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-biopsy",
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-vincristine",
+    "drug-doxorubicin"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم عظمي في الأطفال.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - MSK",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-chondrosarcoma",
+   "nameAr": "الورم الغضروفي",
+   "nameEn": "Chondrosarcoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-xray-bone",
+    "test-mri"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم غضروفي.",
+   "treatmentSummary": "جراحة.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - MSK",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-retinoblastoma",
+   "nameAr": "الورم الشبكي",
+   "nameEn": "Retinoblastoma",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم شبكي في الأطفال.",
+   "treatmentSummary": "كيميائي، إشعاع، جراحة.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Eye",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-wilms",
+   "nameAr": "ورم ويلمز",
+   "nameEn": "Wilms Tumor",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-hematuria"
+   ],
+   "testIds": [
+    "test-ultrasound-kidney",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم كلوي في الأطفال.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Peds",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hepatoblastoma",
+   "nameAr": "ورم الكبد الأرومي",
+   "nameEn": "Hepatoblastoma",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-afp",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [
+    "drug-cisplatin"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم كبدي في الأطفال.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأورام الصلبة",
+   "categoryAr": "الأورام الصلبة",
+   "system": "الأورام الصلبة",
+   "bodySystem": "الأورام الصلبة",
+   "subcategory": "أورام صلبة - Peds",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "oncology",
+   "classificationEmbedded": true
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "packageId": "rules-extra-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "rules",
+  "recordCount": 5,
+  "records": [
+    { "id": "rule-ex-1", "nameAr": "مضادات الالتهاب اللاستيرويدية بعد جراحة القلب", "nameEn": "NSAIDs after CABG", "ruleType": "سلامة", "description": "يمنع استخدامها بسبب خطر فشل الطعم." },
+    { "id": "rule-ex-2", "nameAr": "الميتفورمين قبل صبغة التباين", "nameEn": "Metformin before contrast", "ruleType": "سلامة كلوية", "description": "يجب إيقافه 48 ساعة قبل وبعد الصبغة لتجنب الحماض اللبني." },
+    { "id": "rule-ex-3", "nameAr": "الستيرويدات في العدوى الفطرية", "nameEn": "Steroids in fungal infection", "ruleType": "سلامة", "description": "تجنب الكورتيزون في العدوى الفطرية النشطة." },
+    { "id": "rule-ex-4", "nameAr": "الأسبرين ومتلازمة راي", "nameEn": "Aspirin and Reye's syndrome", "ruleType": "أطفال", "description": "يمنع إعطاء الأسبرين للأطفال أثناء العدوى الفيروسية." },
+    { "id": "rule-ex-5", "nameAr": "الليزينوبريل والحمل", "nameEn": "Lisinopril in pregnancy", "ruleType": "حمل", "description": "مثبطات ACE ممنوعة في الحمل (تسبب تشوهات جنينية)." }
+  ]
+}

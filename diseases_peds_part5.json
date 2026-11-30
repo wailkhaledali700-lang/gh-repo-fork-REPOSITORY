@@ -1,0 +1,842 @@
+{
+  "packageId": "diseases-peds-part5",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 30,
+  "records": [
+    {
+      "id": "dis-peds-nas",
+      "nameAr": "متلازمة الامتناع الوليدي",
+      "nameEn": "Neonatal Abstinence Syndrome",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-tremor",
+        "sym-poor-feeding",
+        "sym-diarrhea",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-urine-toxicology"
+      ],
+      "drugIds": [
+        "drug-morphine"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "أعراض انسحاب عند الوليد بعد تعرضه لمخدرات الأم.",
+      "treatmentSummary": "رعاية داعمة، مورفين عند اللزوم، تغذية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "حديثي الولادة والخدج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-ophthalmia-neonatorum",
+      "nameAr": "التهاب الملتحمة الوليدي",
+      "nameEn": "Ophthalmia Neonatorum",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-eye-discharge",
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-eye-culture"
+      ],
+      "drugIds": [
+        "drug-erythromycin-ointment",
+        "drug-ceftriaxone"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب ملتحمة عند الوليد (سيلاني أو بكتيري أو كلاميديائي).",
+      "treatmentSummary": "مضادات حيوية موضعية أو جهازية حسب السبب.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "حديثي الولادة والخدج",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-duodenal-atresia",
+      "nameAr": "رتق الاثني عشر",
+      "nameEn": "Duodenal Atresia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-vomiting",
+        "sym-bloating"
+      ],
+      "testIds": [
+        "test-xray-abdomen",
+        "test-ultrasound"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-dehydration"
+      ],
+      "definition": "انسداد خلقي في الاثني عشر (يرتبط بمتلازمة داون).",
+      "treatmentSummary": "تصحيح سوائل، جراحة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-jejunoileal-atresia",
+      "nameAr": "رتق الصائم واللفائفي",
+      "nameEn": "Jejunoileal Atresia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-vomiting",
+        "sym-bloating"
+      ],
+      "testIds": [
+        "test-xray-abdomen",
+        "test-ultrasound"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-dehydration"
+      ],
+      "definition": "انسداد خلقي في الأمعاء الدقيقة.",
+      "treatmentSummary": "جراحة تصحيحية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-omphalocele",
+      "nameAr": "القيلة السرية",
+      "nameEn": "Omphalocele",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-abdominal-mass"
+      ],
+      "testIds": [
+        "test-ultrasound",
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "خروج أحشاء البطن مغطاة بالغشاء السلي في السرة.",
+      "treatmentSummary": "حماية الكيس، تصحيح جراحي تدريجي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-gastroschisis",
+      "nameAr": "انشقاق البطن الخلقي",
+      "nameEn": "Gastroschisis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-abdominal-mass"
+      ],
+      "testIds": [
+        "test-ultrasound",
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-dehydration",
+        "rf-sepsis"
+      ],
+      "definition": "خروج أحشاء البطن بلا غشاء عبر شق مجاور للسرة.",
+      "treatmentSummary": "تغطية الأحشاء، سوائل، جراحة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-umbilical-hernia",
+      "nameAr": "الفتق السري — أطفال",
+      "nameEn": "Umbilical Hernia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "بروز أحشاء عبر حلقة السرة.",
+      "treatmentSummary": "مراقبة (غالباً يشفى تلقائياً)، جراحة عند اللزوم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-sacrococcygeal-teratoma",
+      "nameAr": "الورم المسخي العجزي العصعصي",
+      "nameEn": "Sacrococcygeal Teratoma",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-abdominal-mass",
+        "sym-constipation"
+      ],
+      "testIds": [
+        "test-ultrasound",
+        "test-mri-spine",
+        "test-afp"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "ورم خلقي في العجز والعصعص.",
+      "treatmentSummary": "استئصال جراحي، متابعة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الدم والأورام عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-congenital-torticollis",
+      "nameAr": "الصعر العضلي الخلقي",
+      "nameEn": "Congenital Muscular Torticollis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-neck-mass",
+        "sym-limb-deformity"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-ultrasound"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تقلص العضلة القصية الترقوية الحلمية يسبب ميل الرقبة.",
+      "treatmentSummary": "تمارين إطالة، علاج فيزيائي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-brachial-plexus-injury",
+      "nameAr": "إصابة الضفيرة العضدية",
+      "nameEn": "Brachial Plexus Injury",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-muscle-weakness",
+        "sym-limb-deformity"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-mri-spine"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "إصابة أعصاب الضفيرة العضدية حول الولادة (شلل إرب).",
+      "treatmentSummary": "علاج فيزيائي، جراحة أعصاب عند اللزوم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-developmental-delay",
+      "nameAr": "تأخر النمو العام",
+      "nameEn": "Global Developmental Delay",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-delayed-development",
+        "sym-hypotonia"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-mri-brain",
+        "test-thyroid-function"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تأخر في مجالين تنمويين أو أكثر عند <5 سنوات.",
+      "treatmentSummary": "تقييم شامل، تدخل مبكر، دعم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الأعصاب والنمو والتطور",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-enuresis",
+      "nameAr": "التبول اللاإرادي",
+      "nameEn": "Nocturnal Enuresis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-enuresis"
+      ],
+      "testIds": [
+        "test-urinalysis",
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-desmopressin"
+      ],
+      "redFlagIds": [],
+      "definition": "تبول لاإرادي ليلي عند طفل >5 سنوات.",
+      "treatmentSummary": "تدريب المثانة، ديزموبريسين، إنذار.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-encopresis",
+      "nameAr": "التغوط اللاإرادي",
+      "nameEn": "Encopresis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-encopresis",
+        "sym-constipation"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-polyethylene-glycol"
+      ],
+      "redFlagIds": [],
+      "definition": "تغوط لاإرادي بعد سن 4 سنوات غالباً مع إمساك.",
+      "treatmentSummary": "تفريغ الأمعاء، ملينات، تدريب.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "القلب والكلى والمسالك عند الأطفال",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-breath-holding-spells",
+      "nameAr": "نوبات حبس النفس",
+      "nameEn": "Breath-Holding Spells",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-cyanosis-sym",
+        "sym-lethargy"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "توقف تنفس انفعالي عند الأطفال مع زراق.",
+      "treatmentSummary": "طمأنة الأسرة، حميدة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الأعصاب والنمو والتطور",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-lead-poisoning",
+      "nameAr": "التسمم بالرصاص",
+      "nameEn": "Lead Poisoning",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-fatigue",
+        "sym-confusion",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-blood-lead-level",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-succimer"
+      ],
+      "redFlagIds": [
+        "rf-seizure",
+        "rf-increased-icp"
+      ],
+      "definition": "تراكم الرصاص في الجسم مسبباً أعراضاً عصبية وهضمية.",
+      "treatmentSummary": "إزالة التعرض، استخلاب عند المستويات العالية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الغدد والتمثيل والتغذية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-vitamin-b12-deficiency",
+      "nameAr": "نقص فيتامين B12",
+      "nameEn": "Vitamin B12 Deficiency",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-pallor",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-vitamin-b12"
+      ],
+      "drugIds": [
+        "drug-vitamin-b12"
+      ],
+      "redFlagIds": [],
+      "definition": "نقص فيتامين B12 يسبب فقر دم ضخم الكريات واعتلال عصبي.",
+      "treatmentSummary": "فيتامين B12 عضلي أو فموي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الغدد والتمثيل والتغذية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-scurvy",
+      "nameAr": "الأسقربوط — أطفال",
+      "nameEn": "Scurvy",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-bone-pain",
+        "sym-bleeding",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-vitamin-c",
+        "test-xray-skeletal"
+      ],
+      "drugIds": [
+        "drug-vitamin-c"
+      ],
+      "redFlagIds": [
+        "rf-bleeding-severe"
+      ],
+      "definition": "نقص فيتامين C.",
+      "treatmentSummary": "فيتامين C، تصحيح غذائي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الغدد والتمثيل والتغذية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-zinc-deficiency",
+      "nameAr": "نقص الزنك — أطفال",
+      "nameEn": "Zinc Deficiency",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-rash",
+        "sym-diarrhea",
+        "sym-poor-feeding"
+      ],
+      "testIds": [
+        "test-zinc"
+      ],
+      "drugIds": [
+        "drug-zinc-supplement"
+      ],
+      "redFlagIds": [],
+      "definition": "نقص الزنك يسبب طفحاً حول الفم وإسهالاً وفشل نمو.",
+      "treatmentSummary": "مكملات زنك.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الغدد والتمثيل والتغذية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-childhood-obesity",
+      "nameAr": "سمنة الأطفال",
+      "nameEn": "Childhood Obesity",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-weight-gain",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-glucose",
+        "test-thyroid-function",
+        "test-lipid"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "زيادة شحوم الجسم عند الطفل بمؤشر كتلة جسم مرتفع.",
+      "treatmentSummary": "تعديل غذائي، نشاط بدني، متابعة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الغدد والتمثيل والتغذية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-familial-hypercholesterolemia",
+      "nameAr": "فرط كوليسترول الدم العائلي",
+      "nameEn": "Familial Hypercholesterolemia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-xanthoma"
+      ],
+      "testIds": [
+        "test-lipid",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-atorvastatin"
+      ],
+      "redFlagIds": [],
+      "definition": "ارتفاع وراثي شديد في الكوليسترول LDL.",
+      "treatmentSummary": "حمية، ستاتين، متابعة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الغدد والتمثيل والتغذية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-pku",
+      "nameAr": "بيلة الفينيل كيتون — أطفال",
+      "nameEn": "Phenylketonuria",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-delayed-development",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-newborn-screening",
+        "test-phenylalanine"
+      ],
+      "drugIds": [
+        "drug-sapropterin"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل وراثي في استقلاب الفينيل ألانين.",
+      "treatmentSummary": "حمية مقيدة، سابروبتيرين في حالات.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-galactosemia",
+      "nameAr": "الغالاكتوزيميا",
+      "nameEn": "Galactosemia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-jaundice",
+        "sym-vomiting",
+        "sym-lethargy"
+      ],
+      "testIds": [
+        "test-newborn-screening",
+        "test-galactose"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "خلل في استقلاب الغالاكتوز.",
+      "treatmentSummary": "حمية خالية من الغالاكتوز مدى الحياة.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-msud",
+      "nameAr": "بيلة شراب القيقب",
+      "nameEn": "Maple Syrup Urine Disease",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-lethargy",
+        "sym-vomiting",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-newborn-screening",
+        "test-amino-acids"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "خلل في استقلاب الأحماض الأمينية المتشعبة.",
+      "treatmentSummary": "حمية خاصة، دعم حاد.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-gaucher",
+      "nameAr": "داء غوشيه — أطفال",
+      "nameEn": "Gaucher Disease",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-splenomegaly",
+        "sym-fatigue",
+        "sym-bleeding"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-imiglucerase"
+      ],
+      "redFlagIds": [
+        "rf-bleeding-severe"
+      ],
+      "definition": "مرض تخزيني ليزوزومي بسبب نقص إنزيم غلوكوسيريبروزيداز.",
+      "treatmentSummary": "علاج إنزيمي بديل.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-hurler",
+      "nameAr": "متلازمة هيرلر (MPS I)",
+      "nameEn": "Hurler Syndrome",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-delayed-development",
+        "sym-macrocephaly"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-urine-gags"
+      ],
+      "drugIds": [
+        "drug-laronidase"
+      ],
+      "redFlagIds": [],
+      "definition": "داء تخزيني مخاطي متعدد السكريات.",
+      "treatmentSummary": "إنزيم بديل، زرع نخاع.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-marfan",
+      "nameAr": "متلازمة مارفان — أطفال",
+      "nameEn": "Marfan Syndrome",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-tall-stature",
+        "sym-murmur",
+        "sym-joint-pain"
+      ],
+      "testIds": [
+        "test-echo",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-propranolol"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل وراثي في النسيج الضام مع تمزق محتمل للأبهر.",
+      "treatmentSummary": "حاصرات بيتا، مراقبة قلبية.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-achondroplasia",
+      "nameAr": "الودانة — أطفال",
+      "nameEn": "Achondroplasia",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-short-stature",
+        "sym-limb-deformity"
+      ],
+      "testIds": [
+        "test-xray-skeletal",
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "خلل في تعظم الغضروف يسبب قزامة.",
+      "treatmentSummary": "متابعة، تدخلات جراحية عند اللزوم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-osteogenesis-imperfecta",
+      "nameAr": "تكون العظم الناقص",
+      "nameEn": "Osteogenesis Imperfecta",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-bone-deformity",
+        "sym-bone-pain"
+      ],
+      "testIds": [
+        "test-xray-skeletal",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-pamidronate"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل وراثي في الكولاجين يسبب هشاشة عظام.",
+      "treatmentSummary": "بيسفوسفونات، علاج فيزيائي.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "الوراثة والمتلازمات الخلقية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-legg-calve-perthes",
+      "nameAr": "داء ليغ-كالفي-برتس",
+      "nameEn": "Legg-Calve-Perthes Disease",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-hip-pain",
+        "sym-limb-deformity"
+      ],
+      "testIds": [
+        "test-xray-skeletal",
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-ibuprofen"
+      ],
+      "redFlagIds": [],
+      "definition": "تنخر تناقضي عابر لرأس الفخذ عند الأطفال.",
+      "treatmentSummary": "راحة، مثبتات، جراحة عند اللزوم.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العظام والمفاصل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peds-scfe",
+      "nameAr": "انزلاق مشاشة رأس الفخذ",
+      "nameEn": "Slipped Capital Femoral Epiphysis",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-hip-pain",
+        "sym-limb-deformity"
+      ],
+      "testIds": [
+        "test-xray-skeletal",
+        "test-mri-spine"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "انزلاق مشاشة الفخذ عند المراهقين.",
+      "treatmentSummary": "تثبيت جراحي عاجل.",
+      "category": "طب الأطفال",
+      "categoryAr": "طب الأطفال",
+      "system": "طب الأطفال",
+      "bodySystem": "طب الأطفال",
+      "subcategory": "العظام والمفاصل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "peds",
+      "classificationEmbedded": true
+    }
+  ]
+}

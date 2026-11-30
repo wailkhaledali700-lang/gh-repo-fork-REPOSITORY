@@ -1,0 +1,801 @@
+{
+  "packageId": "diseases-neuro-part11",
+  "packageVersion": "11.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 27,
+  "records": [
+    {
+      "id": "dis-claudication-neurogenic",
+      "nameAr": "العرج العصبي",
+      "nameEn": "Neurogenic Claudication",
+      "specialtyId": "spec-orthopedics",
+      "symptomIds": [
+        "sym-back-pain",
+        "sym-weakness",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "ألم الساق بسبب ضغط عصبي في العمود الفقري.",
+      "treatmentSummary": "علاج طبيعي، جراحة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-spinal-claudication",
+      "nameAr": "العرج الشوكي",
+      "nameEn": "Spinal Claudication",
+      "specialtyId": "spec-orthopedics",
+      "symptomIds": [
+        "sym-back-pain",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "ألم مع المشي بسبب تضيق القناة.",
+      "treatmentSummary": "جراحة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cervical-disc",
+      "nameAr": "انزلاق غضروف عنقي",
+      "nameEn": "Cervical Disc Herniation",
+      "specialtyId": "spec-orthopedics",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-weakness",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-ibuprofen",
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "انزلاق غضروف في الرقبة.",
+      "treatmentSummary": "إعادة تأهيل، جراحة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-lumbar-disc",
+      "nameAr": "انزلاق غضروف قطني",
+      "nameEn": "Lumbar Disc Herniation",
+      "specialtyId": "spec-orthopedics",
+      "symptomIds": [
+        "sym-back-pain",
+        "sym-numbness",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-ibuprofen",
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [
+        "rf-incontinence"
+      ],
+      "definition": "انزلاق غضروف في أسفل الظهر.",
+      "treatmentSummary": "إعادة تأهيل، جراحة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-facet-joint",
+      "nameAr": "متلازمة المفصل الوجيهي",
+      "nameEn": "Facet Joint Syndrome",
+      "specialtyId": "spec-orthopedics",
+      "symptomIds": [
+        "sym-back-pain"
+      ],
+      "testIds": [
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-ibuprofen"
+      ],
+      "redFlagIds": [],
+      "definition": "ألم في المفصل الوجيهي.",
+      "treatmentSummary": "حقن، إعادة تأهيل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-si-joint",
+      "nameAr": "التهاب المفصل العجزي الحرقفي",
+      "nameEn": "Sacroiliitis",
+      "specialtyId": "spec-rheumatology",
+      "symptomIds": [
+        "sym-back-pain"
+      ],
+      "testIds": [
+        "test-mri-spine",
+        "test-hla-b27"
+      ],
+      "drugIds": [
+        "drug-ibuprofen"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب في المفصل العجزي الحرقفي.",
+      "treatmentSummary": "NSAIDs.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-piriformis",
+      "nameAr": "متلازمة الكمثرية",
+      "nameEn": "Piriformis Syndrome",
+      "specialtyId": "spec-orthopedics",
+      "symptomIds": [
+        "sym-back-pain",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-ibuprofen"
+      ],
+      "redFlagIds": [],
+      "definition": "ضغط العصب الوركي بالعضلة الكمثرية.",
+      "treatmentSummary": "إعادة تأهيل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-glossopharyngeal",
+      "nameAr": "التهاب العصب البلعومي",
+      "nameEn": "Glossopharyngeal Neuralgia",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-sore-throat",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-carbamazepine-mood"
+      ],
+      "redFlagIds": [],
+      "definition": "ألم شديد في البلعوم.",
+      "treatmentSummary": "كاربامازيبين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصداع والألم العصبي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-postherpetic-optic",
+      "nameAr": "التهاب العصب البصري الهربسي",
+      "nameEn": "Postherpetic Optic Neuritis",
+      "specialtyId": "spec-ophthalmology",
+      "symptomIds": [
+        "sym-visual-disturbance",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-ophthalmology"
+      ],
+      "drugIds": [
+        "drug-acyclovir",
+        "drug-methylprednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب العصب البصري بعد الهربس.",
+      "treatmentSummary": "أسيكلوفير، كورتيزون.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصداع والألم العصبي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-toxic-neuropathy",
+      "nameAr": "الاعتلال العصبي السمي",
+      "nameEn": "Toxic Neuropathy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-emg",
+        "test-toxicology"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تلف عصبي بسبب سموم.",
+      "treatmentSummary": "إيقاف التعرض.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-heavy-metal",
+      "nameAr": "التسمم بالمعادن الثقيلة",
+      "nameEn": "Heavy Metal Toxicity",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-heavy-metals"
+      ],
+      "drugIds": [
+        "drug-deferoxamine"
+      ],
+      "redFlagIds": [],
+      "definition": "تسمم بالرصاص أو الزئبق.",
+      "treatmentSummary": "عوامل خالبة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-lead-neuropathy",
+      "nameAr": "الاعتلال العصبي بالرصاص",
+      "nameEn": "Lead Neuropathy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-blood-lead-level"
+      ],
+      "drugIds": [
+        "drug-deferoxamine"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف عصبي بسبب الرصاص.",
+      "treatmentSummary": "خالب.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-toluene",
+      "nameAr": "التسمم بالتولوين",
+      "nameEn": "Toluene Toxicity",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-toxicology"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "تسمم بالتولوين (استنشاق مواد).",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التسممات والعدوى العصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-carbon-monoxide",
+      "nameAr": "التسمم بأول أكسيد الكربون",
+      "nameEn": "CO Poisoning",
+      "specialtyId": "spec-emergency-medicine",
+      "symptomIds": [
+        "sym-headache",
+        "sym-confusion",
+        "sym-syncope"
+      ],
+      "testIds": [
+        "test-carboxyhemoglobin",
+        "test-abg"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-fainting"
+      ],
+      "definition": "تسمم بأول أكسيد الكربون.",
+      "treatmentSummary": "أكسجين 100%، ضغط عالي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التسممات والعدوى العصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cyanide",
+      "nameAr": "التسمم بالسيانيد",
+      "nameEn": "Cyanide Toxicity",
+      "specialtyId": "spec-emergency-medicine",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-syncope",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-lactate",
+        "test-abg"
+      ],
+      "drugIds": [
+        "drug-hydroxocobalamin"
+      ],
+      "redFlagIds": [
+        "rf-fainting"
+      ],
+      "definition": "تسمم بالسيانيد.",
+      "treatmentSummary": "هيدروكسوكوبالامين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التسممات والعدوى العصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-organophosphate",
+      "nameAr": "التسمم بالفوسفات العضوية",
+      "nameEn": "Organophosphate Toxicity",
+      "specialtyId": "spec-emergency-medicine",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-seizure",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-cholinesterase"
+      ],
+      "drugIds": [
+        "drug-atropine",
+        "drug-pralidoxime"
+      ],
+      "redFlagIds": [
+        "rf-seizure",
+        "rf-dyspnea-severe"
+      ],
+      "definition": "تسمم بالفوسفات العضوية.",
+      "treatmentSummary": "أتروبين، براليدوكسيم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التسممات والعدوى العصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-botulism",
+      "nameAr": "التسمم الوشيقي",
+      "nameEn": "Botulism",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-dysphagia",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-stool-culture",
+        "test-serology"
+      ],
+      "drugIds": [
+        "drug-diphtheria-antitoxin"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "تسمم بسم البوتولينوم.",
+      "treatmentSummary": "مضاد السم، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التسممات والعدوى العصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tetanus-neuro",
+      "nameAr": "الكزاز العصبي",
+      "nameEn": "Tetanus",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-myalgia"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-metronidazole",
+        "drug-diazepam"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "تسمم بسم الكزاز.",
+      "treatmentSummary": "ميترونيدازول، ديازيبام، TIG.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التسممات والعدوى العصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-rabies",
+      "nameAr": "داء الكلب",
+      "nameEn": "Rabies",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-seizure",
+        "sym-dysphagia"
+      ],
+      "testIds": [
+        "test-saliva-pcr"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "عدوى قاتلة بعد عضة حيوان.",
+      "treatmentSummary": "لقاح + غلوبيولين، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التسممات والعدوى العصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-herpes-encephalitis",
+      "nameAr": "التهاب الدماغ الهربسي",
+      "nameEn": "Herpes Encephalitis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-confusion",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-lumbar-puncture",
+        "test-pcr"
+      ],
+      "drugIds": [
+        "drug-acyclovir"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "التهاب دماغي فيروسي.",
+      "treatmentSummary": "أسيكلوفير وريدي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-enterovirus",
+      "nameAr": "التهاب السحايا الفيروسي",
+      "nameEn": "Viral Meningitis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-headache",
+        "sym-fever",
+        "sym-nausea"
+      ],
+      "testIds": [
+        "test-lumbar-puncture",
+        "test-pcr"
+      ],
+      "drugIds": [
+        "drug-acyclovir"
+      ],
+      "redFlagIds": [
+        "rf-meningitis"
+      ],
+      "definition": "التهاب سحايا فيروسي.",
+      "treatmentSummary": "دعم، أسيكلوفير عند الحاجة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tb-meningitis",
+      "nameAr": "التهاب السحايا السلي",
+      "nameEn": "TB Meningitis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-headache",
+        "sym-fever",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-lumbar-puncture",
+        "test-afb"
+      ],
+      "drugIds": [
+        "drug-rifampicin-rifampin",
+        "drug-isoniazid",
+        "drug-pyrazinamide",
+        "drug-ethambutol",
+        "drug-dexamethasone"
+      ],
+      "redFlagIds": [
+        "rf-meningitis"
+      ],
+      "definition": "التهاب سحايا سلي.",
+      "treatmentSummary": "RIPE + كورتيزون.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cryptococcal",
+      "nameAr": "التهاب السحايا بالمستخفيات",
+      "nameEn": "Cryptococcal Meningitis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-headache",
+        "sym-fever",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-lumbar-puncture",
+        "test-crypto-antigen"
+      ],
+      "drugIds": [
+        "drug-amphotericin",
+        "drug-fluconazole"
+      ],
+      "redFlagIds": [
+        "rf-meningitis"
+      ],
+      "definition": "التهاب سحايا فطري في HIV/AIDS.",
+      "treatmentSummary": "أمفوتريسين، فلوكونازول.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cmv-encephalitis",
+      "nameAr": "التهاب الدماغ بالفيروس المضخم للخلايا",
+      "nameEn": "CMV Encephalitis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-seizure",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-pcr",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-ganciclovir"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "التهاب دماغي بالفيروس المضخم للخلايا.",
+      "treatmentSummary": "غانسيكلوفير.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-neurobrucellosis",
+      "nameAr": "البروسيلا العصبية",
+      "nameEn": "Neurobrucellosis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-headache",
+        "sym-fever",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-serology",
+        "test-lumbar-puncture"
+      ],
+      "drugIds": [
+        "drug-doxycycline",
+        "drug-rifampicin-rifampin"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى بروسيلا في الجهاز العصبي.",
+      "treatmentSummary": "دوكسيسيكلين، ريفامبيسين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-anthrax-neuro",
+      "nameAr": "الجمرة العصبية",
+      "nameEn": "Neuroanthrax",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-headache",
+        "sym-fever",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-culture",
+        "test-pcr"
+      ],
+      "drugIds": [
+        "drug-ciprofloxacin"
+      ],
+      "redFlagIds": [
+        "rf-meningitis"
+      ],
+      "definition": "تسمم الجمرة الخبيثة العصبي.",
+      "treatmentSummary": "سيبروفلوكساسين، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التهابات ومناعة الأعصاب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tetanus-generalized",
+      "nameAr": "الكزاز المعمم",
+      "nameEn": "Generalized Tetanus",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-myalgia"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-metronidazole",
+        "drug-diazepam",
+        "drug-tetanus-ig"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "شكل معمم من الكزاز.",
+      "treatmentSummary": "ميترونيدازول، ديازيبام، TIG.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "التسممات والعدوى العصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    }
+  ]
+}

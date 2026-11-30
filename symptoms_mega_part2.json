@@ -1,0 +1,177 @@
+{
+  "packageId": "symptoms-mega-part2",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "symptoms",
+  "recordCount": 28,
+  "records": [
+    {
+      "id": "sym-hemiparesis",
+      "nameAr": "ضعف في أحد جانبي الجسم",
+      "nameEn": "Hemiparesis",
+      "category": "أعراض عصبية (Neurological)"
+    },
+    {
+      "id": "sym-dysarthria",
+      "nameAr": "صعوبة في النطق (تداخل الكلام)",
+      "nameEn": "Dysarthria",
+      "category": "أعراض عصبية (Neurological)"
+    },
+    {
+      "id": "sym-ataxia",
+      "nameAr": "ترنح (فقدان التوازن)",
+      "nameEn": "Ataxia",
+      "category": "أعراض عصبية (Neurological)"
+    },
+    {
+      "id": "sym-neuropathy",
+      "nameAr": "تنميل أو وخز في الأطراف",
+      "nameEn": "Peripheral Neuropathy",
+      "category": "أعراض عصبية (Neurological)"
+    },
+    {
+      "id": "sym-muscle-weakness",
+      "nameAr": "ضعف العضلات",
+      "nameEn": "Muscle Weakness",
+      "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+    },
+    {
+      "id": "sym-muscle-spasm",
+      "nameAr": "تشنج عضلي",
+      "nameEn": "Muscle Spasm",
+      "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+    },
+    {
+      "id": "sym-joint-swelling",
+      "nameAr": "تورم المفاصل",
+      "nameEn": "Joint Swelling",
+      "category": "أعراض عظمية وعضلية (Musculoskeletal)"
+    },
+    {
+      "id": "sym-pallor",
+      "nameAr": "شحوب",
+      "nameEn": "Pallor",
+      "category": "أعراض جلدية / دم (Dermatological / Heme)"
+    },
+    {
+      "id": "sym-bruising",
+      "nameAr": "كدمات (سهولة حدوث كدمات)",
+      "nameEn": "Easy Bruising",
+      "category": "أعراض جلدية / دم (Dermatological / Heme)"
+    },
+    {
+      "id": "sym-ear-pain",
+      "nameAr": "ألم الأذن",
+      "nameEn": "Ear Pain",
+      "category": "أنف وأذن (ENT)"
+    },
+    {
+      "id": "sym-hearing-loss",
+      "nameAr": "فقدان السمع",
+      "nameEn": "Hearing Loss",
+      "category": "أنف وأذن (ENT)"
+    },
+    {
+      "id": "sym-tinnitus",
+      "nameAr": "طنين الأذن",
+      "nameEn": "Tinnitus",
+      "category": "أنف وأذن (ENT)"
+    },
+    {
+      "id": "sym-vertigo",
+      "nameAr": "دوار (شعور بالدوران)",
+      "nameEn": "Vertigo",
+      "category": "أنف وأذن (ENT)"
+    },
+    {
+      "id": "sym-epistaxis",
+      "nameAr": "رعاف (نزيف الأنف)",
+      "nameEn": "Epistaxis",
+      "category": "أنف وأذن (ENT)"
+    },
+    {
+      "id": "sym-bleeding",
+      "nameAr": "نزيف",
+      "nameEn": "Bleeding",
+      "category": "أعراض نزفية (Hematological)"
+    },
+    {
+      "id": "sym-splenomegaly",
+      "nameAr": "تضخم الطحال",
+      "nameEn": "Splenomegaly",
+      "category": "أعراض نزفية (Hematological)"
+    },
+    {
+      "id": "sym-lymphadenopathy",
+      "nameAr": "تضخم الغدد الليمفاوية",
+      "nameEn": "Lymphadenopathy",
+      "category": "أعراض نزفية (Hematological)"
+    },
+    {
+      "id": "sym-petechiae",
+      "nameAr": "نمشات جلدية (نقاط نزفية)",
+      "nameEn": "Petechiae",
+      "category": "أعراض نزفية (Hematological)"
+    },
+    {
+      "id": "sym-polydipsia",
+      "nameAr": "عطش شديد",
+      "nameEn": "Polydipsia",
+      "category": "أعراض غدية (Endocrine)"
+    },
+    {
+      "id": "sym-heat-intolerance",
+      "nameAr": "عدم تحمل الحرارة",
+      "nameEn": "Heat Intolerance",
+      "category": "أعراض غدية (Endocrine)"
+    },
+    {
+      "id": "sym-cold-intolerance",
+      "nameAr": "عدم تحمل البرودة",
+      "nameEn": "Cold Intolerance",
+      "category": "أعراض غدية (Endocrine)"
+    },
+    {
+      "id": "sym-puberty-early",
+      "nameAr": "علامات بلوغ مبكر",
+      "nameEn": "Precocious Puberty",
+      "category": "أعراض غدية (Endocrine)"
+    },
+    {
+      "id": "sym-depressed-mood",
+      "nameAr": "مزاج مكتئب / حزن مستمر",
+      "nameEn": "Depressed Mood",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-anxiety",
+      "nameAr": "قلق / توتر شديد",
+      "nameEn": "Anxiety",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-insomnia",
+      "nameAr": "أرق (صعوبة النوم)",
+      "nameEn": "Insomnia",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-hallucination",
+      "nameAr": "هلوسة (سمعية أو بصرية)",
+      "nameEn": "Hallucinations",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-delusion",
+      "nameAr": "وهم / ضلالات",
+      "nameEn": "Delusions",
+      "category": "أعراض نفسية (Psychiatric)"
+    },
+    {
+      "id": "sym-suicidal-ideation",
+      "nameAr": "أفكار انتحارية",
+      "nameEn": "Suicidal Ideation",
+      "category": "أعراض نفسية (Psychiatric)"
+    }
+  ]
+}

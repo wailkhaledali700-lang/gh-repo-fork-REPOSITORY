@@ -1,0 +1,783 @@
+{
+ "packageId": "diseases-neuro-part12",
+ "packageVersion": "12.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 28,
+ "records": [
+  {
+   "id": "dis-neuropathy-chemotherapy-taxane",
+   "nameAr": "الاعتلال العصبي بالتاكسان",
+   "nameEn": "Taxane Neuropathy",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-emg"
+   ],
+   "drugIds": [
+    "drug-duloxetine"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف عصبي بسبب أدوية كيميائية (تاكسان).",
+   "treatmentSummary": "دولوكسيتين، تعديل العلاج.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neuropathy-platinum",
+   "nameAr": "الاعتلال العصبي بالبلاتين",
+   "nameEn": "Platinum Neuropathy",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-emg"
+   ],
+   "drugIds": [
+    "drug-pregabalin"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف عصبي بسبب البللاتين.",
+   "treatmentSummary": "بريجابالين، تعديل العلاج.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neuropathy-myeloma",
+   "nameAr": "الاعتلال العصبي بالورم النقوي",
+   "nameEn": "Myeloma Neuropathy",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-emg",
+    "test-electrophoresis"
+   ],
+   "drugIds": [
+    "drug-pregabalin"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف عصبي في الورم النقوي المتعدد.",
+   "treatmentSummary": "علاج الورم، بريجابالين.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neuropathy-mgn",
+   "nameAr": "الاعتلال العصبي مع MGUS",
+   "nameEn": "MGUS Neuropathy",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-electrophoresis"
+   ],
+   "drugIds": [
+    "drug-pregabalin"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف عصبي مع MGUS.",
+   "treatmentSummary": "مراقبة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-multifocal-motor",
+   "nameAr": "الاعتلال الحركي متعدد البؤر",
+   "nameEn": "MMN",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-numbness"
+   ],
+   "testIds": [
+    "test-emg",
+    "test-gm1-antibodies"
+   ],
+   "drugIds": [
+    "drug-ivig"
+   ],
+   "redFlagIds": [],
+   "definition": "اعتلال حركي مناعي متعدد البؤر.",
+   "treatmentSummary": "IVIG.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lewis-sumner",
+   "nameAr": "متلازمة لويس-سومر",
+   "nameEn": "Lewis-Sumner Syndrome",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-numbness"
+   ],
+   "testIds": [
+    "test-emg",
+    "test-lumbar-puncture"
+   ],
+   "drugIds": [
+    "drug-ivig"
+   ],
+   "redFlagIds": [],
+   "definition": "اعتلال عصبي مناعي متعدد البؤر.",
+   "treatmentSummary": "IVIG.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sensory-neuropathy",
+   "nameAr": "الاعتلال العصبي الحسي",
+   "nameEn": "Sensory Neuropathy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-emg",
+    "test-glucose",
+    "test-vitamin-b12"
+   ],
+   "drugIds": [
+    "drug-pregabalin"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف عصبي حسي.",
+   "treatmentSummary": "علاج السبب، بريجابالين.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-autonomic-neuropathy",
+   "nameAr": "الاعتلال العصبي اللاإرادي",
+   "nameEn": "Autonomic Neuropathy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-syncope",
+    "sym-diarrhea"
+   ],
+   "testIds": [
+    "test-tilt-table",
+    "test-autonomic"
+   ],
+   "drugIds": [
+    "drug-fludrocortisone"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف الجهاز العصبي اللاإرادي.",
+   "treatmentSummary": "فلودروكورتيزون، دعم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-diabetic-autonomic",
+   "nameAr": "الاعتلال اللاإرادي السكري",
+   "nameEn": "Diabetic Autonomic Neuropathy",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-diarrhea"
+   ],
+   "testIds": [
+    "test-autonomic",
+    "test-hba1c"
+   ],
+   "drugIds": [
+    "drug-fludrocortisone"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف الجهاز اللاإرادي بالسكري.",
+   "treatmentSummary": "ضبط السكر.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-amyloid-autonomic",
+   "nameAr": "الاعتلال اللاإرادي النشواني",
+   "nameEn": "Amyloid Autonomic",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-electrophoresis"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تلف لاإرادي بسبب الأميلويد.",
+   "treatmentSummary": "علاج الأميلويد.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-guillain-autonomic",
+   "nameAr": "الاعتلال اللاإرادي بغيلان-باريه",
+   "nameEn": "GBS Autonomic",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-syncope"
+   ],
+   "testIds": [
+    "test-lumbar-puncture",
+    "test-autonomic"
+   ],
+   "drugIds": [
+    "drug-ivig"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف لاإرادي في غيلان-باريه.",
+   "treatmentSummary": "IVIG، دعم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "اضطرابات اللاإرادي والإغماء",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-paraneoplastic-sensory",
+   "nameAr": "الاعتلال العصبي الحسي المجاور للورم",
+   "nameEn": "Paraneoplastic Sensory Neuropathy",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-onconeural-antibodies"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف حسي مناعي بسبب ورم.",
+   "treatmentSummary": "كورتيزون، علاج الورم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lambert-eaton-cancer",
+   "nameAr": "لامبرت إيتون الورمي",
+   "nameEn": "Paraneoplastic LEMS",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-vgcc",
+    "test-ct-chest"
+   ],
+   "drugIds": [
+    "drug-pyridostigmine"
+   ],
+   "redFlagIds": [],
+   "definition": "متلازمة لامبرت-إيتون مع سرطان.",
+   "treatmentSummary": "علاج الورم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-myasthenia-thymoma",
+   "nameAr": "الوهن العضلي مع ورم التوتة",
+   "nameEn": "Myasthenia with Thymoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-achr-antibodies"
+   ],
+   "drugIds": [
+    "drug-pyridostigmine",
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "وهن عضلي مع ورم توتة.",
+   "treatmentSummary": "استئصال التوتة، كورتيزون.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thymoma",
+   "nameAr": "ورم التوتة",
+   "nameEn": "Thymoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم في الغدة التوتية.",
+   "treatmentSummary": "استئصال جراحي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thymic-carcinoma",
+   "nameAr": "سرطان التوتة",
+   "nameEn": "Thymic Carcinoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-chest-pain"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان في الغدة التوتية.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mg-ocular",
+   "nameAr": "الوهن العضلي العيني",
+   "nameEn": "Ocular MG",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-achr-antibodies",
+    "test-emg"
+   ],
+   "drugIds": [
+    "drug-pyridostigmine"
+   ],
+   "redFlagIds": [],
+   "definition": "وهن عضلي يقتصر على العين.",
+   "treatmentSummary": "بيريدوستيجمين.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mg-bulbar",
+   "nameAr": "الوهن العضلي البصلي",
+   "nameEn": "Bulbar MG",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-dysphagia",
+    "sym-speech-difficulty"
+   ],
+   "testIds": [
+    "test-achr-antibodies"
+   ],
+   "drugIds": [
+    "drug-pyridostigmine"
+   ],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "وهن عضلي بصلي.",
+   "treatmentSummary": "بيريدوستيجمين، IVIG.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mg-generalized",
+   "nameAr": "الوهن العضلي المعمم",
+   "nameEn": "Generalized MG",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-dyspnea",
+    "sym-dysphagia"
+   ],
+   "testIds": [
+    "test-achr-antibodies",
+    "test-ct-chest"
+   ],
+   "drugIds": [
+    "drug-pyridostigmine",
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "وهن عضلي معمم.",
+   "treatmentSummary": "بيريدوستيجمين، كورتيزون.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-muscle-cramp",
+   "nameAr": "تشنجات العضلات",
+   "nameEn": "Muscle Cramps",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-myalgia",
+    "sym-tremor"
+   ],
+   "testIds": [
+    "test-emg",
+    "test-electrolytes"
+   ],
+   "drugIds": [
+    "drug-quinine"
+   ],
+   "redFlagIds": [],
+   "definition": "تشنجات عضلية متكررة.",
+   "treatmentSummary": "كوينين، مغنيسيوم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الصرع ومتلازمات الصرع",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fasciculation",
+   "nameAr": "ارتجاف العضلات",
+   "nameEn": "Fasciculations",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-tremor",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-emg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ارتجاف عضلي حميد عادة.",
+   "treatmentSummary": "دعم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-benign-cramp",
+   "nameAr": "متلازمة التشنج الحميد",
+   "nameEn": "Benign Fasciculation Syndrome",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-tremor",
+    "sym-myalgia"
+   ],
+   "testIds": [
+    "test-emg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ارتجاف عضلي حميد.",
+   "treatmentSummary": "طمأنة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypokalemic-periodic",
+   "nameAr": "الشلل الدوري بنقص البوتاسيوم",
+   "nameEn": "Hypokalemic Periodic Paralysis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-k",
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-acetazolamide",
+    "drug-potassium-chloride"
+   ],
+   "redFlagIds": [],
+   "definition": "نوبات ضعف بسبب نقص البوتاسيوم.",
+   "treatmentSummary": "بوتاسيوم، أسيتازولاميد.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hyperkalemic-periodic",
+   "nameAr": "الشلل الدوري بفرط البوتاسيوم",
+   "nameEn": "Hyperkalemic Periodic Paralysis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-k",
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-acetazolamide"
+   ],
+   "redFlagIds": [],
+   "definition": "نوبات ضعف بسبب فرط البوتاسيوم.",
+   "treatmentSummary": "أسيتازولاميد.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-andersen-tawil",
+   "nameAr": "متلازمة أندرسن-تاويل",
+   "nameEn": "Andersen-Tawil Syndrome",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-palpitations"
+   ],
+   "testIds": [
+    "test-genetic",
+    "test-ecg"
+   ],
+   "drugIds": [
+    "drug-acetazolamide"
+   ],
+   "redFlagIds": [],
+   "definition": "شلل دوري مع اضطراب نظم.",
+   "treatmentSummary": "أسيتازولاميد.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-niemann-pick-d",
+   "nameAr": "نيمان-بيك النوع D",
+   "nameEn": "Niemann-Pick Type D",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-seizure",
+    "sym-memory-loss"
+   ],
+   "testIds": [
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "شكل نادر من نيمان-بيك.",
+   "treatmentSummary": "دعم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض أيضية ووراثية عصبية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-batten",
+   "nameAr": "داء باتن",
+   "nameEn": "Batten Disease",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-seizure",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "مرض وراثي تنكسي في الأطفال.",
+   "treatmentSummary": "دعم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض أيضية ووراثية عصبية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-kufs",
+   "nameAr": "داء كوفز",
+   "nameEn": "Kufs Disease",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-seizure",
+    "sym-memory-loss"
+   ],
+   "testIds": [
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "شكل بالغ من مرض باتن.",
+   "treatmentSummary": "دعم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض أيضية ووراثية عصبية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  }
+ ]
+}

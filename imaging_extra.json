@@ -1,0 +1,14 @@
+{
+  "packageId": "imaging-extra-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "imaging",
+  "recordCount": 5,
+  "records": [
+    { "id": "img-ex-1", "nameAr": "الأشعة المقطعية للصدر (CT Chest)", "nameEn": "CT Chest", "modality": "إشعاعي", "clinicalUse": "تقييم الجلطة الرئوية، الأورام، والالتهابات المعقدة." },
+    { "id": "img-ex-2", "nameAr": "الرنين المغناطيسي للدماغ (MRI Brain)", "nameEn": "MRI Brain", "modality": "مغناطيسي", "clinicalUse": "تقييم السكتة الدماغية، الأورام، والتصلب المتعدد." },
+    { "id": "img-ex-3", "nameAr": "السونار للبطن (Abdominal US)", "nameEn": "Abdominal Ultrasound", "modality": "موجات صوتية", "clinicalUse": "تقييم المرارة، الكبد، الكلى، والطحال." },
+    { "id": "img-ex-4", "nameAr": "تخطيط القلب (ECG)", "nameEn": "ECG/EKG", "modality": "كهربائي", "clinicalUse": "تقييم اضطرابات نظم القلب والجلطات." },
+    { "id": "img-ex-5", "nameAr": "الأشعة السينية للبطن (KUB)", "nameEn": "Abdominal X-Ray", "modality": "إشعاعي", "clinicalUse": "تقييم انسداد الأمعاء وحصوات الكلى." }
+  ]
+}

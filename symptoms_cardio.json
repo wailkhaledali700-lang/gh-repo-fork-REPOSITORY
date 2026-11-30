@@ -1,0 +1,69 @@
+{
+ "packageId": "symptoms-cardio-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "symptoms",
+ "recordCount": 10,
+ "records": [
+  {
+   "id": "sym-chest-pain",
+   "nameAr": "ألم الصدر",
+   "nameEn": "Chest Pain",
+   "category": "أعراض قلبية (Cardiovascular)"
+  },
+  {
+   "id": "sym-palpitations",
+   "nameAr": "خفقان القلب",
+   "nameEn": "Palpitations",
+   "category": "أعراض قلبية (Cardiovascular)"
+  },
+  {
+   "id": "sym-claudication",
+   "nameAr": "العرج المتقطع",
+   "nameEn": "Claudication",
+   "category": "أعراض قلبية (Cardiovascular)"
+  },
+  {
+   "id": "sym-orthopnea",
+   "nameAr": "ضيق نفس عند الاستلقاء",
+   "nameEn": "Orthopnea",
+   "category": "أعراض قلبية (Cardiovascular)"
+  },
+  {
+   "id": "sym-pnd",
+   "nameAr": "ضيق نفس ليلي انتيابي",
+   "nameEn": "Paroxysmal Nocturnal Dyspnea",
+   "category": "أعراض قلبية (Cardiovascular)"
+  },
+  {
+   "id": "sym-cold-extremities",
+   "nameAr": "برودة الأطراف",
+   "nameEn": "Cold extremities",
+   "category": "أعراض قلبية (Cardiovascular)"
+  },
+  {
+   "id": "sym-fast-heart-rate",
+   "nameAr": "تسارع نبضات القلب",
+   "nameEn": "Tachycardia",
+   "category": "أعراض قلبية (Cardiovascular)"
+  },
+  {
+   "id": "sym-slow-heart-rate",
+   "nameAr": "بطء نبضات القلب",
+   "nameEn": "Bradycardia",
+   "category": "أعراض قلبية (Cardiovascular)"
+  },
+  {
+   "id": "sym-jugular-distension",
+   "nameAr": "انتفاخ أوردة الرقبة",
+   "nameEn": "Jugular venous distension",
+   "category": "أعراض قلبية (Cardiovascular)"
+  },
+  {
+   "id": "sym-fainting",
+   "nameAr": "فقدان الوعي المؤقت",
+   "nameEn": "Fainting",
+   "category": "أعراض قلبية (Cardiovascular)"
+  }
+ ]
+}

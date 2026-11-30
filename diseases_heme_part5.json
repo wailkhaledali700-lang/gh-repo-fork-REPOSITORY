@@ -1,0 +1,687 @@
+{
+  "packageId": "diseases-heme-part5",
+  "packageVersion": "5.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 24,
+  "records": [
+    {
+      "id": "dis-mf-ctcl",
+      "nameAr": "لمفوما جلدية T",
+      "nameEn": "Cutaneous T-cell Lymphoma",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-itching"
+      ],
+      "testIds": [
+        "test-biopsy-skin"
+      ],
+      "drugIds": [
+        "drug-bexarotene"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما جلدية T.",
+      "treatmentSummary": "بيكساروتين.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-nk-t-lymphoma",
+      "nameAr": "لمفوما الخلايا NK/T",
+      "nameEn": "NK/T-cell Lymphoma",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-ebv",
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-rituximab"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما NK/T.",
+      "treatmentSummary": "كيميائي، إشعاع.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-angioimmunoblastic",
+      "nameAr": "لمفوما وعائية مناعية",
+      "nameEn": "AITL",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-rash",
+        "sym-night-sweats"
+      ],
+      "testIds": [
+        "test-biopsy",
+        "test-ebv"
+      ],
+      "drugIds": [
+        "drug-chop"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما T وعائية مناعية.",
+      "treatmentSummary": "CHOP.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-alcl",
+      "nameAr": "لمفوما كبيرة الخلايا الكشمي",
+      "nameEn": "ALCL",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-biopsy",
+        "test-alp"
+      ],
+      "drugIds": [
+        "drug-brentuximab"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما T كبيرة الخلايا.",
+      "treatmentSummary": "برنتوكسيماب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ptcl",
+      "nameAr": "لمفوما T المحيطية",
+      "nameEn": "PTCL",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-chop"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما T محيطية.",
+      "treatmentSummary": "CHOP.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hodgkin-nodular",
+      "nameAr": "لمفوما هودجكين العقدية",
+      "nameEn": "Nodular Sclerosis HL",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-night-sweats",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-biopsy",
+        "test-ct-chest"
+      ],
+      "drugIds": [
+        "drug-doxorubicin",
+        "drug-bleomycin"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما هودجكين عقدية.",
+      "treatmentSummary": "ABVD.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hodgkin-mixed",
+      "nameAr": "لمفوما هودجكين المختلطة",
+      "nameEn": "Mixed Cellularity HL",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-night-sweats",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-doxorubicin",
+        "drug-bleomycin"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل مختلط من هودجكين.",
+      "treatmentSummary": "ABVD.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hodgkin-lymphocyte",
+      "nameAr": "لمفوما هودجكين اللمفاوية",
+      "nameEn": "Lymphocyte Predominant HL",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-night-sweats"
+      ],
+      "testIds": [
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-rituximab"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل لمفاوي من هودجكين.",
+      "treatmentSummary": "ريتوكسيماب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-dlbcl-abc",
+      "nameAr": "لمفوما بائية منتشرة ABC",
+      "nameEn": "ABC DLBCL",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-night-sweats",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-biopsy",
+        "test-pet"
+      ],
+      "drugIds": [
+        "drug-rituximab",
+        "drug-chop"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما منتشرة نوع ABC.",
+      "treatmentSummary": "R-CHOP.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-dlbcl-gcb",
+      "nameAr": "لمفوما بائية منتشرة GCB",
+      "nameEn": "GCB DLBCL",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-night-sweats",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-biopsy",
+        "test-pet"
+      ],
+      "drugIds": [
+        "drug-rituximab",
+        "drug-chop"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما منتشرة نوع GCB.",
+      "treatmentSummary": "R-CHOP.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-burkitt-sporadic",
+      "nameAr": "لمفوما بوركيت العشوائي",
+      "nameEn": "Sporadic Burkitt",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-ct-abdomen",
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-cyclophosphamide"
+      ],
+      "redFlagIds": [],
+      "definition": "بوركيت عشوائي.",
+      "treatmentSummary": "كيميائي مكثف.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-burkitt-endemic",
+      "nameAr": "لمفوما بوركيت المستوطن",
+      "nameEn": "Endemic Burkitt",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-localized-swelling",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-cyclophosphamide"
+      ],
+      "redFlagIds": [],
+      "definition": "بوركيت مستوطن (الفك).",
+      "treatmentSummary": "كيميائي.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-marginal-nodal",
+      "nameAr": "لمفوما المنطقة الهامشية العقدية",
+      "nameEn": "Nodal Marginal Zone",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-localized-swelling"
+      ],
+      "testIds": [
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-rituximab"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما هامشية عقدية.",
+      "treatmentSummary": "ريتوكسيماب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-marginal-splenic",
+      "nameAr": "لمفوما المنطقة الهامشية الطحالية",
+      "nameEn": "Splenic Marginal Zone",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-ct-abdomen",
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-rituximab"
+      ],
+      "redFlagIds": [],
+      "definition": "لمفوما هامشية طحالية.",
+      "treatmentSummary": "ريتوكسيماب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hcl-m",
+      "nameAr": "ابيضاض شعري مغربي",
+      "nameEn": "HCL-M",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-bone-marrow"
+      ],
+      "drugIds": [
+        "drug-cladribine"
+      ],
+      "redFlagIds": [],
+      "definition": "نوع نادر من HCL.",
+      "treatmentSummary": "كلادريبين.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "أورام الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-macroglobulinemia",
+      "nameAr": "فرط الغلوبيولين الكلي",
+      "nameEn": "Hyperviscosity Syndrome",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-visual-disturbance",
+        "sym-headache"
+      ],
+      "testIds": [
+        "test-electrophoresis",
+        "test-viscosity"
+      ],
+      "drugIds": [
+        "drug-rituximab"
+      ],
+      "redFlagIds": [],
+      "definition": "زيادة لزوجة الدم.",
+      "treatmentSummary": "بلازمافيريس.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "اضطرابات الحديد والتمثيل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-giant-cell",
+      "nameAr": "التهاب الخلايا العملاقة",
+      "nameEn": "Giant Cell Arteritis",
+      "specialtyId": "spec-rheumatology",
+      "symptomIds": [
+        "sym-headache",
+        "sym-visual-disturbance",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-esr",
+        "test-crp",
+        "test-biopsy"
+      ],
+      "drugIds": [
+        "drug-prednisolone",
+        "drug-tocilizumab"
+      ],
+      "redFlagIds": [
+        "rf-vision-loss"
+      ],
+      "definition": "التهاب الأوعية الكبرى، قد يسبب العمى.",
+      "treatmentSummary": "كورتيزون عاجل، توسيليزوماب.",
+      "category": "العظام والمفاصل والروماتيزم",
+      "categoryAr": "العظام والمفاصل والروماتيزم",
+      "system": "العظام والمفاصل والروماتيزم",
+      "bodySystem": "العظام والمفاصل والروماتيزم",
+      "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "msk",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-polycythemia-secondary",
+      "nameAr": "كثرة الحمراء الثانوية",
+      "nameEn": "Secondary Polycythemia",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-headache",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-epo"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "كثرة حمراء ثانوية.",
+      "treatmentSummary": "علاج السبب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "اضطرابات الصفائح والخلايا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hus-atypical",
+      "nameAr": "المتلازمة الانحلالية اليوريمية اللانمطية",
+      "nameEn": "aHUS",
+      "specialtyId": "spec-nephrology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-oliguria",
+        "sym-hematuria"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-kidney",
+        "test-complement"
+      ],
+      "drugIds": [
+        "drug-eculizumab"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل نادر من HUS.",
+      "treatmentSummary": "إيكوليزوماب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "اضطرابات التخثر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-dic-cancer",
+      "nameAr": "DIC السرطاني",
+      "nameEn": "Cancer-Associated DIC",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-bleeding",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-inr",
+        "test-d-dimer"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-bleeding"
+      ],
+      "definition": "DIC مرتبط بالسرطان.",
+      "treatmentSummary": "علاج السبب.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "اضطرابات التخثر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-heparin-induced",
+      "nameAr": "نقص الصفيحات بالهيبارين",
+      "nameEn": "HIT",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-bleeding",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-hit-antibodies"
+      ],
+      "drugIds": [
+        "drug-argatroban"
+      ],
+      "redFlagIds": [],
+      "definition": "نقص صفيحات بالهيبارين.",
+      "treatmentSummary": "أرجاتروبان.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "اضطرابات التخثر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-thrombophilia",
+      "nameAr": "فرط التخثر الوراثي",
+      "nameEn": "Thrombophilia",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-dvt",
+        "sym-pe"
+      ],
+      "testIds": [
+        "test-factor-v-leiden",
+        "test-protein-c-s"
+      ],
+      "drugIds": [
+        "drug-apixaban"
+      ],
+      "redFlagIds": [],
+      "definition": "فرط تخثر وراثي.",
+      "treatmentSummary": "مضادات تخثر.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "اضطرابات التخثر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-vit-k-def",
+      "nameAr": "نقص فيتامين K",
+      "nameEn": "Vitamin K Deficiency",
+      "specialtyId": "spec-hematology",
+      "symptomIds": [
+        "sym-bleeding"
+      ],
+      "testIds": [
+        "test-inr",
+        "test-vitamin-k"
+      ],
+      "drugIds": [
+        "drug-vitamin-k"
+      ],
+      "redFlagIds": [
+        "rf-bleeding"
+      ],
+      "definition": "نقص فيتامين K.",
+      "treatmentSummary": "فيتامين K.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "فقر الدم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-liver-coagulopathy",
+      "nameAr": "اعتلال التخثر الكبدي",
+      "nameEn": "Liver Coagulopathy",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-bleeding",
+        "sym-jaundice"
+      ],
+      "testIds": [
+        "test-inr",
+        "test-lft"
+      ],
+      "drugIds": [
+        "drug-vitamin-k"
+      ],
+      "redFlagIds": [
+        "rf-bleeding"
+      ],
+      "definition": "اعتلال تخثر بسبب الكبد.",
+      "treatmentSummary": "فيتامين K، دعم.",
+      "category": "الدم",
+      "categoryAr": "الدم",
+      "system": "الدم",
+      "bodySystem": "الدم",
+      "subcategory": "اضطرابات التخثر",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "heme",
+      "classificationEmbedded": true
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "packageId": "drug-interactions-part1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "drugInteractions",
+  "recordCount": 20,
+  "records": [
+    { 
+      "id": "int-warfarin-aspirin", "nameEn": "Warfarin + Aspirin", "nameAr": "وارفارين + أسبرين",
+      "drug1Id": "drug-warfarin", "drug2Id": "drug-aspirin", "severity": "major",
+      "description": "زيادة خطيرة في خطر النزيف الشديد (خاصة نزيف الجهاز الهضمي والدماغ).",
+      "mechanism": "الوارفارين يثبط عوامل التخثر، والأسبرين يثبط COX-1 فيمنع تجمع الصفائح ويؤذي المعدة.",
+      "management": "تجنب الجمع إن أمكن. إذا لزم الأمر، استخدم أقل جرعة (81 مجم) مع مراقبة INR وأعراض النزيف.",
+      "sources": ["BNF", "UpToDate", "FDA"]
+    },
+    { 
+      "id": "int-warfarin-nsaids", "nameEn": "Warfarin + NSAIDs (Ibuprofen/Diclofenac)", "nameAr": "وارفارين + مضادات الالتهاب (إيبوبروفين/ديكلوفيناك)",
+      "drug1Id": "drug-warfarin", "drug2Id": "drug-ibuprofen", "severity": "major",
+      "description": "زيادة خطر النزيف المعدي والدماغي.",
+      "mechanism": "مضادات الالتهاب تثبط COX-1 وتؤذي المعدة، وترفع نسبة الوارفارين الحر في الدم.",
+      "management": "تجنب الجمع. استخدم الباراسيتامول كبديل للتحكم بالألم، أو استخدم مثبطات COX-2 بحذر.",
+      "sources": ["BNF", "Harrison's"]
+    },
+    { 
+      "id": "int-warfarin-metronidazole", "nameEn": "Warfarin + Metronidazole", "nameAr": "وارفارين + ميترونيدازول",
+      "drug1Id": "drug-warfarin", "drug2Id": "drug-metronidazole", "severity": "major",
+      "description": "ارتفاع حاد في مستوى الوارفارين وخطر النزيف.",
+      "mechanism": "الميترونيدازول يثبط إنزيم CYP2C9 المسؤول عن استقلاب الوارفارين.",
+      "management": "تجنب الجمع إن أمكن. إذا لزم، راقب INR يومياً، وقلل جرعة الوارفارين بنسبة 30-50%.",
+      "sources": ["BNF", "FDA"]
+    },
+    { 
+      "id": "int-warfarin-fluconazole", "nameEn": "Warfarin + Fluconazole", "nameAr": "وارفارين + فلوكونازول",
+      "drug1Id": "drug-warfarin", "drug2Id": "drug-fluconazole", "severity": "major",
+      "description": "ارتفاع كبير في مستوى الوارفارين وخطر النزيف.",
+      "mechanism": "الفلوكونازول مثبط قوي لإنزيمات CYP2C9 و CYP3A4.",
+      "management": "قلل جرعة الوارفارين بنسبة 50%، وراقب INR مرتين أسبوعياً خلال فترة العلاج.",
+      "sources": ["BNF", "UpToDate"]
+    },
+    { 
+      "id": "int-warfarin-amiodarone", "nameEn": "Warfarin + Amiodarone", "nameAr": "وارفارين + أميودارون",
+      "drug1Id": "drug-warfarin", "drug2Id": "drug-amiodarone", "severity": "major",
+      "description": "ارتفاع مستوى الوارفارين وتأثير قد يستمر لأسابيع بعد إيقاف الأميودارون.",
+      "mechanism": "الأميودارون يثبط إنزيمات CYP2C9 و CYP3A4، وله نصف عمر طويل جداً (40-55 يوماً).",
+      "management": "قلل جرعة الوارفارين بنسبة 30-50% عند بدء الأميودارون، وراقب INR بانتظام.",
+      "sources": ["BNF", "Harrison's"]
+    },
+    { 
+      "id": "int-simvastatin-clarithromycin", "nameEn": "Simvastatin + Clarithromycin", "nameAr": "سيمفاستاتين + كلاريثرومايسين",
+      "drug1Id": "drug-simvastatin", "drug2Id": "drug-clarithromycin", "severity": "contraindicated",
+      "description": "خطر مرتفع جداً للإصابة بالانحلال العضلي (Rhabdomyolysis) والفشل الكلوي.",
+      "mechanism": "الكلاريثرومايسين مثبط قوي لـ CYP3A4، مما يرفع مستوى السيمفاستاتين في الدم لأضعاف.",
+      "management": "ممنوع تماماً. أوقف السيمفاستاتين مؤقتاً، أو استبدل الكلاريثرومايسين بمضاد حيوي آخر (مثل أزيثرومايسين)، أو استبدل السيمفاستاتين ببرافاستاتين أو روزوفاستاتين.",
+      "sources": ["FDA Black Box", "BNF"]
+    },
+    { 
+      "id": "int-simvastatin-erythromycin", "nameEn": "Simvastatin + Erythromycin", "nameAr": "سيمفاستاتين + إريثروميسين",
+      "drug1Id": "drug-simvastatin", "drug2Id": "drug-erythromycin", "severity": "major",
+      "description": "خطر الانحلال العضلي والفشل الكلوي.",
+      "mechanism": "الإريثروميسين يثبط CYP3A4، فيرفع مستوى السيمفاستاتين.",
+      "management": "أوقف السيمفاستاتين مؤقتاً خلال فترة العلاج بالإريثروميسين.",
+      "sources": ["FDA", "BNF"]
+    },
+    { 
+      "id": "int-simvastatin-amiodarone", "nameEn": "Simvastatin + Amiodarone", "nameAr": "سيمفاستاتين + أميودارون",
+      "drug1Id": "drug-simvastatin", "drug2Id": "drug-amiodarone", "severity": "major",
+      "description": "زيادة خطر الألم العضلي والانحلال العضلي.",
+      "mechanism": "الأميودارون يثبط CYP3A4، فيرفع مستوى السيمفاستاتين.",
+      "management": "لا تتجاوز جرعة السيمفاستاتين 20 مجم يومياً مع الأميودارون، أو استخدم ستاتين آخر.",
+      "sources": ["FDA", "BNF"]
+    },
+    { 
+      "id": "int-sildenafil-nitrates", "nameEn": "Sildenafil + Nitrates (Nitroglycerin)", "nameAr": "سيلدينافيل (فياغرا) + نترات (نيتروغليسرين)",
+      "drug1Id": "drug-sildenafil", "drug2Id": "drug-nitroglycerin", "severity": "contraindicated",
+      "description": "هبوط حاد وخطير في ضغط الدم، قد يكون قاتلاً.",
+      "mechanism": "كلا الدواءين يوسعان الأوعية، والجمع بينهما يسبب هبوطاً حاداً في الضغط.",
+      "management": "ممنوع تماماً. يجب أن يمر 24 ساعة على الأقل (48 ساعة للتادالافيل) بعد التوقف عن السيلدينافيل قبل استخدام النترات.",
+      "sources": ["FDA Black Box", "ACC/AHA"]
+    },
+    { 
+      "id": "int-ssri-maoi", "nameEn": "SSRIs (Fluoxetine/Sertraline) + MAOIs (Phenelzine)", "nameAr": "مضادات الاكتئاب SSRI + مثبطات MAOI",
+      "drug1Id": "drug-sertraline", "drug2Id": "drug-phenelzine", "severity": "contraindicated",
+      "description": "متلازمة السيروتونين القاتلة (ارتفاع حرارة، تشنجات، رجفة، فشل أعضاء).",
+      "mechanism": "الجمع بينهما يسبب تراكماً هائلاً للسيروتونين في الدماغ.",
+      "management": "ممنوع تماماً. يجب ترك فترة 14 يوماً بين إيقاف MAOI وبدء SSRI، و5 أسابيع بعد إيقاف الفلوكستين.",
+      "sources": ["FDA Black Box", "BNF"]
+    },
+    { 
+      "id": "int-ssri-tramadol", "nameEn": "SSRIs + Tramadol", "nameAr": "مضادات الاكتئاب SSRI + ترامادول",
+      "drug1Id": "drug-sertraline", "drug2Id": "drug-tramadol", "severity": "major",
+      "description": "خطر متلازمة السيروتونين، خاصة في الجرعات العالية.",
+      "mechanism": "الترامادول يثبط إعادة امتصاص السيروتونين والنورأدرينالين، فيزيد التأثير السيروتونيني.",
+      "management": "تجنب الجمع إن أمكن. إذا لزم، استخدم أقل جرعة من الترامادول وراقب أعراض متلازمة السيروتونين.",
+      "sources": ["FDA", "BNF"]
+    },
+    { 
+      "id": "int-ssri-triptans", "nameEn": "SSRIs + Triptans (Sumatriptan)", "nameAr": "مضادات الاكتئاب SSRI + أدوية الصداع النصفي",
+      "drug1Id": "drug-sertraline", "drug2Id": "drug-sumatriptan", "severity": "major",
+      "description": "خطر متلازمة السيروتونين (نادر لكن خطير).",
+      "mechanism": "كلا الدواءين يزيدان السيروتونين.",
+      "management": "يمكن الجمع بحذر مع مراقبة أعراض متلازمة السيروتونين، خاصة في بداية العلاج.",
+      "sources": ["FDA", "AHS"]
+    },
+    { 
+      "id": "int-ace-spironolactone", "nameEn": "ACE Inhibitors (Lisinopril) + Spironolactone", "nameAr": "مثبطات ACE (ليزينوبريل) + سبيرونولاكتون",
+      "drug1Id": "drug-lisinopril", "drug2Id": "drug-spironolactone", "severity": "major",
+      "description": "خطر فرط بوتاسيوم الدم الشديد واضطرابات نظم القلب.",
+      "mechanism": "كلاهما يرفع البوتاسيوم (ACE يقلل طرحه، والسبيرونولاكتون يحتفظ به).",
+      "management": "راقب البوتاسيوم ووظائف الكلى بانتظام (خلال أسبوع من البدء، ثم شهرياً). تجنب مكملات البوتاسيوم.",
+      "sources": ["BNF", "ACC/AHA"]
+    },
+    { 
+      "id": "int-ace-arb", "nameEn": "ACE Inhibitors + ARBs (Valsartan)", "nameAr": "مثبطات ACE + حاصرات ARB",
+      "drug1Id": "drug-lisinopril", "drug2Id": "drug-valsartan", "severity": "major",
+      "description": "الاستخدام المزدوج ممنوع (Double Blockade) - يزيد خطر الفشل الكلوي وفرط البوتاسيوم.",
+      "mechanism": "كلاهما يثبط نظام الرينين-أنجيوتنسين بآلية مختلفة.",
+      "management": "ممنوع الجمع. استخدم أحدهما فقط. ممنوع أيضاً الجمع مع الأليرين (Aliskiren) في مرضى السكري.",
+      "sources": ["FDA Black Box", "ESC"]
+    },
+    { 
+      "id": "int-ace-potassium", "nameEn": "ACE Inhibitors + Potassium Supplements", "nameAr": "مثبطات ACE + مكملات البوتاسيوم",
+      "drug1Id": "drug-lisinopril", "drug2Id": "drug-potassium-chloride", "severity": "major",
+      "description": "خطر فرط بوتاسيوم الدم الشديد.",
+      "mechanism": "ACE يقلل طرح البوتاسيوم، والمكمل يزيده.",
+      "management": "تجنب المكملات. راقب مستوى البوتاسيوم بانتظام.",
+      "sources": ["BNF"]
+    },
+    { 
+      "id": "int-benzodiazepine-opioid", "nameEn": "Benzodiazepines (Diazepam) + Opioids (Morphine)", "nameAr": "بنزوديازيبينات (ديازيبام) + أفيونيات (مورفين)",
+      "drug1Id": "drug-diazepam", "drug2Id": "drug-morphine", "severity": "major",
+      "description": "خطر تثبيط تنفسي شديد، غيبوبة، ووفاة.",
+      "mechanism": "كلا الدواءين يثبطان الجهاز العصبي المركزي (GABA والأفيونيات).",
+      "management": "تجنب الجمع تماماً. إذا كان لابد، استخدم أقل جرعة ولفترة قصيرة، مع مراقبة دقيقة للتنفس. صرف النالوكسون للمريض.",
+      "sources": ["FDA Black Box", "CDC"]
+    },
+    { 
+      "id": "int-lithium-nsaids", "nameEn": "Lithium + NSAIDs (Ibuprofen)", "nameAr": "ليثيوم + مضادات الالتهاب (إيبوبروفين)",
+      "drug1Id": "drug-lithium", "drug2Id": "drug-ibuprofen", "severity": "major",
+      "description": "ارتفاع مستوى الليثيوم في الدم وسميته (رجفة، قيء، تشنجات).",
+      "mechanism": "مضادات الالتهاب تقلل تدفق الدم الكلوي، فيقل طرح الليثيوم.",
+      "management": "تجنب الجمع. استخدم الباراسيتامول للتحكم بالألم. إذا لزم، راقب مستوى الليثيوم بانتظام.",
+      "sources": ["BNF", "UpToDate"]
+    },
+    { 
+      "id": "int-lithium-thiazide", "nameEn": "Lithium + Thiazide Diuretics (HCTZ)", "nameAr": "ليثيوم + مدرات الثيازيد",
+      "drug1Id": "drug-lithium", "drug2Id": "drug-hydrochlorothiazide", "severity": "major",
+      "description": "سمية الليثيوم (قد تكون قاتلة).",
+      "mechanism": "الثيازيد يزيد إعادة امتصاص الليثيوم في الكلى.",
+      "management": "تجنب الجمع. استخدم بديل للمدر، مثل فوروسيميد (تأثيره أقل على الليثيوم).",
+      "sources": ["BNF", "Harrison's"]
+    },
+    { 
+      "id": "int-methotrexate-tmpsmx", "nameEn": "Methotrexate + TMP-SMX (Septrin)", "nameAr": "ميثوتريكسات + كوتريموكسازول (سيبترين)",
+      "drug1Id": "drug-methotrexate", "drug2Id": "drug-trimethoprim-sulfamethoxazole", "severity": "major",
+      "description": "تثبيط شديد لنخاع العظم وفقر دم لاتنسجي، قد يكون قاتلاً.",
+      "mechanism": "كلاهما مضاد للفولات، ويؤديان معاً إلى نقص حاد في حمض الفوليك.",
+      "management": "تجنب الجمع. استخدم مضاد حيوي بديل (مثل الأموكسيسيلين أو السيفالوسبورينات).",
+      "sources": ["BNF", "FDA"]
+    },
+    { 
+      "id": "int-clopidogrel-omeprazole", "nameEn": "Clopidogrel + Omeprazole", "nameAr": "كلوبيدوغريل + أوميبرازول",
+      "drug1Id": "drug-clopidogrel", "drug2Id": "drug-omeprazole", "severity": "major",
+      "description": "انخفاض فعالية الكلوبيدوغريل وزيادة خطر الجلطات القلبية.",
+      "mechanism": "الأوميبرازول يثبط CYP2C19 المسؤول عن تفعيل الكلوبيدوغريل.",
+      "management": "استخدم بانتوبرازول بدلاً من الأوميبرازول (تأثيره أقل على CYP2C19).",
+      "sources": ["FDA", "ESC"]
+    }
+  ]
+}

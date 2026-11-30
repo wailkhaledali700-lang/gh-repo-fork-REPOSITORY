@@ -1,0 +1,940 @@
+{
+  "packageId": "tests-chemistry-basic-part2",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 9,
+  "records": [
+    {
+      "id": "test-glucose",
+      "nameAr": "جلوكوز الدم (السكر)",
+      "nameEn": "Blood Glucose",
+      "abbreviation": "FBS/RBS",
+      "category": "الكيمياء الحيوية - السكري",
+      "clinicalPurpose": "تشخيص ومتابعة السكري، وتشخيص نقص السكر.",
+      "indications": [
+        "أعراض السكري (عطش، تبول، فقدان وزن)",
+        "فقدان وعي",
+        "متابعة مرضى السكري",
+        "الحمل (سكري الحمل)"
+      ],
+      "referenceRange": {
+        "Fasting": "70-99 mg/dL",
+        "Random": "أقل من 140 mg/dL",
+        "Prediabetes_Fasting": "100-125 mg/dL",
+        "Diabetes_Fasting": "≥ 126 mg/dL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (جلوكوز أوكسيديز أو هيكسوكيناز).",
+        "populationAge": "لا يوجد فرق كبير.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "الحمل يغير مستويات السكر (يجب استخدام مجالات خاصة).",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "صيام 8-12 ساعة (للصائم). الفحص العشوائي لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب فلوريد أوكسالات (رمادي) أو SST (أصفر).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-dm1",
+        "dis-dm2",
+        "dis-emerg-hypoglycemia"
+      ],
+      "equipment": "جهاز الكيمياء الحيوية الآلي أو جهاز قياس السكر",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica",
+        "Abbott Architect"
+      ],
+      "equipmentPrinciple": "القياس الطيفي الضوئي أو القطب الكهربائي.",
+      "equipmentAdvantages": [
+        "سرعة عالية",
+        "دقة عالية",
+        "حجم عينة صغير"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بالصيام",
+        "يحتاج معايرة"
+      ],
+      "limitations": [
+        "لا يعكس التقلبات اليومية",
+        "قد يتأثر بالأدوية"
+      ],
+      "safetyNotes": [
+        "تجنب الأنبوب الخاطئ",
+        "تحليل العينة خلال ساعة"
+      ],
+      "sources": [
+        "WHO",
+        "ADA",
+        "Harrison's"
+      ],
+      "interpretation": "السكر الصائم ≥ 126 mg/dL (مرتين) = سكري. 100-125 = ما قبل السكري. السكر العشوائي ≥ 200 مع أعراض = سكري.",
+      "components": [
+        {
+          "name": "Fasting Glucose",
+          "range": "70-99 mg/dL",
+          "highCauses": [
+            "السكري",
+            "الإجهاد",
+            "الكورتيزون",
+            "التهاب البنكرياس"
+          ],
+          "lowCauses": [
+            "الأنسولين الزائد",
+            "نقص هرمون النمو",
+            "قصور الكظرية",
+            "الصيام الطويل"
+          ]
+        }
+      ],
+      "falseResults": [
+        "عدم الصيام",
+        "الوجبات الدسمة",
+        "التوتر",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "السكر الصائم هو الأفضل للتشخيص",
+        "السكر العشوائي مفيد في الطوارئ",
+        "HbA1c يعكس 3 أشهر"
+      ],
+      "commonMistakes": [
+        "تفسير السكر بعد الأكل كسكر صائم",
+        "إهمال الأعراض",
+        "عدم تكرار الفحص"
+      ],
+      "relatedTests": [
+        "test-hba1c",
+        "test-cbc"
+      ]
+    },
+    {
+      "id": "test-electrolytes",
+      "nameAr": "شوارد الدم (الكهارل)",
+      "nameEn": "Electrolytes",
+      "abbreviation": "Lytes",
+      "category": "الكيمياء الحيوية - الشوارد",
+      "clinicalPurpose": "تقييم توازن السوائل والشوارد في الجسم، وتشخيص الجفاف واضطرابات القلب.",
+      "indications": [
+        "الجفاف الشديد",
+        "القيء والإسهال",
+        "اضطرابات نظم القلب",
+        "الفشل الكلوي",
+        "متابعة مدرات البول"
+      ],
+      "referenceRange": {
+        "Sodium": "135-145 mEq/L",
+        "Potassium": "3.5-5.0 mEq/L",
+        "Chloride": "98-107 mEq/L",
+        "Bicarbonate": "22-29 mEq/L"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (كهربائي أو إنزيمي).",
+        "populationAge": "لا يوجد فرق كبير.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "الحمل يغير الشوارد (يجب استخدام مجالات خاصة).",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر) أو هيبارين (أخضر).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-dehydration",
+        "dis-ckd"
+      ],
+      "equipment": "جهاز الكيمياء الحيوية الآلي + قطب أيوني انتقائي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica"
+      ],
+      "equipmentPrinciple": "القطب الأيوني الانتقائي (ISE).",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "سرعة"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بالهيبارين",
+        "يحتاج معايرة"
+      ],
+      "limitations": [
+        "لا يشخص السبب",
+        "يتأثر بالأدوية"
+      ],
+      "safetyNotes": [
+        "تجنب الهيبارين",
+        "تحليل العينة خلال ساعة"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "Harrison's"
+      ],
+      "interpretation": "الشوارد ضرورية لوظائف القلب والأعصاب. البوتاسيوم > 6.5 أو < 2.5 = طارئ طبي.",
+      "components": [
+        {
+          "name": "Sodium",
+          "range": "135-145 mEq/L",
+          "highCauses": [
+            "الجفاف",
+            "مرض السكري الكاذب"
+          ],
+          "lowCauses": [
+            "القيء والإسهال",
+            "مدرات البول",
+            "قصور الكظرية"
+          ]
+        },
+        {
+          "name": "Potassium",
+          "range": "3.5-5.0 mEq/L",
+          "highCauses": [
+            "الفشل الكلوي",
+            "مثبطات ACE",
+            "الانحلال الدم"
+          ],
+          "lowCauses": [
+            "القيء",
+            "مدرات البول",
+            "فرط الألدوستيرونية"
+          ]
+        }
+      ],
+      "falseResults": [
+        "انحلال الدم (يرفع البوتاسيوم)",
+        "تأخر التحليل",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "البوتاسيوم > 6.5 = خطر توقف القلب",
+        "الصوديوم < 120 = خطر تشنجات",
+        "يجب تصحيح الشوارد ببطء"
+      ],
+      "commonMistakes": [
+        "تصحيح الشوارد بسرعة (خطر)",
+        "إهمال المغنيسيوم",
+        "تفسير الشوارد دون مراعاة السوائل"
+      ],
+      "relatedTests": [
+        "test-renal-function",
+        "test-abg"
+      ]
+    },
+    {
+      "id": "test-troponin",
+      "nameAr": "التروبونين القلبي",
+      "nameEn": "Cardiac Troponin",
+      "abbreviation": "TnI/TnT — cTn",
+      "category": "الكيمياء الحيوية - القلب",
+      "clinicalPurpose": "تشخيص احتشاء عضلة القلب (الجلطة) الحاد. — تقييم أذية عضلة القلب ضمن مسار ألم الصدر",
+      "indications": [
+        "ألم صدري",
+        "ضيق نفس",
+        "تعرق بارد",
+        "اشتباه جلطة قلبية"
+      ],
+      "referenceRange": {
+        "Troponin_I": "< 0.04 ng/mL (حسب المختبر)",
+        "Troponin_T_High_Sensitivity": "< 14 ng/L"
+      },
+      "rangeVariation": {
+        "labMethod": "التروبونين عالي الحساسية (hs-cTn) أكثر دقة.",
+        "populationAge": "كبار السن لديهم مستويات أعلى قليلاً.",
+        "populationSex": "الرجال لديهم مستويات أعلى قليلاً.",
+        "populationPregnancy": "قد يرتفع قليلاً في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً. — لا يتطلب صياماً؛ لا تؤخر الرعاية العاجلة لأجل التحليل",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1 ساعة (في الطوارئ).",
+      "linkedDiseases": [
+        "dis-emerg-stemi",
+        "dis-emerg-nstemi",
+        "dis-myocarditis"
+      ],
+      "specimen": "مصل أو بلازما",
+      "interpretationNote": "يفسر بالتغير المتسلسل والتوقيت والأعراض وتخطيط القلب؛ الارتفاع لا يعني وحده احتشاءً",
+      "limitations": [
+        "القصور الكلوي وأسباب أخرى قد ترفع المستوى",
+        "لا يحدد سبب تلف القلب",
+        "يرتفع في الفشل الكلوي"
+      ],
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "equipment": "جهاز التحليل المناعي الآلي (Immunoassay)",
+      "equipmentBrands": [
+        "Roche Cobas e-Series",
+        "Abbott Architect",
+        "Siemens Atellica IM"
+      ],
+      "equipmentPrinciple": "التحليل المناعي الكيميائي (Chemiluminescence).",
+      "equipmentAdvantages": [
+        "حساسية عالية (hs-cTn)",
+        "دقة عالية"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج معايرة"
+      ],
+      "safetyNotes": [
+        "تحليل العينة خلال ساعة",
+        "تجنب الأنبوب الخاطئ"
+      ],
+      "sources": [
+        "WHO",
+        "ESC Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "ارتفاع التروبونين = تلف عضلة القلب. الارتفاع الحاد مع ألم صدري = جلطة قلبية.",
+      "components": [
+        {
+          "name": "Troponin",
+          "range": "< 0.04 ng/mL",
+          "highCauses": [
+            "احتشاء عضلة القلب (STEMI/NSTEMI)",
+            "التهاب عضلة القلب",
+            "فشل القلب",
+            "الفشل الكلوي",
+            "الانصمام الرئوي"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الفشل الكلوي (يرفع التروبونين كذباً)",
+        "التهاب العضلات",
+        "الانحلال العضلي"
+      ],
+      "clinicalPearls": [
+        "التروبونين عالي الحساسية يكتشف الجلطة مبكراً",
+        "يجب تكرار الفحص بعد 3 ساعات",
+        "الارتفاع لا يعني دائماً جلطة (قد يكون التهاب عضلة)"
+      ],
+      "commonMistakes": [
+        "الاعتماد على فحص واحد",
+        "إهمال تخطيط القلب",
+        "تفسير الارتفاع في الفشل الكلوي كجلطة"
+      ],
+      "relatedTests": [
+        "test-ecg",
+        "test-echo",
+        "test-ck"
+      ]
+    },
+    {
+      "id": "test-d-dimer",
+      "nameAr": "دي-دايمر",
+      "nameEn": "D-Dimer",
+      "abbreviation": "D-Dimer",
+      "category": "الكيمياء الحيوية - التخثر",
+      "clinicalPurpose": "استبعاد الجلطات (الانسداد الرئوي والخثار الوريدي العميق).",
+      "indications": [
+        "ألم صدري",
+        "ضيق نفس",
+        "تورم في الساق",
+        "اشتباه جلطة رئوية"
+      ],
+      "referenceRange": {
+        "D_Dimer": "< 500 ng/mL (FEU)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "كبار السن لديهم مستويات أعلى.",
+        "populationSex": "لا يوجد فرق كبير.",
+        "populationPregnancy": "يرتفع طبيعياً في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب سيترات (أزرق).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-pe",
+        "dis-dvt"
+      ],
+      "specimen": "بلازما",
+      "interpretationNote": "لا يثبت ارتفاعه وجود جلطة؛ يعتمد على الاحتمال السريري والاختبار المعتمد",
+      "limitations": [
+        "يرتفع مع العمر والحمل والعدوى والجراحة",
+        "يرتفع في الحمل والالتهاب",
+        "ليس خاصاً بالجلطة"
+      ],
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "equipment": "جهاز التحليل المناعي الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica",
+        "bioMérieux VIDAS"
+      ],
+      "equipmentPrinciple": "التحليل المناعي (ELISA أو Chemiluminescence).",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "حساسية"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج معايرة"
+      ],
+      "safetyNotes": [
+        "استخدام أنبوب سيترات",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "ESC Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "D-Dimer مرتفع = يوجد تكسر في الفيبرين. D-Dimer طبيعي = يستبعد الجلطة.",
+      "components": [
+        {
+          "name": "D-Dimer",
+          "range": "< 500 ng/mL",
+          "highCauses": [
+            "الانسداد الرئوي",
+            "الخثار الوريدي العميق",
+            "الالتهاب",
+            "السرطان",
+            "الحمل",
+            "بعد الجراحة"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الحمل (يرتفع)",
+        "كبار السن (يرتفع)",
+        "الالتهاب",
+        "السرطان"
+      ],
+      "clinicalPearls": [
+        "D-Dimer طبيعي = يستبعد الجلطة (قيمة تنبؤية سلبية عالية)",
+        "D-Dimer مرتفع ليس دليلاً على الجلطة (يحتاج أشعة)",
+        "الحمل يرفع D-Dimer"
+      ],
+      "commonMistakes": [
+        "تفسير D-Dimer المرتفع كدليل على الجلطة",
+        "إهمال العمر",
+        "عدم استخدام اختبارات التصوير"
+      ],
+      "relatedTests": [
+        "test-ct-pulmonary-angiography",
+        "test-doppler"
+      ]
+    },
+    {
+      "id": "test-abg",
+      "nameAr": "غازات الدم الشرياني",
+      "nameEn": "Arterial Blood Gas",
+      "abbreviation": "ABG",
+      "category": "الكيمياء الحيوية - التنفس",
+      "clinicalPurpose": "تقييم التوازن الحمضي القاعدي ووظائف الرئة.",
+      "indications": [
+        "ضيق نفس شديد",
+        "فشل تنفسي",
+        "الحماض الكيتوني السكري",
+        "متابعة المرضى في العناية المركزة"
+      ],
+      "referenceRange": {
+        "pH": "7.35-7.45",
+        "PaCO2": "35-45 mmHg",
+        "PaO2": "80-100 mmHg",
+        "HCO3": "22-26 mEq/L",
+        "SaO2": "95-100%"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "كبار السن لديهم PaO2 أقل قليلاً.",
+        "populationSex": "لا يوجد فرق كبير.",
+        "populationPregnancy": "PaCO2 أقل في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً. يجب سحب الدم من شريان (عادة الشريان الكعبري).",
+      "sampleType": "دم شرياني في أنبوب هيبارين (أخضر).",
+      "turnaroundTime": "15-30 دقيقة (في الطوارئ).",
+      "linkedDiseases": [
+        "dis-copd",
+        "dis-asthma",
+        "dis-emerg-dka"
+      ],
+      "equipment": "جهاز تحليل غازات الدم (Blood Gas Analyzer)",
+      "equipmentBrands": [
+        "Radiometer ABL800",
+        "Siemens RapidPoint",
+        "Roche Cobas b221"
+      ],
+      "equipmentPrinciple": "أقطاب انتقائية (pH، PaCO2، PaO2) + قياس طيفي.",
+      "equipmentAdvantages": [
+        "سرعة عالية (15-30 دقيقة)",
+        "دقة عالية"
+      ],
+      "equipmentLimitations": [
+        "يتطلب دم شرياني",
+        "يحتاج معايرة متكررة"
+      ],
+      "limitations": [
+        "لا يقيس كل الشوارد",
+        "قد يتأثر بوجود فقاعات هوائية"
+      ],
+      "safetyNotes": [
+        "سحب دم شرياني",
+        "تجنب الفقاعات",
+        "تحليل العينة فوراً"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "Harrison's"
+      ],
+      "interpretation": "ABG يقيّم التوازن الحمضي القاعدي. pH < 7.35 = حماض. pH > 7.45 = قلاء.",
+      "components": [
+        {
+          "name": "pH",
+          "range": "7.35-7.45",
+          "highCauses": [
+            "قلاء"
+          ],
+          "lowCauses": [
+            "حماض"
+          ]
+        },
+        {
+          "name": "PaCO2",
+          "range": "35-45 mmHg",
+          "highCauses": [
+            "حماض تنفسي"
+          ],
+          "lowCauses": [
+            "قلاء تنفسي"
+          ]
+        },
+        {
+          "name": "HCO3",
+          "range": "22-26 mEq/L",
+          "highCauses": [
+            "قلاء استقلابي"
+          ],
+          "lowCauses": [
+            "حماض استقلابي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "تأخر التحليل",
+        "فقاعات هوائية في الأنبوب",
+        "الدم الوريدي بدلاً من الشرياني"
+      ],
+      "clinicalPearls": [
+        "حماض استقلابي مع HCO3 منخفض = DKA أو فشل كلوي",
+        "حماض تنفسي مع PaCO2 مرتفع = COPD",
+        "قلاء تنفسي مع PaCO2 منخفض = فرط تهوية"
+      ],
+      "commonMistakes": [
+        "تفسير pH دون PaCO2 و HCO3",
+        "إهمال التعويض",
+        "عدم سحب دم شرياني"
+      ],
+      "relatedTests": [
+        "test-electrolytes",
+        "test-glucose"
+      ]
+    },
+    {
+      "id": "test-lactate",
+      "nameAr": "اللاكتات",
+      "nameEn": "Lactate",
+      "abbreviation": "Lactate",
+      "category": "الكيمياء الحيوية - الإنتان",
+      "clinicalPurpose": "تقييم نقص التروية والإنتان. — تقييم نقص التروية والاستقلاب في سياق سريري",
+      "indications": [
+        "صدمة",
+        "إنتان",
+        "نقص تروية الأمعاء",
+        "بعد الجراحة"
+      ],
+      "referenceRange": {
+        "Lactate": "0.5-2.2 mmol/L"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "لا يوجد فرق كبير.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "قد يرتفع قليلاً في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً. — تجنب قبض اليد والرباط المطول؛ النقل السريع وفق بروتوكول المختبر",
+      "sampleType": "دم وريدي في أنبوب فلوريد (رمادي) أو هيبارين (أخضر).",
+      "turnaroundTime": "30 دقيقة.",
+      "linkedDiseases": [
+        "dis-sepsis"
+      ],
+      "specimen": "دم كامل أو بلازما حسب الجهاز",
+      "interpretationNote": "لا يحدد سبب الارتفاع بمفرده؛ الاتجاه الزمني مهم",
+      "limitations": [
+        "الجهد وبعض الأدوية وأخطاء السحب تؤثر",
+        "يرتفع بالرياضة",
+        "يتأثر بالأدوية"
+      ],
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "equipment": "جهاز تحليل غازات الدم أو الكيمياء الحيوية",
+      "equipmentBrands": [
+        "Radiometer ABL800",
+        "Roche Cobas",
+        "Siemens RapidPoint"
+      ],
+      "equipmentPrinciple": "القياس الطيفي الضوئي أو القطب الانتقائي.",
+      "equipmentAdvantages": [
+        "سرعة",
+        "دقة"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بتأخر التحليل",
+        "يحتاج معايرة"
+      ],
+      "safetyNotes": [
+        "أنبوب فلوريد (رمادي)",
+        "تحليل فوري"
+      ],
+      "sources": [
+        "WHO",
+        "Surviving Sepsis Campaign",
+        "Harrison's"
+      ],
+      "interpretation": "اللاكتات > 2 mmol/L = نقص تروية. > 4 = صدمة وإنتان شديد.",
+      "components": [
+        {
+          "name": "Lactate",
+          "range": "0.5-2.2 mmol/L",
+          "highCauses": [
+            "الإنتان",
+            "الصدمة",
+            "نقص تروية الأمعاء",
+            "الرياضة الشديدة",
+            "الفشل الكبدي"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الرياضة",
+        "تأخر التحليل",
+        "استخدام أنبوب خاطئ"
+      ],
+      "clinicalPearls": [
+        "اللاكتات > 4 = إنتان شديد (يحتاج سوائل ومضادات حيوية)",
+        "اللاكتات مؤشر على نقص التروية",
+        "يجب تكراره بعد السوائل"
+      ],
+      "commonMistakes": [
+        "تفسير اللاكتات بعد الرياضة",
+        "إهمال الأنبوب الصحيح",
+        "عدم تكرار الفحص"
+      ],
+      "relatedTests": [
+        "test-abg",
+        "test-cbc",
+        "test-crp"
+      ]
+    },
+    {
+      "id": "test-uric-acid",
+      "nameAr": "حمض اليوريك",
+      "nameEn": "Uric Acid",
+      "abbreviation": "Uric Acid",
+      "category": "الكيمياء الحيوية - النقرس",
+      "clinicalPurpose": "تشخيص النقرس ومتابعة مرضى الكلى.",
+      "indications": [
+        "ألم مفصل حاد",
+        "تورم في إصبع القدم الكبير",
+        "حصوات الكلى",
+        "الفشل الكلوي"
+      ],
+      "referenceRange": {
+        "Men": "3.4-7.0 mg/dL",
+        "Women": "2.4-6.0 mg/dL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "يزداد مع العمر.",
+        "populationSex": "الرجال أعلى من النساء (قبل انقطاع الطمث).",
+        "populationPregnancy": "ينخفض في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "صيام 4 ساعات.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-gout",
+        "dis-kidney-stones",
+        "dis-ckd"
+      ],
+      "specimen": "مصل أو بلازما",
+      "interpretationNote": "القيمة الطبيعية لا تنفي النقرس أثناء النوبة",
+      "limitations": [
+        "الغذاء والأدوية ووظائف الكلى تؤثر",
+        "طبيعي في الهجمة الحادة",
+        "يتأثر بالأدوية"
+      ],
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "equipment": "جهاز الكيمياء الحيوية الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica"
+      ],
+      "equipmentPrinciple": "القياس الطيفي الضوئي (طريقة اليوريكاز).",
+      "equipmentAdvantages": [
+        "سرعة",
+        "دقة"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بالصيام",
+        "يحتاج معايرة"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "ACR Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "حمض اليوريك المرتفع = خطر النقرس. لكن ليس كل ارتفاع يسبب نقرساً.",
+      "components": [
+        {
+          "name": "Uric Acid",
+          "range": "رجال: 3.4-7.0 | نساء: 2.4-6.0 mg/dL",
+          "highCauses": [
+            "النقرس",
+            "الفشل الكلوي",
+            "الأدوية (مدرات البول)",
+            "الأطعمة الغنية بالبيورين",
+            "السرطان"
+          ],
+          "lowCauses": [
+            "الأدوية (الألوبيورينول)",
+            "أمراض الكبد",
+            "سوء التغذية"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الوجبات الغنية بالبيورين",
+        "الكحول",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "النقرس يحدث عندما يترسب اليوريك في المفاصل",
+        "المستوى قد يكون طبيعياً في هجمة النقرس الحادة",
+        "الألوبيورينول يخفض اليوريك"
+      ],
+      "commonMistakes": [
+        "تفسير اليوريك الطبيعي كاستبعاد للنقرس (في الهجمة)",
+        "بدء الألوبيورينول في الهجمة",
+        "إهمال الأدوية"
+      ],
+      "relatedTests": [
+        "test-renal-function",
+        "test-cbc"
+      ]
+    },
+    {
+      "id": "test-phosphorus",
+      "nameAr": "الفوسفور",
+      "nameEn": "Phosphorus",
+      "abbreviation": "Phos",
+      "category": "الكيمياء الحيوية - المعادن",
+      "clinicalPurpose": "تقييم توازن الفوسفور وأمراض الكلى.",
+      "indications": [
+        "الفشل الكلوي",
+        "هشاشة عظام",
+        "متابعة الغدة الجاردرقية"
+      ],
+      "referenceRange": {
+        "Phosphorus": "2.5-4.5 mg/dL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "الأطفال لديهم فوسفور أعلى.",
+        "populationSex": "لا يوجد فرق كبير.",
+        "populationPregnancy": "قد يتغير في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "صيام 8-12 ساعة.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-ckd",
+        "dis-hyperparathyroidism"
+      ],
+      "equipment": "جهاز الكيمياء الحيوية الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica"
+      ],
+      "equipmentPrinciple": "القياس الطيفي الضوئي (طريقة الموليبدات).",
+      "equipmentAdvantages": [
+        "سرعة",
+        "دقة"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بالهيموغلوبين",
+        "يحتاج معايرة"
+      ],
+      "limitations": [
+        "يتأثر بالوجبات",
+        "يتأثر بالفشل الكلوي"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "Harrison's"
+      ],
+      "interpretation": "الفوسفور المرتفع = فشل كلوي. المنخفض = فرط جاردرقية.",
+      "components": [
+        {
+          "name": "Phosphorus",
+          "range": "2.5-4.5 mg/dL",
+          "highCauses": [
+            "الفشل الكلوي",
+            "قصور جاردرقية",
+            "فيتامين د الزائد"
+          ],
+          "lowCauses": [
+            "فرط جاردرقية",
+            "نقص فيتامين د",
+            "سوء التغذية",
+            "الكحول"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الأدوية",
+        "تأخر التحليل",
+        "انحلال الدم"
+      ],
+      "clinicalPearls": [
+        "الفوسفور المرتفع في الفشل الكلوي يحتاج حمية",
+        "الفوسفور المنخفض يسبب ضعف عضلي",
+        "يجب فحص الكالسيوم مع الفوسفور"
+      ],
+      "commonMistakes": [
+        "تفسير الفوسفور وحده",
+        "إهمال الكالسيوم",
+        "عدم مراعاة الفشل الكلوي"
+      ],
+      "relatedTests": [
+        "test-calcium",
+        "test-renal-function"
+      ]
+    },
+    {
+      "id": "test-procalcitonin",
+      "nameAr": "بروكالسيتونين",
+      "nameEn": "Procalcitonin",
+      "abbreviation": "PCT",
+      "category": "الكيمياء الحيوية - الإنتان",
+      "clinicalPurpose": "التمييز بين العدوى البكتيرية والفيروسية ومتابعة الإنتان.",
+      "indications": [
+        "حمى",
+        "اشتباه إنتان",
+        "تقييم الحاجة للمضادات الحيوية"
+      ],
+      "referenceRange": {
+        "Procalcitonin": "< 0.5 ng/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "كبار السن لديهم مستويات أعلى قليلاً.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "قد يرتفع قليلاً.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-sepsis",
+        "dis-pneumonia"
+      ],
+      "equipment": "جهاز التحليل المناعي الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica",
+        "bioMérieux VIDAS"
+      ],
+      "equipmentPrinciple": "التحليل المناعي الكيميائي.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "يساعد في تقليل المضادات الحيوية"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج معايرة"
+      ],
+      "limitations": [
+        "يرتفع في الفشل الكلوي",
+        "ليس خاصاً بالبكتيريا"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "Surviving Sepsis Campaign",
+        "Harrison's"
+      ],
+      "interpretation": "Procalcitonin مرتفع = عدوى بكتيرية. طبيعي = عدوى فيروسية أو لا عدوى.",
+      "components": [
+        {
+          "name": "Procalcitonin",
+          "range": "< 0.5 ng/mL",
+          "highCauses": [
+            "الإنتان البكتيري",
+            "الالتهاب الرئوي البكتيري",
+            "التهاب السحايا"
+          ],
+          "lowCauses": [
+            "العدوى الفيروسية",
+            "الالتهاب غير المعدي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الفشل الكلوي (يرتفع)",
+        "بعد الجراحة",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "Procalcitonin يساعد في تقليل استخدام المضادات الحيوية",
+        "Procalcitonin > 2 = عدوى بكتيرية محتملة",
+        "Procalcitonin < 0.5 = قد لا يحتاج مضادات حيوية"
+      ],
+      "commonMistakes": [
+        "الاعتماد عليه وحده",
+        "إهمال الفشل الكلوي",
+        "عدم تكرار الفحص"
+      ],
+      "relatedTests": [
+        "test-crp",
+        "test-cbc",
+        "test-lactate"
+      ]
+    }
+  ]
+}

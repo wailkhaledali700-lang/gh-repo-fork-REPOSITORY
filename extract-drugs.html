@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>استخراج - V5 أسهل - الأدوية</title>
+<style>body{font-family:system-ui;padding:18px;background:#f8f8f8}h2{margin:0 0 8px}button{padding:16px;font-size:19px;background:#0a7;color:#fff;border:0;border-radius:12px;width:100%;margin-top:10px}button.blue{background:#07a}.box{background:#fff;padding:16px;border-radius:12px;margin-top:14px;line-height:1.8}#out{margin-top:14px;background:#111;color:#0f0;padding:14px;border-radius:12px;white-space:pre-wrap;word-break:break-word;min-height:80px}input{display:none}.step{background:#fff;padding:14px;border-radius:12px;margin-top:12px;border-right:4px solid #0a7}</style>
+</head>
+<body>
+<h2>استخراج كل أدويتك - V5</h2>
+<p>هذه النسخة فيها طريقتين، اختر الأسهل لك:</p>
+<div class="step"><b>الطريقة 1 - الأسهل: من داخل Acode (بدون اختيار مجلد)</b><br>1. افتح Acode<br>2. افتح ملف extract-drugs.html هذا<br>3. اضغط زر <b>Preview</b> فوق في Acode<br>4. بيفتح لك رابط يبدأ بـ http://localhost<br>5. اضغط الزر الأخضر تحت</div>
+<button onclick="runFetch()">1 - استخراج تلقائي من Acode Preview</button>
+<div class="step"><b>الطريقة 2 - إذا كنت فاتح من كروم:</b><br>1. اضغط الزر الأزرق تحت<br>2. بيفتح لك مدير الملفات<br>3. روح لمجلد مشروعك<br>4. <b>لا تفتح مجلد packages</b>، اضغط عليه ضغطة مطولة، أو اضغط زر <b>تحديد / Select</b> / <b>استخدام هذا المجلد</b><br>5. اضغط <b>السماح / Allow</b> إذا طلب منك<br>6. اضغط زر الاستخراج</div>
+<input type="file" id="folderInput" webkitdirectory directory multiple>
+<button class="blue" onclick="document.getElementById('folderInput').click()">2 - اضغط هنا واختر مجلد packages كامل</button>
+<button class="blue" onclick="runFolder()">3 - بعد ما تختار المجلد، اضغط هنا للاستخراج</button>
+<div class="step"><b>الطريقة 3 - إذا الطريقة 2 ما اشتغلت:</b><br>اضغط الزر البرتقالي، بيفتح لك مدير الملفات، ادخل داخل مجلد packages، اضغط زر <b>تحديد الكل / Select All</b>، بعدين <b>تحديد / Select</b></div>
+<input type="file" id="multiInput" multiple accept=".json">
+<button style="background:#e67e22" onclick="document.getElementById('multiInput').click()">3 - اختر كل ملفات الأدوية مرة واحدة</button>
+<button style="background:#e67e22" onclick="runMulti()">استخراج من الملفات المختارة</button>
+<div id="out">بانتظار...</div>
+<script>
+function out(t){ document.getElementById('out').textContent=t; }
+function isDrugFile(p){
+  var s = String(p||'').toLowerCase();
+  return s.indexOf('drug')!==-1 || s.indexOf('medicine')!==-1 || s.indexOf('medication')!==-1 || s.indexOf('pharma')!==-1 || s.indexOf('دواء')!==-1 || s.indexOf('ادوية')!==-1 || s.indexOf('أدوية')!==-1 || s.indexOf('مستحضر')!==-1;
+}
+function getRecords(data){
+  if(!data) return [];
+  if(Array.isArray(data)) return data;
+  if(Array.isArray(data.records)) return data.records;
+  if(Array.isArray(data.drugs)) return data.drugs;
+  if(Array.isArray(data.items)) return data.items;
+  if(Array.isArray(data.data)) return data.data;
+  return [];
+}
+async function tryFetch(u){ try{ var r=await fetch(u,{cache:'no-cache'}); if(!r.ok) return null; return await r.json(); }catch(e){ return null; } }
+async function runFetch(){
+  out('جاري البحث عن الفهرس...\nلازم تكون فاتح الصفحة من Acode Preview (http://localhost)، مو من مدير الملفات');
+  var idx=null, used='';
+  for(var p of ['packages/master-index.json','packages/master-index-clean.json','master-index.json']){ var d=await tryFetch(p); if(d){ idx=d; used=p; break; } }
+  if(!idx){ out('ما لقيت الفهرس.\n\nأنت فاتح الصفحة من مدير الملفات (file://).\nافتحها من Acode بزر Preview، أو استخدم الطريقة 2 أو 3 تحت.'); return; }
+  var arr=idx.files||idx.packages||[]; var dps=[];
+  arr.forEach(function(e){ var s=typeof e==='string'?e:(e.path||e.file||''); if(s && isDrugFile(s)) dps.push(s); });
+  out('لقيت الفهرس في: '+used+'\nعدد ملفات الأدوية: '+dps.length+'\nجاري التحميل...');
+  var all=[];
+  for(var j=0;j<dps.length;j++){ var data=await tryFetch(dps[j]); var recs=getRecords(data); recs.forEach(function(r){ all.push({id:r.id||r.drugId||'',name:r.name||r.nameAr||r.title||r.genericName||'',path:dps[j]}); }); if(j%10===0) out('جاري... '+(j+1)+' / '+dps.length+'\nأدوية: '+all.length); }
+  out('تم! عدد أدويتك: '+all.length+'\nتم تحميل drugs-list.json - أرسله لي');
+  var b=new Blob([JSON.stringify(all,null,2)],{type:'application/json'}); var a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download='drugs-list.json'; a.click();
+}
+async function readFiles(files){
+  var all=[]; var dc=0;
+  for(var i=0;i<files.length;i++){ var f=files[i]; var rel=f.webkitRelativePath||f.name; if(!isDrugFile(rel)) continue; if(!rel.toLowerCase().endsWith('.json')) continue; dc++;
+    try{ var txt=await f.text(); var data=JSON.parse(txt); var recs=getRecords(data); recs.forEach(function(r){ all.push({id:r.id||r.drugId||'',name:r.name||r.nameAr||r.title||r.genericName||'',path:rel}); }); }catch(e){}
+    if(i%20===0) out('جاري... '+i+' / '+files.length+'\nملفات أدوية: '+dc+'\nأدوية: '+all.length);
+  }
+  out('تم! ملفات أدوية: '+dc+'\nعدد أدويتك: '+all.length+'\nتم تحميل drugs-list.json - أرسله لي');
+  var b=new Blob([JSON.stringify(all,null,2)],{type:'application/json'}); var a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download='drugs-list.json'; a.click();
+}
+async function runFolder(){ var inp=document.getElementById('folderInput'); if(!inp.files||inp.files.length===0){ out('لسا ما اخترت مجلد. اضغط الزر الأزرق اللي فوق واختر مجلد packages كامل.'); return; } out('عدد الملفات المختارة: '+inp.files.length+'\nجاري القراءة...'); await readFiles(inp.files); }
+async function runMulti(){ var inp=document.getElementById('multiInput'); if(!inp.files||inp.files.length===0){ out('لسا ما اخترت ملفات. اضغط الزر البرتقالي واختر كل ملفات الأدوية.'); return; } out('عدد الملفات المختارة: '+inp.files.length); await readFiles(inp.files); }
+document.getElementById('folderInput').addEventListener('change', function(){ out('تم اختيار مجلد! عدد الملفات فيه: '+this.files.length+'\nالآن اضغط زر (3 - بعد ما تختار المجلد، اضغط هنا للاستخراج)'); });
+document.getElementById('multiInput').addEventListener('change', function(){ out('تم اختيار ملفات! عددها: '+this.files.length+'\nالآن اضغط زر استخراج من الملفات المختارة'); });
+</script>
+</body>
+</html>

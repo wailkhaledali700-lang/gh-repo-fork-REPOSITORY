@@ -1,0 +1,273 @@
+{
+  "packageId": "tests-special-comprehensive",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 10,
+  "records": [
+    {
+      "id": "test-endoscopy",
+      "nameAr": "تنظير الجهاز الهضمي العلوي",
+      "nameEn": "Upper GI Endoscopy",
+      "abbreviation": "EGD",
+      "category": "الفحوصات الخاصة",
+      "clinicalPurpose": "تقييم المريء، المعدة، والاثني عشر (القرحة، السرطان).",
+      "indications": [
+        "ألم معدة مزمن",
+        "تقيأ دموي",
+        "صعوبة بلع",
+        "فقر دم غير مبرر"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز التنظير."
+      },
+      "preparation": "صيام 6-8 ساعات.",
+      "sampleType": "صورة تنظير + خزعة إذا لزم.",
+      "turnaroundTime": "30-45 دقيقة.",
+      "linkedDiseases": [
+        "dis-peptic",
+        "dis-gastritis",
+        "dis-esophageal-cancer"
+      ]
+    },
+    {
+      "id": "test-colonoscopy",
+      "nameAr": "تنظير القولون",
+      "nameEn": "Colonoscopy",
+      "abbreviation": "Colono",
+      "category": "الفحوصات الخاصة",
+      "clinicalPurpose": "تقييم القولون (السرطان، الزوائد، الالتهاب).",
+      "indications": [
+        "دم في البراز",
+        "إسهال مزمن",
+        "فقر دم غير مبرر",
+        "فحص سرطان القولون"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز التنظير."
+      },
+      "preparation": "تحضير القولون بملينات (قبل يوم).",
+      "sampleType": "صورة تنظير + خزعة.",
+      "turnaroundTime": "45-60 دقيقة.",
+      "linkedDiseases": [
+        "dis-colorectal-cancer",
+        "dis-crohn"
+      ]
+    },
+    {
+      "id": "test-lumbar-puncture",
+      "nameAr": "بزل قطني (سحب سائل شوكي)",
+      "nameEn": "Lumbar Puncture",
+      "abbreviation": "LP",
+      "category": "الفحوصات الخاصة",
+      "clinicalPurpose": "تشخيص التهاب السحايا والنزيف الدماغي.",
+      "indications": [
+        "صداع شديد",
+        "حمى مع تيبس رقبة",
+        "اشتباه التهاب سحايا"
+      ],
+      "referenceRange": {
+        "WBC": "0-5 cells/µL",
+        "Protein": "15-45 mg/dL",
+        "Glucose": "50-80 mg/dL"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب طريقة السحب."
+      },
+      "preparation": "لا يحتاج صياماً (يتم في المستشفى).",
+      "sampleType": "سائل شوكي.",
+      "turnaroundTime": "1-2 ساعة (تحليل أولي).",
+      "linkedDiseases": [
+        "dis-meningitis",
+        "dis-sah"
+      ]
+    },
+    {
+      "id": "test-bone-marrow",
+      "nameAr": "خزعة نخاع العظم",
+      "nameEn": "Bone Marrow Biopsy",
+      "abbreviation": "BMB",
+      "category": "الفحوصات الخاصة",
+      "clinicalPurpose": "تشخيص اللوكيميا، المايلوما، وفقر الدم اللاتنسجي.",
+      "indications": [
+        "فقر دم غير مبرر",
+        "لوكيميا",
+        "مايلوما",
+        "نقص صفيحات"
+      ],
+      "referenceRange": {
+        "Result": "نخاع عظمي طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب موقع الخزعة."
+      },
+      "preparation": "تخدير موضعي.",
+      "sampleType": "خزعة نخاع.",
+      "turnaroundTime": "3-7 أيام.",
+      "linkedDiseases": [
+        "dis-all",
+        "dis-myeloma",
+        "dis-aplastic-anemia"
+      ]
+    },
+    {
+      "id": "test-spirometry",
+      "nameAr": "وظائف الرئة (Spirometry)",
+      "nameEn": "Spirometry",
+      "abbreviation": "PFT",
+      "category": "الفحوصات الخاصة",
+      "clinicalPurpose": "تقييم وظائف الرئة (الربو، COPD).",
+      "indications": [
+        "ضيق نفس",
+        "سعال مزمن",
+        "صفير في الصدر",
+        "تشخيص الربو"
+      ],
+      "referenceRange": {
+        "FEV1/FVC": "> 70%"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز السبيرومتري."
+      },
+      "preparation": "تجنب التدخين والكافيين قبل الفحص.",
+      "sampleType": "قياس تنفسي.",
+      "turnaroundTime": "15-30 دقيقة.",
+      "linkedDiseases": [
+        "dis-asthma",
+        "dis-copd"
+      ]
+    },
+    {
+      "id": "test-eeg",
+      "nameAr": "تخطيط الدماغ الكهربائي",
+      "nameEn": "Electroencephalogram",
+      "abbreviation": "EEG",
+      "category": "الفحوصات الخاصة",
+      "clinicalPurpose": "تشخيص الصرع والتهاب الدماغ.",
+      "indications": [
+        "تشنجات",
+        "فقدان وعي",
+        "صداع مزمن",
+        "الاشتباه في صرع"
+      ],
+      "referenceRange": {
+        "Result": "نشاط كهربائي طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز EEG."
+      },
+      "preparation": "غسل الشعر. تجنب الكافيين.",
+      "sampleType": "تخطيط دماغي.",
+      "turnaroundTime": "45-60 دقيقة.",
+      "linkedDiseases": [
+        "dis-epilepsy"
+      ]
+    },
+    {
+      "id": "test-emg",
+      "nameAr": "تخطيط العضلات والأعصاب",
+      "nameEn": "Electromyography (EMG)",
+      "abbreviation": "EMG",
+      "category": "الفحوصات الخاصة",
+      "clinicalPurpose": "تقييم الأعصاب الطرفية والعضلات.",
+      "indications": [
+        "تنميل",
+        "ضعف عضلي",
+        "ألم عصبي",
+        "الاشتباه في neuropathy"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز EMG."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "تخطيط عصبي عضلي.",
+      "turnaroundTime": "30-60 دقيقة.",
+      "linkedDiseases": [
+        "dis-neuropathy",
+        "dis-mg"
+      ]
+    },
+    {
+      "id": "test-echo-stress",
+      "nameAr": "إيكو الإجهاد",
+      "nameEn": "Stress Echocardiography",
+      "abbreviation": "Stress Echo",
+      "category": "الفحوصات الخاصة",
+      "clinicalPurpose": "تقييم نقص تروية القلب أثناء الإجهاد.",
+      "indications": [
+        "ألم صدر مع مجهود",
+        "تقييم الشرايين التاجية"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز الإيكو."
+      },
+      "preparation": "صيام 4 ساعات. تجنب الكافيين.",
+      "sampleType": "صورة إيكو.",
+      "turnaroundTime": "45-60 دقيقة.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-holter",
+      "nameAr": "هولتر (تخطيط قلب 24 ساعة)",
+      "nameEn": "Holter Monitor",
+      "abbreviation": "Holter",
+      "category": "الفحوصات الخاصة",
+      "clinicalPurpose": "تسجيل نشاط القلب على مدار 24 ساعة.",
+      "indications": [
+        "خفقان متقطع",
+        "فقدان وعي متكرر",
+        "دوخة"
+      ],
+      "referenceRange": {
+        "Result": "لا توجد اضطرابات نظم خطيرة"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز الهولتر."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "تخطيط مستمر.",
+      "turnaroundTime": "24-48 ساعة (بعد إزالة الجهاز).",
+      "linkedDiseases": [
+        "dis-afib"
+      ]
+    },
+    {
+      "id": "test-thyroid-ultrasound",
+      "nameAr": "سونار الغدة الدرقية",
+      "nameEn": "Thyroid Ultrasound",
+      "abbreviation": "Thyroid US",
+      "category": "الفحوصات الخاصة",
+      "clinicalPurpose": "تقييم عقيدات الغدة الدرقية وتضخمها.",
+      "indications": [
+        "تضخم الغدة",
+        "عقيدات درقية",
+        "صعوبة بلع"
+      ],
+      "referenceRange": {
+        "Result": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "حسب جهاز السونار."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "صورة سونار.",
+      "turnaroundTime": "15-30 دقيقة.",
+      "linkedDiseases": [
+        "dis-hyperthyroid",
+        "dis-thyroid-nodule"
+      ]
+    }
+  ]
+}

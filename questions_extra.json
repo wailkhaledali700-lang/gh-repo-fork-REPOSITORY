@@ -1,0 +1,349 @@
+{
+  "packageId": "questions-extra-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "questions",
+  "recordCount": 24,
+  "records": [
+    {
+      "id": "q-tr-1",
+      "questionAr": "هل هناك صداع مفاجئ وشديد جداً (كضربة الرعد)؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-headache"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 احتمالية نزيف تحت العنكبوتية. اطلب CT فوري."
+      }
+    },
+    {
+      "id": "q-tr-2",
+      "questionAr": "هل هناك تيبس في الرقبة مع الحمى؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-headache",
+        "sym-fever"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 احتمالية التهاب سحايا. اطلب بزل قطني."
+      }
+    },
+    {
+      "id": "q-tr-3",
+      "questionAr": "هل بدأ ضيق النفس بشكل مفاجئ وشديد؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dyspnea"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 احتمالية انصمام رئوي أو استرواح صدري. اطلب CTPA وأشعة."
+      }
+    },
+    {
+      "id": "q-tr-4",
+      "questionAr": "هل يوجد ألم بطن شديد مع تيبس في البطن؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-abdominal-pain"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 احتمالية التهاب الصفاق أو انثقاب. جراحة عاجلة."
+      }
+    },
+    {
+      "id": "q-tr-5",
+      "questionAr": "هل هناك نزيف مهبلي مع الحمل؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-bleeding"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 يجب تقييمه فوراً لاستبعاد الإجهاض أو الحمل خارج الرحم."
+      }
+    },
+    {
+      "id": "q-tr-6",
+      "questionAr": "هل يوجد طفح جلدي لا يزول عند الضغط عليه (نزفي)؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-rash"
+      ],
+      "onYes": {
+        "emergency": true,
+        "message": "🚨 احتمالية إنتان أو نزيف داخلي. طوارئ فوراً."
+      }
+    },
+    {
+      "id": "q-neuro-1",
+      "questionAr": "هل الصداع في جانب واحد من الرأس؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-headache"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-migraine"
+        ]
+      }
+    },
+    {
+      "id": "q-neuro-2",
+      "questionAr": "هل يزداد الصداع مع الضوء أو الصوت؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-headache"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-migraine"
+        ]
+      }
+    },
+    {
+      "id": "q-neuro-3",
+      "questionAr": "هل الضعف أو التنميل في جانب واحد من الجسم؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-weakness",
+        "sym-numbness"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-stroke"
+        ]
+      }
+    },
+    {
+      "id": "q-neuro-4",
+      "questionAr": "هل هناك اضطراب في الرؤية قبل الصداع (أورة)؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-headache",
+        "sym-visual-disturbance"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-migraine"
+        ]
+      }
+    },
+    {
+      "id": "q-gi-1",
+      "questionAr": "هل الألم في الربع السفلي الأيمن من البطن؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-abdominal-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-appendicitis"
+        ]
+      }
+    },
+    {
+      "id": "q-gi-2",
+      "questionAr": "هل الألم في فم المعدة ويزداد أو يخف مع الأكل؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-abdominal-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-peptic"
+        ]
+      }
+    },
+    {
+      "id": "q-gi-3",
+      "questionAr": "هل يوجد يرقان (اصفرار في العين)؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-jaundice"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-cirrhosis"
+        ]
+      }
+    },
+    {
+      "id": "q-gi-4",
+      "questionAr": "هل يوجد إسهال مصحوب بالدم؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-diarrhea"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-uc",
+          "dis-crohn",
+          "dis-pseudomembranous-colitis"
+        ]
+      }
+    },
+    {
+      "id": "q-resp-1",
+      "questionAr": "هل يزداد ضيق النفس عند الاستلقاء؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dyspnea"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-hf"
+        ]
+      }
+    },
+    {
+      "id": "q-resp-2",
+      "questionAr": "هل يوجد أزيز (صفير) في الصدر؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-wheezing"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-asthma",
+          "dis-copd"
+        ]
+      }
+    },
+    {
+      "id": "q-resp-3",
+      "questionAr": "هل البلغم أصفر أو أخضر؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-cough"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-pneumonia"
+        ]
+      }
+    },
+    {
+      "id": "q-resp-4",
+      "questionAr": "هل يوجد دم مع السعال؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-cough"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-tb",
+          "dis-lung-cancer"
+        ]
+      }
+    },
+    {
+      "id": "q-msk-1",
+      "questionAr": "هل المفصل أحمر، ساخن، ومتورم؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-joint-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-gout",
+          "dis-septic-arthritis"
+        ]
+      }
+    },
+    {
+      "id": "q-msk-2",
+      "questionAr": "هل يوجد تيبس صباحي لأكثر من ساعة؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-joint-pain"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-ra"
+        ]
+      }
+    },
+    {
+      "id": "q-derm-1",
+      "questionAr": "هل الطفح مصحوب بحكة شديدة؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-itching"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-eczema",
+          "dis-urticaria"
+        ]
+      }
+    },
+    {
+      "id": "q-derm-2",
+      "questionAr": "هل الطفح على شكل فراشة على الوجه؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-rash"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-lupus"
+        ]
+      }
+    },
+    {
+      "id": "q-ur-1",
+      "questionAr": "هل يوجد حرقان أثناء التبول؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-dysuria"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-uti"
+        ]
+      }
+    },
+    {
+      "id": "q-ur-2",
+      "questionAr": "هل يوجد ألم في الخاصرة مع الحمى؟",
+      "category": "symptom",
+      "type": "yes_no",
+      "linkedSymptoms": [
+        "sym-back-pain",
+        "sym-fever"
+      ],
+      "onYes": {
+        "prioritizeDiseases": [
+          "dis-pyelonephritis"
+        ]
+      }
+    }
+  ]
+}

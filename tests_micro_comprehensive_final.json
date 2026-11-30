@@ -1,0 +1,316 @@
+{
+  "packageId": "tests-micro-comprehensive-final",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 12,
+  "records": [
+    {
+      "id": "test-wound-culture",
+      "nameAr": "مزرعة الجروح",
+      "nameEn": "Wound Culture",
+      "abbreviation": "Wound Cx",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "تحديد البكتيريا المسببة لعدوى الجروح والحساسية للمضادات الحيوية.",
+      "indications": [
+        "جرح ملتهب",
+        "إفرازات قيحية",
+        "حمى بعد الجراحة",
+        "قرحة القدم السكرية"
+      ],
+      "referenceRange": {
+        "Result": "لا يوجد نمو بكتيري ممرض"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة الزرع."
+      },
+      "preparation": "تنظيف الجرح قبل السحب.",
+      "sampleType": "مسحة من الجرح أو عينة من الإفرازات.",
+      "turnaroundTime": "48-72 ساعة.",
+      "linkedDiseases": [
+        "dis-cellulitis",
+        "dis-osteomyelitis",
+        "dis-diabetic-foot"
+      ]
+    },
+    {
+      "id": "test-csf-culture",
+      "nameAr": "مزرعة السائل الشوكي",
+      "nameEn": "CSF Culture",
+      "abbreviation": "CSF Cx",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "تحديد البكتيريا المسببة لالتهاب السحايا.",
+      "indications": [
+        "صداع شديد",
+        "حمى",
+        "تيبس الرقبة",
+        "تغير مستوى الوعي"
+      ],
+      "referenceRange": {
+        "Result": "لا يوجد نمو بكتيري"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة الزرع."
+      },
+      "preparation": "يتم السحب بواسطة بزل قطني (Lumbar Puncture).",
+      "sampleType": "سائل شوكي في أنبوب معقم.",
+      "turnaroundTime": "48-72 ساعة.",
+      "linkedDiseases": [
+        "dis-meningitis"
+      ]
+    },
+    {
+      "id": "test-galactomannan",
+      "nameAr": "مستضد الغالاكتومانان (Aspergillus)",
+      "nameEn": "Galactomannan Antigen",
+      "abbreviation": "GM",
+      "category": "ميكروبيولوجيا - الفطريات",
+      "clinicalPurpose": "الكشف عن فطر الرشاشيات (Aspergillus) في مرضى نقص المناعة.",
+      "indications": [
+        "حمى في مرضى نقص المناعة",
+        "التهاب رئوي فطري",
+        "بعد زرع نخاع العظم"
+      ],
+      "referenceRange": {
+        "Galactomannan": "سلبي (أقل من 0.5)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (ELISA)."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر) أو سائل غسيل القصبات.",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-legionella-antigen",
+      "nameAr": "مستضد الليجيونيلا في البول",
+      "nameEn": "Legionella Urine Antigen",
+      "abbreviation": "Legionella",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "الكشف السريع عن بكتيريا الليجيونيلا المسببة للالتهاب الرئوي.",
+      "indications": [
+        "التهاب رئوي شديد",
+        "حمى",
+        "سعال",
+        "إسهال مع التهاب رئوي"
+      ],
+      "referenceRange": {
+        "Legionella_Antigen": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "بول في حاوية معقمة.",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-pneumonia"
+      ]
+    },
+    {
+      "id": "test-microfilaria",
+      "nameAr": "فحص ديدان الدم (Microfilaria)",
+      "nameEn": "Microfilaria Smear",
+      "abbreviation": "MF",
+      "category": "ميكروبيولوجيا - الطفيليات",
+      "clinicalPurpose": "الكشف عن ديدان الفيلاريا في الدم.",
+      "indications": [
+        "تورم في الساقين",
+        "حمى",
+        "سعال ليلي",
+        "المناطق الاستوائية"
+      ],
+      "referenceRange": {
+        "Microfilaria": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة الصبغ (Giemsa)."
+      },
+      "preparation": "أخذ العينة ليلاً (بين الساعة 10 مساءً و 2 صباحاً) لأن الديدان تظهر في الدم ليلاً.",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-rubella-igg",
+      "nameAr": "الأجسام المضادة IgG للحصبة الألمانية",
+      "nameEn": "Rubella IgG",
+      "abbreviation": "Rubella IgG",
+      "category": "ميكروبيولوجيا - الحمل",
+      "clinicalPurpose": "تقييم المناعة ضد الحصبة الألمانية قبل الحمل.",
+      "indications": [
+        "الحمل",
+        "التخطيط للحمل",
+        "الفحص الروتيني"
+      ],
+      "referenceRange": {
+        "Rubella_IgG": "إيجابي (مناعة)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-rubella"
+      ]
+    },
+    {
+      "id": "test-parvovirus-b19",
+      "nameAr": "فيروس بارفو B19",
+      "nameEn": "Parvovirus B19 IgM",
+      "abbreviation": "Parvo B19",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "تشخيص عدوى فيروس بارفو B19 (المرحلة الخامسة).",
+      "indications": [
+        "طفح جلدي أحمر على الوجه",
+        "ألم مفاصل",
+        "فقر دم انحلالي",
+        "الحمل"
+      ],
+      "referenceRange": {
+        "Parvovirus_IgM": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-parvovirus-b19"
+      ]
+    },
+    {
+      "id": "test-coxsackie",
+      "nameAr": "فيروس كوكساكي",
+      "nameEn": "Coxsackie Virus IgM",
+      "abbreviation": "Coxsackie",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "تشخيص عدوى فيروس كوكساكي (مرض اليد والقدم والفم).",
+      "indications": [
+        "تقرحات فموية",
+        "طفح في اليدين والقدمين",
+        "حمى",
+        "التهاب سحايا فيروسي"
+      ],
+      "referenceRange": {
+        "Coxsackie_IgM": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر) أو مسحة فموية.",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-hfmd"
+      ]
+    },
+    {
+      "id": "test-pertussis-pcr",
+      "nameAr": "PCR للشاهوق",
+      "nameEn": "Bordetella pertussis PCR",
+      "abbreviation": "Pertussis",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "تشخيص الشاهوق (Pertussis).",
+      "indications": [
+        "سعال شديد ومتكرر",
+        "نوبات سعال مع شهقة",
+        "قيء بعد السعال",
+        "تطعيم غير مكتمل"
+      ],
+      "referenceRange": {
+        "Pertussis_PCR": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "مسحة أنفية بلعومية (Nasopharyngeal Swab).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-peds-pertussis"
+      ]
+    },
+    {
+      "id": "test-corynebacterium",
+      "nameAr": "مزرعة الخناق (Corynebacterium)",
+      "nameEn": "Corynebacterium Culture",
+      "abbreviation": "C. diphtheriae",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "تشخيص الخناق (Diphtheria).",
+      "indications": [
+        "غشاء رمادي في الحلق",
+        "التهاب حلق شديد",
+        "تورم الرقبة",
+        "صعوبة البلع"
+      ],
+      "referenceRange": {
+        "Corynebacterium_Culture": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة الزرع."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "مسحة من الحلق أو الأنف.",
+      "turnaroundTime": "48-72 ساعة.",
+      "linkedDiseases": [
+        "dis-peds-diphtheria"
+      ]
+    },
+    {
+      "id": "test-chlamydia-pcr",
+      "nameAr": "PCR للكلاميديا",
+      "nameEn": "Chlamydia trachomatis PCR",
+      "abbreviation": "CT-PCR",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "تشخيص عدوى الكلاميديا التناسلية.",
+      "indications": [
+        "إفرازات تناسلية",
+        "حرقان بول",
+        "ألم حوضي",
+        "العقم"
+      ],
+      "referenceRange": {
+        "Chlamydia_PCR": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً. تجنب التبول قبل ساعتين.",
+      "sampleType": "مسحة مهبلية، أو مسحة إحليلية، أو بول الصباح الأول.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-chlamydia"
+      ]
+    },
+    {
+      "id": "test-gonorrhea-pcr",
+      "nameAr": "PCR للسيلان (Gonorrhea)",
+      "nameEn": "Neisseria gonorrhoeae PCR",
+      "abbreviation": "GC-PCR",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "تشخيص عدوى السيلان.",
+      "indications": [
+        "إفرازات قيحية",
+        "حرقان بول",
+        "التهاب حوضي"
+      ],
+      "referenceRange": {
+        "Gonorrhea_PCR": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "مسحة مهبلية، أو مسحة إحليلية، أو بول الصباح الأول.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-gonorrhea"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,901 @@
+{
+ "packageId": "diseases-neuro-v3",
+ "packageVersion": "3.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 28,
+ "records": [
+  {
+   "id": "dis-stroke-ischemic",
+   "nameAr": "السكتة الدماغية الإقفارية",
+   "nameEn": "Ischemic Stroke",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-speech-difficulty",
+    "sym-visual-disturbance",
+    "sym-numbness",
+    "sym-confusion",
+    "sym-hemiparesis",
+    "sym-dysarthria",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-ct-brain",
+    "test-mri-brain",
+    "test-cbc",
+    "test-inr",
+    "test-ct-head",
+    "test-glucose"
+   ],
+   "drugIds": [
+    "drug-aspirin-analgesic",
+    "drug-clopidogrel",
+    "drug-alteplase-emergency"
+   ],
+   "redFlagIds": [
+    "rf-stroke"
+   ],
+   "definition": "انسداد وعاء دماغي مع عجز عصبي بؤري.",
+   "treatmentSummary": "ثرمبوليزيس خلال نافذة، أسبرين، وحدة سكتات.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-stroke-hemorrhagic",
+   "nameAr": "السكتة الدماغية النزفية",
+   "nameEn": "Hemorrhagic Stroke",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-confusion",
+    "sym-weakness",
+    "sym-vomiting",
+    "sym-hemiparesis"
+   ],
+   "testIds": [
+    "test-ct-brain",
+    "test-cbc",
+    "test-inr",
+    "test-ct-head",
+    "test-pt-inr"
+   ],
+   "drugIds": [
+    "drug-labetalol",
+    "drug-mannitol"
+   ],
+   "redFlagIds": [
+    "rf-thunderclap",
+    "rf-stroke",
+    "rf-increased-icp"
+   ],
+   "definition": "نزيف داخل الدماغ (غالباً بسبب ارتفاع الضغط).",
+   "treatmentSummary": "التحكم بالضغط، عكس مضادات التخثر، جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tia",
+   "nameAr": "النوبة الإقفارية العابرة",
+   "nameEn": "TIA",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-speech-difficulty",
+    "sym-visual-disturbance",
+    "sym-hemiparesis",
+    "sym-dysarthria",
+    "sym-dizziness"
+   ],
+   "testIds": [
+    "test-ct-brain",
+    "test-mri-brain",
+    "test-carotid-doppler",
+    "test-ecg"
+   ],
+   "drugIds": [
+    "drug-aspirin-analgesic",
+    "drug-clopidogrel",
+    "drug-atorvastatin"
+   ],
+   "redFlagIds": [
+    "rf-stroke"
+   ],
+   "definition": "نقص تروية دماغي عابر يتحلل خلال 24 ساعة.",
+   "treatmentSummary": "أسبرين، ستاتين، تعديل عوامل الخطر.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sah",
+   "nameAr": "نزيف تحت العنكبوتية",
+   "nameEn": "Subarachnoid Hemorrhage",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-headache",
+    "sym-vomiting",
+    "sym-confusion",
+    "sym-syncope"
+   ],
+   "testIds": [
+    "test-ct-brain",
+    "test-lumbar-puncture"
+   ],
+   "drugIds": [
+    "drug-nimodipine"
+   ],
+   "redFlagIds": [
+    "rf-thunderclap"
+   ],
+   "definition": "نزيف في الحيز تحت العنكبوتية (غالباً من تمزق أم دم).",
+   "treatmentSummary": "نيتروديبين، تصوير وعائي، جراحة/قسطرة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-subdural",
+   "nameAr": "النزف تحت الجافية",
+   "nameEn": "Subdural Hematoma",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-headache",
+    "sym-confusion",
+    "sym-weakness",
+    "sym-vomiting"
+   ],
+   "testIds": [
+    "test-ct-brain"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-stroke"
+   ],
+   "definition": "نزيف بين الأم الجافية والعنكبوتية (غالباً بعد رضح).",
+   "treatmentSummary": "مراقبة أو تفريغ جراحي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-epidural",
+   "nameAr": "النزف فوق الجافية",
+   "nameEn": "Epidural Hematoma",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-headache",
+    "sym-confusion",
+    "sym-syncope",
+    "sym-vomiting"
+   ],
+   "testIds": [
+    "test-ct-brain"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-stroke"
+   ],
+   "definition": "نزيف بين الجمجمة والأم الجافية، طارئ جراحي.",
+   "treatmentSummary": "تفريغ جراحي عاجل.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-migraine",
+   "nameAr": "الصداع النصفي",
+   "nameEn": "Migraine",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-nausea",
+    "sym-vomiting",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ct-brain"
+   ],
+   "drugIds": [
+    "drug-sumatriptan",
+    "drug-topiramate-epilepsy",
+    "drug-amitriptyline",
+    "drug-propranolol"
+   ],
+   "redFlagIds": [],
+   "definition": "صداع شديد نابض، غالباً في جانب واحد، مع حساسية للضوء.",
+   "treatmentSummary": "تريبتانات للنوبات، وقاية (حاصرات بيتا، توبيراميت).",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الصداع والألم العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tension-headache",
+   "nameAr": "الصداع التوتري",
+   "nameEn": "Tension Headache",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-fatigue"
+   ],
+   "testIds": [],
+   "drugIds": [
+    "drug-paracetamol",
+    "drug-ibuprofen",
+    "drug-amitriptyline"
+   ],
+   "redFlagIds": [],
+   "definition": "صداع خفيف-متوسط، كأن حزاماً يضغط الرأس.",
+   "treatmentSummary": "مسكنات، إدارة التوتر.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الصداع والألم العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cluster-headache",
+   "nameAr": "الصداع العنقودي",
+   "nameEn": "Cluster Headache",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ct-brain"
+   ],
+   "drugIds": [
+    "drug-sumatriptan",
+    "drug-verapamil"
+   ],
+   "redFlagIds": [],
+   "definition": "ألم شديد حول العين، يأتي في نوبات عنقودية.",
+   "treatmentSummary": "أوكسجين عالي التدفق، تريبتانات، فيراباميل للوقاية.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الصداع والألم العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-meningitis",
+   "nameAr": "التهاب السحايا",
+   "nameEn": "Meningitis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-headache",
+    "sym-fever",
+    "sym-confusion",
+    "sym-nausea"
+   ],
+   "testIds": [
+    "test-lumbar-puncture",
+    "test-cbc",
+    "test-crp",
+    "test-ct-brain"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone",
+    "drug-vancomycin",
+    "drug-dexamethasone"
+   ],
+   "redFlagIds": [
+    "rf-meningitis"
+   ],
+   "definition": "التهاب السحايا (بكتيري، فيروسي، فطري).",
+   "treatmentSummary": "سيفترياكسون + فانكومايسين + ديكساميثازون فوراً.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-encephalitis",
+   "nameAr": "التهاب الدماغ",
+   "nameEn": "Encephalitis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-fever",
+    "sym-confusion",
+    "sym-seizure",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-lumbar-puncture",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-acyclovir"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "التهاب في نسيج الدماغ (فيروسي غالباً).",
+   "treatmentSummary": "أسيكلوفير تجريبي، دعم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-epilepsy",
+   "nameAr": "الصرع",
+   "nameEn": "Epilepsy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-seizure",
+    "sym-confusion",
+    "sym-syncope"
+   ],
+   "testIds": [
+    "test-eeg",
+    "test-mri-brain",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-levetiracetam",
+    "drug-valproic-acid",
+    "drug-carbamazepine-mood"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "اضطراب عصبي يسبب نوبات متكررة.",
+   "treatmentSummary": "ليفيتيراسيتام، فالبروات، كاربامازيبين.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الصرع ومتلازمات الصرع",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-status-epilepticus",
+   "nameAr": "حالة الصرع المستمر",
+   "nameEn": "Status Epilepticus",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-seizure",
+    "sym-confusion",
+    "sym-unresponsive"
+   ],
+   "testIds": [
+    "test-eeg",
+    "test-cbc",
+    "test-glucose",
+    "test-electrolytes"
+   ],
+   "drugIds": [
+    "drug-lorazepam",
+    "drug-levetiracetam",
+    "drug-phenytoin"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "نوبة صرع مستمرة >5 دقائق أو نوبات متكررة دون استعادة الوعي.",
+   "treatmentSummary": "بنزوديازيبين، ثم مضاد اختلاج وريدي، معالجة السبب.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الصرع ومتلازمات الصرع",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-parkinson",
+   "nameAr": "مرض باركنسون",
+   "nameEn": "Parkinson's Disease",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-tremor",
+    "sym-weakness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-levodopa-benserazide",
+    "drug-pramipexole"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض تنكسي عصبي يؤثر على الحركة.",
+   "treatmentSummary": "ليفودوبا، ناهضات الدوبامين.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الحركة والتنكس",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-alzheimer",
+   "nameAr": "مرض ألزهايمر",
+   "nameEn": "Alzheimer's Disease",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-memory-loss",
+    "sym-confusion",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-tsh",
+    "test-vitamin-b12"
+   ],
+   "drugIds": [
+    "drug-donepezil",
+    "drug-memantine"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض تنكسي يسبب فقدان الذاكرة التدريجي.",
+   "treatmentSummary": "دونيبيزيل، ميمانتين، دعم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الخرف والاضطرابات المعرفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vascular-dementia",
+   "nameAr": "الخرف الوعائي",
+   "nameEn": "Vascular Dementia",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-memory-loss",
+    "sym-confusion",
+    "sym-weakness",
+    "sym-poor-concentration"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-ct-brain",
+    "test-carotid-doppler"
+   ],
+   "drugIds": [
+    "drug-aspirin-analgesic",
+    "drug-atorvastatin",
+    "drug-donepezil"
+   ],
+   "redFlagIds": [],
+   "definition": "تدهور معرفي ناتج عن نقص تروية دماغي.",
+   "treatmentSummary": "التحكم بالضغط والسكري، مضادات صفائح.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الخرف والاضطرابات المعرفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ms",
+   "nameAr": "التصلب المتعدد",
+   "nameEn": "Multiple Sclerosis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-weakness",
+    "sym-visual-disturbance",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-mri-spine",
+    "test-lumbar-puncture"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone",
+    "drug-interferon-beta"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض مناعي يهاجم الجهاز العصبي المركزي.",
+   "treatmentSummary": "كورتيزون للنوبات، معدلات مناعية.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mg",
+   "nameAr": "الوهن العضلي الوبيل",
+   "nameEn": "Myasthenia Gravis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-fatigue",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-achr-antibodies",
+    "test-ct-chest",
+    "test-emg"
+   ],
+   "drugIds": [
+    "drug-pyridostigmine",
+    "drug-prednisolone",
+    "drug-azathioprine-msk"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض مناعي يسبب ضعفاً عضلياً (خاصة العين والبلع).",
+   "treatmentSummary": "بيريدوستيجمين، كورتيزون، مثبطات مناعة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-gbs",
+   "nameAr": "متلازمة غيلان-باريه",
+   "nameEn": "Guillain-Barré Syndrome",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-numbness",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-lumbar-puncture",
+    "test-emg",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-ivig"
+   ],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "اعتلال عصبي مناعي حاد بعد عدوى.",
+   "treatmentSummary": "IVIG أو بلازمافيريس، دعم تنفسي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-bell-palsy",
+   "nameAr": "شلل بيل",
+   "nameEn": "Bell's Palsy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-numbness"
+   ],
+   "testIds": [],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-acyclovir"
+   ],
+   "redFlagIds": [],
+   "definition": "شلل مؤقت في عضلات الوجه (عصب الوجه).",
+   "treatmentSummary": "كورتيزون مبكر، أسيكلوفير.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neuropathy",
+   "nameAr": "الاعتلال العصبي الطرفي",
+   "nameEn": "Peripheral Neuropathy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-weakness",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-emg",
+    "test-glucose",
+    "test-vitamin-b12",
+    "test-tsh"
+   ],
+   "drugIds": [
+    "drug-pregabalin",
+    "drug-amitriptyline"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف الأعصاب الطرفية (غالباً سكري).",
+   "treatmentSummary": "علاج السبب، بريجابالين للألم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-bppv",
+   "nameAr": "الدوار الموضعي الانتيابي الحميد",
+   "nameEn": "BPPV",
+   "specialtyId": "spec-otorhinolaryngology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-nausea"
+   ],
+   "testIds": [
+    "test-dix-hallpike"
+   ],
+   "drugIds": [
+    "drug-betahistine-ent"
+   ],
+   "redFlagIds": [],
+   "definition": "دوار قصير متكرر بسبب بلورات في الأذن الداخلية.",
+   "treatmentSummary": "مناورة إيبلي، بيتاهيستين.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الدوار والدهليز",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-essential-tremor",
+   "nameAr": "الرجفة الأساسية",
+   "nameEn": "Essential Tremor",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-tremor"
+   ],
+   "testIds": [
+    "test-tsh"
+   ],
+   "drugIds": [
+    "drug-propranolol"
+   ],
+   "redFlagIds": [],
+   "definition": "رجفة في اليدين والرأس، غالباً وراثية.",
+   "treatmentSummary": "حاصرات بيتا (بروبرانولول).",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الحركة والتنكس",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-brain-tumor",
+   "nameAr": "أورام الدماغ",
+   "nameEn": "Brain Tumor",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-headache",
+    "sym-seizure",
+    "sym-weakness",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-ct-brain",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-dexamethasone",
+    "drug-levetiracetam"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "ورم في الدماغ (حميد أو خبيث).",
+   "treatmentSummary": "جراحة، كيميائي، إشعاعي، كورتيزون.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-brain-abscess",
+   "nameAr": "خراج الدماغ",
+   "nameEn": "Brain Abscess",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-fever",
+    "sym-headache",
+    "sym-seizure",
+    "sym-confusion"
+   ],
+   "testIds": [
+    "test-ct-brain",
+    "test-mri-brain",
+    "test-cbc",
+    "test-crp",
+    "test-blood-culture"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone",
+    "drug-metronidazole"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "تجميع صديدي في الدماغ.",
+   "treatmentSummary": "مضادات حيوية، تصريف جراحي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الحالات الدماغية الحادة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hydrocephalus",
+   "nameAr": "استسقاء الدماغ",
+   "nameEn": "Hydrocephalus",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-headache",
+    "sym-confusion",
+    "sym-vomiting",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ct-brain",
+    "test-mri-brain"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تراكم السائل الدماغي الشوكي.",
+   "treatmentSummary": "تحويلة (VP shunt).",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الحالات الدماغية الحادة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-radiculopathy",
+   "nameAr": "اعتلال الجذور (عرق النسا)",
+   "nameEn": "Lumbar Radiculopathy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-numbness",
+    "sym-weakness",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-emg"
+   ],
+   "drugIds": [
+    "drug-ibuprofen",
+    "drug-pregabalin"
+   ],
+   "redFlagIds": [
+    "rf-incontinence"
+   ],
+   "definition": "ضغط على جذور الأعصاب في العمود الفقري.",
+   "treatmentSummary": "مسكنات، بريجابالين، علاج طبيعي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-trigeminal-neuralgia",
+   "nameAr": "التهاب العصب الخامس",
+   "nameEn": "Trigeminal Neuralgia",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-numbness"
+   ],
+   "testIds": [
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-carbamazepine-mood"
+   ],
+   "redFlagIds": [],
+   "definition": "ألم كهربائي شديد في الوجه.",
+   "treatmentSummary": "كاربامازيبين، جراحة تفريغ عصبي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "الصداع والألم العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  }
+ ]
+}

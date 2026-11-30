@@ -1,0 +1,718 @@
+{
+ "packageId": "diseases-derm-part8",
+ "packageVersion": "8.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 28,
+ "records": [
+  {
+   "id": "dis-milia",
+   "nameAr": "الدخينات",
+   "nameEn": "Milia",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "أكياس دقيقة حميدة.",
+   "treatmentSummary": "استئصال جراحي دقيق.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sebaceous-hyperplasia",
+   "nameAr": "فرط تنسج الغدد الدهنية",
+   "nameEn": "Sebaceous Hyperplasia",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-isotretinoin"
+   ],
+   "redFlagIds": [],
+   "definition": "تضخم حميد في الغدد الدهنية.",
+   "treatmentSummary": "ليزر، آيزوتريتينوين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cherry-angioma",
+   "nameAr": "الورم الوعائي الكرزي",
+   "nameEn": "Cherry Angioma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم وعائي حميد.",
+   "treatmentSummary": "ليزر.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الأوعية والفرفرية والحمامى",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-spider-angioma",
+   "nameAr": "الورم الوعائي العنكبوتي",
+   "nameEn": "Spider Angioma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-lft"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "توسع شعري عنكبوتي.",
+   "treatmentSummary": "ليزر، علاج السبب.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الأوعية والفرفرية والحمامى",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-port-wine-stain",
+   "nameAr": "الوحمة الخمرية",
+   "nameEn": "Port-Wine Stain",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "وحمة وعائية خلقيّة.",
+   "treatmentSummary": "ليزر صبغي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-infantile-hemangioma",
+   "nameAr": "الورم الوعائي الطفولي",
+   "nameEn": "Infantile Hemangioma",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-propranolol"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم وعائي شائع في الأطفال.",
+   "treatmentSummary": "بروبرانولول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الأوعية والفرفرية والحمامى",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphangioma",
+   "nameAr": "الورم اللمفي",
+   "nameEn": "Lymphangioma Circumscriptum",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-mri"
+   ],
+   "drugIds": [
+    "drug-sirolimus"
+   ],
+   "redFlagIds": [],
+   "definition": "تشوه لمفي جلدي.",
+   "treatmentSummary": "سيروليموس، جراحة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-venous-lake",
+   "nameAr": "البحيرة الوريدية",
+   "nameEn": "Venous Lake",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "توسع وريدي حميد.",
+   "treatmentSummary": "ليزر.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-angiokeratoma",
+   "nameAr": "التقران الوعائي",
+   "nameEn": "Angiokeratoma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "آفات وعائية متقرنة.",
+   "treatmentSummary": "ليزر، جراحة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الأوعية والفرفرية والحمامى",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dfsp",
+   "nameAr": "الساركوما الجلدية الحدبية",
+   "nameEn": "DFSP",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-biopsy-skin",
+    "test-mri"
+   ],
+   "drugIds": [
+    "drug-imatinib"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم جلدي موضعي نادر.",
+   "treatmentSummary": "جراحة، إيماتينيب.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-paget-breast",
+   "nameAr": "داء باجيت الثدي",
+   "nameEn": "Paget's Disease of Breast",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin",
+    "test-mammogram"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "سرطان جلدي في الثدي.",
+   "treatmentSummary": "جراحة، إشعاع.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-paget-extramammary",
+   "nameAr": "داء باجيت خارج الثدي",
+   "nameEn": "Extramammary Paget's",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-fluorouracil-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان جلدي في المناطق المغطاة.",
+   "treatmentSummary": "جراحة، كريم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-actinic-cheilitis",
+   "nameAr": "التهاب الشفة السفعي",
+   "nameEn": "Actinic Cheilitis",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-fluorouracil-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف شمسي في الشفة.",
+   "treatmentSummary": "كريو، فلورويوراسيل.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الفم والشفة واللسان",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-leukoplakia",
+   "nameAr": "الطليعة البيضاء",
+   "nameEn": "Leukoplakia",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "آفة بيضاء في الفم.",
+   "treatmentSummary": "استئصال، مراقبة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الفم والشفة واللسان",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-erythroplakia",
+   "nameAr": "الطليعة الحمراء",
+   "nameEn": "Erythroplakia",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "آفة حمراء في الفم.",
+   "treatmentSummary": "استئصال.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الفم والشفة واللسان",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-geographic-tongue",
+   "nameAr": "اللسان الجغرافي",
+   "nameEn": "Geographic Tongue",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تغيرات حميدة في اللسان.",
+   "treatmentSummary": "دعم.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الفم والشفة واللسان",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-black-hairy-tongue",
+   "nameAr": "اللسان الأسود المشعر",
+   "nameEn": "Black Hairy Tongue",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "فرط نمو حليمات اللسان.",
+   "treatmentSummary": "تنظيف.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الفم والشفة واللسان",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-angular-cheilitis",
+   "nameAr": "التهاب الشفة الزاوي",
+   "nameEn": "Angular Cheilitis",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-mupirocin",
+    "drug-clotrimazole"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في زوايا الفم.",
+   "treatmentSummary": "مضادات فطرية/حيوية.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الفم والشفة واللسان",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aphthous-ulcer",
+   "nameAr": "القرحة القلاعية",
+   "nameEn": "Aphthous Ulcer",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-ulcer"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-triamcinolone-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "قرحة فموية مؤلمة.",
+   "treatmentSummary": "كورتيزون موضعي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الفم والشفة واللسان",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-herpes-labialis",
+   "nameAr": "هربس الشفة",
+   "nameEn": "Herpes Labialis",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-pcr"
+   ],
+   "drugIds": [
+    "drug-acyclovir"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فيروسية في الشفة.",
+   "treatmentSummary": "أسيكلوفير.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الفم والشفة واللسان",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pih",
+   "nameAr": "فرط التصبغ التالي للالتهاب",
+   "nameEn": "PIH",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-hydroquinone"
+   ],
+   "redFlagIds": [],
+   "definition": "اسمرار الجلد بعد الالتهاب.",
+   "treatmentSummary": "حماية شمسية، هيدروكينون.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التصبغ",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-prurigo-pigmentosa",
+   "nameAr": "الحكة المصطبغة",
+   "nameEn": "Prurigo Pigmentosa",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "طفح حاكي.",
+   "treatmentSummary": "دوكسيسيكلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "اضطرابات التقرن والتحسس الدوائي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lichen-amyloidosis",
+   "nameAr": "الداء النشواني الحزازي",
+   "nameEn": "Lichen Amyloidosis",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-clobetasol-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "ترسب أميلويد جلدي.",
+   "treatmentSummary": "كورتيزون قوي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض مناعية وجهازية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-macular-amyloidosis",
+   "nameAr": "الداء النشواني البقعي",
+   "nameEn": "Macular Amyloidosis",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-clobetasol-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "ترسب أميلويد بقعي.",
+   "treatmentSummary": "كورتيزون قوي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض مناعية وجهازية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-papular-mucinosis",
+   "nameAr": "الداء المخاطي الحطاطي",
+   "nameEn": "Papular Mucinosis",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "ترسب مخاطي جلدي.",
+   "treatmentSummary": "كورتيزون.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض مناعية وجهازية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-scleromyxedema",
+   "nameAr": "التصلب المخاطي",
+   "nameEn": "Scleromyxedema",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-ivig"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض جلدي مزمن.",
+   "treatmentSummary": "IVIG، كورتيزون.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض مناعية وجهازية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pretibial-myxedema",
+   "nameAr": "الوذمة المخاطية أمام الظنبوب",
+   "nameEn": "Pretibial Myxedema",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-tsh"
+   ],
+   "drugIds": [
+    "drug-levothyroxine"
+   ],
+   "redFlagIds": [],
+   "definition": "ترسب مخاطي أمام الساق (مرتبط بغريفز).",
+   "treatmentSummary": "علاج الغدة.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض مناعية وجهازية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-keratosis-pilaris-atrophicans",
+   "nameAr": "التقران الشعري الضموري",
+   "nameEn": "Keratosis Pilaris Atrophicans",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-moisturizer"
+   ],
+   "redFlagIds": [],
+   "definition": "تقران شعري وراثي.",
+   "treatmentSummary": "مرطبات.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  }
+ ]
+}

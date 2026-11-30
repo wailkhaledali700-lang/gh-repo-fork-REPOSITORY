@@ -1,0 +1,79 @@
+{
+ "packageId": "sources-v2",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "sources",
+ "recordCount": 10,
+ "records": [
+  {
+   "id": "src-who",
+   "nameAr": "منظمة الصحة العالمية",
+   "nameEn": "World Health Organization (WHO)",
+   "type": "منظمة دولية",
+   "url": "https://www.who.int"
+  },
+  {
+   "id": "src-uptodate",
+   "nameAr": "أبتوديت",
+   "nameEn": "UpToDate",
+   "type": "مرجع سريري",
+   "url": "https://www.uptodate.com"
+  },
+  {
+   "id": "src-medscape",
+   "nameAr": "ميدسكيب",
+   "nameEn": "Medscape",
+   "type": "مرجع طبي",
+   "url": "https://www.medscape.com"
+  },
+  {
+   "id": "src-pubmed",
+   "nameAr": "ببميد",
+   "nameEn": "PubMed",
+   "type": "قاعدة أبحاث",
+   "url": "https://pubmed.ncbi.nlm.nih.gov"
+  },
+  {
+   "id": "src-nice",
+   "nameAr": "المعهد الوطني للصحة والرعاية (NICE)",
+   "nameEn": "NICE Guidelines",
+   "type": "إرشادات",
+   "url": "https://www.nice.org.uk"
+  },
+  {
+   "id": "src-cdc",
+   "nameAr": "مراكز السيطرة على الأمراض",
+   "nameEn": "CDC",
+   "type": "منظمة أمريكية",
+   "url": "https://www.cdc.gov"
+  },
+  {
+   "id": "src-nih",
+   "nameAr": "المعاهد الوطنية للصحة",
+   "nameEn": "NIH",
+   "type": "مؤسسة أبحاث",
+   "url": "https://www.nih.gov"
+  },
+  {
+   "id": "src-mayo",
+   "nameAr": "مايو كلينك",
+   "nameEn": "Mayo Clinic",
+   "type": "مرجع طبي",
+   "url": "https://www.mayoclinic.org"
+  },
+  {
+   "id": "src-fda",
+   "nameAr": "إدارة الغذاء والدواء",
+   "nameEn": "FDA",
+   "type": "منظمة رقابية",
+   "url": "https://www.fda.gov"
+  },
+  {
+   "id": "src-bnf",
+   "nameAr": "الصيغة الوطنية البريطانية",
+   "nameEn": "BNF",
+   "type": "مرجع دوائي",
+   "url": "https://bnf.nice.org.uk"
+  }
+ ]
+}

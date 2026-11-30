@@ -1,0 +1,638 @@
+{
+ "packageId": "diseases-heme-part8",
+ "packageVersion": "8.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 22,
+ "records": [
+  {
+   "id": "dis-lymphoma-pcnsl",
+   "nameAr": "لمفوما الجهاز العصبي الأولية",
+   "nameEn": "Primary CNS Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-seizure",
+    "sym-confusion"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-biopsy",
+    "test-hiv-elisa"
+   ],
+   "drugIds": [
+    "drug-methotrexate",
+    "drug-rituximab"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "لمفوما أولية في الجهاز العصبي المركزي.",
+   "treatmentSummary": "ميثوتريكسات عالي الجرعة.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-testis",
+   "nameAr": "لمفوما الخصية",
+   "nameEn": "Testicular Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ultrasound-scrotum",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-rituximab",
+    "drug-chop"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما في الخصية.",
+   "treatmentSummary": "R-CHOP، استئصال.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-thyroid",
+   "nameAr": "لمفوما الغدة الدرقية",
+   "nameEn": "Thyroid Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-ct-neck"
+   ],
+   "drugIds": [
+    "drug-rituximab",
+    "drug-chop"
+   ],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "لمفوما الغدة الدرقية.",
+   "treatmentSummary": "R-CHOP.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-gastric",
+   "nameAr": "لمفوما المعدة",
+   "nameEn": "Gastric Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-endoscopy",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-rituximab"
+   ],
+   "redFlagIds": [
+    "rf-vomiting-blood"
+   ],
+   "definition": "لمفوما في المعدة.",
+   "treatmentSummary": "ريتوكسيماب، كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-skin",
+   "nameAr": "لمفوما الجلد",
+   "nameEn": "Cutaneous Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-bexarotene"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما جلدية.",
+   "treatmentSummary": "بيكساروتين، إشعاع.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-bone",
+   "nameAr": "لمفوما العظم",
+   "nameEn": "Bone Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-rituximab",
+    "drug-chop"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما في العظم.",
+   "treatmentSummary": "R-CHOP.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-splenic",
+   "nameAr": "لمفوما الطحال",
+   "nameEn": "Splenic Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ct-abdomen",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-rituximab"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما الطحال.",
+   "treatmentSummary": "ريتوكسيماب، استئصال.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-ebv",
+   "nameAr": "لمفوما EBV",
+   "nameEn": "EBV Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fever",
+    "sym-night-sweats"
+   ],
+   "testIds": [
+    "test-ebv",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-rituximab"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما مرتبطة بـ EBV.",
+   "treatmentSummary": "ريتوكسيماب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-htlv",
+   "nameAr": "لمفوما HTLV",
+   "nameEn": "HTLV Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-htlv",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-zidovudine"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما مرتبطة بـ HTLV.",
+   "treatmentSummary": "زيفودوفين.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-hhv8",
+   "nameAr": "لمفوما HHV8",
+   "nameEn": "HHV8 Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-hhv8",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "لمفوما مرتبطة بـ HHV8.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-helicobacter",
+   "nameAr": "لمفوما H. pylori",
+   "nameEn": "H. pylori Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-endoscopy",
+    "test-h-pylori-breath"
+   ],
+   "drugIds": [
+    "drug-omeprazole",
+    "drug-amoxicillin",
+    "drug-clarithromycin"
+   ],
+   "redFlagIds": [
+    "rf-vomiting-blood"
+   ],
+   "definition": "لمفوما MALT مرتبطة بالجرثومة.",
+   "treatmentSummary": "علاج جرثومة.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-borrelia",
+   "nameAr": "لمفوما Borrelia",
+   "nameEn": "Borrelia Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-borrelia",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما مرتبطة بـ Borrelia.",
+   "treatmentSummary": "دوكسيسيكلين.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-campylobacter",
+   "nameAr": "لمفوما Campylobacter",
+   "nameEn": "Campylobacter Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-diarrhea"
+   ],
+   "testIds": [
+    "test-stool-culture",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-azithromycin"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما مرتبطة بـ Campylobacter.",
+   "treatmentSummary": "أزيثرومايسين.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-chlamydia",
+   "nameAr": "لمفوما Chlamydia",
+   "nameEn": "Chlamydia Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-chlamydia",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما مرتبطة بـ Chlamydia.",
+   "treatmentSummary": "دوكسيسيكلين.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-h-pylori-early",
+   "nameAr": "لمفوما MALT مبكرة",
+   "nameEn": "Early MALT Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-abdominal-pain"
+   ],
+   "testIds": [
+    "test-endoscopy",
+    "test-h-pylori-breath"
+   ],
+   "drugIds": [
+    "drug-omeprazole",
+    "drug-amoxicillin"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما MALT مبكرة.",
+   "treatmentSummary": "علاج جرثومة.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-mantle-blastoid",
+   "nameAr": "لمفوما ردائية انفجارية",
+   "nameEn": "Blastoid Mantle Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-night-sweats",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-cyclin-d1"
+   ],
+   "drugIds": [
+    "drug-ibrutinib",
+    "drug-cytarabine"
+   ],
+   "redFlagIds": [],
+   "definition": "شكل انفجاري من اللمفوما الردائية.",
+   "treatmentSummary": "إيبروتينيب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-double-hit",
+   "nameAr": "لمفوما مزدوجة",
+   "nameEn": "Double-Hit Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-night-sweats",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-pet"
+   ],
+   "drugIds": [
+    "drug-rituximab",
+    "drug-chop"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما عالية الخطورة.",
+   "treatmentSummary": "R-CHOP مكثف.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-triple-hit",
+   "nameAr": "لمفوما ثلاثية",
+   "nameEn": "Triple-Hit Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-night-sweats",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-pet"
+   ],
+   "drugIds": [
+    "drug-rituximab",
+    "drug-chop"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما ثلاثية عالية الخطورة.",
+   "treatmentSummary": "R-CHOP مكثف.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-primary-effusion",
+   "nameAr": "لمفوما الانصباب الأولية",
+   "nameEn": "Primary Effusion Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-abdominal-pain"
+   ],
+   "testIds": [
+    "test-pleural-fluid",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "لمفوما في الانصباب.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-intravascular",
+   "nameAr": "لمفوما داخل الأوعية",
+   "nameEn": "Intravascular Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fever",
+    "sym-confusion",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-rituximab",
+    "drug-chop"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما داخل الأوعية.",
+   "treatmentSummary": "R-CHOP.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-plasmablastic",
+   "nameAr": "لمفوما بلازمية",
+   "nameEn": "Plasmablastic Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-hiv-elisa"
+   ],
+   "drugIds": [
+    "drug-bortezomib"
+   ],
+   "redFlagIds": [],
+   "definition": "لمفوما بلازمية.",
+   "treatmentSummary": "كيميائي، بورتيزوميب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lymphoma-burkitt-hiv",
+   "nameAr": "لمفوما بوركيت HIV",
+   "nameEn": "HIV Burkitt Lymphoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-hiv-elisa"
+   ],
+   "drugIds": [
+    "drug-cyclophosphamide"
+   ],
+   "redFlagIds": [],
+   "definition": "بوركيت مرتبط بـ HIV.",
+   "treatmentSummary": "كيميائي.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+  "packageId": "diseases-renal-part3",
+  "packageVersion": "3.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 20,
+  "records": [
+    {
+      "id": "dis-renal-trauma",
+      "nameAr": "رضح الكلية",
+      "nameEn": "Renal Trauma",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-back-pain",
+        "sym-hematuria"
+      ],
+      "testIds": [
+        "test-ct-abdomen",
+        "test-urinalysis"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-hematuria"
+      ],
+      "definition": "إصابة رضحية للكلية.",
+      "treatmentSummary": "مراقبة، جراحة.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "أمراض الأوعية الكلوية والنخر والإصابات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-bladder-rupture",
+      "nameAr": "تمزق المثانة",
+      "nameEn": "Bladder Rupture",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-hematuria",
+        "sym-oliguria"
+      ],
+      "testIds": [
+        "test-ct-cystography"
+      ],
+      "drugIds": [
+        "drug-ceftriaxone"
+      ],
+      "redFlagIds": [
+        "rf-belly-rigid"
+      ],
+      "definition": "تمزق في المثانة.",
+      "treatmentSummary": "جراحة عاجلة.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "أمراض المثانة والإحليل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ureteral-injury",
+      "nameAr": "إصابة الحالب",
+      "nameEn": "Ureteral Injury",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-back-pain",
+        "sym-oliguria"
+      ],
+      "testIds": [
+        "test-ct-abdomen",
+        "test-ultrasound-kidney"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "إصابة في الحالب.",
+      "treatmentSummary": "جراحة، دعامة.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "أمراض الأوعية الكلوية والنخر والإصابات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-urethral-injury",
+      "nameAr": "إصابة الإحليل",
+      "nameEn": "Urethral Injury",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-pain",
+        "sym-hematuria",
+        "sym-oliguria"
+      ],
+      "testIds": [
+        "test-retrograde-urethrography"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "إصابة في الإحليل.",
+      "treatmentSummary": "جراحة، قسطرة.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "أمراض المثانة والإحليل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-priapism",
+      "nameAr": "القسط المستمر (بريابيزم)",
+      "nameEn": "Priapism",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-corpus-cavernosum-blood-gas"
+      ],
+      "drugIds": [
+        "drug-phenylephrine"
+      ],
+      "redFlagIds": [],
+      "definition": "انتصاب مطول مؤلم.",
+      "treatmentSummary": "فينيل إفرين، جراحة.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "أمراض الذكورة والخصية والقضيب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peyronie",
+      "nameAr": "داء بيروني",
+      "nameEn": "Peyronie's Disease",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-ultrasound-penis"
+      ],
+      "drugIds": [
+        "drug-tadalafil"
+      ],
+      "redFlagIds": [],
+      "definition": "تليف في القضيب.",
+      "treatmentSummary": "تادالافيل، جراحة.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "أمراض الذكورة والخصية والقضيب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-paraphimosis",
+      "nameAr": "الانحباس القلفي",
+      "nameEn": "Paraphimosis",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-pain",
+        "sym-localized-swelling"
+      ],
+      "testIds": [],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "انحباس القلفة، طارئ.",
+      "treatmentSummary": "إرجاع يدوي، جراحة.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "أمراض الذكورة والخصية والقضيب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-phimosis",
+      "nameAr": "تضيق القلفة",
+      "nameEn": "Phimosis",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-dysuria",
+        "sym-pain"
+      ],
+      "testIds": [],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تضيق في القلفة.",
+      "treatmentSummary": "ختان.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "أمراض الذكورة والخصية والقضيب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-balanitis",
+      "nameAr": "التهاب الحشفة",
+      "nameEn": "Balanitis",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-dysuria",
+        "sym-rash"
+      ],
+      "testIds": [],
+      "drugIds": [
+        "drug-clotrimazole",
+        "drug-fluconazole"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب حشفة القضيب.",
+      "treatmentSummary": "مضادات فطرية.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "أمراض الذكورة والخصية والقضيب",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-prostate-abscess",
+      "nameAr": "خراج البروستاتا",
+      "nameEn": "Prostate Abscess",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-pain",
+        "sym-dysuria"
+      ],
+      "testIds": [
+        "test-ct-abdomen",
+        "test-urinalysis"
+      ],
+      "drugIds": [
+        "drug-ciprofloxacin",
+        "drug-ceftriaxone"
+      ],
+      "redFlagIds": [],
+      "definition": "خراج في البروستاتا.",
+      "treatmentSummary": "مضادات حيوية، تصريف.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "التهابات المسالك والبروستاتا",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-renal-tb",
+      "nameAr": "السل الكلوي",
+      "nameEn": "Renal TB",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-dysuria",
+        "sym-hematuria",
+        "sym-weight-loss",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-pcr",
+        "test-urine-culture",
+        "test-ct-abdomen"
+      ],
+      "drugIds": [
+        "drug-rifampicin-rifampin",
+        "drug-isoniazid",
+        "drug-pyrazinamide",
+        "drug-ethambutol"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى سلية في الكلى.",
+      "treatmentSummary": "RIPE.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "عدوى كلوية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-schistosomiasis-renal",
+      "nameAr": "البلهارسيا البولية",
+      "nameEn": "Urinary Schistosomiasis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-hematuria",
+        "sym-dysuria"
+      ],
+      "testIds": [
+        "test-urine-analysis",
+        "test-serology"
+      ],
+      "drugIds": [
+        "drug-praziquantel"
+      ],
+      "redFlagIds": [
+        "rf-hematuria"
+      ],
+      "definition": "عدوى بلهارسيا في المثانة.",
+      "treatmentSummary": "برازيكوانتيل.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "عدوى كلوية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-candiduria",
+      "nameAr": "بيلة المبيضات",
+      "nameEn": "Candiduria",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-dysuria",
+        "sym-frequency"
+      ],
+      "testIds": [
+        "test-urine-culture"
+      ],
+      "drugIds": [
+        "drug-fluconazole"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى فطرية في المسالك.",
+      "treatmentSummary": "فلوكونازول.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "عدوى كلوية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-emphysematous-pyelonephritis",
+      "nameAr": "التهاب الحويضة المهمازي",
+      "nameEn": "Emphysematous Pyelonephritis",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-back-pain",
+        "sym-nausea"
+      ],
+      "testIds": [
+        "test-ct-abdomen",
+        "test-lactate"
+      ],
+      "drugIds": [
+        "drug-ceftriaxone",
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "التهاب كلوي بغازات، طارئ.",
+      "treatmentSummary": "مضادات حيوية وريدية، جراحة.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "التهابات الكلى والكبيبات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pyonephrosis",
+      "nameAr": "القيح الكلوي",
+      "nameEn": "Pyonephrosis",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-fever",
+        "sym-back-pain"
+      ],
+      "testIds": [
+        "test-ct-abdomen",
+        "test-ultrasound-kidney"
+      ],
+      "drugIds": [
+        "drug-ceftriaxone",
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [
+        "rf-sepsis"
+      ],
+      "definition": "تقيح في الكلية.",
+      "treatmentSummary": "تصريف، مضادات حيوية.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "عدوى كلوية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-xanthogranulomatous",
+      "nameAr": "التهاب الحويضة الأصفر",
+      "nameEn": "XGP",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-back-pain",
+        "sym-fever",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-ct-abdomen",
+        "test-biopsy"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "التهاب كلوي مزمن نادر.",
+      "treatmentSummary": "استئصال كلوي.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "التهابات الكلى والكبيبات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-reflex-anuria",
+      "nameAr": "انقطاع البول الانعكاسي",
+      "nameEn": "Reflex Anuria",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-oliguria",
+        "sym-back-pain"
+      ],
+      "testIds": [
+        "test-ultrasound-kidney"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "انقطاع بول بسبب انعكاسي.",
+      "treatmentSummary": "دعامة، قسطرة.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "حصى وانسداد المسالك",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-post-obstructive-diuresis",
+      "nameAr": "إدرار ما بعد الانسداد",
+      "nameEn": "Post-Obstructive Diuresis",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-frequency",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-electrolytes",
+        "test-urine-output"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "إدرار بول غزير بعد رفع الانسداد.",
+      "treatmentSummary": "تعويض سوائل.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "حصى وانسداد المسالك",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-renal-cyst-rupture",
+      "nameAr": "تمزق كيس كلوي",
+      "nameEn": "Renal Cyst Rupture",
+      "specialtyId": "spec-urology",
+      "symptomIds": [
+        "sym-back-pain",
+        "sym-hematuria"
+      ],
+      "testIds": [
+        "test-ct-abdomen"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تمزق كيس في الكلى.",
+      "treatmentSummary": "دعم، مسكنات.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "حصى وانسداد المسالك",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hematuria-essential",
+      "nameAr": "بيلة دموية جوهرية",
+      "nameEn": "Essential Hematuria",
+      "specialtyId": "spec-nephrology",
+      "symptomIds": [
+        "sym-hematuria"
+      ],
+      "testIds": [
+        "test-urinalysis",
+        "test-ct-kub"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-hematuria"
+      ],
+      "definition": "بيلة دموية بلا سبب واضح.",
+      "treatmentSummary": "متابعة.",
+      "category": "الكلى والمسالك",
+      "categoryAr": "الكلى والمسالك",
+      "system": "الكلى والمسالك",
+      "bodySystem": "الكلى والمسالك",
+      "subcategory": "حصى وانسداد المسالك",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "renal",
+      "classificationEmbedded": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "packageId": "redflags-neuro-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "redFlags",
+ "recordCount": 3,
+ "records": [
+  {
+   "id": "rf-stroke",
+   "nameAr": "تنميل أو ضعف مفاجئ في جانب واحد من الجسم",
+   "nameEn": "Sudden unilateral numbness or weakness",
+   "urgency": "طوارئ قصوى",
+   "description": "قد يشير إلى سكتة دماغية (جلطة)."
+  },
+  {
+   "id": "rf-thunderclap",
+   "nameAr": "صداع مفاجئ وشديد جداً (كضربة الرعد)",
+   "nameEn": "Thunderclap headache",
+   "urgency": "طوارئ قصوى",
+   "description": "قد يشير إلى نزيف تحت العنكبوتية."
+  },
+  {
+   "id": "rf-vision-loss",
+   "nameAr": "فقدان مفاجئ للرؤية",
+   "nameEn": "Sudden vision loss",
+   "urgency": "طوارئ",
+   "description": "قد يشير إلى جلطة في الشبكية."
+  }
+ ]
+}

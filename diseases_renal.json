@@ -1,0 +1,827 @@
+{
+ "packageId": "diseases-renal-v3",
+ "packageVersion": "3.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 28,
+ "records": [
+  {
+   "id": "dis-aki",
+   "nameAr": "الفشل الكلوي الحاد",
+   "nameEn": "Acute Kidney Injury",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-oliguria",
+    "sym-edema",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-kidney",
+    "test-urinalysis",
+    "test-electrolytes",
+    "test-ultrasound-kidney"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تدهور مفاجئ في وظائف الكلى.",
+   "treatmentSummary": "إيقاف الأدوية السامة، سوائل، غسيل.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "الفشل الكلوي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ckd",
+   "nameAr": "مرض الكلى المزمن",
+   "nameEn": "Chronic Kidney Disease",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-edema",
+    "sym-nausea"
+   ],
+   "testIds": [
+    "test-kidney",
+    "test-urinalysis",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-lisinopril",
+    "drug-erythropoietin",
+    "drug-sevelamer"
+   ],
+   "redFlagIds": [],
+   "definition": "فقدان تدريجي لوظائف الكلى.",
+   "treatmentSummary": "التحكم بالضغط والسكر، مثبطات ACE.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "الفشل الكلوي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-esrd",
+   "nameAr": "الفشل الكلوي النهائي",
+   "nameEn": "ESRD",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-nausea",
+    "sym-edema"
+   ],
+   "testIds": [
+    "test-kidney",
+    "test-electrolytes"
+   ],
+   "drugIds": [
+    "drug-erythropoietin"
+   ],
+   "redFlagIds": [],
+   "definition": "فشل كلوي يحتاج غسيل أو زرع.",
+   "treatmentSummary": "غسيل، زرع.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "الفشل الكلوي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nephrotic",
+   "nameAr": "المتلازمة الكلائية",
+   "nameEn": "Nephrotic Syndrome",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-edema",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-24h-urine",
+    "test-albumin",
+    "test-lipid",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-furosemide"
+   ],
+   "redFlagIds": [],
+   "definition": "تسرب بروتين كبير في البول.",
+   "treatmentSummary": "كورتيزون، مدرات.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nephritic",
+   "nameAr": "المتلازمة الكلائية الالتهابية",
+   "nameEn": "Nephritic Syndrome",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-hematuria",
+    "sym-edema",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-urinalysis",
+    "test-kidney",
+    "test-ana"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-furosemide"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب كبيبات مع بيلة دموية.",
+   "treatmentSummary": "كورتيزون، علاج السبب.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-glomerulonephritis",
+   "nameAr": "التهاب الكبيبات",
+   "nameEn": "Glomerulonephritis",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-hematuria",
+    "sym-edema"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-c3",
+    "test-ana"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-cyclophosphamide"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب كبيبات مناعي.",
+   "treatmentSummary": "كورتيزون، سيكلوفوسفاميد.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-iga-nephropathy",
+   "nameAr": "اعتلال الكلية بـ IgA",
+   "nameEn": "IgA Nephropathy",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-hematuria",
+    "sym-edema"
+   ],
+   "testIds": [
+    "test-urinalysis",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-lisinopril"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب كبيبات بـ IgA.",
+   "treatmentSummary": "مثبطات ACE.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-fsgs",
+   "nameAr": "التصلب القطاعي البؤري",
+   "nameEn": "FSGS",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-edema",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-24h-urine",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "تصلب كبيبات بؤري.",
+   "treatmentSummary": "كورتيزون.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-membranous",
+   "nameAr": "اعتلال الكلية الغشائي",
+   "nameEn": "Membranous Nephropathy",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-edema",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-anti-pla2r"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-cyclophosphamide"
+   ],
+   "redFlagIds": [],
+   "definition": "اعتلال كبيبات غشائي.",
+   "treatmentSummary": "كورتيزون، سيكلوفوسفاميد.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-membranoproliferative",
+   "nameAr": "التهاب الكبيبات الغشائي التكاثري",
+   "nameEn": "MPGN",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-hematuria",
+    "sym-edema"
+   ],
+   "testIds": [
+    "test-c3",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "شكل من التهاب الكبيبات.",
+   "treatmentSummary": "كورتيزون.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lupus-nephritis",
+   "nameAr": "التهاب كلية الذئبة",
+   "nameEn": "Lupus Nephritis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-hematuria",
+    "sym-edema",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-ana",
+    "test-anti-dsdna",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-mycophenolate"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب كبيبات بالذئبة.",
+   "treatmentSummary": "كورتيزون، ميكوفينولات.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-amyloidosis",
+   "nameAr": "الداء النشواني الكلوي",
+   "nameEn": "Renal Amyloidosis",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-edema",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-electrophoresis"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ترسب الأميلويد في الكلى.",
+   "treatmentSummary": "علاج السبب (ميلوما).",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-diabetic-nephropathy",
+   "nameAr": "اعتلال الكلية السكري",
+   "nameEn": "Diabetic Nephropathy",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-edema",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-microalbumin",
+    "test-kidney",
+    "test-hba1c"
+   ],
+   "drugIds": [
+    "drug-lisinopril",
+    "drug-empagliflozin"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف كلى بسبب السكري.",
+   "treatmentSummary": "ACE، SGLT2، ضبط السكر.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypertensive-nephro",
+   "nameAr": "اعتلال الكلية الضغطي",
+   "nameEn": "Hypertensive Nephropathy",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-edema",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-kidney",
+    "test-urinalysis"
+   ],
+   "drugIds": [
+    "drug-lisinopril",
+    "drug-amlodipine"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف كلى بسبب ارتفاع الضغط.",
+   "treatmentSummary": "خافضات الضغط.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-polycystic-kidney",
+   "nameAr": "الكلى متعددة الكيسات",
+   "nameEn": "Polycystic Kidney Disease",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-hematuria",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-ultrasound-kidney",
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-tolvaptan",
+    "drug-lisinopril"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض وراثي بأكياس كلوية.",
+   "treatmentSummary": "تولفابتان، ضبط الضغط.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض كلوية وراثية وكيسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-alport",
+   "nameAr": "متلازمة ألبورت",
+   "nameEn": "Alport Syndrome",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-hematuria",
+    "sym-hearing-loss"
+   ],
+   "testIds": [
+    "test-urinalysis",
+    "test-genetic",
+    "test-audiometry"
+   ],
+   "drugIds": [
+    "drug-lisinopril"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض وراثي يصيب الكلى والسمع.",
+   "treatmentSummary": "ACE، دعم.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض كلوية وراثية وكيسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thin-basement",
+   "nameAr": "مرض الغشاء القاعدي الرقيق",
+   "nameEn": "Thin Basement Membrane Disease",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-hematuria"
+   ],
+   "testIds": [
+    "test-urinalysis",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "بيلة دموية حميدة بسبب رقة الغشاء.",
+   "treatmentSummary": "متابعة.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض كلوية وراثية وكيسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-uti",
+   "nameAr": "التهاب المسالك البولية",
+   "nameEn": "Urinary Tract Infection",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-dysuria",
+    "sym-frequency",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-urinalysis",
+    "test-urine-culture"
+   ],
+   "drugIds": [
+    "drug-ciprofloxacin",
+    "drug-trimethoprim-sulfamethoxazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية في المسالك.",
+   "treatmentSummary": "مضادات حيوية.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات المسالك والبروستاتا",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pyelonephritis",
+   "nameAr": "التهاب الحويضة والكلية",
+   "nameEn": "Pyelonephritis",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-fever",
+    "sym-back-pain",
+    "sym-nausea"
+   ],
+   "testIds": [
+    "test-urinalysis",
+    "test-urine-culture",
+    "test-ct-abdomen"
+   ],
+   "drugIds": [
+    "drug-ciprofloxacin",
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "عدوى تصيب الكلى.",
+   "treatmentSummary": "مضادات حيوية وريدية.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات الكلى والكبيبات",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-prostatitis",
+   "nameAr": "التهاب البروستاتا",
+   "nameEn": "Prostatitis",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-dysuria",
+    "sym-frequency",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-urinalysis",
+    "test-psa",
+    "test-urine-culture"
+   ],
+   "drugIds": [
+    "drug-ciprofloxacin",
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب البروستاتا.",
+   "treatmentSummary": "مضادات حيوية طويلة.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "التهابات المسالك والبروستاتا",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-epididymitis",
+   "nameAr": "التهاب البربخ",
+   "nameEn": "Epididymitis",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-urinalysis",
+    "test-ultrasound-scrotum"
+   ],
+   "drugIds": [
+    "drug-doxycycline",
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب البربخ.",
+   "treatmentSummary": "مضادات حيوية.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الذكورة والخصية والقضيب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-orchitis",
+   "nameAr": "التهاب الخصية",
+   "nameEn": "Orchitis",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-ultrasound-scrotum",
+    "test-mumps"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب الخصية.",
+   "treatmentSummary": "مضادات حيوية، دعم.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الذكورة والخصية والقضيب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-torsion",
+   "nameAr": "التواء الخصية",
+   "nameEn": "Testicular Torsion",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-nausea",
+    "sym-vomiting"
+   ],
+   "testIds": [
+    "test-ultrasound-scrotum"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "التواء الخصية، طارئ جراحي.",
+   "treatmentSummary": "جراحة عاجلة.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "أمراض الذكورة والخصية والقضيب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-kidney-stones",
+   "nameAr": "حصوات الكلى",
+   "nameEn": "Kidney Stones",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-hematuria",
+    "sym-vomiting"
+   ],
+   "testIds": [
+    "test-ct-kub",
+    "test-urinalysis",
+    "test-calcium",
+    "test-uric-acid"
+   ],
+   "drugIds": [
+    "drug-ibuprofen",
+    "drug-tamsulosin"
+   ],
+   "redFlagIds": [],
+   "definition": "حصوات في المسالك البولية.",
+   "treatmentSummary": "سوائل، مسكنات، تفتيت.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "حصى وانسداد المسالك",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ureteral-colic",
+   "nameAr": "مغص كلوي",
+   "nameEn": "Renal Colic",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-hematuria",
+    "sym-nausea"
+   ],
+   "testIds": [
+    "test-ct-kub",
+    "test-urinalysis"
+   ],
+   "drugIds": [
+    "drug-ibuprofen",
+    "drug-ondansetron"
+   ],
+   "redFlagIds": [],
+   "definition": "ألم شديد بسبب حصوة.",
+   "treatmentSummary": "مسكنات، سوائل.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "حصى وانسداد المسالك",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-bladder-stones",
+   "nameAr": "حصوات المثانة",
+   "nameEn": "Bladder Stones",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-dysuria",
+    "sym-hematuria",
+    "sym-frequency"
+   ],
+   "testIds": [
+    "test-ultrasound-bladder",
+    "test-urinalysis"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "حصوات في المثانة.",
+   "treatmentSummary": "تفتيت، جراحة.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "حصى وانسداد المسالك",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hydronephrosis",
+   "nameAr": "استسقاء الكلية",
+   "nameEn": "Hydronephrosis",
+   "specialtyId": "spec-urology",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-oliguria"
+   ],
+   "testIds": [
+    "test-ultrasound-kidney",
+    "test-ct-kub"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "توسع حوض الكلية بسبب انسداد.",
+   "treatmentSummary": "أنبوب تصريف، علاج السبب.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "حصى وانسداد المسالك",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-vesicoureteral",
+   "nameAr": "ارتجاع المثانة الحالبي",
+   "nameEn": "VUR",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-frequency",
+    "sym-fever",
+    "sym-dysuria"
+   ],
+   "testIds": [
+    "test-voiding-cystourethrogram",
+    "test-urine-culture"
+   ],
+   "drugIds": [
+    "drug-trimethoprim-sulfamethoxazole"
+   ],
+   "redFlagIds": [],
+   "definition": "ارتجاع بول من المثانة للحالب.",
+   "treatmentSummary": "وقاية مضادات حيوية، جراحة.",
+   "category": "الكلى والمسالك",
+   "categoryAr": "الكلى والمسالك",
+   "system": "الكلى والمسالك",
+   "bodySystem": "الكلى والمسالك",
+   "subcategory": "حصى وانسداد المسالك",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "renal",
+   "classificationEmbedded": true
+  }
+ ]
+}

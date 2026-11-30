@@ -1,0 +1,854 @@
+{
+  "packageId": "diseases-neuro-part5",
+  "packageVersion": "5.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 30,
+  "records": [
+    {
+      "id": "dis-cadasil-2",
+      "nameAr": "داء كاداسيل المتقدم",
+      "nameEn": "Advanced CADASIL",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-headache",
+        "sym-memory-loss",
+        "sym-stroke"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-aspirin-analgesic"
+      ],
+      "redFlagIds": [
+        "rf-stroke"
+      ],
+      "definition": "شكل متقدم من داء CADASIL.",
+      "treatmentSummary": "أسبرين، مراقبة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "السكتات والأوعية الدماغية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-fabry",
+      "nameAr": "داء فابري",
+      "nameEn": "Fabry Disease",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-pain",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-alpha-galactosidase",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-agalsidase"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض وراثي في استقلاب الدهون.",
+      "treatmentSummary": "إنزيم بديل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-metachromatic",
+      "nameAr": "الحثل المتناقض اللون",
+      "nameEn": "Metachromatic Leukodystrophy",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-mri-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض وراثي في الميالين.",
+      "treatmentSummary": "زرع نخاع، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-adrenoleukodystrophy",
+      "nameAr": "الحثل الكظري الدماغي",
+      "nameEn": "Adrenoleukodystrophy",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-seizure",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-vlcfa",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-hydrocortisone"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "مرض وراثي في الميالين والكظر.",
+      "treatmentSummary": "زرع نخاع، كورتيزون.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-alexander",
+      "nameAr": "داء ألكسندر",
+      "nameEn": "Alexander Disease",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "مرض وراثي نادر في الميالين.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-canavan",
+      "nameAr": "داء كانافان",
+      "nameEn": "Canavan Disease",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "مرض وراثي في المادة البيضاء.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pelizaeus",
+      "nameAr": "داء بيليزيوس-ميرزباشر",
+      "nameEn": "Pelizaeus-Merzbacher",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-tremor"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-mri-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض وراثي في الميالين.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tay-sachs",
+      "nameAr": "داء تاي-ساكس",
+      "nameEn": "Tay-Sachs",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "مرض وراثي في استقلاب الغانغليوزيد.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-gaucher",
+      "nameAr": "داء غوشيه",
+      "nameEn": "Gaucher Disease",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-glucocerebrosidase",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-imiglucerase"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض وراثي في استقلاب الدهون.",
+      "treatmentSummary": "إنزيم بديل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-niemann-pick",
+      "nameAr": "داء نيمان-بيك",
+      "nameEn": "Niemann-Pick Disease",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-mri-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "مرض وراثي في استقلاب الدهون.",
+      "treatmentSummary": "دعم، زرع نخاع.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pompe",
+      "nameAr": "داء بومبي",
+      "nameEn": "Pompe Disease",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-ck",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-alglucosidase"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "مرض وراثي في استقلاب الغلايكوجين.",
+      "treatmentSummary": "إنزيم بديل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mcardle",
+      "nameAr": "داء ماكاردل",
+      "nameEn": "McArdle Disease",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-myalgia",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-ck",
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض وراثي في استقلاب الغلايكوجين العضلي.",
+      "treatmentSummary": "دعم، تجنب الجهد.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-carnitine-def",
+      "nameAr": "نقص الكارنتين",
+      "nameEn": "Carnitine Deficiency",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-carnitine",
+        "test-ck"
+      ],
+      "drugIds": [
+        "drug-carnitine"
+      ],
+      "redFlagIds": [],
+      "definition": "نقص في الكارنتين.",
+      "treatmentSummary": "كارنتين بديل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cpt2",
+      "nameAr": "نقص CPT2",
+      "nameEn": "CPT2 Deficiency",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-myalgia",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-ck",
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "خلل في استقلاب الأحماض الدهنية.",
+      "treatmentSummary": "تجنب الصيام، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-vlcad",
+      "nameAr": "نقص VLCAD",
+      "nameEn": "VLCAD Deficiency",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-newborn-screen",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-dextrose"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل في استقلاب الأحماض الدهنية.",
+      "treatmentSummary": "تجنب الصيام، جلوكوز.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-lchad",
+      "nameAr": "نقص LCHAD",
+      "nameEn": "LCHAD Deficiency",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-newborn-screen"
+      ],
+      "drugIds": [
+        "drug-dextrose"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل في استقلاب الأحماض الدهنية.",
+      "treatmentSummary": "تجنب الصيام.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-msud",
+      "nameAr": "داء البول القيقبي",
+      "nameEn": "MSUD",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-newborn-screen",
+        "test-amino-acids"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "خلل في استقلاب الأحماض الأمينية.",
+      "treatmentSummary": "حمية خاصة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-homocystinuria",
+      "nameAr": "بيلة الهوموسيستين",
+      "nameEn": "Homocystinuria",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-visual-disturbance"
+      ],
+      "testIds": [
+        "test-homocysteine"
+      ],
+      "drugIds": [
+        "drug-betaine"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل في استقلاب الميثيونين.",
+      "treatmentSummary": "بيتين، ب6، ب12.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-urea-cycle",
+      "nameAr": "خلل دورة اليوريا",
+      "nameEn": "Urea Cycle Disorder",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-vomiting"
+      ],
+      "testIds": [
+        "test-ammonia",
+        "test-amino-acids"
+      ],
+      "drugIds": [
+        "drug-lactulose",
+        "drug-sodium-benzoate"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل في دورة اليوريا.",
+      "treatmentSummary": "لاكتولوز، بنزوات الصوديوم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-gaucher-type1",
+      "nameAr": "داء غوشيه النوع 1",
+      "nameEn": "Gaucher Type 1",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-glucocerebrosidase"
+      ],
+      "drugIds": [
+        "drug-imiglucerase"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل غير عصبي من غوشيه.",
+      "treatmentSummary": "إنزيم بديل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-gaucher-type2",
+      "nameAr": "داء غوشيه النوع 2",
+      "nameEn": "Gaucher Type 2",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-glucocerebrosidase"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "شكل عصبي حاد من غوشيه.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-niemann-a",
+      "nameAr": "نيمان-بيك النوع A",
+      "nameEn": "Niemann-Pick Type A",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-sphingomyelinase"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "شكل حاد من نيمان-بيك.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-niemann-c",
+      "nameAr": "نيمان-بيك النوع C",
+      "nameEn": "Niemann-Pick Type C",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-miglustat"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "شكل مزمن من نيمان-بيك.",
+      "treatmentSummary": "ميغلوستات.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-wilson-hepatic",
+      "nameAr": "داء ويلسون الكبدي",
+      "nameEn": "Hepatic Wilson Disease",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-jaundice",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-ceruloplasmin",
+        "test-lft"
+      ],
+      "drugIds": [
+        "drug-penicillamine"
+      ],
+      "redFlagIds": [],
+      "definition": "ترسب نحاس في الكبد.",
+      "treatmentSummary": "بنسيلامين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-gaucher-parkinson",
+      "nameAr": "غوشيه مع باركنسون",
+      "nameEn": "Gaucher-Parkinsonism",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-tremor",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-glucocerebrosidase",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-levodopa-benserazide"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل من باركنسون مع غوشيه.",
+      "treatmentSummary": "ليفودوبا.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mitochondrial-myopathy",
+      "nameAr": "اعتلال عضلي متقدري",
+      "nameEn": "Mitochondrial Myopathy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-lactate",
+        "test-genetic",
+        "test-muscle-biopsy"
+      ],
+      "drugIds": [
+        "drug-coenzyme-q10"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل في الميتوكوندريا يسبب ضعفاً.",
+      "treatmentSummary": "CoQ10، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-melas",
+      "nameAr": "اعتلال ميلاس",
+      "nameEn": "MELAS",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-weakness",
+        "sym-stroke"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-lactate"
+      ],
+      "drugIds": [
+        "drug-arginine"
+      ],
+      "redFlagIds": [
+        "rf-seizure",
+        "rf-stroke"
+      ],
+      "definition": "مرض متقدري مع سكتات.",
+      "treatmentSummary": "أرجينين، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "السكتات والأوعية الدماغية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-merrf",
+      "nameAr": "اعتلال MERRF",
+      "nameEn": "MERRF",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-lactate",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-coenzyme-q10"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "مرض متقدري مع صرع.",
+      "treatmentSummary": "CoQ10، مضادات اختلاج.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "السكتات والأوعية الدماغية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-leigh",
+      "nameAr": "داء ليغ",
+      "nameEn": "Leigh Syndrome",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-seizure",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-lactate",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-thiamine"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "مرض متقدري حاد في الأطفال.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض أيضية ووراثية عصبية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mngie",
+      "nameAr": "اعتلال MNGIE",
+      "nameEn": "MNGIE",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-lactate",
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض متقدري مع اضطرابات هضمية.",
+      "treatmentSummary": "زرع نخاع.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "السكتات والأوعية الدماغية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    }
+  ]
+}

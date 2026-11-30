@@ -1,0 +1,806 @@
+{
+ "packageId": "diseases-ophthal-part2",
+ "packageVersion": "2.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 29,
+ "records": [
+  {
+   "id": "dis-chalazion",
+   "nameAr": "الجفن (الكيس الدهني)",
+   "nameEn": "Chalazion",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-hydrocortisone-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "انسداد غدة دهنية في الجفن.",
+   "treatmentSummary": "كمادات دافئة، حقن كورتيزون.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hordeolum",
+   "nameAr": "الشعيرة (الجفن)",
+   "nameEn": "Hordeolum",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-mupirocin"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب غدة في الجفن.",
+   "treatmentSummary": "كمادات، مضادات حيوية موضعية.",
+   "_originalCategory": "",
+   "_originalSubcategory": "",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "يحتاج مراجعة تصنيفية",
+   "classificationSource": "embedded-uncovered-review",
+   "classificationEmbedded": true,
+   "classificationReviewRequired": true
+  },
+  {
+   "id": "dis-ptosis",
+   "nameAr": "تدلي الجفن",
+   "nameEn": "Ptosis",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تدلي الجفن العلوي.",
+   "treatmentSummary": "جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dacryocystitis",
+   "nameAr": "التهاب الكيس الدمعي",
+   "nameEn": "Dacryocystitis",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-cephalexin"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في الكيس الدمعي.",
+   "treatmentSummary": "مضادات حيوية، تصريف.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-canaliculitis",
+   "nameAr": "التهاب القنيب الدمعي",
+   "nameEn": "Canaliculitis",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-itching",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-ciprofloxacin"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب في القنيب الدمعي.",
+   "treatmentSummary": "مضادات حيوية.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-nasolacrimal-obstruction",
+   "nameAr": "انسداد القناة الدمعية",
+   "nameEn": "Nasolacrimal Duct Obstruction",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "انسداد القناة الدمعية.",
+   "treatmentSummary": "جراحة، دعامة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-orbital-cellulitis",
+   "nameAr": "التهاب الحجاج",
+   "nameEn": "Orbital Cellulitis",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-fever",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ct-orbit",
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone",
+    "drug-metronidazole"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "عدوى في الحجاج.",
+   "treatmentSummary": "مضادات حيوية وريدية.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-preseptal-cellulitis",
+   "nameAr": "التهاب النسيج الخلوي أمام الحجاب",
+   "nameEn": "Preseptal Cellulitis",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-cbc"
+   ],
+   "drugIds": [
+    "drug-amoxicillin-clavulanate-augmentin"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب جلدي في الجفن.",
+   "treatmentSummary": "مضادات حيوية فموية.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pseudotumor-orbit",
+   "nameAr": "الورم الكاذب الحجاجي",
+   "nameEn": "Orbital Pseudotumor",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ct-orbit",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب حجاجي غير جرثومي.",
+   "treatmentSummary": "كورتيزون.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أورام العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thyroid-eye-disease",
+   "nameAr": "اعتلال العين الدرقي",
+   "nameEn": "Thyroid Eye Disease",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ct-orbit"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-teprotumumab"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "اعتلال حجاجي درقي.",
+   "treatmentSummary": "كورتيزون، تبروتوموماب.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ted",
+   "nameAr": "التهاب العين الدرقي",
+   "nameEn": "TED",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-tsh"
+   ],
+   "drugIds": [
+    "drug-teprotumumab"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "مرض عين درقي.",
+   "treatmentSummary": "علاج السبب.",
+   "_originalCategory": "",
+   "_originalSubcategory": "",
+   "category": "الغدد والاستقلاب",
+   "categoryAr": "الغدد والاستقلاب",
+   "system": "الغدد والاستقلاب",
+   "bodySystem": "الغدد والاستقلاب",
+   "subcategory": "يحتاج مراجعة تصنيفية",
+   "classificationSource": "embedded-uncovered-review",
+   "classificationEmbedded": true,
+   "classificationReviewRequired": true
+  },
+  {
+   "id": "dis-strabismus",
+   "nameAr": "الحول",
+   "nameEn": "Strabismus",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "انحراف العين.",
+   "treatmentSummary": "نظارات، جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-amblyopia",
+   "nameAr": "العين الكسولة",
+   "nameEn": "Amblyopia",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ضعف رؤية أحادي في الطفولة.",
+   "treatmentSummary": "تغطية العين الجيدة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-stye",
+   "nameAr": "الشعيرة",
+   "nameEn": "Stye",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-mupirocin"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب جريب شعري في الجفن.",
+   "treatmentSummary": "كمادات، مضادات حيوية موضعية.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-trichiasis",
+   "nameAr": "انحراف الرموش للداخل",
+   "nameEn": "Trichiasis",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "نمو الرموش باتجاه الداخل.",
+   "treatmentSummary": "نتف، جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-distichiasis",
+   "nameAr": "الصف الثاني من الرموش",
+   "nameEn": "Distichiasis",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "صف إضافي من الرموش.",
+   "treatmentSummary": "كريو، جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lagophthalmos",
+   "nameAr": "عدم انغلاق الجفن",
+   "nameEn": "Lagophthalmos",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-hydrocortisone-cream"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "عدم القدرة على إغلاق الجفن.",
+   "treatmentSummary": "مرطبات، جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-floppy-eyelid",
+   "nameAr": "الجفن المرتخي",
+   "nameEn": "Floppy Eyelid Syndrome",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-hydrocortisone-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "ارتخاء الجفن.",
+   "treatmentSummary": "دعم، جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الجفن والحجاج والجهاز الدمعي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-papilledema",
+   "nameAr": "وذمة حليمة العصب البصري",
+   "nameEn": "Papilledema",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-acetazolamide"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "تورط حليمة العصب البصري.",
+   "treatmentSummary": "علاج السبب، أسيتازولاميد.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض القرنية والملتحمة وسطح العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-optic-neuritis",
+   "nameAr": "التهاب العصب البصري",
+   "nameEn": "Optic Neuritis",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ophthalmology",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "التهاب العصب البصري.",
+   "treatmentSummary": "كورتيزون وريدي.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aion",
+   "nameAr": "اعتلال العصب البصري الإقفاري",
+   "nameEn": "Ischemic Optic Neuropathy",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "نقص تروية العصب البصري.",
+   "treatmentSummary": "علاج السبب، دعم.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-toxic-optic-neuropathy",
+   "nameAr": "اعتلال العصب البصري السمي",
+   "nameEn": "Toxic Optic Neuropathy",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "تلف العصب البصري بالسموم.",
+   "treatmentSummary": "إيقاف المسبب.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pituitary-tumor-eye",
+   "nameAr": "ورم الغدة النخامية (ضغط بصري)",
+   "nameEn": "Pituitary Tumor",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-ophthalmology"
+   ],
+   "drugIds": [
+    "drug-cabergoline"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "ورم نخامي ضاغط على التصالب البصري.",
+   "treatmentSummary": "كابرجولين، جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أورام العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cavernous-sinus",
+   "nameAr": "خثار الجيب الكهفي",
+   "nameEn": "Cavernous Sinus Thrombosis",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-visual-disturbance",
+    "sym-fever",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-blood-culture"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone",
+    "drug-metronidazole"
+   ],
+   "redFlagIds": [
+    "rf-sepsis"
+   ],
+   "definition": "خثار في الجيب الكهفي.",
+   "treatmentSummary": "مضادات حيوية، مضادات تخثر.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض العصب البصري والحول وحركة العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-orbital-fracture",
+   "nameAr": "كسر الحجاج",
+   "nameEn": "Orbital Fracture",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ct-orbit"
+   ],
+   "drugIds": [
+    "drug-paracetamol"
+   ],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "كسر في عظام الحجاج.",
+   "treatmentSummary": "جراحة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-orbital-hematoma",
+   "nameAr": "ورم دموي حجاجي",
+   "nameEn": "Orbital Hematoma",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ct-orbit"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "تجميع دموي في الحجاج.",
+   "treatmentSummary": "جراحة عاجلة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أورام العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-orbital-emphysema",
+   "nameAr": "استرواح الحجاج",
+   "nameEn": "Orbital Emphysema",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ct-orbit"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "دخول هواء إلى الحجاج.",
+   "treatmentSummary": "مراقبة.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "إصابات العين",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-optic-atrophy",
+   "nameAr": "ضمور العصب البصري",
+   "nameEn": "Optic Atrophy",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-vision-loss"
+   ],
+   "definition": "ضمور العصب البصري.",
+   "treatmentSummary": "علاج السبب.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "أمراض الشبكية والبقعة والجسم الزجاجي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-color-blindness",
+   "nameAr": "العمى اللوني",
+   "nameEn": "Color Blindness",
+   "specialtyId": "spec-ophthalmology",
+   "symptomIds": [
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-ophthalmology"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "عدم تمييز الألوان.",
+   "treatmentSummary": "دعم.",
+   "category": "العيون",
+   "categoryAr": "العيون",
+   "system": "العيون",
+   "bodySystem": "العيون",
+   "subcategory": "اضطرابات الانكسار والرؤية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "eye",
+   "classificationEmbedded": true
+  }
+ ]
+}

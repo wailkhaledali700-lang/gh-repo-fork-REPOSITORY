@@ -1,0 +1,34 @@
+{
+  "packageId": "tests-urine-stool-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 2,
+  "records": [
+    {
+      "id": "test-24h-urine",
+      "nameAr": "بروتين البول 24 ساعة",
+      "nameEn": "24h Urine Protein",
+      "abbreviation": "24h U-Pro",
+      "category": "urine_stool",
+      "specimen": "بول 24 ساعة",
+      "clinicalPurpose": "تقييم البروتينية الكلوية.",
+      "preparation": "جمع كل بول ليوم كامل."
+    },
+    {
+      "id": "test-fobt",
+      "nameAr": "الدم الخفي في البراز (FOBT)",
+      "nameEn": "Fecal Occult Blood Test (FOBT)",
+      "abbreviation": "FOBT",
+      "category": "urine_stool",
+      "specimen": "براز",
+      "clinicalPurpose": "الكشف المبكر عن سرطان القولون.",
+      "preparation": "تجنب اللحوم الحمراء قبل الفحص.",
+      "interpretationNote": "النتيجة الإيجابية تحتاج تقييماً ولا تحدد مصدر النزف",
+      "limitations": "نوع الاختبار وبعض العوامل تؤثر",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    }
+  ]
+}

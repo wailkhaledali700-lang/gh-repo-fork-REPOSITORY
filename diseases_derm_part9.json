@@ -1,0 +1,635 @@
+{
+ "packageId": "diseases-derm-part9",
+ "packageVersion": "9.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 23,
+ "records": [
+  {
+   "id": "dis-folliculitis-barbae",
+   "nameAr": "التهاب الجريبات الشعرية",
+   "nameEn": "Folliculitis Barbae",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-mupirocin"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب الجريبات بعد الحلاقة.",
+   "treatmentSummary": "مضادات حيوية موضعية.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tinea-barbae",
+   "nameAr": "سعفة اللحية",
+   "nameEn": "Tinea Barbae",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-koh"
+   ],
+   "drugIds": [
+    "drug-terbinafine",
+    "drug-griseofulvin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية في منطقة اللحية.",
+   "treatmentSummary": "مضادات فطرية.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tinea-manuum",
+   "nameAr": "سعفة اليد",
+   "nameEn": "Tinea Manuum",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-koh"
+   ],
+   "drugIds": [
+    "drug-terbinafine",
+    "drug-clotrimazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية في اليد.",
+   "treatmentSummary": "مضادات فطرية.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tinea-faciei",
+   "nameAr": "سعفة الوجه",
+   "nameEn": "Tinea Faciei",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-koh"
+   ],
+   "drugIds": [
+    "drug-terbinafine"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية في الوجه.",
+   "treatmentSummary": "مضادات فطرية.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-erythrasma",
+   "nameAr": "الفرطونية",
+   "nameEn": "Erythrasma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-wood-lamp"
+   ],
+   "drugIds": [
+    "drug-erythromycin",
+    "drug-clindamycin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية في الثنيات.",
+   "treatmentSummary": "إريثرومايسين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-trichomycosis-axillaris",
+   "nameAr": "التريكوميكوزيس الإبطي",
+   "nameEn": "Trichomycosis Axillaris",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-clindamycin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية في شعر الإبط.",
+   "treatmentSummary": "حلاقة، مضادات حيوية.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pitted-keratolysis",
+   "nameAr": "التقران المنقري",
+   "nameEn": "Pitted Keratolysis",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-erythromycin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية في أخمص القدم.",
+   "treatmentSummary": "مضادات حيوية.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "الأورام والآفات الحميدة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-erythrasma-axillary",
+   "nameAr": "الفرطونية الإبطية",
+   "nameEn": "Axillary Erythrasma",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-wood-lamp"
+   ],
+   "drugIds": [
+    "drug-erythromycin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية في الإبط.",
+   "treatmentSummary": "إريثرومايسين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lichen-planus-oral",
+   "nameAr": "الحزاز المسطح الفموي",
+   "nameEn": "Oral Lichen Planus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-ulcer",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-triamcinolone-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "حزاز مسطح في الفم.",
+   "treatmentSummary": "كورتيزون موضعي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "التهابات وأكزيما والصدفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lichen-planus-genital",
+   "nameAr": "الحزاز المسطح التناسلي",
+   "nameEn": "Genital Lichen Planus",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-clobetasol-cream"
+   ],
+   "redFlagIds": [],
+   "definition": "حزاز مسطح في المنطقة التناسلية.",
+   "treatmentSummary": "كورتيزون قوي.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "التهابات وأكزيما والصدفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lichen-planus-pilaris",
+   "nameAr": "الحزاز المسطح الشعري",
+   "nameEn": "Lichen Planopilaris",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-triamcinolone-cream",
+    "drug-hydroxychloroquine"
+   ],
+   "redFlagIds": [],
+   "definition": "حزاز مسطح في فروة الرأس.",
+   "treatmentSummary": "كورتيزون، هيدروكسي كلوروكوين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "التهابات وأكزيما والصدفية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-acne-keloidalis",
+   "nameAr": "حب الشباب الجدري",
+   "nameEn": "Acne Keloidalis Nuchae",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-clinical"
+   ],
+   "drugIds": [
+    "drug-doxycycline",
+    "drug-triamcinolone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب جريبات في الرقبة.",
+   "treatmentSummary": "دوكسيسيكلين، كورتيزون.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "حب الشباب والغدد الدهنية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tinea-imbricata",
+   "nameAr": "السعفة المتداخلة",
+   "nameEn": "Tinea Imbricata",
+   "specialtyId": "spec-dermatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-koh"
+   ],
+   "drugIds": [
+    "drug-terbinafine",
+    "drug-griseofulvin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى فطرية مزمنة.",
+   "treatmentSummary": "مضادات فطرية.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mycetoma-bacterial",
+   "nameAr": "الورم الجرثومي",
+   "nameEn": "Bacterial Mycetoma",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-trimethoprim-sulfamethoxazole"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية مزمنة.",
+   "treatmentSummary": "تريميثوبريم-سلفاميثوكسازول.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-botryomycosis",
+   "nameAr": "داء العنقوديات",
+   "nameEn": "Botryomycosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-cephalexin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية مزمنة.",
+   "treatmentSummary": "مضادات حيوية.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفطرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cutaneous-anthrax",
+   "nameAr": "الجمرة الخبيثة الجلدية",
+   "nameEn": "Cutaneous Anthrax",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-ulcer"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-ciprofloxacin",
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية.",
+   "treatmentSummary": "سيبروفلوكساسين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cutaneous-diphtheria",
+   "nameAr": "الدفتيريا الجلدية",
+   "nameEn": "Cutaneous Diphtheria",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-ulcer"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-erythromycin",
+    "drug-penicillin-g"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية.",
+   "treatmentSummary": "إريثرومايسين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cutaneous-listeria",
+   "nameAr": "الليستيريا الجلدية",
+   "nameEn": "Cutaneous Listeriosis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-culture"
+   ],
+   "drugIds": [
+    "drug-ampicillin"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى بكتيرية نادرة.",
+   "treatmentSummary": "أمبيسيلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى البكتيرية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-erythema-migrans",
+   "nameAr": "الحمامى الزاحفة",
+   "nameEn": "Erythema Migrans",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-lyme"
+   ],
+   "drugIds": [
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "طفح داء لايم.",
+   "treatmentSummary": "دوكسيسيكلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "أمراض الأوعية والفرفرية والحمامى",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lyme-early-disseminated",
+   "nameAr": "داء لايم المبكر المنتشر",
+   "nameEn": "Early Disseminated Lyme",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-fever",
+    "sym-joint-pain"
+   ],
+   "testIds": [
+    "test-lyme"
+   ],
+   "drugIds": [
+    "drug-doxycycline",
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [],
+   "definition": "مرحلة منتشرة من داء لايم.",
+   "treatmentSummary": "دوكسيسيكلين، سيفترياكسون.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-lyme-late",
+   "nameAr": "داء لايم المتأخر",
+   "nameEn": "Late Lyme",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-rash",
+    "sym-joint-pain"
+   ],
+   "testIds": [
+    "test-lyme"
+   ],
+   "drugIds": [
+    "drug-ceftriaxone"
+   ],
+   "redFlagIds": [],
+   "definition": "مرحلة متأخرة من داء لايم.",
+   "treatmentSummary": "سيفترياكسون.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-rmsf",
+   "nameAr": "الحمى الجبلية المبقعة",
+   "nameEn": "Rocky Mountain Spotted Fever",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-fever",
+    "sym-rash",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-serology"
+   ],
+   "drugIds": [
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى من القراد.",
+   "treatmentSummary": "دوكسيسيكلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الطفيلية والجذام والليشمانيا",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-rickettsialpox",
+   "nameAr": "جدري الريكيتسيا",
+   "nameEn": "Rickettsialpox",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-fever",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-serology"
+   ],
+   "drugIds": [
+    "drug-doxycycline"
+   ],
+   "redFlagIds": [],
+   "definition": "عدوى من عث.",
+   "treatmentSummary": "دوكسيسيكلين.",
+   "category": "الجلد",
+   "categoryAr": "الجلد",
+   "system": "الجلد",
+   "bodySystem": "الجلد",
+   "subcategory": "العدوى الفيروسية والثآليل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "derm",
+   "classificationEmbedded": true
+  }
+ ]
+}

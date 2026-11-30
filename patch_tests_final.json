@@ -1,0 +1,75 @@
+{
+  "packageId": "patch-tests-final",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 11,
+  "records": [
+    {
+      "id": "test-ultrasound",
+      "nameAr": "سونار (Ultrasound)",
+      "nameEn": "Ultrasound",
+      "category": "imaging"
+    },
+    {
+      "id": "test-ophthalmology",
+      "nameAr": "فحص العيون",
+      "nameEn": "Ophthalmology Exam",
+      "category": "ophthalmology"
+    },
+    {
+      "id": "test-clinical",
+      "nameAr": "فحص سريري",
+      "nameEn": "Clinical Examination",
+      "category": "general"
+    },
+    {
+      "id": "test-mri",
+      "nameAr": "رنين مغناطيسي (MRI)",
+      "nameEn": "Magnetic Resonance Imaging",
+      "category": "imaging"
+    },
+    {
+      "id": "test-genetic",
+      "nameAr": "فحص جيني",
+      "nameEn": "Genetic Test",
+      "category": "genetic"
+    },
+    {
+      "id": "test-ct-angiography",
+      "nameAr": "أشعة مقطعية للأوعية",
+      "nameEn": "CT Angiography",
+      "category": "imaging"
+    },
+    {
+      "id": "test-polysomnography",
+      "nameAr": "دراسة النوم",
+      "nameEn": "Polysomnography",
+      "category": "neurology"
+    },
+    {
+      "id": "test-calprotectin",
+      "nameAr": "كالبروتكتين",
+      "nameEn": "Calprotectin",
+      "category": "gastrointestinal"
+    },
+    {
+      "id": "test-ttg-iga",
+      "nameAr": "أجسام مضادة tTG-IgA",
+      "nameEn": "tTG-IgA Antibody",
+      "category": "immunology"
+    },
+    {
+      "id": "test-karyotype",
+      "nameAr": "تحليل الكروموسومات",
+      "nameEn": "Karyotype",
+      "category": "genetic"
+    },
+    {
+      "id": "test-laryngoscopy",
+      "nameAr": "تنظير الحنجرة",
+      "nameEn": "Laryngoscopy",
+      "category": "ent"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "packageId": "imaging-nuclear-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "imaging",
+  "recordCount": 2,
+  "records": [
+    { "id": "img-pet", "nameAr": "التصوير المقطعي البوزيتروني (PET)", "nameEn": "PET Scan", "modality": "نووي", "clinicalUse": "تقييم الأورام وانتشارها." },
+    { "id": "img-dexa", "nameAr": "قياس كثافة العظام (DEXA)", "nameEn": "DEXA Scan", "modality": "إشعاعي", "clinicalUse": "تشخيص هشاشة العظام." }
+  ]
+}

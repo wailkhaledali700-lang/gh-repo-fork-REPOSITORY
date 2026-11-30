@@ -1,0 +1,2005 @@
+{
+  "exact_duplicates_removed": 108,
+  "remaining_conflicting_ids": 304,
+  "remaining_conflicting_occurrences": 436,
+  "removed": [
+    {
+      "id": "dis-gastrinoma",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_endocrine_part4.json",
+      "index": 1,
+      "kept_in": "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json"
+    },
+    {
+      "id": "dis-acromegaly",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 0,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-gigantism",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 1,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-sheehan",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 3,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-empty-sella",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 4,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-kallmann",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 5,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-diabetes-insipidus-central",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 6,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-nephrogenic-di",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 7,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-siadh",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 8,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-conn",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 10,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-secondary-hyperaldo",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 11,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-pheochromocytoma",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 12,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-neuroblastoma",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 13,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-ganglioma",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 14,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-cushing-disease",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 15,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-cushing-adrenal",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 16,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-cushing-ectopic",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 17,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-secondary-adrenal",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 19,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-adrenal-crisis",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 20,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-cah",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 21,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-hyperparathyroidism",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 22,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-secondary-hyperpara",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 23,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-tertiary-hyperpara",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 24,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-hypopara",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 25,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-pseudohypopara",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 26,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-osteomalacia",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 27,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-rickets",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 28,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-paget-bone",
+      "removed_from": "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "index": 30,
+      "kept_in": "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json"
+    },
+    {
+      "id": "dis-pityriasis-rosea",
+      "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part16.json",
+      "index": 16,
+      "kept_in": "packages/1-diseases/08-dermatolog/diseases_derm_part1.json"
+    },
+    {
+      "id": "dis-erysipeloid",
+      "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part3.json",
+      "index": 17,
+      "kept_in": "packages/1-diseases/08-dermatolog/diseases_derm_part2.json"
+    },
+    {
+      "id": "dis-bullous-pemphigoid",
+      "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part4.json",
+      "index": 1,
+      "kept_in": "packages/1-diseases/08-dermatolog/diseases_derm_part1.json"
+    },
+    {
+      "id": "dis-dermatitis-herpetiformis",
+      "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part4.json",
+      "index": 2,
+      "kept_in": "packages/1-diseases/08-dermatolog/diseases_derm_part1.json"
+    },
+    {
+      "id": "dis-erythema-ab-igne",
+      "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part8.json",
+      "index": 21,
+      "kept_in": "packages/1-diseases/08-dermatolog/diseases_derm_part14.json"
+    },
+    {
+      "id": "dis-ehrlichiosis",
+      "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part9.json",
+      "index": 27,
+      "kept_in": "packages/1-diseases/08-dermatolog/diseases_derm_part3.json"
+    },
+    {
+      "id": "dis-anaplasmosis",
+      "removed_from": "packages/1-diseases/08-dermatolog/diseases_derm_part9.json",
+      "index": 28,
+      "kept_in": "packages/1-diseases/08-dermatolog/diseases_derm_part3.json"
+    },
+    {
+      "id": "dis-glioblastoma",
+      "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part3.json",
+      "index": 27,
+      "kept_in": "packages/1-diseases/04-neurology/diseases_neuro_part8.json"
+    },
+    {
+      "id": "dis-pnh",
+      "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part4.json",
+      "index": 9,
+      "kept_in": "packages/1-diseases/11-hematology/diseases_heme_part1.json"
+    },
+    {
+      "id": "dis-merkel",
+      "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part6.json",
+      "index": 4,
+      "kept_in": "packages/1-diseases/08-dermatolog/diseases_derm_part5.json"
+    },
+    {
+      "id": "dis-blastic-plasmacytoid",
+      "removed_from": "packages/1-diseases/11-hematology/diseases_heme_part9.json",
+      "index": 15,
+      "kept_in": "packages/1-diseases/11-hematology/diseases_heme_part4.json"
+    },
+    {
+      "id": "sym-lethargy",
+      "removed_from": "packages/3-symptoms/symptoms_part1.json",
+      "index": 4,
+      "kept_in": "packages/3-symptoms/symptoms_mega_part1.json"
+    },
+    {
+      "id": "sym-stridor",
+      "removed_from": "packages/3-symptoms/symptoms_part1.json",
+      "index": 8,
+      "kept_in": "packages/3-symptoms/symptoms_mega_part1.json"
+    },
+    {
+      "id": "sym-apnea",
+      "removed_from": "packages/3-symptoms/symptoms_part1.json",
+      "index": 9,
+      "kept_in": "packages/3-symptoms/symptoms_mega_part1.json"
+    },
+    {
+      "id": "sym-hypotension",
+      "removed_from": "packages/3-symptoms/symptoms_part1.json",
+      "index": 14,
+      "kept_in": "packages/3-symptoms/symptoms_mega_part1.json"
+    },
+    {
+      "id": "sym-hematemesis",
+      "removed_from": "packages/3-symptoms/symptoms_part1.json",
+      "index": 21,
+      "kept_in": "packages/3-symptoms/symptoms_mega_part1.json"
+    },
+    {
+      "id": "sym-melena",
+      "removed_from": "packages/3-symptoms/symptoms_part1.json",
+      "index": 22,
+      "kept_in": "packages/3-symptoms/symptoms_mega_part1.json"
+    },
+    {
+      "id": "sym-hemiparesis",
+      "removed_from": "packages/3-symptoms/symptoms_part1.json",
+      "index": 28,
+      "kept_in": "packages/3-symptoms/symptoms_mega_part2.json"
+    },
+    {
+      "id": "sym-polyuria",
+      "removed_from": "packages/3-symptoms/symptoms_part1.json",
+      "index": 32,
+      "kept_in": "packages/3-symptoms/symptoms_mega_part1.json"
+    },
+    {
+      "id": "sym-ear-pain",
+      "removed_from": "packages/3-symptoms/symptoms_part1.json",
+      "index": 39,
+      "kept_in": "packages/3-symptoms/symptoms_mega_part2.json"
+    },
+    {
+      "id": "sym-splenomegaly",
+      "removed_from": "packages/3-symptoms/symptoms_part1.json",
+      "index": 44,
+      "kept_in": "packages/3-symptoms/symptoms_mega_part2.json"
+    },
+    {
+      "id": "sym-delayed-development",
+      "removed_from": "packages/3-symptoms/symptoms_part1.json",
+      "index": 46,
+      "kept_in": "packages/3-symptoms/symptoms_mega_part1.json"
+    },
+    {
+      "id": "sym-short-stature",
+      "removed_from": "packages/3-symptoms/symptoms_part1.json",
+      "index": 47,
+      "kept_in": "packages/3-symptoms/symptoms_mega_part1.json"
+    },
+    {
+      "id": "spec-cardiology",
+      "removed_from": "packages/core_specialties_package_v1.json",
+      "index": 0,
+      "kept_in": "packages/09-specialties/specialties_v2.json"
+    },
+    {
+      "id": "spec-pediatrics",
+      "removed_from": "packages/core_specialties_package_v1.json",
+      "index": 3,
+      "kept_in": "packages/09-specialties/specialties_v2.json"
+    },
+    {
+      "id": "spec-psychiatry",
+      "removed_from": "packages/core_specialties_package_v1.json",
+      "index": 12,
+      "kept_in": "packages/09-specialties/specialties_v2.json"
+    },
+    {
+      "id": "spec-nephrology",
+      "removed_from": "packages/core_specialties_package_v1.json",
+      "index": 20,
+      "kept_in": "packages/09-specialties/specialties_v2.json"
+    },
+    {
+      "id": "sym-fatigue",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 2,
+      "kept_in": "packages/3-symptoms/01-general/symptoms_general.json"
+    },
+    {
+      "id": "sym-weight-loss",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 3,
+      "kept_in": "packages/3-symptoms/01-general/symptoms_general.json"
+    },
+    {
+      "id": "sym-weight-gain",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 4,
+      "kept_in": "packages/3-symptoms/01-general/symptoms_general.json"
+    },
+    {
+      "id": "sym-headache",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 6,
+      "kept_in": "packages/3-symptoms/02-neurological/symptoms_neuro.json"
+    },
+    {
+      "id": "sym-dizziness",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 7,
+      "kept_in": "packages/3-symptoms/02-neurological/symptoms_neuro.json"
+    },
+    {
+      "id": "sym-seizure",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 9,
+      "kept_in": "packages/3-symptoms/02-neurological/symptoms_neuro.json"
+    },
+    {
+      "id": "sym-weakness",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 10,
+      "kept_in": "packages/3-symptoms/02-neurological/symptoms_neuro.json"
+    },
+    {
+      "id": "sym-numbness",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 11,
+      "kept_in": "packages/3-symptoms/02-neurological/symptoms_neuro.json"
+    },
+    {
+      "id": "sym-dyspnea",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 17,
+      "kept_in": "packages/3-symptoms/03-respiratory/symptoms_resp.json"
+    },
+    {
+      "id": "sym-chest-pain",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 19,
+      "kept_in": "packages/3-symptoms/04-cardiovascular/symptoms_cardio.json"
+    },
+    {
+      "id": "sym-palpitations",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 20,
+      "kept_in": "packages/3-symptoms/04-cardiovascular/symptoms_cardio.json"
+    },
+    {
+      "id": "sym-abdominal-pain",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 22,
+      "kept_in": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json"
+    },
+    {
+      "id": "sym-nausea",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 23,
+      "kept_in": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json"
+    },
+    {
+      "id": "sym-vomiting",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 24,
+      "kept_in": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json"
+    },
+    {
+      "id": "sym-diarrhea",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 25,
+      "kept_in": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json"
+    },
+    {
+      "id": "sym-constipation",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 26,
+      "kept_in": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json"
+    },
+    {
+      "id": "sym-heartburn",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 27,
+      "kept_in": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json"
+    },
+    {
+      "id": "sym-bloating",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 28,
+      "kept_in": "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json"
+    },
+    {
+      "id": "sym-frequency",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 31,
+      "kept_in": "packages/3-symptoms/08-urinary/symptoms_urinary.json"
+    },
+    {
+      "id": "sym-hematuria",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 32,
+      "kept_in": "packages/3-symptoms/08-urinary/symptoms_urinary.json"
+    },
+    {
+      "id": "sym-back-pain",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 33,
+      "kept_in": "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json"
+    },
+    {
+      "id": "sym-joint-pain",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 34,
+      "kept_in": "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json"
+    },
+    {
+      "id": "sym-myalgia",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 35,
+      "kept_in": "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json"
+    },
+    {
+      "id": "sym-rash",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 36,
+      "kept_in": "packages/3-symptoms/07-dermatological/symptoms_derm.json"
+    },
+    {
+      "id": "sym-itching",
+      "removed_from": "packages/core_symptoms_package_v1.json",
+      "index": 37,
+      "kept_in": "packages/3-symptoms/07-dermatological/symptoms_derm.json"
+    },
+    {
+      "id": "img-xray",
+      "removed_from": "packages/imaging_v1.json",
+      "index": 0,
+      "kept_in": "packages/06-imaging/01- xray_ct/imaging_xray_ct.json"
+    },
+    {
+      "id": "img-mri",
+      "removed_from": "packages/imaging_v1.json",
+      "index": 2,
+      "kept_in": "packages/06-imaging/02- mri_ ultrasound/imaging_mri_us.json"
+    },
+    {
+      "id": "img-mammo",
+      "removed_from": "packages/imaging_v1.json",
+      "index": 4,
+      "kept_in": "packages/06-imaging/01- xray_ct/imaging_xray_ct.json"
+    },
+    {
+      "id": "img-dexa",
+      "removed_from": "packages/imaging_v1.json",
+      "index": 5,
+      "kept_in": "packages/06-imaging/03- nuclear _ medicine/imaging_nuclear.json"
+    },
+    {
+      "id": "img-pet",
+      "removed_from": "packages/imaging_v1.json",
+      "index": 6,
+      "kept_in": "packages/06-imaging/03- nuclear _ medicine/imaging_nuclear.json"
+    },
+    {
+      "id": "proc-appendix",
+      "removed_from": "packages/procedures_v1.json",
+      "index": 0,
+      "kept_in": "packages/07-procedures/01- surgical/procedures_surgical.json"
+    },
+    {
+      "id": "proc-csection",
+      "removed_from": "packages/procedures_v1.json",
+      "index": 1,
+      "kept_in": "packages/07-procedures/01- surgical/procedures_surgical.json"
+    },
+    {
+      "id": "proc-intubation",
+      "removed_from": "packages/procedures_v1.json",
+      "index": 4,
+      "kept_in": "packages/07-procedures/03- emergency/procedures_emergency.json"
+    },
+    {
+      "id": "proc-chole",
+      "removed_from": "packages/procedures_v1.json",
+      "index": 8,
+      "kept_in": "packages/07-procedures/01- surgical/procedures_surgical.json"
+    },
+    {
+      "id": "proc-biopsy",
+      "removed_from": "packages/procedures_v1.json",
+      "index": 9,
+      "kept_in": "packages/07-procedures/02- diagnostic/procedures_diagnostic.json"
+    },
+    {
+      "id": "rule-allergy",
+      "removed_from": "packages/rules_v1.json",
+      "index": 0,
+      "kept_in": "packages/13-rules/rules_v2.json"
+    },
+    {
+      "id": "rule-pregnancy",
+      "removed_from": "packages/rules_v1.json",
+      "index": 1,
+      "kept_in": "packages/13-rules/rules_v2.json"
+    },
+    {
+      "id": "rule-renal",
+      "removed_from": "packages/rules_v1.json",
+      "index": 2,
+      "kept_in": "packages/13-rules/rules_v2.json"
+    },
+    {
+      "id": "rule-antibiotics",
+      "removed_from": "packages/rules_v1.json",
+      "index": 3,
+      "kept_in": "packages/13-rules/rules_v2.json"
+    },
+    {
+      "id": "rule-child-aspirin",
+      "removed_from": "packages/rules_v1.json",
+      "index": 4,
+      "kept_in": "packages/13-rules/rules_v2.json"
+    },
+    {
+      "id": "rule-opioid",
+      "removed_from": "packages/rules_v1.json",
+      "index": 5,
+      "kept_in": "packages/13-rules/rules_v2.json"
+    },
+    {
+      "id": "rule-ct-pregnancy",
+      "removed_from": "packages/rules_v1.json",
+      "index": 6,
+      "kept_in": "packages/13-rules/rules_v2.json"
+    },
+    {
+      "id": "rule-benzos",
+      "removed_from": "packages/rules_v1.json",
+      "index": 7,
+      "kept_in": "packages/13-rules/rules_v2.json"
+    },
+    {
+      "id": "rule-hydration",
+      "removed_from": "packages/rules_v1.json",
+      "index": 8,
+      "kept_in": "packages/13-rules/rules_v2.json"
+    },
+    {
+      "id": "rule-tetanus",
+      "removed_from": "packages/rules_v1.json",
+      "index": 9,
+      "kept_in": "packages/13-rules/rules_v2.json"
+    },
+    {
+      "id": "src-uptodate",
+      "removed_from": "packages/sources_v1.json",
+      "index": 1,
+      "kept_in": "packages/11-source/sources_v2.json"
+    },
+    {
+      "id": "src-medscape",
+      "removed_from": "packages/sources_v1.json",
+      "index": 2,
+      "kept_in": "packages/11-source/sources_v2.json"
+    },
+    {
+      "id": "src-pubmed",
+      "removed_from": "packages/sources_v1.json",
+      "index": 3,
+      "kept_in": "packages/11-source/sources_v2.json"
+    },
+    {
+      "id": "src-cdc",
+      "removed_from": "packages/sources_v1.json",
+      "index": 5,
+      "kept_in": "packages/11-source/sources_v2.json"
+    },
+    {
+      "id": "src-nih",
+      "removed_from": "packages/sources_v1.json",
+      "index": 6,
+      "kept_in": "packages/11-source/sources_v2.json"
+    },
+    {
+      "id": "src-mayo",
+      "removed_from": "packages/sources_v1.json",
+      "index": 7,
+      "kept_in": "packages/11-source/sources_v2.json"
+    },
+    {
+      "id": "src-fda",
+      "removed_from": "packages/sources_v1.json",
+      "index": 8,
+      "kept_in": "packages/11-source/sources_v2.json"
+    },
+    {
+      "id": "src-bnf",
+      "removed_from": "packages/sources_v1.json",
+      "index": 9,
+      "kept_in": "packages/11-source/sources_v2.json"
+    }
+  ],
+  "conflicts": {
+    "test-cbc": [
+      "packages/04-tests/01-hematology/tests_cbc_basic.json",
+      "packages/04-tests/01-hematology/tests_cbc_equipment.json",
+      "packages/04-tests/01-hematology/tests_cbc_interpretation.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-pt-inr": [
+      "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+    ],
+    "test-aptt": [
+      "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-ferritin": [
+      "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-vitamin-b12": [
+      "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+    ],
+    "test-folic-acid": [
+      "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+    ],
+    "test-hba1c": [
+      "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic.json",
+      "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+      "packages/04-tests/02-chemistry/tests_rft_interpretation.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-ige": [
+      "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+      "packages/04-tests/06-immunology/tests_immunology.json"
+    ],
+    "test-ana": [
+      "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+      "packages/04-tests/06-immunology/tests_immunology.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-rheumatoid-factor": [
+      "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+    ],
+    "test-aso": [
+      "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+    ],
+    "test-hiv-elisa": [
+      "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json"
+    ],
+    "test-hbsag": [
+      "packages/04-tests/01-hematology/tests_heme_immuno_basic.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_equipment.json",
+      "packages/04-tests/01-hematology/tests_heme_immuno_interpretation.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-glucose": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+    ],
+    "test-electrolytes": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+    ],
+    "test-troponin": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-bnp": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-d-dimer": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+    ],
+    "test-abg": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+    ],
+    "test-lactate": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-crp": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "packages/04-tests/06-immunology/tests_immunology.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-esr": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-uric-acid": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+    ],
+    "test-calcium": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-magnesium": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-phosphorus": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+    ],
+    "test-procalcitonin": [
+      "packages/04-tests/02-chemistry/tests_chemistry_equipment_part2.json",
+      "packages/04-tests/02-chemistry/tests_chemistry_interpretation_part2.json",
+      "packages/04-tests/02-chemistry/tests_organs_basic_part2.json"
+    ],
+    "test-renal-function": [
+      "packages/04-tests/02-chemistry/tests_organs_basic.json",
+      "packages/04-tests/02-chemistry/tests_organs_interpretation.json",
+      "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+      "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+    ],
+    "test-liver-function": [
+      "packages/04-tests/02-chemistry/tests_organs_basic.json",
+      "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+      "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+    ],
+    "test-thyroid-function": [
+      "packages/04-tests/02-chemistry/tests_organs_basic.json",
+      "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+      "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+    ],
+    "test-pancreatic-enzymes": [
+      "packages/04-tests/02-chemistry/tests_organs_basic.json",
+      "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+      "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+    ],
+    "test-lipid-profile": [
+      "packages/04-tests/02-chemistry/tests_organs_basic.json",
+      "packages/04-tests/02-chemistry/tests_rft_equipment.json",
+      "packages/04-tests/02-chemistry/tests_rft_interpretation.json"
+    ],
+    "test-blood-culture": [
+      "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+      "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+    ],
+    "test-urine-culture": [
+      "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+      "packages/04-tests/03-microbiology/tests_micro_interpretation.json",
+      "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+    ],
+    "test-stool-analysis": [
+      "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+      "packages/04-tests/03-microbiology/tests_micro_interpretation.json",
+      "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json",
+      "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive1.json"
+    ],
+    "test-stool-culture": [
+      "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+      "packages/04-tests/03-microbiology/tests_micro_interpretation.json",
+      "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+    ],
+    "test-sputum": [
+      "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+      "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+    ],
+    "test-throat-swab": [
+      "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+      "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+    ],
+    "test-mantoux": [
+      "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+      "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+    ],
+    "test-igra": [
+      "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+      "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+    ],
+    "test-pcr": [
+      "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+      "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+    ],
+    "test-igm": [
+      "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+      "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+    ],
+    "test-drug-screen": [
+      "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+      "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+    ],
+    "test-blood-lead-level": [
+      "packages/04-tests/03-microbiology/tests_micro_basic.json",
+      "packages/04-tests/03-microbiology/tests_micro_equipment.json",
+      "packages/04-tests/03-microbiology/tests_micro_interpretation.json"
+    ],
+    "test-clostridium-difficile": [
+      "packages/04-tests/03-microbiology/tests_micro_genuine_final.json",
+      "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json"
+    ],
+    "test-urinalysis": [
+      "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive.json",
+      "packages/04-tests/04-urine_stole/tests_urine_stool_comprehensive1.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-cortisol": [
+      "packages/04-tests/05-hormones/tests_hormones.json",
+      "packages/04-tests/05-hormones/tests_hormones_comprehensive.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-prolactin": [
+      "packages/04-tests/05-hormones/tests_hormones.json",
+      "packages/04-tests/05-hormones/tests_hormones_comprehensive.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-testosterone": [
+      "packages/04-tests/05-hormones/tests_hormones.json",
+      "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+    ],
+    "test-estradiol": [
+      "packages/04-tests/05-hormones/tests_hormones.json",
+      "packages/04-tests/05-hormones/tests_hormones_comprehensive.json"
+    ],
+    "test-thyroid-ultrasound": [
+      "packages/04-tests/05-hormones/tests_special_comprehensive.json",
+      "packages/04-tests/patch_tests_2.json"
+    ],
+    "test-anti-dsdna": [
+      "packages/04-tests/06-immunology/tests_immunology.json",
+      "packages/04-tests/patch_tests_2.json"
+    ],
+    "test-anti-ccp": [
+      "packages/04-tests/06-immunology/tests_immunology.json",
+      "packages/04-tests/patch_tests_2.json"
+    ],
+    "test-anca": [
+      "packages/04-tests/06-immunology/tests_immunology.json",
+      "packages/04-tests/patch_tests_2.json"
+    ],
+    "test-lh-fsh": [
+      "packages/04-tests/05-hormones/tests_hormones_comprehensive.json",
+      "packages/04-tests/tests_psych_pregnancy_comprehensive.json"
+    ],
+    "test-beta-hcg": [
+      "packages/04-tests/05-hormones/tests_hormones_absolute_final.json",
+      "packages/04-tests/tests_psych_pregnancy_comprehensive.json"
+    ],
+    "dis-pe": [
+      "packages/1-diseases/01-cardiology/diseases_cardio.json",
+      "packages/1-diseases/02-respiratory/diseases_resp.json"
+    ],
+    "dis-pulmonary-htn": [
+      "packages/1-diseases/01-cardiology/diseases_cardio_extra.json",
+      "packages/1-diseases/02-respiratory/diseases_resp.json"
+    ],
+    "dis-gastric-varices": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_extra.json",
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_part2.json"
+    ],
+    "dis-gastric-outlet-obstruction": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_extra.json",
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_part5.json"
+    ],
+    "dis-pituitary-apoplexy": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part8.json",
+      "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json",
+      "packages/1-diseases/05-endocrine/diseases_renal_part2.json"
+    ],
+    "dis-cerebral-salt-wasting": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part10.json",
+      "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json",
+      "packages/1-diseases/05-endocrine/diseases_renal_part2.json"
+    ],
+    "dis-addison": [
+      "packages/1-diseases/05-endocrine/diseases_endo.json",
+      "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json",
+      "packages/1-diseases/05-endocrine/diseases_renal_part2.json"
+    ],
+    "dis-osteoporosis": [
+      "packages/1-diseases/05-endocrine/diseases_endo.json",
+      "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json",
+      "packages/1-diseases/05-endocrine/diseases_renal_part2.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part1.json",
+      "packages/core_medical_tests_master_v1.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-pcos": [
+      "packages/1-diseases/05-endocrine/diseases_endo.json",
+      "packages/1-diseases/05-endocrine/diseases_endocrine_part3.json",
+      "packages/1-diseases/13-others/diseases_peds_obgyn.json"
+    ],
+    "dis-insulinoma": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json",
+      "packages/1-diseases/05-endocrine/diseases_endocrine_part4.json"
+    ],
+    "dis-vipoma": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json",
+      "packages/1-diseases/05-endocrine/diseases_endocrine_part4.json"
+    ],
+    "dis-goodpasture": [
+      "packages/1-diseases/02-respiratory/diseases_respiratory_extra.json",
+      "packages/1-diseases/06-renal/diseases_renal.json"
+    ],
+    "dis-renal-artery-stenosis": [
+      "packages/1-diseases/01-cardiology/diseases_cardio_part5.json",
+      "packages/1-diseases/06-renal/diseases_renal_part2.json"
+    ],
+    "dis-carpal-tunnel": [
+      "packages/1-diseases/04-neurology/diseases_neuro.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part2.json"
+    ],
+    "dis-spinal-stenosis": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part6.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part3.json"
+    ],
+    "dis-spondylolisthesis": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part6.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part3.json"
+    ],
+    "dis-sciatica": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part8.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part3.json"
+    ],
+    "dis-vertebral-osteomyelitis": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part6.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part3.json"
+    ],
+    "dis-discitis": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part6.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part3.json"
+    ],
+    "dis-epidural-abscess": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part6.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part3.json"
+    ],
+    "dis-dermatomyositis": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part9.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json"
+    ],
+    "dis-polymyositis": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part9.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json"
+    ],
+    "dis-giant-cell-arteritis": [
+      "packages/1-diseases/01-cardiology/diseases_cardio_part5.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json"
+    ],
+    "dis-takayasu": [
+      "packages/1-diseases/01-cardiology/diseases_cardio_part5.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part5.json"
+    ],
+    "dis-fibromyalgia": [
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part1.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json"
+    ],
+    "dis-ehlers-danlos": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part7.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json"
+    ],
+    "dis-myalgic-enceph": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part9.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part5.json"
+    ],
+    "dis-desmoid": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part5.json"
+    ],
+    "dis-schwannoma": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part8.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part5.json"
+    ],
+    "dis-neurofibroma": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part8.json",
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part5.json"
+    ],
+    "dis-eczema": [
+      "packages/1-diseases/01-cardiology/diseases_derm_part1.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part1.json",
+      "packages/diseases_v2.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-psoriasis": [
+      "packages/1-diseases/01-cardiology/diseases_derm_part1.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part1.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-acne": [
+      "packages/1-diseases/01-cardiology/diseases_derm_part1.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part1.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-urticaria": [
+      "packages/1-diseases/01-cardiology/diseases_derm_part1.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part1.json"
+    ],
+    "dis-hirsutism": [
+      "packages/1-diseases/05-endocrine/diseases_endocrine_part3.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part1.json"
+    ],
+    "dis-birt-hogg-dube": [
+      "packages/1-diseases/02-respiratory/diseases_respiratory_part3.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part10.json"
+    ],
+    "dis-sturge-weber": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part2.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part13.json"
+    ],
+    "dis-scabies": [
+      "packages/1-diseases/01-cardiology/diseases_derm_part1.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part2.json"
+    ],
+    "dis-cellulitis": [
+      "packages/1-diseases/01-cardiology/diseases_derm_part1.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part2.json"
+    ],
+    "dis-melanoma": [
+      "packages/1-diseases/01-cardiology/diseases_derm_part1.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part5.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part2.json"
+    ],
+    "dis-acne-inversa": [
+      "packages/1-diseases/08-dermatolog/diseases_derm_part11.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part5.json"
+    ],
+    "dis-pityriasis-rubra-pilaris": [
+      "packages/1-diseases/08-dermatolog/diseases_derm_part11.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part7.json"
+    ],
+    "dis-keratosis-pilaris": [
+      "packages/1-diseases/08-dermatolog/diseases_derm_part4.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part9.json"
+    ],
+    "dis-folliculitis-decalvans": [
+      "packages/1-diseases/08-dermatolog/diseases_derm_part6.json",
+      "packages/1-diseases/08-dermatolog/diseases_derm_part9.json"
+    ],
+    "dis-covid": [
+      "packages/1-diseases/02-respiratory/diseases_resp.json",
+      "packages/1-diseases/10-infectious/diseases_infectious.json"
+    ],
+    "dis-flu": [
+      "packages/1-diseases/02-respiratory/diseases_resp.json",
+      "packages/1-diseases/10-infectious/diseases_infectious.json"
+    ],
+    "dis-tb": [
+      "packages/1-diseases/02-respiratory/diseases_resp.json",
+      "packages/1-diseases/10-infectious/diseases_infectious.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-leprosy": [
+      "packages/1-diseases/08-dermatolog/diseases_derm_part3.json",
+      "packages/1-diseases/10-infectious/diseases_infectious.json"
+    ],
+    "dis-hemochromatosis": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_part2.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part1.json"
+    ],
+    "dis-hcc": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part2.json"
+    ],
+    "dis-cholangiocarcinoma": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part2.json"
+    ],
+    "dis-gallbladder-cancer": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part2.json"
+    ],
+    "dis-pancreatic-cancer": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part2.json"
+    ],
+    "dis-gastric-cancer": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part2.json"
+    ],
+    "dis-esophageal-cancer": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part2.json"
+    ],
+    "dis-lung-cancer": [
+      "packages/1-diseases/02-respiratory/diseases_resp.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part2.json"
+    ],
+    "dis-prostate-cancer": [
+      "packages/1-diseases/06-renal/diseases_renal_part2.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part2.json"
+    ],
+    "dis-bladder-cancer": [
+      "packages/1-diseases/06-renal/diseases_renal_part2.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part2.json"
+    ],
+    "dis-kidney-cancer": [
+      "packages/1-diseases/06-renal/diseases_renal_part2.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part3.json"
+    ],
+    "dis-thymoma": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part12.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part3.json"
+    ],
+    "dis-mesothelioma": [
+      "packages/1-diseases/02-respiratory/diseases_respiratory_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part3.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part6.json"
+    ],
+    "dis-soft-tissue-sarcoma": [
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part5.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part3.json"
+    ],
+    "dis-gist": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_extra.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part3.json"
+    ],
+    "dis-neuroblastoma": [
+      "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part3.json"
+    ],
+    "dis-medulloblastoma": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part8.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part3.json"
+    ],
+    "dis-ependymoma": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part8.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part3.json"
+    ],
+    "dis-astrocytoma": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part8.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part3.json"
+    ],
+    "dis-waldenstrom": [
+      "packages/1-diseases/11-hematology/diseases_heme_part2.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part4.json"
+    ],
+    "dis-cryoglobulinemia": [
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part5.json"
+    ],
+    "dis-basal-cell": [
+      "packages/1-diseases/08-dermatolog/diseases_derm_part5.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part6.json"
+    ],
+    "dis-squamous-cell": [
+      "packages/1-diseases/08-dermatolog/diseases_derm_part5.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part6.json"
+    ],
+    "dis-carcinoid-heart": [
+      "packages/1-diseases/01-cardiology/diseases_cardio_extra.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part6.json"
+    ],
+    "dis-gastric-lymphoma": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part6.json"
+    ],
+    "dis-colon-cancer": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part6.json"
+    ],
+    "dis-thymic-carcinoma": [
+      "packages/1-diseases/04-neurology/diseases_neuro_part12.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part6.json"
+    ],
+    "dis-myeloma-smoldering": [
+      "packages/1-diseases/11-hematology/diseases_heme_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part7.json"
+    ],
+    "dis-amyloid-als": [
+      "packages/1-diseases/11-hematology/diseases_heme_part2.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part7.json"
+    ],
+    "dis-hcl-variant": [
+      "packages/1-diseases/11-hematology/diseases_heme_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part7.json"
+    ],
+    "dis-t-lgl": [
+      "packages/1-diseases/11-hematology/diseases_heme_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part7.json"
+    ],
+    "dis-mpn-unclassifiable": [
+      "packages/1-diseases/11-hematology/diseases_heme_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part7.json"
+    ],
+    "dis-osteosarcoma": [
+      "packages/1-diseases/11-hematology/diseases_heme_part3.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part7.json"
+    ],
+    "dis-sezary": [
+      "packages/1-diseases/11-hematology/diseases_heme_part4.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part9.json"
+    ],
+    "dis-alcl": [
+      "packages/1-diseases/11-hematology/diseases_heme_part5.json",
+      "packages/1-diseases/11-hematology/diseases_heme_part9.json"
+    ],
+    "dis-burns": [
+      "packages/1-diseases/08-dermatolog/diseases_derm_part7.json",
+      "packages/1-diseases/13-others/diseases_others.json"
+    ],
+    "dis-kawasaki": [
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part4.json",
+      "packages/1-diseases/13-others/diseases_peds_obgyn.json"
+    ],
+    "dis-bronchiolitis": [
+      "packages/1-diseases/02-respiratory/diseases_resp.json",
+      "packages/1-diseases/13-others/diseases_peds_obgyn.json"
+    ],
+    "dis-croup": [
+      "packages/1-diseases/02-respiratory/diseases_resp.json",
+      "packages/1-diseases/13-others/diseases_peds_obgyn.json"
+    ],
+    "dis-intussusception": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi_extra.json",
+      "packages/1-diseases/13-others/diseases_peds_obgyn.json"
+    ],
+    "dis-hfmd": [
+      "packages/1-diseases/08-dermatolog/diseases_derm_part2.json",
+      "packages/1-diseases/13-others/diseases_peds_obgyn.json"
+    ],
+    "drug-amitriptyline": [
+      "packages/2-drugs/01-analgesic/drugs_analgesics_part2.json",
+      "packages/2-drugs/06-neurology/drugs_neuro_part4.json"
+    ],
+    "drug-prednisolone": [
+      "packages/2-drugs/07-respiratory/drugs_respiratory.json",
+      "packages/2-drugs/08-endocrine/drugs_diabetes_part3.json"
+    ],
+    "drug-colchicine": [
+      "packages/2-drugs/01-analgesic/drugs_analgesics_part3.json",
+      "packages/2-drugs/09-other/drugs_others.json"
+    ],
+    "drug-omalizumab": [
+      "packages/2-drugs/07-respiratory/drugs_respiratory.json",
+      "packages/2-drugs/10-dermatology/drugs_dermatology_complete_patch.json"
+    ],
+    "drug-finasteride": [
+      "packages/2-drugs/09-other/drugs_others.json",
+      "packages/2-drugs/10-dermatology/drugs_dermatology_part2.json",
+      "packages/2-drugs/13-urology/drugs_urology_part1.json"
+    ],
+    "drug-tamsulosin": [
+      "packages/2-drugs/09-other/drugs_others.json",
+      "packages/2-drugs/13-urology/drugs_urology_part1.json"
+    ],
+    "drug-dutasteride": [
+      "packages/2-drugs/10-dermatology/drugs_dermatology_part2.json",
+      "packages/2-drugs/13-urology/drugs_urology_part1.json"
+    ],
+    "drug-sildenafil": [
+      "packages/2-drugs/09-other/drugs_others.json",
+      "packages/2-drugs/13-urology/drugs_urology_part2.json"
+    ],
+    "drug-folic-acid": [
+      "packages/2-drugs/09-other/drugs_others.json",
+      "packages/2-drugs/15-vitamins&supplements/drugs_vitamins_part1.json"
+    ],
+    "drug-ferrous-sulfate": [
+      "packages/2-drugs/09-other/drugs_others.json",
+      "packages/2-drugs/15-vitamins&supplements/drugs_vitamins_part2.json"
+    ],
+    "drug-vitamin-b-complex": [
+      "packages/2-drugs/06-neurology/drugs_neuro_part3.json",
+      "packages/2-drugs/15-vitamins&supplements/drugs_vitamins_verification_patch.json"
+    ],
+    "drug-midazolam": [
+      "packages/2-drugs/06-neurology/drugs_neuro_part1.json",
+      "packages/2-drugs/16-emergency/drugs_emergency_part1.json"
+    ],
+    "drug-lorazepam": [
+      "packages/2-drugs/06-neurology/drugs_neuro_part4.json",
+      "packages/2-drugs/16-emergency/drugs_emergency_part1.json"
+    ],
+    "drug-phenytoin": [
+      "packages/2-drugs/06-neurology/drugs_neuro_part1.json",
+      "packages/2-drugs/16-emergency/drugs_emergency_part1.json"
+    ],
+    "drug-levetiracetam": [
+      "packages/2-drugs/06-neurology/drugs_neuro_part1.json",
+      "packages/2-drugs/16-emergency/drugs_emergency_part1.json"
+    ],
+    "drug-sodium-bicarbonate": [
+      "packages/2-drugs/05-gastrointestinal/drugs_gi_part1.json",
+      "packages/2-drugs/16-emergency/drugs_emergency_part2.json"
+    ],
+    "drug-glucagon": [
+      "packages/2-drugs/08-endocrine/drugs_endocrine_missing_patch.json",
+      "packages/2-drugs/16-emergency/drugs_emergency_part2.json"
+    ],
+    "drug-neostigmine": [
+      "packages/2-drugs/06-neurology/drugs_neuro_ultimate_patch.json",
+      "packages/2-drugs/16-emergency/drugs_emergency_part3.json"
+    ],
+    "drug-cyclophosphamide": [
+      "packages/2-drugs/04-musculoskeletal&rheumatology/drugs_msk_complete_final.json",
+      "packages/2-drugs/16-oncology/drugs_oncology_part1.json"
+    ],
+    "drug-fluorouracil": [
+      "packages/2-drugs/10-dermatology/drugs_dermatology_specialist_ultimate_patch.json",
+      "packages/2-drugs/16-oncology/drugs_oncology_part1.json"
+    ],
+    "drug-rituximab": [
+      "packages/2-drugs/04-musculoskeletal&rheumatology/drugs_msk_complete_final.json",
+      "packages/2-drugs/16-oncology/drugs_oncology_part2.json"
+    ],
+    "drug-bevacizumab": [
+      "packages/2-drugs/11-ophthalmology/drugs_ophthal_part2.json",
+      "packages/2-drugs/16-oncology/drugs_oncology_part2.json"
+    ],
+    "drug-paracetamol": [
+      "packages/2-drugs/01-analgesic/drugs_analgesics_part1.json",
+      "packages/2-drugs/drugs_analgesics_part1.json"
+    ],
+    "drug-ibuprofen": [
+      "packages/2-drugs/01-analgesic/drugs_analgesics_part1.json",
+      "packages/2-drugs/drugs_analgesics_part1.json"
+    ],
+    "drug-aspirin": [
+      "packages/2-drugs/03-cardiovascular/drugs_cardio_part1.json",
+      "packages/2-drugs/drugs_analgesics_part1.json"
+    ],
+    "drug-diclofenac": [
+      "packages/2-drugs/01-analgesic/drugs_analgesics_part1.json",
+      "packages/2-drugs/drugs_analgesics_part1.json"
+    ],
+    "drug-naproxen": [
+      "packages/2-drugs/01-analgesic/drugs_analgesics_part1.json",
+      "packages/2-drugs/drugs_analgesics_part1.json"
+    ],
+    "drug-tramadol": [
+      "packages/2-drugs/01-analgesic/drugs_analgesics_part1.json",
+      "packages/2-drugs/drugs_analgesics_part1.json"
+    ],
+    "drug-morphine": [
+      "packages/2-drugs/01-analgesic/drugs_analgesics_part1.json",
+      "packages/2-drugs/drugs_analgesics_part1.json"
+    ],
+    "drug-codeine": [
+      "packages/2-drugs/01-analgesic/drugs_analgesics_part2.json",
+      "packages/2-drugs/drugs_analgesics_part1.json"
+    ],
+    "drug-celecoxib": [
+      "packages/2-drugs/01-analgesic/drugs_analgesics_part1.json",
+      "packages/2-drugs/drugs_analgesics_part1.json"
+    ],
+    "drug-pregabalin": [
+      "packages/2-drugs/01-analgesic/drugs_analgesics_part2.json",
+      "packages/2-drugs/drugs_analgesics_part1.json"
+    ],
+    "drug-amoxicillin": [
+      "packages/2-drugs/02-antibiotics/drugs_antibiotics_part1.json",
+      "packages/2-drugs/drugs_antibiotics.json"
+    ],
+    "drug-azithromycin": [
+      "packages/2-drugs/02-antibiotics/drugs_antibiotics_part3.json",
+      "packages/2-drugs/drugs_antibiotics.json"
+    ],
+    "drug-ciprofloxacin": [
+      "packages/2-drugs/02-antibiotics/drugs_antibiotics_part3.json",
+      "packages/2-drugs/drugs_antibiotics.json"
+    ],
+    "drug-ceftriaxone": [
+      "packages/2-drugs/02-antibiotics/drugs_antibiotics_part2.json",
+      "packages/2-drugs/drugs_antibiotics.json"
+    ],
+    "drug-doxycycline": [
+      "packages/2-drugs/02-antibiotics/drugs_antibiotics_part3.json",
+      "packages/2-drugs/drugs_antibiotics.json"
+    ],
+    "drug-metronidazole": [
+      "packages/2-drugs/02-antibiotics/drugs_antibiotics_part4.json",
+      "packages/2-drugs/drugs_antibiotics.json"
+    ],
+    "drug-vancomycin": [
+      "packages/2-drugs/02-antibiotics/drugs_antibiotics_part4.json",
+      "packages/2-drugs/drugs_antibiotics.json"
+    ],
+    "drug-levofloxacin": [
+      "packages/2-drugs/02-antibiotics/drugs_antibiotics_part3.json",
+      "packages/2-drugs/drugs_antibiotics.json"
+    ],
+    "drug-clarithromycin": [
+      "packages/2-drugs/02-antibiotics/drugs_antibiotics_part3.json",
+      "packages/2-drugs/drugs_antibiotics.json"
+    ],
+    "drug-doxazosin": [
+      "packages/2-drugs/13-urology/drugs_urology_part3.json",
+      "packages/2-drugs/drugs_missing_patch.json"
+    ],
+    "drug-adenosine": [
+      "packages/2-drugs/16-emergency/drugs_emergency_part1.json",
+      "packages/2-drugs/drugs_missing_patch.json"
+    ],
+    "drug-atropine": [
+      "packages/2-drugs/16-emergency/drugs_emergency_part1.json",
+      "packages/2-drugs/drugs_missing_patch.json"
+    ],
+    "drug-allopurinol": [
+      "packages/2-drugs/09-other/drugs_others.json",
+      "packages/2-drugs/drugs_missing_patch.json"
+    ],
+    "drug-febuxostat": [
+      "packages/2-drugs/09-other/drugs_others.json",
+      "packages/2-drugs/drugs_missing_patch.json"
+    ],
+    "drug-metformin": [
+      "packages/2-drugs/08-endocrine/drugs_diabetes_part1.json",
+      "packages/2-drugs/drugs_msk_part1.json"
+    ],
+    "drug-glimepiride": [
+      "packages/2-drugs/08-endocrine/drugs_diabetes_part1.json",
+      "packages/2-drugs/drugs_msk_part1.json"
+    ],
+    "drug-sitagliptin": [
+      "packages/2-drugs/08-endocrine/drugs_diabetes_part2.json",
+      "packages/2-drugs/drugs_msk_part1.json"
+    ],
+    "drug-empagliflozin": [
+      "packages/2-drugs/08-endocrine/drugs_diabetes_part2.json",
+      "packages/2-drugs/drugs_msk_part1.json"
+    ],
+    "drug-liraglutide": [
+      "packages/2-drugs/08-endocrine/drugs_diabetes_part2.json",
+      "packages/2-drugs/drugs_msk_part1.json"
+    ],
+    "drug-pioglitazone": [
+      "packages/2-drugs/08-endocrine/drugs_endocrine_missing_patch.json",
+      "packages/2-drugs/drugs_msk_part1.json"
+    ],
+    "drug-dapagliflozin": [
+      "packages/2-drugs/08-endocrine/drugs_diabetes_part2.json",
+      "packages/2-drugs/drugs_msk_part1.json"
+    ],
+    "sym-morning-stiffness": [
+      "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json",
+      "packages/3-symptoms/patch_symptoms.json"
+    ],
+    "sym-fever": [
+      "packages/3-symptoms/01-general/symptoms_general.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "sym-fatigue": [
+      "packages/3-symptoms/01-general/symptoms_general.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-weight-loss": [
+      "packages/3-symptoms/01-general/symptoms_general.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-weight-gain": [
+      "packages/3-symptoms/01-general/symptoms_general.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-night-sweats": [
+      "packages/3-symptoms/01-general/symptoms_general.json",
+      "packages/3-symptoms/symptoms_mega_part1.json"
+    ],
+    "sym-chills": [
+      "packages/3-symptoms/01-general/symptoms_general.json",
+      "packages/3-symptoms/symptoms_mega_part1.json"
+    ],
+    "sym-malaise": [
+      "packages/3-symptoms/01-general/symptoms_general.json",
+      "packages/3-symptoms/symptoms_mega_part1.json"
+    ],
+    "sym-weakness": [
+      "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-cough": [
+      "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "sym-dyspnea": [
+      "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-wheezing": [
+      "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "sym-cyanosis": [
+      "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-hemoptysis": [
+      "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-sore-throat": [
+      "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "sym-nasal-congestion": [
+      "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-runny-nose": [
+      "packages/3-symptoms/03-respiratory/symptoms_resp.json",
+      "packages/3-symptoms/symptoms_mega_part1.json"
+    ],
+    "sym-orthopnea": [
+      "packages/3-symptoms/04-cardiovascular/symptoms_cardio.json",
+      "packages/3-symptoms/symptoms_mega_part1.json"
+    ],
+    "sym-chest-pain": [
+      "packages/3-symptoms/04-cardiovascular/symptoms_cardio.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-palpitations": [
+      "packages/3-symptoms/04-cardiovascular/symptoms_cardio.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-localized-swelling": [
+      "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "sym-syncope": [
+      "packages/3-symptoms/01-general/symptoms_general.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "sym-claudication": [
+      "packages/3-symptoms/04-cardiovascular/symptoms_cardio.json",
+      "packages/3-symptoms/symptoms_mega_part1.json"
+    ],
+    "sym-pnd": [
+      "packages/3-symptoms/04-cardiovascular/symptoms_cardio.json",
+      "packages/3-symptoms/symptoms_mega_part1.json"
+    ],
+    "sym-abdominal-pain": [
+      "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-vomiting": [
+      "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-nausea": [
+      "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "packages/3-symptoms/symptoms_mega_part1.json"
+    ],
+    "sym-diarrhea": [
+      "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-constipation": [
+      "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-jaundice": [
+      "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "sym-bloating": [
+      "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-dysphagia": [
+      "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "packages/3-symptoms/symptoms_mega_part1.json"
+    ],
+    "sym-heartburn": [
+      "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "packages/3-symptoms/symptoms_mega_part1.json"
+    ],
+    "sym-rectal-bleeding": [
+      "packages/3-symptoms/05-gastrointestinal/symptoms_gi.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-dysuria": [
+      "packages/3-symptoms/08-urinary/symptoms_urinary.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "sym-hematuria": [
+      "packages/3-symptoms/08-urinary/symptoms_urinary.json",
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-headache": [
+      "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-dizziness": [
+      "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-seizure": [
+      "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-confusion": [
+      "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-tremor": [
+      "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-memory-loss": [
+      "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "packages/3-symptoms/symptoms_mega_part2.json"
+    ],
+    "sym-joint-pain": [
+      "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json",
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-bone-pain": [
+      "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json",
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-back-pain": [
+      "packages/3-symptoms/06-musculoskeletal/symptoms_msk.json",
+      "packages/3-symptoms/symptoms_mega_part2.json"
+    ],
+    "sym-rash": [
+      "packages/3-symptoms/07-dermatological/symptoms_derm.json",
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-itching": [
+      "packages/3-symptoms/07-dermatological/symptoms_derm.json",
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-hives": [
+      "packages/3-symptoms/07-dermatological/symptoms_derm.json",
+      "packages/3-symptoms/symptoms_mega_part2.json"
+    ],
+    "sym-ulcer": [
+      "packages/3-symptoms/07-dermatological/symptoms_derm.json",
+      "packages/3-symptoms/symptoms_mega_part2.json"
+    ],
+    "sym-poor-feeding": [
+      "packages/3-symptoms/symptoms_mega_part1.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-muscle-weakness": [
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-muscle-spasm": [
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "sym-bleeding": [
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "sym-pallor": [
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/3-symptoms/symptoms_part1.json"
+    ],
+    "dis-ra": [
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part1.json",
+      "packages/core_medical_tests_master_v1.json"
+    ],
+    "dis-gout": [
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part1.json",
+      "packages/core_medical_tests_master_v1.json",
+      "packages/diseases_v2.json"
+    ],
+    "dis-osteomyelitis": [
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part1.json",
+      "packages/core_medical_tests_master_v1.json"
+    ],
+    "dis-osteomalacia": [
+      "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json",
+      "packages/core_medical_tests_master_v1.json"
+    ],
+    "dis-rickets": [
+      "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json",
+      "packages/core_medical_tests_master_v1.json"
+    ],
+    "dis-paget-bone": [
+      "packages/1-diseases/05-endocrine/diseases_endocrine_part2.json",
+      "packages/core_medical_tests_master_v1.json"
+    ],
+    "test-tsh": [
+      "packages/04-tests/05-hormones/tests_hormones.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-ft4": [
+      "packages/04-tests/05-hormones/tests_hormones.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-ft3": [
+      "packages/04-tests/05-hormones/tests_hormones.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "test-rf": [
+      "packages/04-tests/06-immunology/tests_immunology.json",
+      "packages/core_medical_tests_master_v3_merged.json"
+    ],
+    "spec-pulmonology": [
+      "packages/09-specialties/specialties_v2.json",
+      "packages/core_specialties_package_v1.json"
+    ],
+    "spec-neurology": [
+      "packages/09-specialties/specialties_v2.json",
+      "packages/core_specialties_package_v1.json"
+    ],
+    "spec-orthopedics": [
+      "packages/09-specialties/specialties_v2.json",
+      "packages/core_specialties_package_v1.json"
+    ],
+    "spec-dermatology": [
+      "packages/09-specialties/specialties_v2.json",
+      "packages/core_specialties_package_v1.json"
+    ],
+    "spec-ophthalmology": [
+      "packages/09-specialties/specialties_v2.json",
+      "packages/core_specialties_package_v1.json"
+    ],
+    "spec-gastroenterology": [
+      "packages/09-specialties/specialties_v2.json",
+      "packages/core_specialties_package_v1.json"
+    ],
+    "spec-endocrinology": [
+      "packages/09-specialties/specialties_v2.json",
+      "packages/core_specialties_package_v1.json"
+    ],
+    "sym-visual-disturbance": [
+      "packages/3-symptoms/02-neurological/symptoms_neuro.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "sym-hearing-loss": [
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "sym-ear-pain": [
+      "packages/3-symptoms/symptoms_mega_part2.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "sym-edema": [
+      "packages/3-symptoms/01-general/symptoms_general.json",
+      "packages/core_symptoms_package_v1.json"
+    ],
+    "dis-asthma": [
+      "packages/1-diseases/02-respiratory/diseases_resp.json",
+      "packages/diseases_v2.json"
+    ],
+    "dis-uti": [
+      "packages/1-diseases/06-renal/diseases_renal.json",
+      "packages/diseases_v2.json"
+    ],
+    "dis-migraine": [
+      "packages/1-diseases/04-neurology/diseases_neuro.json",
+      "packages/diseases_v2.json"
+    ],
+    "dis-gastritis": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi.json",
+      "packages/diseases_v2.json"
+    ],
+    "dis-pneumonia": [
+      "packages/1-diseases/02-respiratory/diseases_resp.json",
+      "packages/diseases_v2.json"
+    ],
+    "dis-hepatitis-b": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi.json",
+      "packages/diseases_v2.json"
+    ],
+    "dis-gerd": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi.json",
+      "packages/diseases_v2.json"
+    ],
+    "dis-osteoarthritis": [
+      "packages/core_medical_tests_master_v1.json",
+      "packages/diseases_v2.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-ckd": [
+      "packages/1-diseases/06-renal/diseases_renal.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-afib": [
+      "packages/1-diseases/01-cardiology/diseases_cardio.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-cirrhosis": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-epilepsy": [
+      "packages/1-diseases/04-neurology/diseases_neuro.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-parkinson": [
+      "packages/1-diseases/04-neurology/diseases_neuro.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-alzheimer": [
+      "packages/1-diseases/04-neurology/diseases_neuro.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-copd": [
+      "packages/1-diseases/02-respiratory/diseases_resp.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-hepatitis-c": [
+      "packages/1-diseases/03-gastrointestinal/diseases_gi.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-dengue": [
+      "packages/1-diseases/10-infectious/diseases_infectious.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-malaria": [
+      "packages/1-diseases/10-infectious/diseases_infectious.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-hypothyroid": [
+      "packages/1-diseases/05-endocrine/diseases_endo.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-hyperthyroid": [
+      "packages/1-diseases/05-endocrine/diseases_endo.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-lupus": [
+      "packages/1-diseases/07-musculoskeletal/diseases_msk_part1.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-cataract": [
+      "packages/1-diseases/12-ent_ophthalmology/diseases_ophthal_part1.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-tonsillitis": [
+      "packages/1-diseases/02-respiratory/diseases_resp.json",
+      "packages/diseases_v3.json"
+    ],
+    "dis-bph": [
+      "packages/1-diseases/06-renal/diseases_renal_part2.json",
+      "packages/diseases_v3.json"
+    ],
+    "img-ct": [
+      "packages/06-imaging/01- xray_ct/imaging_xray_ct.json",
+      "packages/imaging_v1.json"
+    ],
+    "img-us": [
+      "packages/06-imaging/02- mri_ ultrasound/imaging_mri_us.json",
+      "packages/imaging_v1.json"
+    ],
+    "img-echo": [
+      "packages/06-imaging/02- mri_ ultrasound/imaging_mri_us.json",
+      "packages/imaging_v1.json"
+    ],
+    "proc-lumbar": [
+      "packages/07-procedures/02- diagnostic/procedures_diagnostic.json",
+      "packages/procedures_v1.json"
+    ],
+    "rf-stroke": [
+      "packages/08- red flags/02- nuorological/redflags_neuro.json",
+      "packages/redFlags_v1.json"
+    ],
+    "src-who": [
+      "packages/11-source/sources_v2.json",
+      "packages/sources_v1.json"
+    ],
+    "src-nice": [
+      "packages/11-source/sources_v2.json",
+      "packages/sources_v1.json"
+    ]
+  }
+}

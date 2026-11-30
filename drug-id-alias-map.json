@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "generated": "v13.10.1",
+  "description": "خريطة معرّفات الأدوية القديمة إلى الموحّدة",
+  "aliases": {
+    "drug-rifampicin": "drug-rifampicin-rifampin",
+    "dr-vitamin-k": "drug-vitamin-k",
+    "drug-antihistamine": "drug-diphenhydramine",
+    "drug-valproic-acid": "drug-valproic-acid",
+    "dr-acyclovir": "drug-acyclovir",
+    "dr-amiodarone": "drug-amiodarone",
+    "drug-norepinephrine": "drug-norepinephrine-noradrenaline",
+    "drug-heparin": "drug-heparin-unfractionated-heparin-ufh",
+    "dr-tranexamic": "drug-tranexamic",
+    "dr-atropine": "drug-atropine",
+    "drug-amoxicillin-clavulanate": "drug-amoxicillin-clavulanate-augmentin",
+    "drug-chelator": "drug-deferoxamine",
+    "drug-antitoxin": "drug-diphtheria-antitoxin",
+    "drug-rifampicin-rifampin": "drug-rifampicin-rifampin",
+    "drug-indomethacin": "drug-indomethacin-oral-suppository",
+    "drug-sulfadiazine": "drug-silver-sulfadiazine",
+    "drug-atra": "drug-tretinoin",
+    "drug-epinephrine": "drug-adrenaline",
+    "dr-adenosine": "drug-adenosine",
+    "dr-nitroglycerin": "drug-nitroglycerin",
+    "drug-alprostadil-prostaglandin-e1": "drug-alprostadil-prostaglandin-e1",
+    "dr-calcium-gluconate": "drug-calcium-gluconate",
+    "drug-gm-csf": "drug-sargramostim",
+    "drug-augmentin": "drug-amoxicillin-clavulanate-augmentin"
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "packageId": "tests-urine-stool-master-final",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 15,
+  "records": [
+    {
+      "id": "test-urine-ketones",
+      "nameAr": "الكيتونات في البول",
+      "nameEn": "Urine Ketones",
+      "abbreviation": "Ketones",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "تقييم الحماض الكيتوني السكري ومتابعة الصيام.",
+      "indications": [
+        "سكري نوع 1",
+        "قيء شديد",
+        "صيام طويل",
+        "حماض كيتوني"
+      ],
+      "referenceRange": {
+        "Ketones": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "Dipstick."
+      },
+      "preparation": "عينة بول حديثة.",
+      "sampleType": "بول.",
+      "turnaroundTime": "5 دقائق.",
+      "linkedDiseases": [
+        "dis-emerg-dka"
+      ]
+    },
+    {
+      "id": "test-urine-protein-electrophoresis",
+      "nameAr": "الرحلان الكهربائي لبروتين البول",
+      "nameEn": "Urine Protein Electrophoresis",
+      "abbreviation": "UPEP",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "تشخيص المايلوما المتعددة والبروتين البيني (Bence Jones).",
+      "indications": [
+        "فقر دم غير مبرر",
+        "ألم عظمي",
+        "فشل كلوي غير مبرر",
+        "ارتفاع كالسيوم"
+      ],
+      "referenceRange": {
+        "Result": "لا توجد حزم غير طبيعية"
+      },
+      "rangeVariation": {
+        "labMethod": "الرحلان الكهربائي."
+      },
+      "preparation": "جمع بول 24 ساعة.",
+      "sampleType": "بول (24 ساعة).",
+      "turnaroundTime": "3-5 أيام.",
+      "linkedDiseases": [
+        "dis-myeloma"
+      ]
+    },
+    {
+      "id": "test-urine-cortisol",
+      "nameAr": "الكورتيزول في البول (24 ساعة)",
+      "nameEn": "Urine Cortisol",
+      "abbreviation": "U-Cortisol",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "تشخيص متلازمة كوشينغ.",
+      "indications": [
+        "زيادة وزن مركزية",
+        "اسمرار الجلد",
+        "ارتفاع ضغط",
+        "هشاشة عظام"
+      ],
+      "referenceRange": {
+        "24h_Urine_Cortisol": "10-100 mcg/24h"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "جمع بول 24 ساعة.",
+      "sampleType": "بول (24 ساعة).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-cushing"
+      ]
+    },
+    {
+      "id": "test-urine-metadrenalines",
+      "nameAr": "الميتانيفرينات في البول",
+      "nameEn": "Urine Metanephrines",
+      "abbreviation": "Metanephrines",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "تشخيص ورم القواتم (Pheochromocytoma).",
+      "indications": [
+        "نوبات ارتفاع ضغط مفاجئ",
+        "صداع شديد",
+        "تعرق",
+        "خفقان"
+      ],
+      "referenceRange": {
+        "Metanephrines": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "HPLC."
+      },
+      "preparation": "تجنب القهوة والموز والأدوية قبل الفحص.",
+      "sampleType": "بول (24 ساعة).",
+      "turnaroundTime": "3-5 أيام.",
+      "linkedDiseases": [
+        "dis-pheochromocytoma"
+      ]
+    },
+    {
+      "id": "test-urine-oxalate",
+      "nameAr": "الأوكسالات في البول",
+      "nameEn": "Urine Oxalate",
+      "abbreviation": "Oxalate",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "تقييم خطر حصوات الأوكسالات.",
+      "indications": [
+        "حصوات الكلى المتكررة",
+        "فرط أوكسالات البول"
+      ],
+      "referenceRange": {
+        "24h_Urine_Oxalate": "< 40 mg/24h"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "جمع بول 24 ساعة.",
+      "sampleType": "بول (24 ساعة).",
+      "turnaroundTime": "3-5 أيام.",
+      "linkedDiseases": [
+        "dis-kidney-stones"
+      ]
+    },
+    {
+      "id": "test-urine-citrate",
+      "nameAr": "السترات في البول",
+      "nameEn": "Urine Citrate",
+      "abbreviation": "Citrate",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "تقييم خطر حصوات الكلى (نقص السترات يزيد الخطر).",
+      "indications": [
+        "حصوات الكلى المتكررة"
+      ],
+      "referenceRange": {
+        "24h_Urine_Citrate": "> 320 mg/24h"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "جمع بول 24 ساعة.",
+      "sampleType": "بول (24 ساعة).",
+      "turnaroundTime": "3-5 أيام.",
+      "linkedDiseases": [
+        "dis-kidney-stones"
+      ]
+    },
+    {
+      "id": "test-sweat-chloride",
+      "nameAr": "كلوريد العرق (للتليف الكيسي)",
+      "nameEn": "Sweat Chloride Test",
+      "abbreviation": "Sweat Test",
+      "category": "فحوصات البول والعرق",
+      "clinicalPurpose": "تشخيص التليف الكيسي (Cystic Fibrosis).",
+      "indications": [
+        "سعال مزمن",
+        "إسهال دهني",
+        "فشل نمو",
+        "التهاب رئوي متكرر"
+      ],
+      "referenceRange": {
+        "Sweat_Chloride": "< 30 mmol/L"
+      },
+      "rangeVariation": {
+        "labMethod": "التحليل الكيميائي للعرق."
+      },
+      "preparation": "تحفيز التعرق بالبيلوكاربين.",
+      "sampleType": "عرق.",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-cystic-fibrosis"
+      ]
+    },
+    {
+      "id": "test-stool-muscle-fibers",
+      "nameAr": "الألياف العضلية في البراز",
+      "nameEn": "Stool Muscle Fibers",
+      "abbreviation": "Muscle Fibers",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "تقييم سوء الهضم (خاصة البروتين).",
+      "indications": [
+        "إسهال مزمن",
+        "فقدان وزن",
+        "سوء هضم"
+      ],
+      "referenceRange": {
+        "Muscle_Fibers": "قليل أو لا يوجد"
+      },
+      "rangeVariation": {
+        "labMethod": "المجهر."
+      },
+      "preparation": "عينة حديثة.",
+      "sampleType": "براز.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-pancreatic-insufficiency"
+      ]
+    },
+    {
+      "id": "test-stool-trypsin",
+      "nameAr": "التريبسين في البراز",
+      "nameEn": "Fecal Trypsin",
+      "abbreviation": "Trypsin",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "تقييم القصور البنكرياسي.",
+      "indications": [
+        "التليف الكيسي",
+        "إسهال دهني",
+        "فشل نمو"
+      ],
+      "referenceRange": {
+        "Trypsin": "> 80 mcg/g"
+      },
+      "rangeVariation": {
+        "labMethod": "ELISA."
+      },
+      "preparation": "عينة حديثة.",
+      "sampleType": "براز.",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-pancreatic-insufficiency",
+        "dis-cystic-fibrosis"
+      ]
+    },
+    {
+      "id": "test-stool-elastase",
+      "nameAr": "الإيلاستاز في البراز",
+      "nameEn": "Fecal Elastase",
+      "abbreviation": "Elastase",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "تقييم القصور البنكرياسي (أدق من التريبسين).",
+      "indications": [
+        "التليف الكيسي",
+        "التهاب بنكرياس مزمن",
+        "إسهال دهني"
+      ],
+      "referenceRange": {
+        "Fecal_Elastase": "> 200 mcg/g"
+      },
+      "rangeVariation": {
+        "labMethod": "ELISA."
+      },
+      "preparation": "عينة حديثة.",
+      "sampleType": "براز.",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-pancreatic-insufficiency",
+        "dis-cystic-fibrosis"
+      ]
+    },
+    {
+      "id": "test-stool-alpha-1-antitrypsin",
+      "nameAr": "ألفا-1 أنتيتريبسين في البراز",
+      "nameEn": "Fecal Alpha-1 Antitrypsin",
+      "abbreviation": "A1AT",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "تقييم فقدان البروتين من الأمعاء.",
+      "indications": [
+        "تورم",
+        "نقص ألبومين",
+        "إسهال مزمن"
+      ],
+      "referenceRange": {
+        "A1AT": "< 54 mg/dL"
+      },
+      "rangeVariation": {
+        "labMethod": "ELISA."
+      },
+      "preparation": "عينة حديثة.",
+      "sampleType": "براز.",
+      "turnaroundTime": "3-5 أيام.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-stool-sodium-potassium",
+      "nameAr": "الصوديوم والبوتاسيوم في البراز",
+      "nameEn": "Stool Electrolytes",
+      "abbreviation": "Stool Lytes",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "تقييم الإسهال المزمن (التمييز بين الإسهال الأسموزي والإفرازي).",
+      "indications": [
+        "إسهال مزمن",
+        "إسهال مائي غير مبرر"
+      ],
+      "referenceRange": {
+        "Stool_Osmolality": "طبيعي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "عينة حديثة.",
+      "sampleType": "براز.",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-stool-parasite-antigen",
+      "nameAr": "مستضدات الطفيليات في البراز",
+      "nameEn": "Stool Parasite Antigen",
+      "abbreviation": "Parasite Ag",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "الكشف عن الجيارديا، الأميبات، والكريبتوسبوريديوم.",
+      "indications": [
+        "إسهال مزمن",
+        "ألم بطني",
+        "سفر للمناطق الاستوائية"
+      ],
+      "referenceRange": {
+        "Result": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "ELISA."
+      },
+      "preparation": "عينة حديثة.",
+      "sampleType": "براز.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-giardiasis",
+        "dis-peds-amebiasis",
+        "dis-cryptosporidiosis"
+      ]
+    },
+    {
+      "id": "test-stool-wright-stain",
+      "nameAr": "صبغة رايت (للخلايا الالتهابية)",
+      "nameEn": "Wright Stain",
+      "abbreviation": "Wright",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "الكشف عن الخلايا الالتهابية (التمييز بين الإسهال الالتهابي وغير الالتهابي).",
+      "indications": [
+        "إسهال دموي",
+        "إسهال مع حمى"
+      ],
+      "referenceRange": {
+        "WBC": "لا يوجد أو قليل"
+      },
+      "rangeVariation": {
+        "labMethod": "المجهر."
+      },
+      "preparation": "عينة حديثة.",
+      "sampleType": "براز.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-stool-clostridium-culture",
+      "nameAr": "مزرعة الكلوستريديا",
+      "nameEn": "C. difficile Culture",
+      "abbreviation": "C. diff Cx",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "تأكيد عدوى C. difficile (عندما يكون فحص السموم سلبياً مع شك عالٍ).",
+      "indications": [
+        "إسهال بعد المضادات الحيوية",
+        "التهاب قولون غشائي كاذب"
+      ],
+      "referenceRange": {
+        "Result": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "الزرع."
+      },
+      "preparation": "عينة حديثة.",
+      "sampleType": "براز.",
+      "turnaroundTime": "48-72 ساعة.",
+      "linkedDiseases": [
+        "dis-pseudomembranous-colitis"
+      ]
+    }
+  ]
+}

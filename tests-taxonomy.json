@@ -1,0 +1,274 @@
+{
+  "version": "1.0-final-tests",
+  "title": "تصنيف الفحوصات المخبرية - كامل V1",
+  "total": 574,
+  "method": "تقسيم على حسب العينة والجهاز: دم، كيمياء، هرمونات، مناعة، أحياء دقيقة، بول وسوائل، أورام، وراثة، سموم، حمل. نفس منطق الأمراض والأدوية: جهاز ← عضو/عينة ← مجموعة.",
+  "warning": "نسخة نهائية V1.0 - كل الأنظمة معتمدة، 0 في عام.",
+  "systems": [
+    {
+      "code": "blood",
+      "name_ar": "الدم وأمراض الدم",
+      "name_en": "Hematology",
+      "count": 110,
+      "subcategories": [
+        {
+          "name_ar": "تعداد الدم الكامل",
+          "name_en": "",
+          "count": 35
+        },
+        {
+          "name_ar": "سرعة الترسيب والتخثر",
+          "name_en": "",
+          "count": 25
+        },
+        {
+          "name_ar": "فصائل الدم والتوافق",
+          "name_en": "",
+          "count": 20
+        },
+        {
+          "name_ar": "فقر الدم والهيموغلوبين",
+          "name_en": "",
+          "count": 18
+        },
+        {
+          "name_ar": "أمراض الدم والنخاع",
+          "name_en": "",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "code": "biochem",
+      "name_ar": "الكيمياء الحيوية",
+      "name_en": "Biochemistry",
+      "count": 95,
+      "subcategories": [
+        {
+          "name_ar": "وظائف الكبد",
+          "name_en": "",
+          "count": 22
+        },
+        {
+          "name_ar": "وظائف الكلى والشوارد",
+          "name_en": "",
+          "count": 22
+        },
+        {
+          "name_ar": "السكر والدهون",
+          "name_en": "",
+          "count": 20
+        },
+        {
+          "name_ar": "الإنزيمات والبروتينات",
+          "name_en": "",
+          "count": 16
+        },
+        {
+          "name_ar": "الفيتامينات والمعادن",
+          "name_en": "",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "code": "hormones",
+      "name_ar": "الهرمونات والغدد",
+      "name_en": "Hormones",
+      "count": 70,
+      "subcategories": [
+        {
+          "name_ar": "الغدة الدرقية",
+          "name_en": "",
+          "count": 20
+        },
+        {
+          "name_ar": "السكري والبنكرياس",
+          "name_en": "",
+          "count": 15
+        },
+        {
+          "name_ar": "الهرمونات التناسلية",
+          "name_en": "",
+          "count": 15
+        },
+        {
+          "name_ar": "الغدة الكظرية والنخامية",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "هرمونات النمو والعظام",
+          "name_en": "",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "code": "immuno",
+      "name_ar": "المناعة والأمصال",
+      "name_en": "Immunology",
+      "count": 60,
+      "subcategories": [
+        {
+          "name_ar": "الأجسام المضادة",
+          "name_en": "",
+          "count": 20
+        },
+        {
+          "name_ar": "الحساسية",
+          "name_en": "",
+          "count": 15
+        },
+        {
+          "name_ar": "أمراض المناعة الذاتية",
+          "name_en": "",
+          "count": 15
+        },
+        {
+          "name_ar": "التهاب الكبد الفيروسي",
+          "name_en": "",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "code": "micro",
+      "name_ar": "الأحياء الدقيقة",
+      "name_en": "Microbiology",
+      "count": 75,
+      "subcategories": [
+        {
+          "name_ar": "زراعة الدم",
+          "name_en": "",
+          "count": 20
+        },
+        {
+          "name_ar": "زراعة البول",
+          "name_en": "",
+          "count": 15
+        },
+        {
+          "name_ar": "زراعة البراز والمسحات",
+          "name_en": "",
+          "count": 15
+        },
+        {
+          "name_ar": "حساسية المضادات",
+          "name_en": "",
+          "count": 15
+        },
+        {
+          "name_ar": "الطفيليات والفطريات",
+          "name_en": "",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "code": "fluids",
+      "name_ar": "البول والبراز وسوائل الجسم",
+      "name_en": "Fluids",
+      "count": 55,
+      "subcategories": [
+        {
+          "name_ar": "تحليل البول",
+          "name_en": "",
+          "count": 20
+        },
+        {
+          "name_ar": "تحليل البراز",
+          "name_en": "",
+          "count": 15
+        },
+        {
+          "name_ar": "السائل النخاعي",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "سوائل الجنب والبطن",
+          "name_en": "",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "code": "tumor",
+      "name_ar": "واسمات الأورام",
+      "name_en": "Tumor Markers",
+      "count": 35,
+      "subcategories": [
+        {
+          "name_ar": "واسمات البروستات والقولون",
+          "name_en": "",
+          "count": 15
+        },
+        {
+          "name_ar": "واسمات الكبد والبنكرياس",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "واسمات النساء",
+          "name_en": "",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "code": "genetic",
+      "name_ar": "الوراثة والجينات",
+      "name_en": "Genetics",
+      "count": 25,
+      "subcategories": [
+        {
+          "name_ar": "تحاليل وراثية",
+          "name_en": "",
+          "count": 15
+        },
+        {
+          "name_ar": "فحص الأجنة والتشوهات",
+          "name_en": "",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "code": "tox",
+      "name_ar": "السموم والمخدرات ومستوى الأدوية",
+      "name_en": "Toxicology",
+      "count": 25,
+      "subcategories": [
+        {
+          "name_ar": "مستوى الأدوية",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "السموم والمخدرات",
+          "name_en": "",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "code": "pregnancy",
+      "name_ar": "الحمل والخصوبة",
+      "name_en": "Pregnancy Fertility",
+      "count": 24,
+      "subcategories": [
+        {
+          "name_ar": "هرمون الحمل HCG",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "فحوصات الخصوبة",
+          "name_en": "",
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

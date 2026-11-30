@@ -1,0 +1,905 @@
+{
+  "packageId": "diseases-gi-part3",
+  "packageVersion": "3.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 30,
+  "records": [
+    {
+      "id": "dis-crohn-ileitis",
+      "nameAr": "داء كرون اللفائفي",
+      "nameEn": "Ileal Crohn's",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-diarrhea",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-colonoscopy",
+        "test-mri-enterography",
+        "test-crp"
+      ],
+      "drugIds": [
+        "drug-mesalamine",
+        "drug-prednisolone",
+        "drug-infliximab"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب كرون في اللفائفي.",
+      "treatmentSummary": "5-ASA، كورتيزون، بيولوجيكس.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "أمراض الأمعاء والقولون",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-crohn-colitis",
+      "nameAr": "داء كرون القولوني",
+      "nameEn": "Colonic Crohn's",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-diarrhea",
+        "sym-rectal-bleeding"
+      ],
+      "testIds": [
+        "test-colonoscopy",
+        "test-crp",
+        "test-calprotectin"
+      ],
+      "drugIds": [
+        "drug-mesalamine",
+        "drug-azathioprine-msk"
+      ],
+      "redFlagIds": [
+        "rf-rectal-bleeding"
+      ],
+      "definition": "التهاب كرون في القولون.",
+      "treatmentSummary": "5-ASA، أزاثيوبرين.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "أمراض الأمعاء والقولون",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-crohn-fistulizing",
+      "nameAr": "داء كرون الناسوري",
+      "nameEn": "Fistulizing Crohn's",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-fever",
+        "sym-diarrhea"
+      ],
+      "testIds": [
+        "test-mri-pelvis",
+        "test-ct-abdomen"
+      ],
+      "drugIds": [
+        "drug-infliximab",
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [],
+      "definition": "كرون مع نواسير.",
+      "treatmentSummary": "بيولوجيكس، جراحة.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "أمراض الأمعاء والقولون",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-uc-proctitis",
+      "nameAr": "التهاب المستقيم التقرحي",
+      "nameEn": "Ulcerative Proctitis",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-rectal-bleeding",
+        "sym-diarrhea"
+      ],
+      "testIds": [
+        "test-sigmoidoscopy",
+        "test-crp"
+      ],
+      "drugIds": [
+        "drug-mesalamine"
+      ],
+      "redFlagIds": [
+        "rf-rectal-bleeding"
+      ],
+      "definition": "التهاب تقرحي محدود في المستقيم.",
+      "treatmentSummary": "5-ASA موضعي.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "أمراض الأمعاء والقولون",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-uc-left-sided",
+      "nameAr": "التهاب القولون التقرحي الأيسر",
+      "nameEn": "Left-sided UC",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-rectal-bleeding",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-colonoscopy",
+        "test-crp",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-mesalamine",
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [
+        "rf-rectal-bleeding"
+      ],
+      "definition": "التهاب تقرحي في القولون الأيسر.",
+      "treatmentSummary": "5-ASA، كورتيزون.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "أمراض الأمعاء والقولون",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-uc-pancolitis",
+      "nameAr": "التهاب القولون التقرحي الشامل",
+      "nameEn": "Pancolitis",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-rectal-bleeding",
+        "sym-fever",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-colonoscopy",
+        "test-cbc",
+        "test-crp"
+      ],
+      "drugIds": [
+        "drug-prednisolone",
+        "drug-infliximab"
+      ],
+      "redFlagIds": [
+        "rf-rectal-bleeding"
+      ],
+      "definition": "التهاب تقرحي شامل للقولون.",
+      "treatmentSummary": "كورتيزون، بيولوجيكس، جراحة.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "أمراض الأمعاء والقولون",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-microscopic-colitis",
+      "nameAr": "التهاب القولون المجهري",
+      "nameEn": "Microscopic Colitis",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-colonoscopy",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-budesonide"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب قولون مزمن بدون تقرحات ظاهرة.",
+      "treatmentSummary": "بوديسونيد.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "أمراض الأمعاء والقولون",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-radiation-colitis",
+      "nameAr": "التهاب القولون الإشعاعي",
+      "nameEn": "Radiation Colitis",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-rectal-bleeding",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-colonoscopy",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-mesalamine"
+      ],
+      "redFlagIds": [
+        "rf-rectal-bleeding"
+      ],
+      "definition": "تلف قولوني بعد إشعاع.",
+      "treatmentSummary": "5-ASA، دعم.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "أمراض الأمعاء والقولون",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-diversion-colitis",
+      "nameAr": "التهاب القولون المعزول",
+      "nameEn": "Diversion Colitis",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-rectal-bleeding"
+      ],
+      "testIds": [
+        "test-sigmoidoscopy"
+      ],
+      "drugIds": [
+        "drug-mesalamine"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب في الجزء المعزول من القولون.",
+      "treatmentSummary": "5-ASA موضعي.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "أمراض الأمعاء والقولون",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ischemic-colitis-mod",
+      "nameAr": "التهاب القولون الإقفاري المتوسط",
+      "nameEn": "Moderate Ischemic Colitis",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-diarrhea",
+        "sym-rectal-bleeding"
+      ],
+      "testIds": [
+        "test-ct-abdomen",
+        "test-colonoscopy"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-rectal-bleeding"
+      ],
+      "definition": "نقص تروية متوسط للقولون.",
+      "treatmentSummary": "دعم، سوائل.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "أمراض الأمعاء والقولون",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cdiff-mild",
+      "nameAr": "عدوى المطثية العسيرة البسيطة",
+      "nameEn": "Mild C. diff",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-cdiff-toxin",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [],
+      "definition": "إسهال خفيف بسبب C. diff.",
+      "treatmentSummary": "ميترونيدازول فموي.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cdiff-severe",
+      "nameAr": "عدوى المطثية العسيرة الشديدة",
+      "nameEn": "Severe C. diff",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-fever",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-cdiff-toxin",
+        "test-cbc",
+        "test-ct-abdomen"
+      ],
+      "drugIds": [
+        "drug-vancomycin"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى C. diff شديدة مع التهاب قولون.",
+      "treatmentSummary": "فانكومايسين فموي.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-fulminant-cdiff",
+      "nameAr": "التهاب القولون الغشائي الخاطف",
+      "nameEn": "Fulminant C. diff",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-fever",
+        "sym-abdominal-pain",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-ct-abdomen",
+        "test-lactate",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-vancomycin",
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [
+        "rf-belly-rigid"
+      ],
+      "definition": "عدوى C. diff مهددة للحياة.",
+      "treatmentSummary": "فانكومايسين وريدي، جراحة.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tb-enteritis",
+      "nameAr": "السل المعوي",
+      "nameEn": "Intestinal TB",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-diarrhea",
+        "sym-weight-loss",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-colonoscopy",
+        "test-biopsy",
+        "test-afb"
+      ],
+      "drugIds": [
+        "drug-rifampicin-rifampin",
+        "drug-isoniazid",
+        "drug-pyrazinamide",
+        "drug-ethambutol"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى السل في الأمعاء.",
+      "treatmentSummary": "علاج السل RIPE.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-typhoid-perforation",
+      "nameAr": "انثقاب التيفوئيد",
+      "nameEn": "Typhoid Perforation",
+      "specialtyId": "spec-general-surgery",
+      "symptomIds": [
+        "sym-fever",
+        "sym-abdominal-pain",
+        "sym-vomiting"
+      ],
+      "testIds": [
+        "test-ct-abdomen",
+        "test-blood-culture"
+      ],
+      "drugIds": [
+        "drug-ceftriaxone"
+      ],
+      "redFlagIds": [
+        "rf-belly-rigid"
+      ],
+      "definition": "انثقاب معوي بسبب التيفوئيد.",
+      "treatmentSummary": "جراحة عاجلة، مضادات حيوية.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-amebic-colitis",
+      "nameAr": "التهاب القولون الأميبي",
+      "nameEn": "Amebic Colitis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-abdominal-pain",
+        "sym-rectal-bleeding"
+      ],
+      "testIds": [
+        "test-stool-analysis",
+        "test-colonoscopy"
+      ],
+      "drugIds": [
+        "drug-metronidazole",
+        "drug-paromomycin"
+      ],
+      "redFlagIds": [
+        "rf-rectal-bleeding"
+      ],
+      "definition": "عدوى طفيلية في القولون.",
+      "treatmentSummary": "ميترونيدازول، بارومومايسين.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-amebic-liver",
+      "nameAr": "خراج الكبد الأميبي",
+      "nameEn": "Amebic Liver Abscess",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-fever",
+        "sym-abdominal-pain",
+        "sym-night-sweats"
+      ],
+      "testIds": [
+        "test-serology",
+        "test-ct-abdomen",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [],
+      "definition": "خراج كبدي أميبي.",
+      "treatmentSummary": "ميترونيدازول + تصريف.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-giardiasis",
+      "nameAr": "داء الجيارديات",
+      "nameEn": "Giardiasis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-abdominal-pain",
+        "sym-bloating"
+      ],
+      "testIds": [
+        "test-stool-analysis",
+        "test-pcr"
+      ],
+      "drugIds": [
+        "drug-metronidazole",
+        "drug-tinidazole"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى طفيلية في الأمعاء الدقيقة.",
+      "treatmentSummary": "ميترونيدازول، تينيدازول.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cryptosporidiosis",
+      "nameAr": "داء خفيات الأبواغ",
+      "nameEn": "Cryptosporidiosis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-abdominal-pain",
+        "sym-fever"
+      ],
+      "testIds": [
+        "test-stool-analysis",
+        "test-pcr"
+      ],
+      "drugIds": [
+        "drug-nitazoxanide"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى طفيلية في HIV/AIDS.",
+      "treatmentSummary": "نيتازوكسانيد، ART.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hookworm",
+      "nameAr": "الديدان الخطافية",
+      "nameEn": "Hookworm",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-fatigue",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-stool-analysis",
+        "test-cbc"
+      ],
+      "drugIds": [
+        "drug-albendazole"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى طفيلية تسبب فقر دم.",
+      "treatmentSummary": "ألبيندازول + حديد.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ascariasis",
+      "nameAr": "داء الصفر الخراطيني",
+      "nameEn": "Ascariasis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-vomiting",
+        "sym-cough"
+      ],
+      "testIds": [
+        "test-stool-analysis",
+        "test-ultrasound"
+      ],
+      "drugIds": [
+        "drug-albendazole"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى ديدان الأسكاريس.",
+      "treatmentSummary": "ألبيندازول.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-taeniasis",
+      "nameAr": "الدودة الشريطية",
+      "nameEn": "Taeniasis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-diarrhea",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-stool-analysis"
+      ],
+      "drugIds": [
+        "drug-praziquantel"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى ديدان شريطية.",
+      "treatmentSummary": "برازيكوانتيل.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-strongyloidiasis",
+      "nameAr": "داء الأسطوانيات",
+      "nameEn": "Strongyloidiasis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-diarrhea",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-stool-analysis",
+        "test-serology"
+      ],
+      "drugIds": [
+        "drug-ivermectin-topical"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى طفيلية في الأمعاء.",
+      "treatmentSummary": "إيفرمكتين.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-schistosomiasis",
+      "nameAr": "داء البلهارسيات",
+      "nameEn": "Schistosomiasis",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-diarrhea",
+        "sym-hematuria"
+      ],
+      "testIds": [
+        "test-stool-analysis",
+        "test-urine-analysis",
+        "test-serology"
+      ],
+      "drugIds": [
+        "drug-praziquantel"
+      ],
+      "redFlagIds": [],
+      "definition": "عدوى طفيلية في الأمعاء أو المثانة.",
+      "treatmentSummary": "برازيكوانتيل.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-e-histolytica-liver",
+      "nameAr": "خراج كبدي طفيلي",
+      "nameEn": "Parasitic Liver Abscess",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-fever",
+        "sym-abdominal-pain",
+        "sym-night-sweats"
+      ],
+      "testIds": [
+        "test-serology",
+        "test-ct-abdomen"
+      ],
+      "drugIds": [
+        "drug-metronidazole"
+      ],
+      "redFlagIds": [],
+      "definition": "خراج كبدي طفيلي.",
+      "treatmentSummary": "ميترونيدازول، تصريف.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pneumatosis-cystoides",
+      "nameAr": "الالتهاب الرئوي الكيسي المعوي",
+      "nameEn": "Pneumatosis Cystoides Intestinalis",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-bloating"
+      ],
+      "testIds": [
+        "test-ct-abdomen"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "أكياس غازية في جدار الأمعاء.",
+      "treatmentSummary": "مراقبة، أكسجين.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "أمراض الأمعاء والقولون",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-malabsorption",
+      "nameAr": "سوء الامتصاص",
+      "nameEn": "Malabsorption",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-diarrhea",
+        "sym-weight-loss",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-ferritin",
+        "test-vitamin-b12",
+        "test-stool-fat"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "عدم امتصاص المغذيات في الأمعاء.",
+      "treatmentSummary": "علاج السبب.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "اضطرابات وظيفية وحركية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-sibo",
+      "nameAr": "فرط النمو البكتيري المعوي",
+      "nameEn": "SIBO",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-bloating",
+        "sym-diarrhea",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-breath-test"
+      ],
+      "drugIds": [
+        "drug-rifaximin"
+      ],
+      "redFlagIds": [],
+      "definition": "نمو بكتيري زائد في الأمعاء الدقيقة.",
+      "treatmentSummary": "ريفاكسيمين.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "اضطرابات وظيفية وحركية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-bile-acid-diarrhea",
+      "nameAr": "إسهال أحماض الصفراء",
+      "nameEn": "Bile Acid Diarrhea",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-diarrhea"
+      ],
+      "testIds": [
+        "test-sehcat"
+      ],
+      "drugIds": [
+        "drug-cholestyramine"
+      ],
+      "redFlagIds": [],
+      "definition": "إسهال مزمن بسبب أملاح الصفراء.",
+      "treatmentSummary": "كوليستيرامين.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "عدوى وطفيليات الجهاز الهضمي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-intestinal-angina",
+      "nameAr": "الذبحة المعوية",
+      "nameEn": "Intestinal Angina",
+      "specialtyId": "spec-gastroenterology",
+      "symptomIds": [
+        "sym-abdominal-pain",
+        "sym-weight-loss"
+      ],
+      "testIds": [
+        "test-ct-angiography",
+        "test-doppler-mesenteric"
+      ],
+      "drugIds": [
+        "drug-aspirin-analgesic",
+        "drug-atorvastatin"
+      ],
+      "redFlagIds": [],
+      "definition": "نقص تروية مزمن للأمعاء.",
+      "treatmentSummary": "أسبرين، ستاتين، جراحة.",
+      "category": "الجهاز الهضمي والكبد",
+      "categoryAr": "الجهاز الهضمي والكبد",
+      "system": "الجهاز الهضمي والكبد",
+      "bodySystem": "الجهاز الهضمي والكبد",
+      "subcategory": "اضطرابات وظيفية وحركية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "gi",
+      "classificationEmbedded": true
+    }
+  ]
+}

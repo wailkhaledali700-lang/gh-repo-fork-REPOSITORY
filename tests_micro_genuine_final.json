@@ -1,0 +1,263 @@
+{
+  "packageId": "tests-micro-genuine-final",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 10,
+  "records": [
+    {
+      "id": "test-widal",
+      "nameAr": "اختبار فيدال (التيفوئيد)",
+      "nameEn": "Widal Test",
+      "abbreviation": "Widal",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "تشخيص حمى التيفوئيد (Salmonella typhi).",
+      "indications": [
+        "حمى مستمرة",
+        "ألم بطني",
+        "إسهال أو إمساك",
+        "صداع"
+      ],
+      "referenceRange": {
+        "O_Antigen": "< 1:80",
+        "H_Antigen": "< 1:160"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (التلزن)."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-typhoid"
+      ]
+    },
+    {
+      "id": "test-toxoplasma",
+      "nameAr": "مصل داء المقوسات (Toxoplasma)",
+      "nameEn": "Toxoplasma Serology",
+      "abbreviation": "Toxo",
+      "category": "ميكروبيولوجيا - الطفيليات",
+      "clinicalPurpose": "الكشف عن طفيل التوكسوبلازما (خاصة في الحمل).",
+      "indications": [
+        "الحمل",
+        "تضخم الغدد الليمفاوية",
+        "حمى",
+        "مخالطة القطط"
+      ],
+      "referenceRange": {
+        "Toxo_IgM": "سلبي",
+        "Toxo_IgG": "سلبي أو إيجابي (مناعة)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-hav-igm",
+      "nameAr": "الأجسام المضادة لالتهاب الكبد A",
+      "nameEn": "Hepatitis A IgM",
+      "abbreviation": "HAV-IgM",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "تشخيص التهاب الكبد A الحاد.",
+      "indications": [
+        "اصفرار",
+        "غثيان",
+        "حمى",
+        "أكل طعام ملوث"
+      ],
+      "referenceRange": {
+        "HAV_IgM": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-hepatitis-a"
+      ]
+    },
+    {
+      "id": "test-rubella-igm",
+      "nameAr": "الأجسام المضادة للحصبة الألمانية",
+      "nameEn": "Rubella IgM",
+      "abbreviation": "Rubella",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "تشخيص الحصبة الألمانية (خاصة في الحمل).",
+      "indications": [
+        "الحمل",
+        "طفح جلدي",
+        "تضخم الغدد الليمفاوية"
+      ],
+      "referenceRange": {
+        "Rubella_IgM": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-rubella"
+      ]
+    },
+    {
+      "id": "test-measles-igm",
+      "nameAr": "الأجسام المضادة للحصبة",
+      "nameEn": "Measles IgM",
+      "abbreviation": "Measles",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "تشخيص الحصبة.",
+      "indications": [
+        "طفح جلدي",
+        "حمى",
+        "سعال",
+        "بقع كوبليك"
+      ],
+      "referenceRange": {
+        "Measles_IgM": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-measles"
+      ]
+    },
+    {
+      "id": "test-hsv-pcr",
+      "nameAr": "PCR لفيروس الهربس",
+      "nameEn": "HSV PCR",
+      "abbreviation": "HSV-PCR",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "تشخيص عدوى الهربس (HSV-1 أو HSV-2).",
+      "indications": [
+        "تقرحات تناسلية",
+        "التهاب سحايا",
+        "التهاب الدماغ",
+        "هربس وليدي"
+      ],
+      "referenceRange": {
+        "HSV_PCR": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "مسحة من التقرح أو سائل شوكي أو دم.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-herpes-encephalitis"
+      ]
+    },
+    {
+      "id": "test-streptococcus-group-a",
+      "nameAr": "المكورات العقدية (Group A)",
+      "nameEn": "Group A Streptococcus",
+      "abbreviation": "GAS",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "الكشف عن المكورات العقدية المسببة لالتهاب الحلق (فحص سريع).",
+      "indications": [
+        "التهاب حلق",
+        "حمى",
+        "بقع بيضاء على اللوزتين"
+      ],
+      "referenceRange": {
+        "Strep_A_Antigen": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "مسحة من الحلق.",
+      "turnaroundTime": "15 دقيقة.",
+      "linkedDiseases": [
+        "dis-peds-pharyngitis",
+        "dis-tonsillitis"
+      ]
+    },
+    {
+      "id": "test-clostridium-difficile",
+      "nameAr": "سموم الكلوستريديا الصعبة (C. diff)",
+      "nameEn": "C. difficile Toxin",
+      "abbreviation": "C. diff",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "تشخيص التهاب القولون الغشائي الكاذب.",
+      "indications": [
+        "إسهال بعد المضادات الحيوية",
+        "ألم بطني",
+        "حمى"
+      ],
+      "referenceRange": {
+        "C_diff_Toxin": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (ELISA أو PCR). — ELISA أو PCR."
+      },
+      "preparation": "لا يحتاج صياماً. — عينة حديثة.",
+      "sampleType": "براز في حاوية معقمة.",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-pseudomembranous-colitis"
+      ]
+    },
+    {
+      "id": "test-candida-culture",
+      "nameAr": "مزرعة الكانديدا",
+      "nameEn": "Candida Culture",
+      "abbreviation": "Candida",
+      "category": "ميكروبيولوجيا - الفطريات",
+      "clinicalPurpose": "تشخيص عدوى الكانديدا في الدم أو الأغشية المخاطية.",
+      "indications": [
+        "حمى في مرضى نقص المناعة",
+        "عدوى فموية أو مهبلية متكررة",
+        "التهاب باطن العين الفطري"
+      ],
+      "referenceRange": {
+        "Candida_Culture": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة الزرع."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم، مسحة فموية، أو مسحة مهبلية.",
+      "turnaroundTime": "48-72 ساعة.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-crypto-antigen",
+      "nameAr": "مستضد الكريبتوسبوريديوم",
+      "nameEn": "Cryptosporidium Antigen",
+      "abbreviation": "Crypto",
+      "category": "ميكروبيولوجيا - الطفيليات",
+      "clinicalPurpose": "الكشف عن طفيل الكريبتوسبوريديوم في البراز (إسهال مائي).",
+      "indications": [
+        "إسهال مائي مزمن",
+        "مرضى نقص المناعة (HIV)",
+        "شرب ماء ملوث"
+      ],
+      "referenceRange": {
+        "Cryptosporidium_Antigen": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "براز في حاوية معقمة.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-cryptosporidiosis"
+      ]
+    }
+  ]
+}

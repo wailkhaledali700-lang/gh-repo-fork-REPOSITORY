@@ -1,0 +1,712 @@
+{
+ "packageId": "diseases-heme-part1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 24,
+ "records": [
+  {
+   "id": "dis-ida",
+   "nameAr": "فقر الدم بنقص الحديد",
+   "nameEn": "Iron Deficiency Anemia",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-dizziness",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-ferritin",
+    "test-iron"
+   ],
+   "drugIds": [
+    "drug-ferrous-sulfate"
+   ],
+   "redFlagIds": [],
+   "definition": "نقص الحديد في الجسم.",
+   "treatmentSummary": "مكملات حديد، علاج السبب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-b12-deficiency",
+   "nameAr": "نقص فيتامين ب12",
+   "nameEn": "Vitamin B12 Deficiency",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-numbness",
+    "sym-memory-loss"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-vitamin-b12"
+   ],
+   "drugIds": [
+    "drug-vitamin-b12"
+   ],
+   "redFlagIds": [],
+   "definition": "نقص فيتامين ب12.",
+   "treatmentSummary": "ب12 بديل.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-folate-deficiency",
+   "nameAr": "نقص حمض الفوليك",
+   "nameEn": "Folate Deficiency",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-dizziness"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-folate"
+   ],
+   "drugIds": [
+    "drug-folic-acid"
+   ],
+   "redFlagIds": [],
+   "definition": "نقص حمض الفوليك.",
+   "treatmentSummary": "حمض الفوليك.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thalassemia-minor",
+   "nameAr": "الثلاسيميا الصغرى",
+   "nameEn": "Thalassemia Minor",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-hb-electrophoresis"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "شكل خفيف من الثلاسيميا.",
+   "treatmentSummary": "متابعة.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thalassemia-major",
+   "nameAr": "الثلاسيميا الكبرى",
+   "nameEn": "Thalassemia Major",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-jaundice",
+    "sym-edema"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-hb-electrophoresis",
+    "test-ferritin"
+   ],
+   "drugIds": [
+    "drug-deferoxamine"
+   ],
+   "redFlagIds": [],
+   "definition": "شكل شديد يحتاج نقل دم.",
+   "treatmentSummary": "نقل دم، خالب حديد.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sickle-cell",
+   "nameAr": "الأنيميا المنجلية",
+   "nameEn": "Sickle Cell Anemia",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-pain",
+    "sym-jaundice"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-hb-electrophoresis"
+   ],
+   "drugIds": [
+    "drug-hydroxyurea",
+    "drug-folic-acid"
+   ],
+   "redFlagIds": [],
+   "definition": "خلل وراثي في شكل كريات الدم.",
+   "treatmentSummary": "هيدروكسي يوريا، حمض الفوليك.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sickle-crisis",
+   "nameAr": "أزمة الأنيميا المنجلية",
+   "nameEn": "Sickle Cell Crisis",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-fever",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-reticulocyte",
+    "test-lactate"
+   ],
+   "drugIds": [
+    "drug-morphine",
+    "drug-oxycodone"
+   ],
+   "redFlagIds": [],
+   "definition": "أزمة ألم في الأنيميا المنجلية.",
+   "treatmentSummary": "أفيونيات، سوائل، أكسجين.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-g6pd",
+   "nameAr": "نقص G6PD",
+   "nameEn": "G6PD Deficiency",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-jaundice",
+    "sym-hematuria"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-g6pd"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "نقص إنزيم G6PD (تفكك دم).",
+   "treatmentSummary": "تجنب المثيرات.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hereditary-spherocytosis",
+   "nameAr": "الكرية الكروية الوراثية",
+   "nameEn": "Hereditary Spherocytosis",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-jaundice"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-reticulocyte"
+   ],
+   "drugIds": [
+    "drug-folic-acid"
+   ],
+   "redFlagIds": [],
+   "definition": "خلل وراثي في شكل الكريات.",
+   "treatmentSummary": "حمض الفوليك، استئصال طحال.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aplastic-anemia",
+   "nameAr": "فقر الدم اللاتنسجي",
+   "nameEn": "Aplastic Anemia",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-cyclosporine",
+    "drug-eltrombopag"
+   ],
+   "redFlagIds": [],
+   "definition": "فشل نخاع العظم.",
+   "treatmentSummary": "زرع نخاع، مثبطات مناعة.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pnh",
+   "nameAr": "البيلة الهيموغلوبينية الليلية",
+   "nameEn": "PNH",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-hematuria",
+    "sym-jaundice"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-flow-cytometry"
+   ],
+   "drugIds": [
+    "drug-eculizumab"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض نادر في خلايا الدم.",
+   "treatmentSummary": "إيكوليزوماب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aiha",
+   "nameAr": "فقر الدم الانحلالي المناعي",
+   "nameEn": "Autoimmune Hemolytic Anemia",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-jaundice",
+    "sym-hematuria"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-coombs"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-rituximab"
+   ],
+   "redFlagIds": [],
+   "definition": "فقر دم انحلالي مناعي.",
+   "treatmentSummary": "كورتيزون، ريتوكسيماب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-microangiopathic",
+   "nameAr": "فقر الدم الانحلالي المجهري",
+   "nameEn": "MAHA",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-hematuria",
+    "sym-confusion"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-schistocytes",
+    "test-ldh"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "انحلال دموي مجهري.",
+   "treatmentSummary": "علاج السبب (TTP/HUS).",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "فقر الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hus",
+   "nameAr": "المتلازمة الانحلالية اليوريمية",
+   "nameEn": "HUS",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-hematuria",
+    "sym-oliguria"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-kidney",
+    "test-stool-culture"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "انحلال دموي مع فشل كلوي.",
+   "treatmentSummary": "دعم، غسيل.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "اضطرابات التخثر",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-itp",
+   "nameAr": "نقص الصفائح المناعي",
+   "nameEn": "ITP",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-bleeding",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-ivig",
+    "drug-eltrombopag"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "نقص صفائح مناعي.",
+   "treatmentSummary": "كورتيزون، IVIG، إلترومبوباغ.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "اضطرابات الصفائح والخلايا",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-tpp",
+   "nameAr": "الفقاع الخثاري النادر",
+   "nameEn": "TTP",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-bleeding",
+    "sym-confusion"
+   ],
+   "testIds": [
+    "test-adamts13",
+    "test-cbc",
+    "test-ldh"
+   ],
+   "drugIds": [
+    "drug-caplacizumab"
+   ],
+   "redFlagIds": [],
+   "definition": "شكل من الفقاع الخثاري.",
+   "treatmentSummary": "بلازمافيريس، كابلاسيزوماب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "اضطرابات التخثر",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-dic",
+   "nameAr": "تخثر منتشر داخل الأوعية",
+   "nameEn": "DIC",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-bleeding",
+    "sym-fatigue",
+    "sym-confusion"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-inr",
+    "test-d-dimer"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "تخثر منتشر داخل الأوعية.",
+   "treatmentSummary": "علاج السبب، دعم.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "اضطرابات التخثر",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hemophilia-a",
+   "nameAr": "الهيموفيليا A",
+   "nameEn": "Hemophilia A",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-aptt",
+    "test-factor-8"
+   ],
+   "drugIds": [
+    "drug-factor-8"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "نقص العامل 8.",
+   "treatmentSummary": "عامل 8 بديل.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "اضطرابات التخثر",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hemophilia-b",
+   "nameAr": "الهيموفيليا B",
+   "nameEn": "Hemophilia B",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-aptt",
+    "test-factor-9"
+   ],
+   "drugIds": [
+    "drug-factor-9"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "نقص العامل 9.",
+   "treatmentSummary": "عامل 9 بديل.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "اضطرابات التخثر",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-von-willebrand",
+   "nameAr": "مرض فون ويلبراند",
+   "nameEn": "Von Willebrand Disease",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-vwf"
+   ],
+   "drugIds": [
+    "drug-desmopressin",
+    "drug-tranexamic"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "نقص عامل فون ويلبراند.",
+   "treatmentSummary": "ديسموبريسين، ترانيكساميك.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "اضطرابات التخثر",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-myelofibrosis",
+   "nameAr": "التليف النقوي",
+   "nameEn": "Myelofibrosis",
+   "specialtyId": "spec-hematology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever",
+    "sym-night-sweats"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-ruxolitinib"
+   ],
+   "redFlagIds": [],
+   "definition": "تليف النخاع العظمي.",
+   "treatmentSummary": "روكسوليتينيب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cml",
+   "nameAr": "ابيضاض الدم النقوي المزمن",
+   "nameEn": "CML",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever",
+    "sym-night-sweats"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-bcr-abl"
+   ],
+   "drugIds": [
+    "drug-imatinib"
+   ],
+   "redFlagIds": [],
+   "definition": "لوكيميا نقوية مزمنة.",
+   "treatmentSummary": "إيماتينيب.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mds",
+   "nameAr": "خلل التنسج النقوي",
+   "nameEn": "MDS",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-bone-marrow"
+   ],
+   "drugIds": [
+    "drug-azacitidine",
+    "drug-lenalidomide"
+   ],
+   "redFlagIds": [],
+   "definition": "خلل في نخاع العظم.",
+   "treatmentSummary": "أزاسيتيدين، ليناليدوميد.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aml",
+   "nameAr": "ابيضاض الدم النقوي الحاد",
+   "nameEn": "AML",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-bone-marrow",
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-cytarabine",
+    "drug-daunorubicin"
+   ],
+   "redFlagIds": [
+    "rf-bleeding"
+   ],
+   "definition": "ابيضاض نقوي حاد.",
+   "treatmentSummary": "كيميائي، زرع نخاع.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "أورام الدم",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  }
+ ]
+}

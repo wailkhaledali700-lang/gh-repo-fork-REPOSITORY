@@ -1,0 +1,244 @@
+{
+  "packageId": "tests-chemistry-basic",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 2,
+  "records": [
+    {
+      "id": "test-thyroid-function",
+      "nameAr": "وظائف الغدة الدرقية",
+      "nameEn": "Thyroid Function Test",
+      "abbreviation": "TFT",
+      "category": "الكيمياء الحيوية - الغدد",
+      "clinicalPurpose": "تقييم وظائف الغدة الدرقية (فرط أو قصور).",
+      "indications": [
+        "تعب مزمن",
+        "زيادة أو نقص الوزن",
+        "تساقط الشعر",
+        "متابعة الحمل"
+      ],
+      "referenceRange": {
+        "TSH": "0.4-4.0 mIU/L",
+        "Free_T4": "0.8-1.8 ng/dL",
+        "Free_T3": "2.3-4.2 pg/mL",
+        "Anti_TPO": "سلبي (<35 IU/mL)"
+      },
+      "rangeVariation": {
+        "labMethod": "الجيل الثالث من TSH أكثر دقة.",
+        "populationAge": "كبار السن لديهم TSH أعلى قليلاً.",
+        "populationSex": "النساء أكثر عرضة.",
+        "populationPregnancy": "الحمل يغير مستويات TSH و T4.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً. يفضل الفحص صباحاً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "4-6 ساعات.",
+      "linkedDiseases": [
+        "dis-hypothyroid",
+        "dis-hyperthyroid",
+        "dis-hashimoto"
+      ],
+      "equipment": "جهاز التحليل المناعي الآلي (Immunoassay Analyzer)",
+      "equipmentBrands": [
+        "Roche Cobas e-Series",
+        "Abbott Architect i-Series",
+        "Siemens Atellica IM"
+      ],
+      "equipmentPrinciple": "التحليل المناعي الكيميائي (Chemiluminescence).",
+      "equipmentAdvantages": [
+        "دقة عالية في قياس الهرمونات",
+        "حساسية عالية (TSH الجيل الثالث)",
+        "قدرة على قياس هرمونات متعددة"
+      ],
+      "equipmentLimitations": [
+        "غالي الثمن",
+        "يحتاج معايرة دقيقة",
+        "يتأثر بالبيوتين"
+      ],
+      "limitations": [
+        "لا يشخص سبب خلل الغدة",
+        "TSH قد يكون طبيعياً في قصور الغدة النخامية"
+      ],
+      "safetyNotes": [
+        "تجنب البيوتين قبل الفحص (48 ساعة)",
+        "تحليل العينة خلال 24 ساعة",
+        "تجنب الأنابيب التي تحتوي على هيبارين"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "ATA Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "يُفسَّر TFT من خلال النظر إلى TSH أولاً، ثم T4.",
+      "components": [
+        {
+          "name": "TSH",
+          "range": "0.4-4.0 mIU/L",
+          "highCauses": [
+            "قصور الغدة الدرقية الأولي",
+            "هاشيموتو",
+            "أدوية (الليثيوم)"
+          ],
+          "lowCauses": [
+            "فرط نشاط الغدة الدرقية",
+            "جريفز",
+            "قصور الغدة النخامية",
+            "الحمل"
+          ]
+        },
+        {
+          "name": "Free T4",
+          "range": "0.8-1.8 ng/dL",
+          "highCauses": [
+            "فرط نشاط الغدة",
+            "التهاب الغدة"
+          ],
+          "lowCauses": [
+            "قصور الغدة",
+            "قصور النخامية"
+          ]
+        },
+        {
+          "name": "Anti-TPO",
+          "range": "سلبي (<35 IU/mL)",
+          "highCauses": [
+            "هاشيموتو",
+            "جريفز",
+            "الذئبة"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "البيوتين (يسبب نتائج كاذبة)",
+        "الحمل",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "TSH هو الأكثر حساسية",
+        "في الحمل، TSH < 2.5 في الثلث الأول",
+        "Anti-TPO المرتفع = هاشيموتو"
+      ],
+      "commonMistakes": [
+        "الاعتماد على TSH وحده",
+        "تفسير TSH المرتفع قليلاً كقصور حتمي",
+        "إهمال الحمل"
+      ],
+      "relatedTests": [
+        "test-cbc",
+        "test-thyroid-ultrasound"
+      ]
+    },
+    {
+      "id": "test-pancreatic-enzymes",
+      "nameAr": "إنزيمات البنكرياس",
+      "nameEn": "Pancreatic Enzymes",
+      "abbreviation": "Amylase/Lipase",
+      "category": "الكيمياء الحيوية - البنكرياس",
+      "clinicalPurpose": "تشخيص التهاب البنكرياس الحاد.",
+      "indications": [
+        "ألم بطني شديد في الربع العلوي",
+        "قيء متكرر",
+        "الاشتباه في التهاب البنكرياس"
+      ],
+      "referenceRange": {
+        "Amylase": "25-125 U/L",
+        "Lipase": "10-140 U/L"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "الأطفال لديهم أميليز أعلى.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "الأميليز قد يرتفع قليلاً.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "صيام 8-12 ساعة.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [],
+      "equipment": "جهاز الكيمياء الحيوية الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica"
+      ],
+      "equipmentPrinciple": "القياس الطيفي الضوئي (Spectrophotometry).",
+      "equipmentAdvantages": [
+        "سرعة عالية",
+        "دقة عالية",
+        "قدرة على قياس الإنزيمات"
+      ],
+      "equipmentLimitations": [
+        "يحتاج معايرة يومية",
+        "يتأثر بارتفاع الدهون الثلاثية"
+      ],
+      "limitations": [
+        "لا يحدد سبب التهاب البنكرياس",
+        "الإنزيمات قد تكون طبيعية في التهاب البنكرياس المزمن"
+      ],
+      "safetyNotes": [
+        "تجنب الكحول قبل الفحص",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "ACG Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "يُفسَّر ارتفاع الأميليز والليباز كدليل على التهاب البنكرياس الحاد.",
+      "components": [
+        {
+          "name": "الأميليز",
+          "range": "25-125 U/L",
+          "highCauses": [
+            "التهاب البنكرياس الحاد",
+            "التهاب الغدة النكفية",
+            "الفشل الكلوي",
+            "التهاب المرارة"
+          ],
+          "lowCauses": [
+            "التهاب البنكرياس المزمن",
+            "قصور البنكرياس"
+          ]
+        },
+        {
+          "name": "الليباز",
+          "range": "10-140 U/L",
+          "highCauses": [
+            "التهاب البنكرياس الحاد (الأكثر حساسية)",
+            "الفشل الكلوي",
+            "التهاب المرارة"
+          ],
+          "lowCauses": [
+            "قصور البنكرياس المزمن",
+            "التليف الكيسي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الكحول",
+        "الفشل الكلوي",
+        "الأدوية",
+        "ارتفاع الدهون الثلاثية"
+      ],
+      "clinicalPearls": [
+        "الليباز أكثر حساسية من الأميليز",
+        "ارتفاع 3 أضعاف = التهاب بنكرياس حاد",
+        "الأميليز يزول سريعاً، الليباز يبقى أطول"
+      ],
+      "commonMistakes": [
+        "الاعتماد على الأميليز وحده",
+        "تفسير الارتفاع في الفشل الكلوي كالتهاب بنكرياس"
+      ],
+      "relatedTests": [
+        "test-lipid",
+        "test-lft",
+        "test-ultrasound"
+      ]
+    }
+  ]
+}

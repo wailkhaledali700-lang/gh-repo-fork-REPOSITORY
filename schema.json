@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Package Schema v3.0 - حسب تقريرك صفحة 11",
+  "description": "بنية الحزمة المعيارية",
+  "type": "object",
+  "required": [
+    "packageId",
+    "packageVersion",
+    "schemaVersion",
+    "packageType",
+    "recordCount",
+    "records"
+  ],
+  "properties": {
+    "packageId": {
+      "type": "string",
+      "pattern": "^[a-z0-9.-]+$",
+      "description": "معرف الحزمة - إنجليزي صغير فقط"
+    },
+    "packageVersion": {
+      "type": "string",
+      "description": "1.0.0"
+    },
+    "schemaVersion": {
+      "type": "string"
+    },
+    "packageType": {
+      "type": "string",
+      "enum": [
+        "specialties",
+        "diseases",
+        "drugs",
+        "symptoms",
+        "tests",
+        "imaging",
+        "procedures",
+        "redFlags",
+        "rules",
+        "sources"
+      ]
+    },
+    "recordCount": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "dependencies": {
+      "type": "array",
+      "description": "حسب التقرير: dependencies بين الحزم"
+    },
+    "sourceInformation": {
+      "type": "object"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

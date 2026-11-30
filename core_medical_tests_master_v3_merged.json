@@ -1,0 +1,1530 @@
+{
+  "packageId": "core-medical-tests-master-003",
+  "packageVersion": "3.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 53,
+  "dependencies": [],
+  "sourceInformation": {
+    "description": "الحزمة الرئيسية الموحدة للفحوصات المخبرية والتشخيصية، ناتجة عن دمج حزمة 30 فحصاً القديمة مع الحزمة الموسعة ذات 73 فحصاً بعد إزالة التكرار الدلالي الواضح.",
+    "purpose": "كتالوج موحد قابل للتوسع والتدقيق والاستيراد كحزمة واحدة.",
+    "mergedPackages": [
+      "core-medical-tests-master-001 (30 records)",
+      "core-medical-tests-master-002 (73 records)"
+    ],
+    "mergePolicy": "احتُفظ بالسجلات المتخصصة غير المكررة من الحزمة القديمة، وأُدمجت الأسماء والاختصارات والحقول القديمة في السجلات المقابلة. لم تُضف قيم مرجعية غير موثقة.",
+    "medicalApproval": "not_approved",
+    "reviewStatus": "needs_review",
+    "referenceValuesPolicy": "لا تضاف قيم مرجعية إلا بمصدر موثوق ومراعاة العمر والجنس والمختبر والطريقة والوحدات.",
+    "qualityNote": "فحوص بنية JSON وعدد ومعرفات فقط؛ ليست مراجعة طبية أو اعتماداً سريرياً."
+  },
+  "records": [
+    {
+      "id": "test-esr",
+      "nameAr": "سرعة ترسيب كريات الدم الحمراء (ESR)",
+      "nameEn": "Erythrocyte Sedimentation Rate",
+      "abbreviation": "ESR",
+      "category": "hematology",
+      "specimen": "دم",
+      "clinicalPurpose": "مؤشر غير نوعي للالتهاب — تقييم الالتهاب المزمن وأمراض المناعة.",
+      "preparation": "لا يتطلب عادة صياماً — لا يحتاج صياماً.",
+      "interpretationNote": "ارتفاعه لا يحدد سبب الالتهاب بمفرده",
+      "limitations": [
+        "يتأثر بالعمر وفقر الدم والحمل",
+        "ليس خاصاً",
+        "يتأثر بفقر الدم"
+      ],
+      "referenceRange": {
+        "ESR_Men": "< 15 mm/hr (أو 50 - العمر/2)",
+        "ESR_Women": "< 20 mm/hr (أو 50 - العمر/2 + 5)"
+      },
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "ESR"
+      ],
+      "legacyGroup": "inflammation",
+      "legacySpecimenTypes": [
+        "whole_blood"
+      ],
+      "legacyClinicalUse": "مؤشر غير نوعي للالتهاب",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001",
+      "indications": [
+        "التهاب المفاصل",
+        "الحمى الروماتيزمية",
+        "الذئبة",
+        "السل"
+      ],
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (Westergren أو Wintrobe).",
+        "populationAge": "يزداد مع العمر.",
+        "populationSex": "النساء أعلى من الرجال.",
+        "populationPregnancy": "يرتفع في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "sampleType": "دم وريدي في أنبوب سيترات (أزرق) أو EDTA (بنفسجي).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-ra",
+        "dis-lupus",
+        "dis-tb",
+        "dis-peds-rheumatic-fever"
+      ],
+      "equipment": "جهاز سرعة الترسيب الآلي",
+      "equipmentBrands": [
+        "ESR Analyzer (Greiner, BD)"
+      ],
+      "equipmentPrinciple": "قياس سرعة ترسيب كريات الدم الحمراء.",
+      "equipmentAdvantages": [
+        "رخيص",
+        "بسيط"
+      ],
+      "equipmentLimitations": [
+        "بطيء",
+        "يتأثر بالعمر والجنس"
+      ],
+      "safetyNotes": [
+        "أنبوب سيترات أو EDTA",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "Harrison's"
+      ],
+      "interpretation": "ESR مرتفع = التهاب مزمن. يزداد مع العمر.",
+      "components": [
+        {
+          "name": "ESR",
+          "range": "رجال < 15 | نساء < 20 mm/hr",
+          "highCauses": [
+            "الروماتويد",
+            "الذئبة",
+            "السل",
+            "الالتهاب المزمن",
+            "السرطان"
+          ],
+          "lowCauses": [
+            "كثرة الحمر",
+            "فقر الدم المنجلي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الحمل (يرتفع)",
+        "العمر (يرتفع)",
+        "فقر الدم (يرتفع)"
+      ],
+      "clinicalPearls": [
+        "ESR بطيء في الارتفاع والانخفاض (أفضل للالتهاب المزمن)",
+        "CRP أفضل للعدوى الحادة",
+        "ESR > 100 = يستبعد أمراض خطيرة (سل، سرطان)"
+      ],
+      "commonMistakes": [
+        "تفسير ESR المرتفع كالتهاب حاد",
+        "إهمال العمر",
+        "عدم مراعاة فقر الدم"
+      ],
+      "relatedTests": [
+        "test-crp",
+        "test-cbc",
+        "test-rf"
+      ]
+    },
+    {
+      "id": "test-blood_group",
+      "nameAr": "فصيلة الدم وعامل Rh",
+      "nameEn": "ABO and Rh Typing",
+      "abbreviation": "ABO/Rh",
+      "category": "hematology",
+      "specimen": "دم",
+      "clinicalPurpose": "تحديد فصيلة الدم والتوافق قبل نقل الدم والحمل",
+      "preparation": "تحقق من الهوية والعينة وفق بروتوكول المختبر",
+      "interpretationNote": "لا يغني عن اختبار التوافق قبل نقل الدم",
+      "limitations": "يلزم تأكيد الهوية والعينة",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-pt_inr",
+      "nameAr": "زمن البروثرومبين والنسبة المعيارية الدولية",
+      "nameEn": "Prothrombin Time and INR",
+      "abbreviation": "PT/INR",
+      "category": "coagulation",
+      "specimen": "دم سترات الصوديوم",
+      "clinicalPurpose": "تقييم المسار الخارجي للتخثر ومراقبة الوارفارين",
+      "preparation": "أبلغ المختبر عن مضادات التخثر",
+      "interpretationNote": "يفسر وفق سبب الطلب والعلاج المستعمل",
+      "limitations": "يتأثر بالأدوية ووظائف الكبد ونقص فيتامين K",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-fibrinogen",
+      "nameAr": "الفيبرينوجين",
+      "nameEn": "Fibrinogen",
+      "abbreviation": "FIB",
+      "category": "coagulation",
+      "specimen": "بلازما سترات",
+      "clinicalPurpose": "تقييم اضطرابات التخثر والنزف",
+      "preparation": "حسب تعليمات المختبر",
+      "interpretationNote": "يفسر مع PT وaPTT والصفائح والسياق السريري",
+      "limitations": "قد يرتفع في الالتهاب والحمل",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-glucose_fasting",
+      "nameAr": "سكر الدم الصائم",
+      "nameEn": "Fasting Plasma Glucose",
+      "abbreviation": "FPG",
+      "category": "chemistry",
+      "specimen": "بلازما أو مصل",
+      "clinicalPurpose": "تقييم اضطراب سكر الدم",
+      "preparation": "صيام 8 ساعات على الأقل وفق تعليمات الطبيب والمختبر؛ الماء مسموح غالباً",
+      "interpretationNote": "تفسير التشخيص يتطلب المعايير المعتمدة وقد يلزم تكرار الاختبار",
+      "limitations": "المرض الحاد وبعض الأدوية قد تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "FPG",
+        "FBG"
+      ],
+      "legacyGroup": "diabetes",
+      "legacySpecimenTypes": [
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم مستوى الغلوكوز بعد الصيام",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-glucose_random",
+      "nameAr": "سكر الدم العشوائي",
+      "nameEn": "Random Plasma Glucose",
+      "abbreviation": "RPG",
+      "category": "chemistry",
+      "specimen": "بلازما أو مصل",
+      "clinicalPurpose": "قياس الغلوكوز دون اشتراط الصيام",
+      "preparation": "لا يشترط الصيام",
+      "interpretationNote": "يفسر مع الأعراض والتوقيت والمعايير التشخيصية",
+      "limitations": "الوجبات والتوتر والمرض والأدوية تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "RPG",
+        "RBG"
+      ],
+      "legacyGroup": "diabetes",
+      "legacySpecimenTypes": [
+        "plasma"
+      ],
+      "legacyClinicalUse": "قياس الغلوكوز دون اشتراط الصيام",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-ogtt",
+      "nameAr": "اختبار تحمل الغلوكوز الفموي",
+      "nameEn": "Oral Glucose Tolerance Test",
+      "abbreviation": "OGTT",
+      "category": "chemistry",
+      "specimen": "بلازما",
+      "clinicalPurpose": "تقييم تحمل الغلوكوز وفق بروتوكول محدد",
+      "preparation": "اتباع تحضير غذائي وصيام وتعليمات البروتوكول",
+      "interpretationNote": "تختلف خطواته ومعاييره حسب الاستطباب والحمل",
+      "limitations": "المرض الحاد وعدم الالتزام بالتحضير يؤثران",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-urea",
+      "nameAr": "اليوريا",
+      "nameEn": "Urea",
+      "abbreviation": "Urea",
+      "category": "renal",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "تقييم استقلاب البروتين ووظائف الكلى ضمن مجموعة فحوص",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "لا تستخدم منفردة للحكم على وظيفة الكلى",
+      "limitations": "تتأثر بالسوائل والبروتين والنزف الهضمي",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "Urea"
+      ],
+      "legacyGroup": "renal",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "المساعدة في تقييم وظائف الكلى واستقلاب البروتين",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-creatinine",
+      "nameAr": "الكرياتينين",
+      "nameEn": "Creatinine",
+      "abbreviation": "Creatinine",
+      "category": "renal",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "تقييم وظيفة الكلى وحساب eGFR",
+      "preparation": "تجنب الوجبات اللحمية الشديدة قبل القياس إن أوصى المختبر",
+      "interpretationNote": "يفسر مع eGFR والكتلة العضلية والسياق السريري",
+      "limitations": "الكتلة العضلية وبعض الأدوية تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "Creatinine",
+        "Cr"
+      ],
+      "legacyGroup": "renal",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم وظيفة الكلى والمساعدة في تقدير الترشيح الكبيبي",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-egfr",
+      "nameAr": "معدل الترشيح الكبيبي المقدر",
+      "nameEn": "Estimated Glomerular Filtration Rate",
+      "abbreviation": "eGFR",
+      "category": "renal",
+      "specimen": "يحسب من الكرياتينين مع بيانات المريض",
+      "clinicalPurpose": "تقدير وظيفة الكلى وتصنيف مرض الكلى المزمن",
+      "preparation": "لا توجد عينة مستقلة؛ يعتمد على الكرياتينين والبيانات",
+      "interpretationNote": "ليس قياساً مباشراً؛ لا يعتمد وحده في الحالات الحادة",
+      "limitations": "العمر والكتلة العضلية والحمل والمعادلة تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "eGFR"
+      ],
+      "legacyGroup": "renal",
+      "legacySpecimenTypes": [
+        "calculated"
+      ],
+      "legacyClinicalUse": "تقدير وظيفة الترشيح الكلوي",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-na",
+      "nameAr": "الصوديوم",
+      "nameEn": "Sodium",
+      "abbreviation": "Na",
+      "category": "electrolytes",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "تقييم توازن الماء والشوارد",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "التغيرات الشديدة أو المصحوبة بأعراض تستلزم تقييماً عاجلاً",
+      "limitations": "حالة السوائل والأدوية تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "Na"
+      ],
+      "legacyGroup": "electrolytes",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم توازن الصوديوم والسوائل",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-k",
+      "nameAr": "البوتاسيوم",
+      "nameEn": "Potassium",
+      "abbreviation": "K",
+      "category": "electrolytes",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "تقييم الشوارد ومخاطر اضطراب النظم",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "الارتفاع أو الانخفاض المهم سريرياً قد يكون طارئاً ويحتاج تأكيداً سريعاً عند الاشتباه بانحلال العينة",
+      "limitations": "انحلال الدم وبعض الأدوية تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "K"
+      ],
+      "legacyGroup": "electrolytes",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم توازن البوتاسيوم واضطراباته",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-cl",
+      "nameAr": "الكلوريد",
+      "nameEn": "Chloride",
+      "abbreviation": "Cl",
+      "category": "electrolytes",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "تقييم توازن السوائل والحمض-قاعدة",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "يفسر مع الصوديوم والبيكربونات",
+      "limitations": "الأدوية وحالة السوائل تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "Cl"
+      ],
+      "legacyGroup": "electrolytes",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم توازن الكهارل والحمض والقاعدة",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-co2",
+      "nameAr": "البيكربونات/ثاني أكسيد الكربون الكلي",
+      "nameEn": "Bicarbonate / Total CO2",
+      "abbreviation": "HCO3",
+      "category": "electrolytes",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "تقييم اضطرابات الحمض والقاعدة",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "يفسر مع غازات الدم والسياق السريري",
+      "limitations": "تأخر معالجة العينة قد يؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "HCO3"
+      ],
+      "legacyGroup": "electrolytes",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "المساعدة في تقييم التوازن الحمضي القاعدي",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-calcium",
+      "nameAr": "الكالسيوم الكلي",
+      "nameEn": "Total Calcium",
+      "abbreviation": "Ca",
+      "category": "chemistry",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "تقييم توازن الكالسيوم وأمراض العظام والغدة الجاردرقية.",
+      "preparation": "قد يطلب مع الألبومين أو الكالسيوم المتأين — صيام 8-12 ساعة.",
+      "interpretationNote": "يفسر مع الألبومين ووظائف الكلى وPTH عند الحاجة",
+      "limitations": [
+        "الألبومين يؤثر على الكالسيوم الكلي",
+        "يجب تصحيحه بالألبومين",
+        "يتأثر بالأدوية"
+      ],
+      "referenceRange": {
+        "Total_Calcium": "8.5-10.5 mg/dL",
+        "Ionized_Calcium": "4.5-5.3 mg/dL"
+      },
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "Ca"
+      ],
+      "legacyGroup": "electrolytes",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم توازن الكالسيوم",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001",
+      "indications": [
+        "تكزز عضلي",
+        "هشاشة عظام",
+        "حصوات كلى",
+        "متابعة الغدة الجاردرقية"
+      ],
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "كبار السن لديهم كالسيوم أقل قليلاً.",
+        "populationSex": "لا يوجد فرق كبير.",
+        "populationPregnancy": "ينخفض في الحمل (بسبب نقل الكالسيوم للجنين).",
+        "calibration": "معايرة الجهاز."
+      },
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-osteoporosis",
+        "dis-hyperparathyroidism"
+      ],
+      "equipment": "جهاز الكيمياء الحيوية الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica"
+      ],
+      "equipmentPrinciple": "القياس الطيفي الضوئي (طريقة الأرسينازو).",
+      "equipmentAdvantages": [
+        "سرعة",
+        "دقة"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بالألبومين",
+        "يحتاج معايرة"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "Harrison's"
+      ],
+      "interpretation": "الكالسيوم المرتفع = فرط جاردرقية أو سرطان. المنخفض = نقص فيتامين د أو قصور جاردرقية.",
+      "components": [
+        {
+          "name": "Total Calcium",
+          "range": "8.5-10.5 mg/dL",
+          "highCauses": [
+            "فرط جاردرقية",
+            "السرطان",
+            "فيتامين د الزائد",
+            "الأدوية (الثيازيد)"
+          ],
+          "lowCauses": [
+            "نقص فيتامين د",
+            "قصور جاردرقية",
+            "الفشل الكلوي",
+            "نقص المغنيسيوم"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الألبومين المنخفض (يخفض الكالسيوم الكلي)",
+        "الأدوية",
+        "الصيام الطويل"
+      ],
+      "clinicalPearls": [
+        "يجب تصحيح الكالسيوم حسب الألبومين",
+        "الكالسيوم > 12 = طارئ طبي",
+        "الكالسيوم < 7 = خطر تكزز"
+      ],
+      "commonMistakes": [
+        "تفسير الكالسيوم الكلي دون تصحيح الألبومين",
+        "إهمال فيتامين د",
+        "عدم فحص المغنيسيوم"
+      ],
+      "relatedTests": [
+        "test-albumin",
+        "test-vitamin-d",
+        "test-phosphorus"
+      ]
+    },
+    {
+      "id": "test-magnesium",
+      "nameAr": "المغنيسيوم",
+      "nameEn": "Magnesium",
+      "abbreviation": "Mg",
+      "category": "chemistry",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "تقييم اضطرابات المغنيسيوم — تقييم توازن المغنيسيوم واضطرابات القلب.",
+      "preparation": "لا يتطلب عادة صياماً — لا يحتاج صياماً.",
+      "interpretationNote": "يفسر مع البوتاسيوم والكالسيوم ووظائف الكلى",
+      "limitations": [
+        "المكملات والأدوية تؤثر",
+        "يتأثر بالأدوية",
+        "قد لا يعكس المخزون الكلي"
+      ],
+      "referenceRange": {
+        "Magnesium": "1.7-2.2 mg/dL"
+      },
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "Mg"
+      ],
+      "legacyGroup": "electrolytes",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم مستوى المغنيسيوم",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001",
+      "indications": [
+        "اضطرابات نظم القلب",
+        "تكزز عضلي",
+        "نقص بوتاسيوم مقاوم",
+        "متابعة مدرات البول"
+      ],
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "لا يوجد فرق كبير.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "قد ينخفض في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-hypomagnesemia"
+      ],
+      "equipment": "جهاز الكيمياء الحيوية الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica"
+      ],
+      "equipmentPrinciple": "القياس الطيفي الضوئي (طريقة الكالماكيت).",
+      "equipmentAdvantages": [
+        "سرعة",
+        "دقة"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بالهيموغلوبين",
+        "يحتاج معايرة"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "Harrison's"
+      ],
+      "interpretation": "المغنيسيوم المنخفض يسبب اضطرابات نظم القلب.",
+      "components": [
+        {
+          "name": "Magnesium",
+          "range": "1.7-2.2 mg/dL",
+          "highCauses": [
+            "الفشل الكلوي",
+            "الأدوية (الملينات)"
+          ],
+          "lowCauses": [
+            "مدرات البول",
+            "الإسهال",
+            "الكحول",
+            "سوء التغذية"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الأدوية",
+        "تأخر التحليل"
+      ],
+      "clinicalPearls": [
+        "المغنيسيوم المنخفض يسبب نقص بوتاسيوم مقاوم",
+        "يجب تصحيح المغنيسيوم قبل البوتاسيوم",
+        "المغنيسيوم ضروري لنظم القلب"
+      ],
+      "commonMistakes": [
+        "إهمال المغنيسيوم",
+        "تصحيح البوتاسيوم دون المغنيسيوم"
+      ],
+      "relatedTests": [
+        "test-electrolytes",
+        "test-renal-function"
+      ]
+    },
+    {
+      "id": "test-phosphate",
+      "nameAr": "الفوسفات",
+      "nameEn": "Phosphate",
+      "abbreviation": "PO4",
+      "category": "chemistry",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "تقييم استقلاب العظام ووظائف الكلى",
+      "preparation": "قد تختلف تعليمات الصيام حسب المختبر",
+      "interpretationNote": "يفسر مع الكالسيوم ووظائف الكلى",
+      "limitations": "الوجبات ووقت السحب والعمر تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "PO4"
+      ],
+      "legacyGroup": "electrolytes",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم توازن الفوسفات",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-ast",
+      "nameAr": "ناقلة أمين الأسبارتات",
+      "nameEn": "Aspartate Aminotransferase",
+      "abbreviation": "AST",
+      "category": "liver",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم أذية الخلايا الكبدية أو العضلية",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "ليس نوعياً للكبد وحده",
+      "limitations": "التمرين وإصابة العضلات وبعض الأدوية تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "AST",
+        "SGOT"
+      ],
+      "legacyGroup": "liver",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "المساعدة في تقييم إصابة الكبد والأنسجة الأخرى",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-alt",
+      "nameAr": "ناقلة أمين الألانين",
+      "nameEn": "Alanine Aminotransferase",
+      "abbreviation": "ALT",
+      "category": "liver",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم أذية الخلايا الكبدية",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "يفسر مع بقية وظائف الكبد والسياق",
+      "limitations": "الأدوية والعدوى والدهون الكبدية تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "ALT",
+        "SGPT"
+      ],
+      "legacyGroup": "liver",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم إصابة خلايا الكبد",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-alp",
+      "nameAr": "الفوسفاتاز القلوي",
+      "nameEn": "Alkaline Phosphatase",
+      "abbreviation": "ALP",
+      "category": "liver",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم منشأ كبدي أو عظمي لارتفاع الإنزيم",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "قد يحتاج GGT أو كسوراً نوعية لتحديد المصدر",
+      "limitations": "العمر والنمو والحمل يؤثران",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "ALP"
+      ],
+      "legacyGroup": "liver",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم اضطرابات القنوات الصفراوية والعظام",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-ggt",
+      "nameAr": "ناقلة غاما غلوتاميل",
+      "nameEn": "Gamma-Glutamyl Transferase",
+      "abbreviation": "GGT",
+      "category": "liver",
+      "specimen": "مصل",
+      "clinicalPurpose": "المساعدة في تقييم منشأ كبدي صفراوي لبعض الارتفاعات",
+      "preparation": "أبلغ عن الأدوية والكحول إن وجد",
+      "interpretationNote": "غير نوعي ولا يشخص مرضاً بمفرده",
+      "limitations": "الأدوية وبعض العوامل الأخرى تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "GGT"
+      ],
+      "legacyGroup": "liver",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "المساعدة في تقييم اضطرابات الكبد والقنوات الصفراوية",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-albumin",
+      "nameAr": "الألبومين",
+      "nameEn": "Albumin",
+      "abbreviation": "ALB",
+      "category": "liver",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم البروتين وحالة الكبد والكلى والتغذية ضمن السياق",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "ليس مؤشراً نوعياً للتغذية وحدها",
+      "limitations": "الالتهاب وفقد البروتين والسوائل تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "ALB"
+      ],
+      "legacyGroup": "liver",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "المساعدة في تقييم تصنيع البروتين وحالة التغذية وفقد البروتين",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-total_protein",
+      "nameAr": "البروتين الكلي",
+      "nameEn": "Total Protein",
+      "abbreviation": "TP",
+      "category": "chemistry",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم مجموع الألبومين والغلوبولين",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "يفسر مع الألبومين والغلوبولين",
+      "limitations": "الجفاف والالتهاب وفقد البروتين تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "TP"
+      ],
+      "legacyGroup": "liver",
+      "legacySpecimenTypes": [
+        "serum",
+        "plasma"
+      ],
+      "legacyClinicalUse": "تقييم مجموع بروتينات المصل",
+      "legacyEvidenceStatus": "needs_review",
+      "legacyReferenceRanges": [],
+      "legacySources": [],
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-cholesterol",
+      "nameAr": "الكوليسترول الكلي",
+      "nameEn": "Total Cholesterol",
+      "abbreviation": "TC",
+      "category": "lipids",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم الدهون القلبية الوعائية ضمن ملف الدهون",
+      "preparation": "الصيام ليس مطلوباً دائماً؛ اتبع طلب الطبيب والمختبر",
+      "interpretationNote": "لا يكفي منفرداً لتقدير الخطر القلبي",
+      "limitations": "النظام الغذائي والأدوية تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-ldl",
+      "nameAr": "كوليسترول البروتين الدهني منخفض الكثافة",
+      "nameEn": "Low-Density Lipoprotein Cholesterol",
+      "abbreviation": "LDL-C",
+      "category": "lipids",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقدير مستوى LDL لتقييم الخطر القلبي الوعائي",
+      "preparation": "قد يحسب أو يقاس مباشرة؛ تعليمات الصيام حسب الطريقة",
+      "interpretationNote": "يفسر وفق الخطر القلبي الوعائي الكلي",
+      "limitations": "الدهون الثلاثية وطريقة الحساب تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-hdl",
+      "nameAr": "كوليسترول البروتين الدهني مرتفع الكثافة",
+      "nameEn": "High-Density Lipoprotein Cholesterol",
+      "abbreviation": "HDL-C",
+      "category": "lipids",
+      "specimen": "مصل",
+      "clinicalPurpose": "جزء من تقييم ملف الدهون",
+      "preparation": "حسب تعليمات المختبر",
+      "interpretationNote": "لا يفسر منفرداً كضمان للحماية",
+      "limitations": "التدخين والنشاط والأدوية تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-triglycerides",
+      "nameAr": "الدهون الثلاثية",
+      "nameEn": "Triglycerides",
+      "abbreviation": "TG",
+      "category": "lipids",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم اضطراب الدهون وخطر التهاب البنكرياس عند الارتفاع الشديد",
+      "preparation": "قد يطلب صيام حسب الهدف والبروتوكول",
+      "interpretationNote": "تختلف دلالة القياس الصائم وغير الصائم",
+      "limitations": "الوجبات والسكري والكحول وبعض الأدوية تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-vitamin_d",
+      "nameAr": "فيتامين د 25-هيدروكسي",
+      "nameEn": "25-Hydroxy Vitamin D",
+      "abbreviation": "25-OH-D",
+      "category": "vitamins",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم مخزون فيتامين د عند وجود استطباب",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "يفسر حسب السياق السريري والسياسة المرجعية",
+      "limitations": "المكملات والموسم وبعض الحالات تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-folate",
+      "nameAr": "الفولات",
+      "nameEn": "Folate",
+      "abbreviation": "Folate",
+      "category": "vitamins",
+      "specimen": "مصل أو كريات حمراء حسب الطلب",
+      "clinicalPurpose": "تقييم نقص الفولات",
+      "preparation": "اتبع تعليمات المختبر وأبلغ عن المكملات",
+      "interpretationNote": "نوع العينة مهم عند تفسير النتيجة",
+      "limitations": "الغذاء والمكملات تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-iron",
+      "nameAr": "حديد المصل",
+      "nameEn": "Serum Iron",
+      "abbreviation": "Fe",
+      "category": "iron",
+      "specimen": "مصل",
+      "clinicalPurpose": "جزء من تقييم استقلاب الحديد",
+      "preparation": "وقت السحب والوجبات قد يؤثران؛ اتبع تعليمات المختبر",
+      "interpretationNote": "لا يفسر منفرداً؛ يربط بالفريتين وTIBC",
+      "limitations": "التوقيت والمكملات والالتهاب تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-tibc",
+      "nameAr": "السعة الكلية لارتباط الحديد",
+      "nameEn": "Total Iron Binding Capacity",
+      "abbreviation": "TIBC",
+      "category": "iron",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم نقل الحديد مع الحديد والفريتين",
+      "preparation": "حسب تعليمات المختبر",
+      "interpretationNote": "يفسر ضمن ملف الحديد",
+      "limitations": "الحمل والالتهاب والحالة الغذائية تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-stool_analysis",
+      "nameAr": "تحليل البراز",
+      "nameEn": "Stool Examination",
+      "abbreviation": "Stool Exam",
+      "category": "stool",
+      "specimen": "براز في وعاء نظيف",
+      "clinicalPurpose": "تقييم مكونات البراز والطفيليات حسب الفحص المطلوب",
+      "preparation": "منع اختلاط العينة بالبول أو الماء",
+      "interpretationNote": "قد يلزم فحص متكرر أو اختبارات نوعية",
+      "limitations": "الأدوية وطريقة الجمع تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-sputum_culture",
+      "nameAr": "مزرعة البلغم",
+      "nameEn": "Sputum Culture",
+      "abbreviation": "SCx",
+      "category": "microbiology",
+      "specimen": "بلغم من الجهاز التنفسي السفلي",
+      "clinicalPurpose": "تحديد مسببات عدوى تنفسية مختارة",
+      "preparation": "عينة بلغم عميق وليست لعاباً؛ يفضل قبل المضاد إن أمكن",
+      "interpretationNote": "جودة العينة والسياق السريري أساسيان",
+      "limitations": "التلوث والمضادات تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-hiv_screen",
+      "nameAr": "فحص التحري عن فيروس نقص المناعة",
+      "nameEn": "HIV Screening Test",
+      "abbreviation": "HIV Ag/Ab",
+      "category": "serology",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "التحري عن عدوى HIV وفق خوارزمية معتمدة",
+      "preparation": "لا يتطلب عادة صياماً؛ موافقة وسرية وفق الأنظمة",
+      "interpretationNote": "النتيجة التفاعلية تحتاج اختبار تأكيدي؛ فترة النافذة مهمة",
+      "limitations": "نوع الاختبار وتوقيت التعرض يؤثران",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-anti_hcv",
+      "nameAr": "الأجسام المضادة لفيروس التهاب الكبد C",
+      "nameEn": "Hepatitis C Antibody",
+      "abbreviation": "Anti-HCV",
+      "category": "serology",
+      "specimen": "مصل",
+      "clinicalPurpose": "التحري عن التعرض لفيروس C",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "الإيجابية لا تثبت عدوى نشطة؛ يلزم HCV RNA",
+      "limitations": "قد تبقى الأجسام المضادة بعد الشفاء",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-bnp",
+      "nameAr": "الببتيد المدر للصوديوم من النمط B (BNP)",
+      "nameEn": "B-Type Natriuretic Peptide",
+      "abbreviation": "BNP",
+      "category": "cardiac",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "يساعد في تقييم قصور القلب في سياق مناسب — تشخيص ومتابعة فشل القلب.",
+      "preparation": "لا يتطلب عادة صياماً — لا يحتاج صياماً.",
+      "interpretationNote": "يفسر مع الفحص السريري والتصوير",
+      "limitations": [
+        "العمر والكلية والرجفان الأذيني تؤثر",
+        "يتأثر بالسمنة والفشل الكلوي"
+      ],
+      "referenceRange": {
+        "BNP": "< 100 pg/mL",
+        "NT_proBNP": "< 300 pg/mL (للأعمار < 75)"
+      },
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "indications": [
+        "ضيق نفس",
+        "تورم في الساقين",
+        "اشتباه فشل القلب"
+      ],
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "كبار السن لديهم مستويات أعلى طبيعياً.",
+        "populationSex": "لا يوجد فرق كبير.",
+        "populationPregnancy": "قد يرتفع قليلاً.",
+        "calibration": "معايرة الجهاز."
+      },
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "2-4 ساعات.",
+      "equipment": "جهاز التحليل المناعي الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Abbott Architect",
+        "Siemens Atellica IM"
+      ],
+      "equipmentPrinciple": "التحليل المناعي الكيميائي.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "حساسية"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج معايرة"
+      ],
+      "safetyNotes": [
+        "تجنب الأنبوب الخاطئ",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "ESC Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "ارتفاع BNP يشير إلى فشل القلب. BNP < 100 يستبعد فشل القلب تقريباً.",
+      "components": [
+        {
+          "name": "BNP",
+          "range": "< 100 pg/mL",
+          "highCauses": [
+            "فشل القلب",
+            "الفشل الكلوي",
+            "الانصمام الرئوي",
+            "الحمل"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "السمنة (تخفض BNP)",
+        "الفشل الكلوي (ترفعه)",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "BNP < 100 = يستبعد فشل القلب",
+        "BNP > 400 = فشل قلب محتمل",
+        "السمنة تخفض BNP"
+      ],
+      "commonMistakes": [
+        "تفسير BNP في الفشل الكلوي",
+        "إهمال السمنة",
+        "الاعتماد على BNP وحده"
+      ],
+      "relatedTests": [
+        "test-echo",
+        "test-ecg",
+        "test-renal-function"
+      ]
+    },
+    {
+      "id": "test-ntprobnp",
+      "nameAr": "الطرف الأميني للببتيد المدر للصوديوم",
+      "nameEn": "NT-proBNP",
+      "abbreviation": "NT-proBNP",
+      "category": "cardiac",
+      "specimen": "مصل أو بلازما",
+      "clinicalPurpose": "يساعد في تقييم قصور القلب",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "تختلف الحدود حسب العمر والحالة السريرية",
+      "limitations": "العمر ووظائف الكلى والسمنة تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-pregnancy_hcg",
+      "nameAr": "هرمون الحمل موجهة الغدد التناسلية المشيمائية البشرية",
+      "nameEn": "Human Chorionic Gonadotropin",
+      "abbreviation": "hCG",
+      "category": "reproductive",
+      "specimen": "بول أو مصل",
+      "clinicalPurpose": "الكشف عن الحمل ومتابعته في سياقات محددة",
+      "preparation": "اتبع نوع الاختبار وتوقيت الدورة",
+      "interpretationNote": "قيمة واحدة لا تحدد سلامة الحمل أو موقعه",
+      "limitations": "توقيت الحمل وبعض الحالات تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-fsh",
+      "nameAr": "الهرمون المنبه للجريب",
+      "nameEn": "Follicle-Stimulating Hormone",
+      "abbreviation": "FSH",
+      "category": "reproductive",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم بعض اضطرابات الخصوبة والغدد التناسلية",
+      "preparation": "توقيت الدورة مهم في بعض الاستطبابات",
+      "interpretationNote": "يفسر وفق الجنس والعمر ومرحلة الدورة",
+      "limitations": "الأدوية والهرمونات تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-lh",
+      "nameAr": "الهرمون اللوتيني",
+      "nameEn": "Luteinizing Hormone",
+      "abbreviation": "LH",
+      "category": "reproductive",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم بعض اضطرابات الخصوبة والغدد التناسلية",
+      "preparation": "توقيت الدورة مهم في بعض الاستطبابات",
+      "interpretationNote": "يفسر مع FSH والإستراديول والسياق",
+      "limitations": "مرحلة الدورة والأدوية تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-psa",
+      "nameAr": "مستضد البروستاتا النوعي",
+      "nameEn": "Prostate-Specific Antigen",
+      "abbreviation": "PSA",
+      "category": "urology",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم البروستاتا وفق قرار مشترك واستطباب",
+      "preparation": "تجنب القذف أو ركوب الدراجة قبل الفحص إذا أوصى الطبيب؛ أخبره بالالتهاب والإجراءات",
+      "interpretationNote": "ليس اختباراً تشخيصياً للسرطان بمفرده؛ يناقش مع الطبيب",
+      "limitations": "التهاب البروستاتا والتضخم والإجراءات تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-gas_blood",
+      "nameAr": "غازات الدم",
+      "nameEn": "Blood Gas Analysis",
+      "abbreviation": "ABG/VBG",
+      "category": "critical_care",
+      "specimen": "دم شرياني أو وريدي حسب السؤال",
+      "clinicalPurpose": "تقييم الحمض-قاعدة والتهوية والأكسجة حسب نوع العينة",
+      "preparation": "تحدد نوع العينة ومصدر الأكسجين وقت السحب",
+      "interpretationNote": "لا تخلط بين قيم الشرياني والوريدي؛ الأكسجة تحتاج عينة شريانية غالباً",
+      "limitations": "تأخر التحليل والهواء بالعينة يؤثران",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-amylase",
+      "nameAr": "الأميلاز",
+      "nameEn": "Amylase",
+      "abbreviation": "AMY",
+      "category": "pancreas",
+      "specimen": "مصل أو بول حسب الطلب",
+      "clinicalPurpose": "تقييم أمراض البنكرياس وأسباب أخرى",
+      "preparation": "حسب تعليمات المختبر",
+      "interpretationNote": "ليس نوعياً للبنكرياس وقد يكون طبيعياً في بعض الحالات",
+      "limitations": "أمراض الغدد اللعابية والكلية تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-lipase",
+      "nameAr": "الليباز",
+      "nameEn": "Lipase",
+      "abbreviation": "LIP",
+      "category": "pancreas",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم التهاب البنكرياس الحاد ضمن معايير سريرية",
+      "preparation": "حسب تعليمات المختبر",
+      "interpretationNote": "يفسر مع الألم والمعايير السريرية والتصوير عند الحاجة",
+      "limitations": "قصور الكلى وبعض الحالات تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-anti_ccp",
+      "nameAr": "الأجسام المضادة للببتيد السيتروليني الحلقي",
+      "nameEn": "Anti-Cyclic Citrullinated Peptide",
+      "abbreviation": "Anti-CCP",
+      "category": "immunology",
+      "specimen": "مصل",
+      "clinicalPurpose": "يساعد في تقييم التهاب المفاصل الروماتويدي",
+      "preparation": "لا يتطلب عادة صياماً",
+      "interpretationNote": "يفسر مع الفحص السريري ولا يستبدل التقييم",
+      "limitations": "قد تختلف الحساسية حسب مرحلة المرض",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-electrophoresis",
+      "nameAr": "رحلان بروتينات المصل",
+      "nameEn": "Serum Protein Electrophoresis",
+      "abbreviation": "SPEP",
+      "category": "hematology",
+      "specimen": "مصل",
+      "clinicalPurpose": "تقييم اضطرابات بروتينات الدم والغلوبولينات",
+      "preparation": "حسب تعليمات المختبر",
+      "interpretationNote": "النتائج غير الطبيعية قد تستلزم immunofixation وفحوصاً تكميلية",
+      "limitations": "الالتهاب وأمراض الكبد تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-pap_smear",
+      "nameAr": "مسحة عنق الرحم",
+      "nameEn": "Cervical Cytology (Pap Test)",
+      "abbreviation": "Pap",
+      "category": "screening",
+      "specimen": "خلايا من عنق الرحم",
+      "clinicalPurpose": "تحري تغيرات عنق الرحم وفق العمر والإرشادات المحلية",
+      "preparation": "توقيت العينة وتجنب بعض المنتجات المهبلية وفق تعليمات المركز",
+      "interpretationNote": "النتيجة غير الطبيعية تحتاج مسار متابعة معتمد",
+      "limitations": "جودة العينة والحيض والالتهاب تؤثر",
+      "referenceRange": null,
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-hemoglobin",
+      "nameAr": "الهيموغلوبين",
+      "nameEn": "Hemoglobin",
+      "abbreviation": "Hb, HGB",
+      "abbreviations": [
+        "Hb",
+        "HGB"
+      ],
+      "category": "hematology",
+      "group": "hematology",
+      "specimen": "whole_blood",
+      "specimenTypes": [
+        "whole_blood"
+      ],
+      "clinicalPurpose": "تقييم تركيز الهيموغلوبين وفقر الدم",
+      "clinicalUse": "تقييم تركيز الهيموغلوبين وفقر الدم",
+      "preparation": "اتبع تعليمات المختبر؛ تختلف المتطلبات حسب الفحص والطريقة.",
+      "interpretationNote": "تفسر النتيجة ضمن السياق السريري وبالرجوع إلى المجال المرجعي المعتمد للمختبر.",
+      "limitations": "لا تستخدم نتيجة منفردة للتشخيص دون التقييم السريري.",
+      "referenceRange": null,
+      "referenceRangeNote": "لم تُدرج قيم مرجعية؛ يلزم مصدر موثوق وطريقة ووحدات ومجال مناسب للعمر والجنس.",
+      "referenceRanges": [],
+      "sources": [],
+      "evidenceStatus": "needs_review",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-hematocrit",
+      "nameAr": "الهيماتوكريت",
+      "nameEn": "Hematocrit",
+      "abbreviation": "HCT, PCV",
+      "abbreviations": [
+        "HCT",
+        "PCV"
+      ],
+      "category": "hematology",
+      "group": "hematology",
+      "specimen": "whole_blood",
+      "specimenTypes": [
+        "whole_blood"
+      ],
+      "clinicalPurpose": "تقدير نسبة حجم كريات الدم الحمراء",
+      "clinicalUse": "تقدير نسبة حجم كريات الدم الحمراء",
+      "preparation": "اتبع تعليمات المختبر؛ تختلف المتطلبات حسب الفحص والطريقة.",
+      "interpretationNote": "تفسر النتيجة ضمن السياق السريري وبالرجوع إلى المجال المرجعي المعتمد للمختبر.",
+      "limitations": "لا تستخدم نتيجة منفردة للتشخيص دون التقييم السريري.",
+      "referenceRange": null,
+      "referenceRangeNote": "لم تُدرج قيم مرجعية؛ يلزم مصدر موثوق وطريقة ووحدات ومجال مناسب للعمر والجنس.",
+      "referenceRanges": [],
+      "sources": [],
+      "evidenceStatus": "needs_review",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-rbc",
+      "nameAr": "عدد كريات الدم الحمراء",
+      "nameEn": "Red Blood Cell Count",
+      "abbreviation": "RBC",
+      "abbreviations": [
+        "RBC"
+      ],
+      "category": "hematology",
+      "group": "hematology",
+      "specimen": "whole_blood",
+      "specimenTypes": [
+        "whole_blood"
+      ],
+      "clinicalPurpose": "تقييم عدد كريات الدم الحمراء",
+      "clinicalUse": "تقييم عدد كريات الدم الحمراء",
+      "preparation": "اتبع تعليمات المختبر؛ تختلف المتطلبات حسب الفحص والطريقة.",
+      "interpretationNote": "تفسر النتيجة ضمن السياق السريري وبالرجوع إلى المجال المرجعي المعتمد للمختبر.",
+      "limitations": "لا تستخدم نتيجة منفردة للتشخيص دون التقييم السريري.",
+      "referenceRange": null,
+      "referenceRangeNote": "لم تُدرج قيم مرجعية؛ يلزم مصدر موثوق وطريقة ووحدات ومجال مناسب للعمر والجنس.",
+      "referenceRanges": [],
+      "sources": [],
+      "evidenceStatus": "needs_review",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-wbc",
+      "nameAr": "عدد كريات الدم البيضاء",
+      "nameEn": "White Blood Cell Count",
+      "abbreviation": "WBC",
+      "abbreviations": [
+        "WBC"
+      ],
+      "category": "hematology",
+      "group": "hematology",
+      "specimen": "whole_blood",
+      "specimenTypes": [
+        "whole_blood"
+      ],
+      "clinicalPurpose": "تقييم عدد كريات الدم البيضاء",
+      "clinicalUse": "تقييم عدد كريات الدم البيضاء",
+      "preparation": "اتبع تعليمات المختبر؛ تختلف المتطلبات حسب الفحص والطريقة.",
+      "interpretationNote": "تفسر النتيجة ضمن السياق السريري وبالرجوع إلى المجال المرجعي المعتمد للمختبر.",
+      "limitations": "لا تستخدم نتيجة منفردة للتشخيص دون التقييم السريري.",
+      "referenceRange": null,
+      "referenceRangeNote": "لم تُدرج قيم مرجعية؛ يلزم مصدر موثوق وطريقة ووحدات ومجال مناسب للعمر والجنس.",
+      "referenceRanges": [],
+      "sources": [],
+      "evidenceStatus": "needs_review",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-differential",
+      "nameAr": "التفريق العددي لكريات الدم البيضاء",
+      "nameEn": "White Blood Cell Differential",
+      "abbreviation": "WBC Differential",
+      "abbreviations": [
+        "WBC Differential"
+      ],
+      "category": "hematology",
+      "group": "hematology",
+      "specimen": "whole_blood",
+      "specimenTypes": [
+        "whole_blood"
+      ],
+      "clinicalPurpose": "تقييم أنواع كريات الدم البيضاء ونسبها وأعدادها",
+      "clinicalUse": "تقييم أنواع كريات الدم البيضاء ونسبها وأعدادها",
+      "preparation": "اتبع تعليمات المختبر؛ تختلف المتطلبات حسب الفحص والطريقة.",
+      "interpretationNote": "تفسر النتيجة ضمن السياق السريري وبالرجوع إلى المجال المرجعي المعتمد للمختبر.",
+      "limitations": "لا تستخدم نتيجة منفردة للتشخيص دون التقييم السريري.",
+      "referenceRange": null,
+      "referenceRangeNote": "لم تُدرج قيم مرجعية؛ يلزم مصدر موثوق وطريقة ووحدات ومجال مناسب للعمر والجنس.",
+      "referenceRanges": [],
+      "sources": [],
+      "evidenceStatus": "needs_review",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-platelets",
+      "nameAr": "عدد الصفائح الدموية",
+      "nameEn": "Platelet Count",
+      "abbreviation": "PLT",
+      "abbreviations": [
+        "PLT"
+      ],
+      "category": "hematology",
+      "group": "hematology",
+      "specimen": "whole_blood",
+      "specimenTypes": [
+        "whole_blood"
+      ],
+      "clinicalPurpose": "تقييم عدد الصفائح الدموية",
+      "clinicalUse": "تقييم عدد الصفائح الدموية",
+      "preparation": "اتبع تعليمات المختبر؛ تختلف المتطلبات حسب الفحص والطريقة.",
+      "interpretationNote": "تفسر النتيجة ضمن السياق السريري وبالرجوع إلى المجال المرجعي المعتمد للمختبر.",
+      "limitations": "لا تستخدم نتيجة منفردة للتشخيص دون التقييم السريري.",
+      "referenceRange": null,
+      "referenceRangeNote": "لم تُدرج قيم مرجعية؛ يلزم مصدر موثوق وطريقة ووحدات ومجال مناسب للعمر والجنس.",
+      "referenceRanges": [],
+      "sources": [],
+      "evidenceStatus": "needs_review",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "mergedFromPackage": "core-medical-tests-master-001"
+    }
+  ]
+}

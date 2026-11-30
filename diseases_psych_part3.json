@@ -1,0 +1,542 @@
+{
+  "packageId": "diseases-psych-part3",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 19,
+  "records": [
+    {
+      "id": "dis-psych-pica",
+      "nameAr": "بيكا (تناول غير غذائي)",
+      "nameEn": "Pica",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-poor-feeding"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-ferritin",
+        "test-blood-lead-level"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تناول مواد غير غذائية ≥ شهر عند طفل > سنتين.",
+      "treatmentSummary": "تصحيح نقص الحديد/الزنك، تدخل سلوكي.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات الأكل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-rumination",
+      "nameAr": "اضطراب الاجترار",
+      "nameEn": "Rumination Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-vomiting",
+        "sym-poor-feeding"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-severe-malnutrition"
+      ],
+      "definition": "اجترار الطعام المتكرر بعد الأكل دون غثيان.",
+      "treatmentSummary": "تدريب سلوكي، دعم تغذوي.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات الأكل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-avoidant-restrictive-food",
+      "nameAr": "اضطراب تجنب/تقييد الطعام",
+      "nameEn": "Avoidant/Restrictive Food Intake Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-restricted-eating",
+        "sym-weight-loss",
+        "sym-poor-feeding"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-electrolytes"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-severe-malnutrition"
+      ],
+      "definition": "تجنب الطعام يسبب نقص تغذوي دون اضطراب صورة الجسد.",
+      "treatmentSummary": "علاج تغذوي، CBT، تعرض تدريجي.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات الأكل",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-selective-mutism",
+      "nameAr": "الصمت الاختياري",
+      "nameEn": "Selective Mutism",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-social-avoidance",
+        "sym-fear"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-fluoxetine"
+      ],
+      "redFlagIds": [],
+      "definition": "فشل الكلام في مواقف اجتماعية محددة ≥ شهر.",
+      "treatmentSummary": "CBT، تعرض تدريجي، فلوؤكسيتين في حالات.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات النمو والتطور",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-separation-anxiety",
+      "nameAr": "قلق الانفصال",
+      "nameEn": "Separation Anxiety Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-fear",
+        "sym-worry",
+        "sym-abdominal-pain"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-sertraline"
+      ],
+      "redFlagIds": [],
+      "definition": "قلق مفرط من الانفصال عن الشخص المرتبط.",
+      "treatmentSummary": "CBT، تدريب والدين، SSRI.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات القلق والوسواس والصدمة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-reactive-attachment",
+      "nameAr": "اضطراب التعلق التفاعلي",
+      "nameEn": "Reactive Attachment Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-social-withdrawal",
+        "sym-emotional-instability"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "نمط تعلق مضطرب بعد إهمال شديد.",
+      "treatmentSummary": "دعم مقدم الرعاية، علاج أسري.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات النمو والتطور",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-disinhibited-social",
+      "nameAr": "اضطراب التعلق الاجتماعي غير المثبط",
+      "nameEn": "Disinhibited Social Engagement Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-impulsivity",
+        "sym-social-avoidance"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تفاعل اجتماعي غير منضبط بعد إهمال.",
+      "treatmentSummary": "تدريب والدين، بيئة مستقرة.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات النمو والتطور",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-unspecified-psychosis",
+      "nameAr": "ذهان غير محدد",
+      "nameEn": "Unspecified Psychosis",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-hallucination",
+        "sym-delusion"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-drug-screen"
+      ],
+      "drugIds": [
+        "drug-risperidone"
+      ],
+      "redFlagIds": [
+        "rf-psychosis"
+      ],
+      "definition": "أعراض ذهانية لا تنطبق على تشخيص محدد.",
+      "treatmentSummary": "مضادات ذهان، متابعة.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الذهان والفصام",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-catatonia",
+      "nameAr": "الجمود (الكاتاتونيا)",
+      "nameEn": "Catatonia",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-confusion",
+        "sym-muscle-spasm"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-cbc",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-lorazepam"
+      ],
+      "redFlagIds": [
+        "rf-catatonia"
+      ],
+      "definition": "متلازمة حركية نفسية مع ذهول أو سلبية.",
+      "treatmentSummary": "لورازيبام، ECT عند اللزوم.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الذهان والفصام",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-neuroleptic-malignant",
+      "nameAr": "المتلازمة الخبيثة للعصاب",
+      "nameEn": "Neuroleptic Malignant Syndrome",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-fever",
+        "sym-muscle-spasm",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-cbc",
+        "test-ck",
+        "test-electrolytes"
+      ],
+      "drugIds": [
+        "drug-bromocriptine",
+        "drug-dantrolene"
+      ],
+      "redFlagIds": [
+        "rf-shock",
+        "rf-hyperthermia"
+      ],
+      "definition": "تفاعل نادر مهدد للحياة بسبب مضادات الذهان.",
+      "treatmentSummary": "إيقاف الدواء، بروموكريبتين، دانترولين، دعم.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات العصبية المعرفية والآثار الدوائية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-serotonin-syndrome",
+      "nameAr": "متلازمة السيروتونين",
+      "nameEn": "Serotonin Syndrome",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-fever",
+        "sym-tremor",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-clinical",
+        "test-electrolytes"
+      ],
+      "drugIds": [
+        "drug-cyproheptadine"
+      ],
+      "redFlagIds": [
+        "rf-hyperthermia"
+      ],
+      "definition": "فرط نشاط سيروتونيني بسبب أدوية.",
+      "treatmentSummary": "إيقاف الدواء، سايبروهيبتادين، دعم.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات العصبية المعرفية والآثار الدوائية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-tardive-dyskinesia",
+      "nameAr": "خلل الحركة المتأخر",
+      "nameEn": "Tardive Dyskinesia",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-tics",
+        "sym-muscle-spasm"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-valbenazine"
+      ],
+      "redFlagIds": [],
+      "definition": "حركات لا إرادية متأخرة بسبب مضادات الذهان.",
+      "treatmentSummary": "فالبينازين، تعديل الدواء.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات العصبية المعرفية والآثار الدوائية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-parkinsonism-drug",
+      "nameAr": "باركنسونية دوائية",
+      "nameEn": "Drug-Induced Parkinsonism",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-tremor",
+        "sym-muscle-weakness"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-trihexyphenidyl"
+      ],
+      "redFlagIds": [],
+      "definition": "أعراض باركنسونية بسبب مضادات الذهان.",
+      "treatmentSummary": "تعديل الدواء، مضادات كولينية.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات العصبية المعرفية والآثار الدوائية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-akathisia",
+      "nameAr": "التململ الحركي",
+      "nameEn": "Akathisia",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-worry"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-propranolol"
+      ],
+      "redFlagIds": [],
+      "definition": "إحساس بعدم الراحة وحاجة للحركة بسبب مضادات الذهان.",
+      "treatmentSummary": "بروبرانولول، تعديل الجرعة.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات العصبية المعرفية والآثار الدوائية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-dystonia-acute",
+      "nameAr": "خلل التوتر الحاد",
+      "nameEn": "Acute Dystonia",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-muscle-spasm"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-trihexyphenidyl"
+      ],
+      "redFlagIds": [],
+      "definition": "تقلصات عضلية حادة بعد بدء مضادات الذهان.",
+      "treatmentSummary": "بينزتروبين/تريهيكسفينيديل وريدي.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات العصبية المعرفية والآثار الدوائية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-ssri-discontinuation",
+      "nameAr": "متلازمة إيقاف SSRI",
+      "nameEn": "SSRI Discontinuation Syndrome",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-dizziness",
+        "sym-worry",
+        "sym-insomnia"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-fluoxetine"
+      ],
+      "redFlagIds": [],
+      "definition": "أعراض انسحاب بعد إيقاف SSRI مفاجئ.",
+      "treatmentSummary": "إعادة الدواء ثم تخفيض تدريجي.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات العصبية المعرفية والآثار الدوائية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-benzodiazepine-withdrawal",
+      "nameAr": "انسحاب البنزوديازيبين",
+      "nameEn": "Benzodiazepine Withdrawal",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-tremor",
+        "sym-seizure",
+        "sym-worry"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-lorazepam"
+      ],
+      "redFlagIds": [
+        "rf-withdrawal",
+        "rf-seizure"
+      ],
+      "definition": "أعراض انسحاب خطيرة عند إيقاف البنزوديازيبين.",
+      "treatmentSummary": "تخفيض تدريجي، بديل طويل المفعول.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الإدمان",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-somatic-pain-psych",
+      "nameAr": "اضطراب الألم النفسي الجسدي",
+      "nameEn": "Psychological Factors Affecting Medical Condition",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-worry",
+        "sym-insomnia"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-duloxetine"
+      ],
+      "redFlagIds": [],
+      "definition": "عوامل نفسية تؤثر سلباً على حالة طبية.",
+      "treatmentSummary": "CBT، دولوكستين، متابعة.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "الاضطرابات الجسدية والانفصالية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psych-gender-dysphoria",
+      "nameAr": "عسر الهوية الجندرية",
+      "nameEn": "Gender Dysphoria",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-emotional-instability",
+        "sym-social-withdrawal"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-suicide"
+      ],
+      "definition": "ضيق ناتج عن عدم توافق الهوية الجندرية مع الجنس المعين.",
+      "treatmentSummary": "دعم نفسي، تقييم متخصص، قرار مشترك.",
+      "category": "الطب النفسي",
+      "categoryAr": "الطب النفسي",
+      "system": "الطب النفسي",
+      "bodySystem": "الطب النفسي",
+      "subcategory": "اضطرابات النمو والتطور",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "psych",
+      "classificationEmbedded": true
+    }
+  ]
+}

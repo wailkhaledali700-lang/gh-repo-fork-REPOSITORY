@@ -1,0 +1,19 @@
+{
+  "packageId": "interactions-moderate-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "drugInteractions",
+  "recordCount": 10,
+  "records": [
+    { "id": "int-m1", "nameAr": "الكلوبيدوجريل مع الأوميبرازول", "nameEn": "Clopidogrel + Omeprazole", "severity": "متوسطة", "description": "يقلل من فعالية الكلوبيدوجريل في منع الجلطات." },
+    { "id": "int-m2", "nameAr": "الأتورفاستاتين مع الأزيثرومايسين", "nameEn": "Atorvastatin + Azithromycin", "severity": "متوسطة", "description": "زيادة خطر آلام العضلات وتلفها (Rhabdomyolysis)." },
+    { "id": "int-m3", "nameAr": "الوارفارين مع الأزيثرومايسين", "nameEn": "Warfarin + Azithromycin", "severity": "متوسطة", "description": "قد يزيد تأثير الوارفارين وخطر النزيف، يحتاج مراقبة INR." },
+    { "id": "int-m4", "nameAr": "الأسبرين مع الإيبوبروفين", "nameEn": "Aspirin + Ibuprofen", "severity": "متوسطة", "description": "يقلل من تأثير الأسبرين الواقي للقلب ويزيد خطر النزيف." },
+    { "id": "int-m5", "nameAr": "الباراسيتامول مع الوارفارين", "nameEn": "Paracetamol + Warfarin", "severity": "متوسطة", "description": "الاستخدام المزمن للباراسيتامول يرفع INR." },
+    { "id": "int-m6", "nameAr": "الأموكسيسيلين مع الوارفارين", "nameEn": "Amoxicillin + Warfarin", "severity": "متوسطة", "description": "قد يزيد من تأثير الوارفارين." },
+    { "id": "int-m7", "nameAr": "السيرترالين مع الأسبرين", "nameEn": "Sertraline + Aspirin", "severity": "متوسطة", "description": "زيادة خطر النزيف الهضمي." },
+    { "id": "int-m8", "nameAr": "الأملوديبين مع السيمفاستاتين", "nameEn": "Amlodipine + Simvastatin", "severity": "متوسطة", "description": "زيادة مستويات السيمفاستاتين وخطر آلام العضلات." },
+    { "id": "int-m9", "nameAr": "السيبروفلوكساسين مع مضادات الحموضة", "nameEn": "Ciprofloxacin + Antacids", "severity": "متوسطة", "description": "يقلل من امتصاص السيبروفلوكساسين." },
+    { "id": "int-m10", "nameAr": "الليفوثيروكسين مع الحديد", "nameEn": "Levothyroxine + Ferrous Sulfate", "severity": "متوسطة", "description": "يقلل من امتصاص هرمون الغدة الدرقية." }
+  ]
+}

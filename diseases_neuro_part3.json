@@ -1,0 +1,782 @@
+{
+  "packageId": "diseases-neuro-part3",
+  "packageVersion": "3.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 28,
+  "records": [
+    {
+      "id": "dis-polineuropathy",
+      "nameAr": "اعتلال الأعصاب المتعدد",
+      "nameEn": "Polyneuropathy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-weakness",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-emg",
+        "test-glucose",
+        "test-vitamin-b12"
+      ],
+      "drugIds": [
+        "drug-pregabalin",
+        "drug-duloxetine"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف متعدد للأعصاب الطرفية.",
+      "treatmentSummary": "علاج السبب، بريجابالين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-charcot-marie",
+      "nameAr": "مرض شاركو-ماري-توث",
+      "nameEn": "Charcot-Marie-Tooth",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-emg",
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض وراثي في الأعصاب الطرفية.",
+      "treatmentSummary": "دعم، علاج طبيعي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cidp",
+      "nameAr": "الاعتلال العصبي المزمن المزيل للميالين",
+      "nameEn": "CIDP",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-emg",
+        "test-lumbar-puncture"
+      ],
+      "drugIds": [
+        "drug-ivig",
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض مناعي مزمن في الأعصاب.",
+      "treatmentSummary": "IVIG، كورتيزون.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-mnd",
+      "nameAr": "مرض العصبون المحرك",
+      "nameEn": "Motor Neuron Disease",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-speech-difficulty"
+      ],
+      "testIds": [
+        "test-emg",
+        "test-mri-spine"
+      ],
+      "drugIds": [
+        "drug-riluzole"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض تنكسي في العصبونات الحركية.",
+      "treatmentSummary": "ريلوزول، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-sma",
+      "nameAr": "ضمور العضلات الشوكي",
+      "nameEn": "SMA",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-nusinersen"
+      ],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "مرض وراثي يسبب ضعفاً عضلياً.",
+      "treatmentSummary": "نوسينيرسن، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-dmd",
+      "nameAr": "ضمور دوشين العضلي",
+      "nameEn": "Duchenne Muscular Dystrophy",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-ck",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-deflazacort"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض وراثي يسبب ضعفاً عضلياً متقدماً.",
+      "treatmentSummary": "كورتيزون، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-becker",
+      "nameAr": "ضمور بيكر العضلي",
+      "nameEn": "Becker Muscular Dystrophy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-ck",
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "شكل أخف من ضمور دوشين.",
+      "treatmentSummary": "دعم، علاج طبيعي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-myotonic-dystrophy",
+      "nameAr": "الحثل العضلي التوتراني",
+      "nameEn": "Myotonic Dystrophy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-emg",
+        "test-genetic",
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-mexiletine"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض وراثي يسبب تيبساً وضعفاً عضلياً.",
+      "treatmentSummary": "ميكسيليتين للأعراض.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-periodic-paralysis",
+      "nameAr": "الشلل الدوري",
+      "nameEn": "Periodic Paralysis",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-k",
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-acetazolamide"
+      ],
+      "redFlagIds": [],
+      "definition": "نوبات ضعف عضلي مرتبطة بالبوتاسيوم.",
+      "treatmentSummary": "أسيتازولاميد.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض العضلات والوصلة العصبية العضلية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-melanoma-neuro",
+      "nameAr": "النقائل العصبية للورم الميلانيني",
+      "nameEn": "Neurotropic Melanoma",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-ct-chest"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "انتشار الورم الميلانيني للأعصاب.",
+      "treatmentSummary": "علاج مناعي، جراحة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أورام الجهاز العصبي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-plexus-neuritis",
+      "nameAr": "التهاب الضفيرة العضدية",
+      "nameEn": "Brachial Plexitis",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-pain",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-mri-spine",
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب في الضفيرة العضدية.",
+      "treatmentSummary": "كورتيزون، علاج طبيعي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-lumbosacral-plexus",
+      "nameAr": "التهاب الضفيرة القطنية العجزية",
+      "nameEn": "Lumbosacral Plexitis",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-mri-spine",
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-prednisolone"
+      ],
+      "redFlagIds": [],
+      "definition": "التهاب في الضفيرة القطنية العجزية.",
+      "treatmentSummary": "كورتيزون.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tarsal-tunnel",
+      "nameAr": "متلازمة النفق الرسغي (قدم)",
+      "nameEn": "Tarsal Tunnel Syndrome",
+      "specialtyId": "spec-orthopedics",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "ضغط على العصب الظنبوبي في الكاحل.",
+      "treatmentSummary": "جبيرة، جراحة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-morton",
+      "nameAr": "ورم مورتون العصبي",
+      "nameEn": "Morton's Neuroma",
+      "specialtyId": "spec-orthopedics",
+      "symptomIds": [
+        "sym-pain",
+        "sym-numbness"
+      ],
+      "testIds": [
+        "test-mri-foot"
+      ],
+      "drugIds": [
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "تليف في العصب بين الأصابع.",
+      "treatmentSummary": "أحذية مريحة، حقن، جراحة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أورام الجهاز العصبي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-occipital-neuralgia",
+      "nameAr": "التهاب العصب القذالي",
+      "nameEn": "Occipital Neuralgia",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-headache",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-carbamazepine-mood",
+        "drug-gabapentin"
+      ],
+      "redFlagIds": [],
+      "definition": "ألم في مؤخرة الرأس.",
+      "treatmentSummary": "كاربامازيبين، جابابنتين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصداع والألم العصبي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-postherpetic",
+      "nameAr": "الألم العصبي بعد الهربس",
+      "nameEn": "Postherpetic Neuralgia",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-pain",
+        "sym-rash"
+      ],
+      "testIds": [],
+      "drugIds": [
+        "drug-pregabalin",
+        "drug-gabapentin",
+        "drug-amitriptyline"
+      ],
+      "redFlagIds": [],
+      "definition": "ألم مستمر بعد الحزام الناري.",
+      "treatmentSummary": "بريجابالين، جابابنتين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصداع والألم العصبي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-diabetic-neuropathy",
+      "nameAr": "الاعتلال العصبي السكري",
+      "nameEn": "Diabetic Neuropathy",
+      "specialtyId": "spec-endocrinology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-pain",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-emg",
+        "test-glucose",
+        "test-hba1c"
+      ],
+      "drugIds": [
+        "drug-pregabalin",
+        "drug-duloxetine"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف عصبي بسبب السكري.",
+      "treatmentSummary": "بريجابالين، ضبط السكر.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-alcoholic-neuropathy",
+      "nameAr": "الاعتلال العصبي الكحولي",
+      "nameEn": "Alcoholic Neuropathy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-emg",
+        "test-vitamin-b1"
+      ],
+      "drugIds": [
+        "drug-thiamine",
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف عصبي بسبب الكحول.",
+      "treatmentSummary": "ثيامين، إقلاع.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-b12-neuropathy",
+      "nameAr": "الاعتلال العصبي بنقص ب12",
+      "nameEn": "B12 Neuropathy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-weakness",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-vitamin-b12",
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-vitamin-b12"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف عصبي بسبب نقص ب12.",
+      "treatmentSummary": "ب12 بديل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hiv-neuropathy",
+      "nameAr": "الاعتلال العصبي بHIV",
+      "nameEn": "HIV Neuropathy",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-hiv-elisa",
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-pregabalin"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف عصبي بسبب HIV أو أدويته.",
+      "treatmentSummary": "ART، بريجابالين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-chemo-neuropathy",
+      "nameAr": "الاعتلال العصبي الكيميائي",
+      "nameEn": "Chemotherapy Neuropathy",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-pain"
+      ],
+      "testIds": [
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-duloxetine"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف عصبي بسبب أدوية كيميائية.",
+      "treatmentSummary": "دولوكسيتين، تعديل العلاج.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-leprosy-neuropathy",
+      "nameAr": "الاعتلال العصبي الجذامي",
+      "nameEn": "Leprosy Neuropathy",
+      "specialtyId": "spec-infectious-disease",
+      "symptomIds": [
+        "sym-numbness",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-biopsy-skin",
+        "test-emg"
+      ],
+      "drugIds": [
+        "drug-dapsone",
+        "drug-rifampicin-rifampin",
+        "drug-clofazimine"
+      ],
+      "redFlagIds": [],
+      "definition": "تلف عصبي بسبب الجذام.",
+      "treatmentSummary": "علاج متعدد الأدوية.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-chiari-malformation",
+      "nameAr": "تشوه كياري",
+      "nameEn": "Chiari Malformation",
+      "specialtyId": "spec-neurosurgery",
+      "symptomIds": [
+        "sym-headache",
+        "sym-dizziness"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-mri-spine"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "نزول اللوزتين المخيخيتين.",
+      "treatmentSummary": "جراحة إذا عرضي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-tethered-cord",
+      "nameAr": "الحبل الشوكي المربوط",
+      "nameEn": "Tethered Cord",
+      "specialtyId": "spec-neurosurgery",
+      "symptomIds": [
+        "sym-back-pain",
+        "sym-weakness"
+      ],
+      "testIds": [
+        "test-mri-spine"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "التصاق الحبل الشوكي بنهاية القناة.",
+      "treatmentSummary": "جراحة تحرير.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-spina-bifida",
+      "nameAr": "السنسنة المشقوقة",
+      "nameEn": "Spina Bifida",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-back-pain"
+      ],
+      "testIds": [
+        "test-mri-spine",
+        "test-ultrasound"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "عيب خلقي في القناة الشوكية.",
+      "treatmentSummary": "جراحة، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-encephalocele",
+      "nameAr": "القيلة الدماغية",
+      "nameEn": "Encephalocele",
+      "specialtyId": "spec-neurosurgery",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-headache"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "بروز نسيج دماغي من الجمجمة.",
+      "treatmentSummary": "جراحة تصحيحية.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-craniosynostosis",
+      "nameAr": "تعظم الدروز المبكر",
+      "nameEn": "Craniosynostosis",
+      "specialtyId": "spec-neurosurgery",
+      "symptomIds": [
+        "sym-headache",
+        "sym-visual-disturbance"
+      ],
+      "testIds": [
+        "test-ct-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "إغلاق مبكر لدروز الجمجمة.",
+      "treatmentSummary": "جراحة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-arnold-chiari",
+      "nameAr": "متلازمة أرنولد-كياري",
+      "nameEn": "Arnold-Chiari Syndrome",
+      "specialtyId": "spec-neurosurgery",
+      "symptomIds": [
+        "sym-headache",
+        "sym-syncope"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تشوه كياري مع استسقاء.",
+      "treatmentSummary": "جراحة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "تشوهات خلقية والحبل الشوكي",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    }
+  ]
+}

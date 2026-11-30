@@ -1,0 +1,834 @@
+{
+  "packageId": "diseases-neuro-part7",
+  "packageVersion": "7.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 30,
+  "records": [
+    {
+      "id": "dis-alzheimer-early",
+      "nameAr": "ألزهايمر المبكر",
+      "nameEn": "Early-Onset Alzheimer's",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-memory-loss",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-tsh",
+        "test-vitamin-b12"
+      ],
+      "drugIds": [
+        "drug-donepezil",
+        "drug-memantine"
+      ],
+      "redFlagIds": [],
+      "definition": "ألزهايمر قبل سن 65.",
+      "treatmentSummary": "دونيبيزيل، ميمانتين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الخرف والاضطرابات المعرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-frontotemporal",
+      "nameAr": "الخرف الجبهي الصدغي",
+      "nameEn": "Frontotemporal Dementia",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-memory-loss",
+        "sym-speech-difficulty"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "خرف يصيب الفص الجبهي والصدغي.",
+      "treatmentSummary": "دعم سلوكي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الخرف والاضطرابات المعرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-lewy-body",
+      "nameAr": "خرف أجسام ليوي",
+      "nameEn": "Lewy Body Dementia",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-memory-loss",
+        "sym-confusion",
+        "sym-tremor"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-donepezil",
+        "drug-levodopa-benserazide"
+      ],
+      "redFlagIds": [],
+      "definition": "خرف مع هلوسات ورجفات.",
+      "treatmentSummary": "دونيبيزيل، ليفودوبا.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الخرف والاضطرابات المعرفية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-parkinson-plus",
+      "nameAr": "باركنسون بلس",
+      "nameEn": "Parkinson-Plus Syndrome",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-tremor",
+        "sym-weakness",
+        "sym-syncope"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-levodopa-benserazide"
+      ],
+      "redFlagIds": [],
+      "definition": "متلازمات باركنسونية إضافية.",
+      "treatmentSummary": "ليفودوبا، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-psp",
+      "nameAr": "الشلل فوق النووي التقدمي",
+      "nameEn": "PSP",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-memory-loss"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-levodopa-benserazide"
+      ],
+      "redFlagIds": [],
+      "definition": "شكل باركنسوني مع شلل نظرة.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-multiple-system",
+      "nameAr": "ضمور الجهاز المتعدد",
+      "nameEn": "Multiple System Atrophy",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-syncope",
+        "sym-incontinence"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-autonomic"
+      ],
+      "drugIds": [
+        "drug-fludrocortisone"
+      ],
+      "redFlagIds": [],
+      "definition": "ضمور متعدد الأجهزة.",
+      "treatmentSummary": "فلودروكورتيزون، دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-corticobasal",
+      "nameAr": "التنكس القشري القاعدي",
+      "nameEn": "Corticobasal Degeneration",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-weakness",
+        "sym-tremor"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تنكس قشري قاعدي نادر.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-huntington-juv-2",
+      "nameAr": "هنتنغتون الطفولي المتقدم",
+      "nameEn": "Advanced Juvenile Huntington",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-tremor"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-tetrabenazine"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "شكل طفولي متقدم من هنتنغتون.",
+      "treatmentSummary": "تترابينازين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-prion-cjd",
+      "nameAr": "مرض كروتزفيلد-ياكوب",
+      "nameEn": "CJD",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-memory-loss",
+        "sym-confusion",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-eeg",
+        "test-lumbar-puncture"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "مرض بريوني قاتل.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-prion-vcjd",
+      "nameAr": "البرايون المتغير",
+      "nameEn": "vCJD",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-memory-loss",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-mri-brain",
+        "test-biopsy"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "شكل من CJD مرتبط بالأبقار.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "أمراض الحركة والتنكس",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-prion-ffi",
+      "nameAr": "الأرق القاتل العائلي",
+      "nameEn": "Fatal Familial Insomnia",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض بريوني نادر.",
+      "treatmentSummary": "دعم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-narcolepsy-type1",
+      "nameAr": "الخدار النوع 1",
+      "nameEn": "Narcolepsy Type 1",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-syncope"
+      ],
+      "testIds": [
+        "test-polysomnography",
+        "test-hla"
+      ],
+      "drugIds": [
+        "drug-modafinil",
+        "drug-sodium-oxybate"
+      ],
+      "redFlagIds": [],
+      "definition": "نوم قهري مع خدار.",
+      "treatmentSummary": "مودافينيل، أوكسيبات الصوديوم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-narcolepsy-type2",
+      "nameAr": "الخدار النوع 2",
+      "nameEn": "Narcolepsy Type 2",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-polysomnography"
+      ],
+      "drugIds": [
+        "drug-modafinil"
+      ],
+      "redFlagIds": [],
+      "definition": "نوم قهري بدون خدار.",
+      "treatmentSummary": "مودافينيل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-idiopathic-hypersomnia",
+      "nameAr": "فرط النوم مجهول السبب",
+      "nameEn": "Idiopathic Hypersomnia",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-polysomnography"
+      ],
+      "drugIds": [
+        "drug-modafinil"
+      ],
+      "redFlagIds": [],
+      "definition": "نوم مفرط مجهول السبب.",
+      "treatmentSummary": "مودافينيل.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-kleine-levin",
+      "nameAr": "متلازمة كلاين-ليفين",
+      "nameEn": "Kleine-Levin Syndrome",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-polysomnography",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-lithium"
+      ],
+      "redFlagIds": [],
+      "definition": "نوبات نوم طويلة متكررة.",
+      "treatmentSummary": "ليثيوم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-rem-behavior",
+      "nameAr": "اضطراب سلوك النوم REM",
+      "nameEn": "REM Sleep Behavior Disorder",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-polysomnography"
+      ],
+      "drugIds": [
+        "drug-clonazepam",
+        "drug-melatonin"
+      ],
+      "redFlagIds": [],
+      "definition": "حركات أثناء النوم REM.",
+      "treatmentSummary": "كلونازيبام، ميلاتونين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-sleepwalking",
+      "nameAr": "المشي أثناء النوم",
+      "nameEn": "Sleepwalking",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-insomnia"
+      ],
+      "testIds": [
+        "test-polysomnography",
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-clonazepam"
+      ],
+      "redFlagIds": [],
+      "definition": "سلوك حركي معقد أثناء النوم العميق.",
+      "treatmentSummary": "تأمين البيئة، نوم منتظم.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-night-terror",
+      "nameAr": "الرعب الليلي",
+      "nameEn": "Night Terror",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-nightmares",
+        "sym-palpitations"
+      ],
+      "testIds": [
+        "test-polysomnography",
+        "test-clinical"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "نوبات استيقاظ مفزعة مع عدم تذكرها.",
+      "treatmentSummary": "طمأنة، نوم منتظم، حماية بيئية.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-nightmare",
+      "nameAr": "الكوابيس المتكررة",
+      "nameEn": "Nightmare Disorder",
+      "specialtyId": "spec-psychiatry",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-nightmares",
+        "sym-insomnia"
+      ],
+      "testIds": [
+        "test-clinical"
+      ],
+      "drugIds": [
+        "drug-prazosin"
+      ],
+      "redFlagIds": [],
+      "definition": "كوابيس متكررة تسبب ضيقاً واستيقاظاً.",
+      "treatmentSummary": "برازوسين، علاج سلوكي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-circadian-disorder",
+      "nameAr": "اضطراب النظم اليومي",
+      "nameEn": "Circadian Rhythm Disorder",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-actigraphy",
+        "test-melatonin"
+      ],
+      "drugIds": [
+        "drug-melatonin"
+      ],
+      "redFlagIds": [],
+      "definition": "اختلال في الساعة البيولوجية.",
+      "treatmentSummary": "ميلاتونين، علاج ضوئي.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-sleep-bruxism",
+      "nameAr": "صرير الأسنان",
+      "nameEn": "Sleep Bruxism",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-headache",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-polysomnography"
+      ],
+      "drugIds": [
+        "drug-clonazepam",
+        "drug-botulinum-toxin"
+      ],
+      "redFlagIds": [],
+      "definition": "صرير الأسنان أثناء النوم.",
+      "treatmentSummary": "واقي أسنان، بوتوكس.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-osahs",
+      "nameAr": "انقطاع النفس الانسدادي النومي",
+      "nameEn": "OSAHS",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-snoring",
+        "sym-headache"
+      ],
+      "testIds": [
+        "test-polysomnography"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "انسداد المجرى الهوائي أثناء النوم.",
+      "treatmentSummary": "CPAP، إنقاص وزن.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-central-sleep-apnea",
+      "nameAr": "انقطاع النفس النومي المركزي",
+      "nameEn": "Central Sleep Apnea",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-fatigue",
+        "sym-dyspnea"
+      ],
+      "testIds": [
+        "test-polysomnography",
+        "test-echo"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "توقف التنفس المركزي أثناء النوم.",
+      "treatmentSummary": "CPAP، علاج السبب.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hypoventilation",
+      "nameAr": "نقص التهوية النومي",
+      "nameEn": "Sleep Hypoventilation",
+      "specialtyId": "spec-pulmonology",
+      "symptomIds": [
+        "sym-dyspnea",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-polysomnography",
+        "test-abg"
+      ],
+      "drugIds": [],
+      "redFlagIds": [
+        "rf-dyspnea-severe"
+      ],
+      "definition": "نقص تهوية أثناء النوم.",
+      "treatmentSummary": "تهوية غير باضعة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات النوم",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ehlers-danlos",
+      "nameAr": "متلازمة إهلرز-دانلوس",
+      "nameEn": "Ehlers-Danlos Syndrome",
+      "specialtyId": "spec-rheumatology",
+      "symptomIds": [
+        "sym-joint-pain",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-ibuprofen"
+      ],
+      "redFlagIds": [],
+      "definition": "مرض نسيجي ضام خلقي.",
+      "treatmentSummary": "دعم، مسكنات.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات اللاإرادي والإغماء",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pots",
+      "nameAr": "متلازمة تسارع القلب الانتصابي",
+      "nameEn": "POTS",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-dizziness",
+        "sym-palpitations",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-tilt-table",
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-fludrocortisone",
+        "drug-metoprolol"
+      ],
+      "redFlagIds": [],
+      "definition": "تسارع قلب عند الوقوف.",
+      "treatmentSummary": "سوائل، فلودروكورتيزون.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات اللاإرادي والإغماء",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-syncope-vasovagal",
+      "nameAr": "الإغماء الوعائي المبهمي",
+      "nameEn": "Vasovagal Syncope",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-syncope",
+        "sym-dizziness"
+      ],
+      "testIds": [
+        "test-tilt-table",
+        "test-ecg"
+      ],
+      "drugIds": [
+        "drug-fludrocortisone"
+      ],
+      "redFlagIds": [],
+      "definition": "إغماء بسبب منعكس مبهمي.",
+      "treatmentSummary": "سوائل، تفادي المحفزات.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "السكتات والأوعية الدماغية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-orthostatic-hypotension",
+      "nameAr": "هبوط الضغط الانتصابي",
+      "nameEn": "Orthostatic Hypotension",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-dizziness",
+        "sym-syncope"
+      ],
+      "testIds": [
+        "test-tilt-table"
+      ],
+      "drugIds": [
+        "drug-fludrocortisone",
+        "drug-midodrine"
+      ],
+      "redFlagIds": [],
+      "definition": "هبوط ضغط عند الوقوف.",
+      "treatmentSummary": "سوائل، فلودروكورتيزون.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "اضطرابات اللاإرادي والإغماء",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hemifacial-juv",
+      "nameAr": "تشنج شق الوجه الطفولي",
+      "nameEn": "Juvenile Hemifacial Spasm",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-tremor"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-carbamazepine-mood"
+      ],
+      "redFlagIds": [],
+      "definition": "تشنج نصفي في الوجه للأطفال.",
+      "treatmentSummary": "كاربامازيبين.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hemifacial-secondary",
+      "nameAr": "تشنج شق الوجه الثانوي",
+      "nameEn": "Secondary Hemifacial Spasm",
+      "specialtyId": "spec-neurology",
+      "symptomIds": [
+        "sym-tremor"
+      ],
+      "testIds": [
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-botulinum-toxin"
+      ],
+      "redFlagIds": [],
+      "definition": "تشنج نصفي ثانوي لضغط عصبي.",
+      "treatmentSummary": "بوتوكس، جراحة.",
+      "category": "الأعصاب",
+      "categoryAr": "الأعصاب",
+      "system": "الأعصاب",
+      "bodySystem": "الأعصاب",
+      "subcategory": "الصرع ومتلازمات الصرع",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "neuro",
+      "classificationEmbedded": true
+    }
+  ]
+}

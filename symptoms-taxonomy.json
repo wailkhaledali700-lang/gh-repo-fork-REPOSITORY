@@ -1,0 +1,249 @@
+{
+  "version": "1.0-final-symptoms",
+  "title": "تصنيف الأعراض والعلامات - كامل V1",
+  "total": 320,
+  "method": "تقسيم على حسب جهاز الجسم، مثل الأمراض تماما: عصبي، قلب، تنفسي، هضمي، بولي، جلد، عظام، عامة، نفسية، عيون وأنف وأذن.",
+  "warning": "نسخة نهائية V1.0 - كل الأنظمة معتمدة، 0 في عام.",
+  "systems": [
+    {
+      "code": "neuro",
+      "name_ar": "الجهاز العصبي",
+      "name_en": "Neurological Symptoms",
+      "count": 45,
+      "subcategories": [
+        {
+          "name_ar": "صداع ودوخة",
+          "name_en": "",
+          "count": 15
+        },
+        {
+          "name_ar": "تنميل وخدر",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "ضعف وحركة",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "نوبات وإغماء",
+          "name_en": "",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "code": "cardio",
+      "name_ar": "القلب والأوعية",
+      "name_en": "Cardiac Symptoms",
+      "count": 35,
+      "subcategories": [
+        {
+          "name_ar": "ألم الصدر",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "خفقان",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "تورم وضيق",
+          "name_en": "",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "code": "resp",
+      "name_ar": "الجهاز التنفسي",
+      "name_en": "Respiratory Symptoms",
+      "count": 35,
+      "subcategories": [
+        {
+          "name_ar": "سعال",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "ضيق النفس",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "بلغم وصفير",
+          "name_en": "",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "code": "gi",
+      "name_ar": "الجهاز الهضمي",
+      "name_en": "GI Symptoms",
+      "count": 45,
+      "subcategories": [
+        {
+          "name_ar": "ألم البطن",
+          "name_en": "",
+          "count": 15
+        },
+        {
+          "name_ar": "غثيان وقيء",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "إسهال وإمساك",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "نزيف هضمي",
+          "name_en": "",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "code": "renal",
+      "name_ar": "الجهاز البولي والتناسلي",
+      "name_en": "Renal Symptoms",
+      "count": 25,
+      "subcategories": [
+        {
+          "name_ar": "حرقة بول",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "دم في البول",
+          "name_en": "",
+          "count": 7
+        },
+        {
+          "name_ar": "ألم الخاصرة",
+          "name_en": "",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "code": "derm",
+      "name_ar": "الجلد",
+      "name_en": "Skin Symptoms",
+      "count": 30,
+      "subcategories": [
+        {
+          "name_ar": "حكة",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "طفح",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "تساقط شعر وتغير لون",
+          "name_en": "",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "code": "msk",
+      "name_ar": "العضلات والعظام",
+      "name_en": "MSK Symptoms",
+      "count": 30,
+      "subcategories": [
+        {
+          "name_ar": "ألم المفاصل",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "ألم الظهر",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "تورم المفاصل",
+          "name_en": "",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "code": "general",
+      "name_ar": "الأعراض العامة والحمى",
+      "name_en": "General Symptoms",
+      "count": 30,
+      "subcategories": [
+        {
+          "name_ar": "حمى",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "تعب وإرهاق",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "فقدان وزن وشهية",
+          "name_en": "",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "code": "psych",
+      "name_ar": "النفسية",
+      "name_en": "Psych Symptoms",
+      "count": 20,
+      "subcategories": [
+        {
+          "name_ar": "قلق",
+          "name_en": "",
+          "count": 7
+        },
+        {
+          "name_ar": "اكتئاب",
+          "name_en": "",
+          "count": 7
+        },
+        {
+          "name_ar": "أرق",
+          "name_en": "",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "code": "ent_eye",
+      "name_ar": "العيون والأنف والأذن",
+      "name_en": "Eye ENT Symptoms",
+      "count": 25,
+      "subcategories": [
+        {
+          "name_ar": "ألم العين وضعف نظر",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "ألم الأذن وطنين",
+          "name_en": "",
+          "count": 8
+        },
+        {
+          "name_ar": "انسداد أنف وجيوب",
+          "name_en": "",
+          "count": 7
+        }
+      ]
+    }
+  ]
+}

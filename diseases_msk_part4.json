@@ -1,0 +1,702 @@
+{
+ "packageId": "diseases-msk-part4",
+ "packageVersion": "4.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 23,
+ "records": [
+  {
+   "id": "dis-sle-arthritis",
+   "nameAr": "التهاب مفاصل الذئبة",
+   "nameEn": "Lupus Arthritis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-rash",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ana",
+    "test-anti-dsdna"
+   ],
+   "drugIds": [
+    "drug-hydroxychloroquine",
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب مفاصل في الذئبة.",
+   "treatmentSummary": "هيدروكسي كلوروكوين.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "التهاب المفاصل وأمراض المفاصل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-scleroderma",
+   "nameAr": "التصلب الجهازي",
+   "nameEn": "Systemic Sclerosis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-pain",
+    "sym-dysphagia"
+   ],
+   "testIds": [
+    "test-ana",
+    "test-scl70"
+   ],
+   "drugIds": [
+    "drug-methotrexate",
+    "drug-nifedipine"
+   ],
+   "redFlagIds": [],
+   "definition": "تصلب الجلد.",
+   "treatmentSummary": "ميثوتريكسات، نيفيديبين.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sjogren",
+   "nameAr": "متلازمة شوغرن",
+   "nameEn": "Sjögren's Syndrome",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-joint-pain",
+    "sym-itching"
+   ],
+   "testIds": [
+    "test-ana",
+    "test-ssa",
+    "test-ssb"
+   ],
+   "drugIds": [
+    "drug-hydroxychloroquine"
+   ],
+   "redFlagIds": [],
+   "definition": "جفاف الفم والعينين المناعي.",
+   "treatmentSummary": "هيدروكسي كلوروكوين.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mctd",
+   "nameAr": "مرض النسيج الضام المختلط",
+   "nameEn": "MCTD",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-rash",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-ana",
+    "test-u1rnp"
+   ],
+   "drugIds": [
+    "drug-hydroxychloroquine"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض نسيج ضام مختلط.",
+   "treatmentSummary": "هيدروكسي كلوروكوين.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-polyarteritis",
+   "nameAr": "التهاب الشرايين العقدي",
+   "nameEn": "Polyarteritis Nodosa",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-fever",
+    "sym-rash",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-ana",
+    "test-hepatitis-b",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-cyclophosphamide"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب شرايين متوسط.",
+   "treatmentSummary": "كورتيزون، سيكلوفوسفاميد.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-gpa",
+   "nameAr": "التهاب الأوعية ANCA",
+   "nameEn": "GPA",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-hemoptysis",
+    "sym-hematuria",
+    "sym-sinusitis",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-anca",
+    "test-ct-chest",
+    "test-kidney"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-cyclophosphamide",
+    "drug-rituximab"
+   ],
+   "redFlagIds": [
+    "rf-hemoptysis"
+   ],
+   "definition": "التهاب أوعية ANCA.",
+   "treatmentSummary": "كورتيزون، سيكلوفوسفاميد.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mpa",
+   "nameAr": "التهاب الأوعية المجهرية",
+   "nameEn": "Microscopic Polyangiitis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-hemoptysis",
+    "sym-hematuria",
+    "sym-rash"
+   ],
+   "testIds": [
+    "test-anca",
+    "test-kidney"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-rituximab"
+   ],
+   "redFlagIds": [
+    "rf-hemoptysis"
+   ],
+   "definition": "التهاب أوعية مجهري.",
+   "treatmentSummary": "كورتيزون، ريتوكسيماب.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-egpa",
+   "nameAr": "التهاب الأوعية اليوزيني",
+   "nameEn": "EGPA",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-dyspnea",
+    "sym-neuropathy"
+   ],
+   "testIds": [
+    "test-anca",
+    "test-cbc",
+    "test-ige"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-mepolizumab"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب أوعية يوزيني.",
+   "treatmentSummary": "كورتيزون، ميبوليزوماب.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-behcet",
+   "nameAr": "مرض بهجت",
+   "nameEn": "Behçet's Disease",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-joint-pain",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-pathergy",
+    "test-ana"
+   ],
+   "drugIds": [
+    "drug-colchicine",
+    "drug-prednisolone",
+    "drug-azathioprine-msk"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب أوعية متعدد الأجهزة.",
+   "treatmentSummary": "كولشيسين، كورتيزون.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-iga-vasculitis",
+   "nameAr": "التهاب الأوعية IgA",
+   "nameEn": "IgA Vasculitis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-abdominal-pain",
+    "sym-joint-pain"
+   ],
+   "testIds": [
+    "test-ana",
+    "test-biopsy-skin",
+    "test-urinalysis"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب أوعية IgA.",
+   "treatmentSummary": "كورتيزون في الحالات الشديدة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cryoglobulinemia",
+   "nameAr": "الغلوبيولين البردي",
+   "nameEn": "Cryoglobulinemia",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-joint-pain",
+    "sym-numbness"
+   ],
+   "testIds": [
+    "test-cryoglobulins",
+    "test-hcv-antibody"
+   ],
+   "drugIds": [
+    "drug-rituximab"
+   ],
+   "redFlagIds": [],
+   "definition": "غلوبيولينات بردية.",
+   "treatmentSummary": "ريتوكسيماب، DAA.",
+   "category": "الدم",
+   "categoryAr": "الدم",
+   "system": "الدم",
+   "bodySystem": "الدم",
+   "subcategory": "اضطرابات الحديد والتمثيل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "heme",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-aps",
+   "nameAr": "متلازمة الفوسفوليبيد",
+   "nameEn": "Antiphospholipid Syndrome",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-dvt",
+    "sym-rash",
+    "sym-bleeding"
+   ],
+   "testIds": [
+    "test-anticardiolipin",
+    "test-lupus-anticoagulant"
+   ],
+   "drugIds": [
+    "drug-warfarin",
+    "drug-heparin-unfractionated-heparin-ufh"
+   ],
+   "redFlagIds": [],
+   "definition": "متلازمة مناعية مع فرط تخثر.",
+   "treatmentSummary": "مضادات تخثر.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ctd-il d",
+   "nameAr": "مرض الرئة الخلالي النسيجي",
+   "nameEn": "ILD in CTD",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-cough"
+   ],
+   "testIds": [
+    "test-ct-chest",
+    "test-spirometry"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-mycophenolate"
+   ],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "مرض رئوي خلالي مناعي.",
+   "treatmentSummary": "كورتيزون، ميكوفينولات.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ra-ild",
+   "nameAr": "التهاب رئوي روماتويدي",
+   "nameEn": "RA-ILD",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-dyspnea",
+    "sym-cough"
+   ],
+   "testIds": [
+    "test-ct-chest"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-mycophenolate"
+   ],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "مرض رئوي خلالي في الروماتويد.",
+   "treatmentSummary": "كورتيزون، ميكوفينولات.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ra-vasculitis",
+   "nameAr": "التهاب أوعية روماتويدي",
+   "nameEn": "RA Vasculitis",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-numbness",
+    "sym-ulcer"
+   ],
+   "testIds": [
+    "test-rf",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-cyclophosphamide"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب أوعية روماتويدي.",
+   "treatmentSummary": "كورتيزون، سيكلوفوسفاميد.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-felty",
+   "nameAr": "متلازمة فيلتي",
+   "nameEn": "Felty Syndrome",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-rf"
+   ],
+   "drugIds": [
+    "drug-methotrexate"
+   ],
+   "redFlagIds": [],
+   "definition": "روماتويد مع نقص عدلات وطحال.",
+   "treatmentSummary": "ميثوتريكسات.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-jia",
+   "nameAr": "التهاب مفاصل يافعي",
+   "nameEn": "JIA",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-joint-pain",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-ana",
+    "test-rf",
+    "test-esr"
+   ],
+   "drugIds": [
+    "drug-methotrexate",
+    "drug-ibuprofen"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب مفاصل في الأطفال.",
+   "treatmentSummary": "ميثوتريكسات.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "التهاب المفاصل وأمراض المفاصل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-jia-systemic",
+   "nameAr": "التهاب مفاصل يافعي جهازي",
+   "nameEn": "Systemic JIA",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-fever",
+    "sym-rash",
+    "sym-joint-pain"
+   ],
+   "testIds": [
+    "test-ferritin",
+    "test-esr",
+    "test-crp"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-tocilizumab"
+   ],
+   "redFlagIds": [],
+   "definition": "شكل جهازي من JIA.",
+   "treatmentSummary": "كورتيزون، توسيليزوماب.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "التهاب المفاصل وأمراض المفاصل",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-kawasaki",
+   "nameAr": "مرض كاواساكي",
+   "nameEn": "Kawasaki Disease",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-fever",
+    "sym-rash",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-cbc",
+    "test-esr",
+    "test-echo"
+   ],
+   "drugIds": [
+    "drug-ivig",
+    "drug-aspirin-analgesic"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب أوعية في الأطفال.",
+   "treatmentSummary": "IVIG، أسبرين.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-iga-vasculitis-child",
+   "nameAr": "التهاب الأوعية IgA في الأطفال",
+   "nameEn": "Pediatric IgA Vasculitis",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-rash",
+    "sym-abdominal-pain"
+   ],
+   "testIds": [
+    "test-urinalysis",
+    "test-biopsy-skin"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب أوعية IgA في الأطفال.",
+   "treatmentSummary": "كورتيزون في الحالات الشديدة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض روماتيزمية جهازية والتهاب الأوعية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-osteogenesis",
+   "nameAr": "تكوين العظم الناقص",
+   "nameEn": "Osteogenesis Imperfecta",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-genetic",
+    "test-xray-bone"
+   ],
+   "drugIds": [
+    "drug-zoledronic-acid"
+   ],
+   "redFlagIds": [],
+   "definition": "مرض وراثي يسبب هشاشة عظام.",
+   "treatmentSummary": "بايفوسفونات.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض العظام والكسور والعدوى العظمية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-achondroplasia",
+   "nameAr": "الودانة",
+   "nameEn": "Achondroplasia",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-xray-bone",
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-vosoritide"
+   ],
+   "redFlagIds": [],
+   "definition": "قزامة وراثية.",
+   "treatmentSummary": "فوسوريتيد، جراحة.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض خلقية ونمو وألم مزمن",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-marfan",
+   "nameAr": "متلازمة مارفان",
+   "nameEn": "Marfan Syndrome",
+   "specialtyId": "spec-cardiology",
+   "symptomIds": [
+    "sym-chest-pain",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-echo",
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-losartan",
+    "drug-metoprolol"
+   ],
+   "redFlagIds": [
+    "rf-chest-tearing"
+   ],
+   "definition": "مرض وراثي في النسيج الضام.",
+   "treatmentSummary": "حاصرات بيتا، ARB.",
+   "category": "العظام والمفاصل والروماتيزم",
+   "categoryAr": "العظام والمفاصل والروماتيزم",
+   "system": "العظام والمفاصل والروماتيزم",
+   "bodySystem": "العظام والمفاصل والروماتيزم",
+   "subcategory": "أمراض خلقية ونمو وألم مزمن",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "msk",
+   "classificationEmbedded": true
+  }
+ ]
+}

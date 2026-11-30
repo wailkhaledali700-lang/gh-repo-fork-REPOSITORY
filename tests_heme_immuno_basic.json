@@ -1,0 +1,1143 @@
+{
+  "packageId": "tests-heme-immuno-basic",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 11,
+  "records": [
+    {
+      "id": "test-pt-inr",
+      "nameAr": "زمن البروثرومبين (PT/INR)",
+      "nameEn": "Prothrombin Time (PT/INR)",
+      "abbreviation": "PT/INR",
+      "category": "أمراض الدم - التخثر",
+      "clinicalPurpose": "تقييم وظائف التخثر ومتابعة مرضى الوارفارين.",
+      "indications": [
+        "نزيف غير مبرر",
+        "متابعة الوارفارين",
+        "أمراض الكبد",
+        "قبل الجراحة"
+      ],
+      "referenceRange": {
+        "PT": "11-13.5 ثانية",
+        "INR": "0.8-1.1 (طبيعي)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (ISI).",
+        "populationAge": "لا يوجد فرق كبير.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "قد ينخفض قليلاً.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب سيترات (أزرق).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-cirrhosis",
+        "dis-peds-hemophilia",
+        "dis-dvt"
+      ],
+      "equipment": "جهاز تخثر الدم الآلي",
+      "equipmentBrands": [
+        "Sysmex CS-Series",
+        "Stago STA-R",
+        "IL ACL TOP"
+      ],
+      "equipmentPrinciple": "القياس الميكانيكي أو الطيفي لتكوين الفيبرين.",
+      "equipmentAdvantages": [
+        "سرعة عالية",
+        "دقة عالية"
+      ],
+      "equipmentLimitations": [
+        "يحتاج معايرة",
+        "يتأثر بالأدوية"
+      ],
+      "limitations": [
+        "لا يحدد سبب النزيف",
+        "يتأثر بفيتامين K"
+      ],
+      "safetyNotes": [
+        "أنبوب سيترات (أزرق)",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "ISTH Guidelines"
+      ],
+      "interpretation": "PT/INR مرتفع = تخثر بطيء (خطر نزيف). INR > 4 = خطر نزيف شديد.",
+      "components": [
+        {
+          "name": "PT",
+          "range": "11-13.5 ثانية",
+          "highCauses": [
+            "نقص فيتامين K",
+            "تليف الكبد",
+            "الوارفارين",
+            "الهيموفيليا"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        },
+        {
+          "name": "INR",
+          "range": "0.8-1.1",
+          "highCauses": [
+            "الوارفارين",
+            "أمراض الكبد",
+            "نقص فيتامين K"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "تأخر التحليل",
+        "أنبوب خاطئ",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "INR 2-3 هدف الوارفارين",
+        "INR > 5 = خطر نزيف",
+        "يحتاج فيتامين K للتصحيح"
+      ],
+      "commonMistakes": [
+        "تفسير PT دون INR",
+        "إهمال الأدوية",
+        "عدم تكرار الفحص"
+      ],
+      "relatedTests": [
+        "test-aptt",
+        "test-cbc",
+        "test-lft"
+      ]
+    },
+    {
+      "id": "test-aptt",
+      "nameAr": "زمن الثرومبوبلاستين الجزئي المنشط (aPTT)",
+      "nameEn": "Activated Partial Thromboplastin Time",
+      "abbreviation": "aPTT",
+      "category": "أمراض الدم - التخثر",
+      "clinicalPurpose": "تقييم مسار التخثر الداخلي ومتابعة الهيبارين. — تقييم المسار الداخلي للتخثر ومراقبة بعض أنواع الهيبارين",
+      "indications": [
+        "نزيف غير مبرر",
+        "متابعة الهيبارين",
+        "الاشتباه في الهيموفيليا"
+      ],
+      "referenceRange": {
+        "aPTT": "25-35 ثانية"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "لا يوجد فرق.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "قد ينخفض قليلاً.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً. — أبلغ المختبر عن مضادات التخثر",
+      "sampleType": "دم وريدي في أنبوب سيترات (أزرق).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-peds-hemophilia",
+        "dis-dvt"
+      ],
+      "equipment": "جهاز تخثر الدم الآلي",
+      "equipmentBrands": [
+        "Sysmex CS-Series",
+        "Stago STA-R"
+      ],
+      "equipmentPrinciple": "القياس الميكانيكي أو الطيفي.",
+      "equipmentAdvantages": [
+        "سرعة",
+        "دقة"
+      ],
+      "equipmentLimitations": [
+        "يحتاج معايرة",
+        "يتأثر بالهيبارين"
+      ],
+      "limitations": [
+        "لا يحدد سبب النزيف",
+        "يتأثر بالهيموفيليا الخفيفة",
+        "تؤثر أخطاء سحب العينة ومضادات التخثر"
+      ],
+      "safetyNotes": [
+        "أنبوب سيترات",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "ISTH Guidelines"
+      ],
+      "interpretation": "aPTT مرتفع = تخثر بطيء. يستخدم لمتابعة الهيبارين.",
+      "components": [
+        {
+          "name": "aPTT",
+          "range": "25-35 ثانية",
+          "highCauses": [
+            "الهيبارين",
+            "الهيموفيليا A و B",
+            "أمراض الكبد",
+            "الذئبة"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "تأخر التحليل",
+        "أنبوب خاطئ"
+      ],
+      "clinicalPearls": [
+        "aPTT يستخدم لمتابعة الهيبارين",
+        "aPTT طبيعي لا يستبعد الهيموفيليا الخفيفة",
+        "aPTT مرتفع مع PT طبيعي = مشكلة في المسار الداخلي"
+      ],
+      "commonMistakes": [
+        "تفسير aPTT دون PT",
+        "إهمال الأدوية",
+        "عدم استخدام الأنبوب الصحيح"
+      ],
+      "relatedTests": [
+        "test-pt-inr",
+        "test-cbc"
+      ],
+      "specimen": "دم سترات الصوديوم",
+      "interpretationNote": "النتيجة غير الطبيعية تحتاج تقييماً سببياً",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-ferritin",
+      "nameAr": "الفيريتين (مخزون الحديد)",
+      "nameEn": "Ferritin",
+      "abbreviation": "Ferritin",
+      "category": "أمراض الدم - الحديد",
+      "clinicalPurpose": "تقييم مخزون الحديد في الجسم.",
+      "indications": [
+        "الاشتباه في فقر الدم بعوز الحديد",
+        "الاشتباه في داء ترسب الأصبغة الدموية",
+        "التعب المزمن"
+      ],
+      "referenceRange": {
+        "Men": "24-336 ng/mL",
+        "Women": "11-307 ng/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "يزداد مع العمر.",
+        "populationSex": "الرجال أعلى من النساء.",
+        "populationPregnancy": "ينخفض في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً. — لا يتطلب عادة صياماً",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "4-6 ساعات.",
+      "linkedDiseases": [
+        "dis-ida",
+        "dis-hemochromatosis"
+      ],
+      "equipment": "جهاز التحليل المناعي الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Abbott Architect",
+        "Siemens Atellica IM"
+      ],
+      "equipmentPrinciple": "التحليل المناعي الكيميائي.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "حساسية"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج معايرة"
+      ],
+      "limitations": [
+        "يتأثر بالالتهاب",
+        "يتأثر بالحمل",
+        "الالتهاب وأمراض الكبد تؤثر"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "Harrison's"
+      ],
+      "interpretation": "الفيريتين المنخفض = عوز حديد. المرتفع = التهاب أو داء ترسب الأصبغة.",
+      "components": [
+        {
+          "name": "Ferritin",
+          "range": "رجال: 24-336 | نساء: 11-307 ng/mL",
+          "highCauses": [
+            "الالتهاب",
+            "أمراض الكبد",
+            "داء ترسب الأصبغة الدموية",
+            "السرطان"
+          ],
+          "lowCauses": [
+            "عوز الحديد",
+            "الحمل",
+            "النزيف المزمن"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الالتهاب (يرفع الفيريتين)",
+        "تناول الحديد",
+        "الحمل (يخفضه)"
+      ],
+      "clinicalPearls": [
+        "الفيريتين < 30 = عوز حديد حتمي",
+        "الفيريتين > 100 مع أنيميا = قد يكون التهاباً",
+        "الفيريتين طبيعي مع أنيميا = يحتاج فحص B12"
+      ],
+      "commonMistakes": [
+        "تفسير الفيريتين المرتفع كعوز حديد",
+        "إهمال الالتهاب",
+        "عدم فحص الحديد مع الفيريتين"
+      ],
+      "relatedTests": [
+        "test-cbc",
+        "test-vitamin-b12",
+        "test-crp"
+      ],
+      "specimen": "مصل",
+      "interpretationNote": "قد يكون طبيعياً أو مرتفعاً مع الالتهاب رغم نقص الحديد",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-vitamin-b12",
+      "nameAr": "فيتامين ب12",
+      "nameEn": "Vitamin B12",
+      "abbreviation": "B12",
+      "category": "أمراض الدم - الفيتامينات",
+      "clinicalPurpose": "تقييم نقص فيتامين ب12 الذي يسبب أنيميا وفقدان أعصاب.",
+      "indications": [
+        "الأنيميا الكبيرة الخلايا",
+        "التنميل",
+        "النباتيون",
+        "كبار السن"
+      ],
+      "referenceRange": {
+        "Vitamin_B12": "200-900 pg/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "كبار السن لديهم مستويات أقل.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "ينخفض في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "صيام 8-12 ساعة.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "4-6 ساعات.",
+      "linkedDiseases": [
+        "dis-b12-deficiency"
+      ],
+      "specimen": "مصل",
+      "interpretationNote": "قد تحتاج النتائج الحدية اختبارات إضافية",
+      "limitations": [
+        "المكملات وبعض الاضطرابات تؤثر",
+        "يتأثر بتناول B12",
+        "يتأثر بالحمل"
+      ],
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "equipment": "جهاز التحليل المناعي الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica"
+      ],
+      "equipmentPrinciple": "التحليل المناعي الكيميائي.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "حساسية"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج معايرة"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "Harrison's"
+      ],
+      "interpretation": "B12 المنخفض = أنيميا وفقدان أعصاب. المرتفع = نادراً ما يسبب مشاكل.",
+      "components": [
+        {
+          "name": "B12",
+          "range": "200-900 pg/mL",
+          "highCauses": [
+            "فيتامين ب12 الزائد",
+            "أمراض الكبد",
+            "السرطان"
+          ],
+          "lowCauses": [
+            "نقص التغذية",
+            "النباتيون",
+            "عوز العامل الداخلي",
+            "الديدان"
+          ]
+        }
+      ],
+      "falseResults": [
+        "تناول B12",
+        "الحمل (يخفضه)",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "B12 < 150 = نقص حتمي",
+        "B12 طبيعي مع أعراض = يحتاج Methylmalonic Acid",
+        "B12 المنخفض يسبب تنميل وضعف"
+      ],
+      "commonMistakes": [
+        "تفسير B12 الطبيعي كاستبعاد للنقص",
+        "إهمال الأعراض العصبية",
+        "عدم فحص الفوليك"
+      ],
+      "relatedTests": [
+        "test-cbc",
+        "test-folic-acid"
+      ]
+    },
+    {
+      "id": "test-folic-acid",
+      "nameAr": "حمض الفوليك",
+      "nameEn": "Folic Acid",
+      "abbreviation": "Folate",
+      "category": "أمراض الدم - الفيتامينات",
+      "clinicalPurpose": "تقييم نقص حمض الفوليك (يسبب أنيميا).",
+      "indications": [
+        "الأنيميا الكبيرة الخلايا",
+        "الحمل",
+        "سوء التغذية",
+        "الكحول"
+      ],
+      "referenceRange": {
+        "Folate_Serum": "3-17 ng/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "كبار السن أقل.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "ينخفض في الحمل.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "صيام 8-12 ساعة.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "4-6 ساعات.",
+      "linkedDiseases": [
+        "dis-folate-deficiency"
+      ],
+      "equipment": "جهاز التحليل المناعي الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica"
+      ],
+      "equipmentPrinciple": "التحليل المناعي الكيميائي.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "حساسية"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج معايرة"
+      ],
+      "limitations": [
+        "يتأثر بتناول الفوليك",
+        "يتأثر بالحمل"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "BNF",
+        "Harrison's"
+      ],
+      "interpretation": "الفوليك المنخفض = أنيميا. يجب فحصه مع B12.",
+      "components": [
+        {
+          "name": "Folate",
+          "range": "3-17 ng/mL",
+          "highCauses": [
+            "تناول الفوليك",
+            "السرطان"
+          ],
+          "lowCauses": [
+            "سوء التغذية",
+            "الكحول",
+            "الحمل",
+            "الأدوية"
+          ]
+        }
+      ],
+      "falseResults": [
+        "تناول الفوليك",
+        "الحمل",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "الفوليك ضروري للحوامل (يمنع تشوهات الأنبوب العصبي)",
+        "الفوليك المنخفض مع B12 طبيعي = أنيميا كبيرة الخلايا",
+        "الكحول يخفض الفوليك"
+      ],
+      "commonMistakes": [
+        "عدم فحص B12 مع الفوليك",
+        "إهمال الحمل",
+        "تفسير الفوليك وحده"
+      ],
+      "relatedTests": [
+        "test-cbc",
+        "test-vitamin-b12"
+      ]
+    },
+    {
+      "id": "test-hba1c",
+      "nameAr": "الهيموغلوبين السكري (HbA1c)",
+      "nameEn": "HbA1c (Glycated Hemoglobin)",
+      "abbreviation": "HbA1c",
+      "category": "أمراض الدم - السكري",
+      "clinicalPurpose": "تقييم متوسط السكر خلال 3 أشهر. — تقييم متوسط سكر الدم خلال 3 أشهر الماضية وتشخيص ومتابعة السكري. — تقدير متوسط سكر الدم خلال نحو 2–3 أشهر",
+      "indications": [
+        "تشخيص السكري",
+        "متابعة السكري",
+        "متابعة مرضى السكري",
+        "تقييم فعالية العلاج"
+      ],
+      "referenceRange": {
+        "Normal": "<5.7%",
+        "Prediabetes": "5.7-6.4%",
+        "Diabetes": "≥6.5%",
+        "HbA1c_Normal": "< 5.7%",
+        "HbA1c_Prediabetes": "5.7% - 6.4%",
+        "HbA1c_Diabetes": "≥ 6.5%"
+      },
+      "rangeVariation": {
+        "labMethod": "HPLC أو Immunoassay. — تختلف طريقة HPLC عن الطرق المناعية.",
+        "populationAge": "لا يوجد فرق. — لا يوجد فرق كبير.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "الحمل يغيره. — الحمل يغير مستويات HbA1c (يجب استخدام مجالات خاصة).",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً. — لا يحتاج صياماً (يمكن إجراؤه في أي وقت).",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "2-4 ساعات.",
+      "linkedDiseases": [
+        "dis-dm1",
+        "dis-dm2"
+      ],
+      "equipment": "جهاز تحليل HbA1c (HPLC أو Immunoassay) — جهاز تحليل HbA1c الآلي (HPLC أو Immunoassay)",
+      "equipmentBrands": [
+        "Bio-Rad D-100",
+        "Roche Cobas",
+        "Tosoh G8"
+      ],
+      "equipmentPrinciple": "الكروماتوغرافيا السائلة (HPLC) أو التحليل المناعي. — كروماتوغرافيا السائل عالي الأداء (HPLC) أو التحليل المناعي.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "نتائج موحدة عالمياً",
+        "دقة عالية (معيار NGSP)",
+        "قدرة على كشف الهيموغلوبينات غير الطبيعية"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج معايرة",
+        "غالي الثمن",
+        "يحتاج معايرة دقيقة",
+        "يتأثر بوجود هيموغلوبينات غير طبيعية"
+      ],
+      "limitations": [
+        "يتأثر بالأنيميا",
+        "يتأثر بالحمل",
+        "لا يعكس التقلبات اليومية للسكر",
+        "غير دقيق في مرضى الأنيميا أو نزيف حديث",
+        "نقل الدم والحمل وأمراض الكلى قد تؤثر"
+      ],
+      "safetyNotes": [
+        "أنبوب K2-EDTA",
+        "تحليل العينة خلال 24 ساعة",
+        "تجنب الأنابيب التي تحتوي على هيبارين",
+        "تجنب أنابيب EDTA (استخدم K2-EDTA)"
+      ],
+      "sources": [
+        "WHO",
+        "ADA",
+        "NGSP",
+        "ADA Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "HbA1c يعكس متوسط السكر خلال 3 أشهر. — HbA1c يعكس متوسط سكر الدم خلال 3 أشهر (عمر كريات الدم الحمراء).",
+      "components": [
+        {
+          "name": "HbA1c",
+          "range": "Normal < 5.7%",
+          "highCauses": [
+            "السكري",
+            "مقاومة الأنسولين"
+          ],
+          "lowCauses": [
+            "الأنيميا الانحلالية",
+            "نزيف حديث",
+            "الحمل"
+          ]
+        },
+        {
+          "name": "HbA1c",
+          "range": "طبيعي < 5.7%",
+          "highCauses": [
+            "السكري غير المنضبط",
+            "مقاومة الأنسولين",
+            "قصور الغدة الدرقية",
+            "نقص الحديد (يسبب ارتفاعاً كاذباً)"
+          ],
+          "lowCauses": [
+            "الأنيميا الانحلالية",
+            "نزيف حديث",
+            "نقل دم حديث",
+            "الحمل",
+            "أمراض الكبد المزمنة"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الأنيميا",
+        "نقل الدم",
+        "الحمل",
+        "الأنيميا (نتائج كاذبة)",
+        "أمراض الكبد"
+      ],
+      "clinicalPearls": [
+        "HbA1c ≥ 6.5 = سكري",
+        "5.7-6.4 = ما قبل السكري",
+        "الهدف في السكري < 7%",
+        "HbA1c ≥ 6.5% = سكري",
+        "5.7-6.4% = ما قبل السكري",
+        "الهدف في مرضى السكري < 7%"
+      ],
+      "commonMistakes": [
+        "تفسير HbA1c في الأنيميا",
+        "إهمال الحمل",
+        "عدم تكرار الفحص",
+        "تفسير HbA1c في مرضى الأنيميا",
+        "إهمال HbA1c في متابعة السكري",
+        "عدم مراعاة الحمل"
+      ],
+      "relatedTests": [
+        "test-glucose",
+        "test-cbc",
+        "test-renal-function"
+      ],
+      "specimen": "دم EDTA",
+      "interpretationNote": "قد لا يكون موثوقاً في بعض أنواع فقر الدم واضطرابات الهيموغلوبين وتغير عمر الكريات",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review",
+      "abbreviations": [
+        "HbA1c"
+      ],
+      "legacyGroup": "diabetes",
+      "legacySpecimenTypes": [
+        "whole_blood"
+      ],
+      "legacyClinicalUse": "تقدير متوسط التعرض للغلوكوز خلال الأشهر السابقة",
+      "legacyEvidenceStatus": "needs_review",
+      "mergedFromPackage": "core-medical-tests-master-001"
+    },
+    {
+      "id": "test-ige",
+      "nameAr": "الغلوبيولين المناعي E (IgE)",
+      "nameEn": "Immunoglobulin E",
+      "abbreviation": "IgE",
+      "category": "المناعة - الحساسية",
+      "clinicalPurpose": "تقييم الحساسية والطفيليات. — تقييم الحساسية.",
+      "indications": [
+        "حساسية الأنف",
+        "الربو",
+        "الأكزيما",
+        "الاشتباه في الطفيليات"
+      ],
+      "referenceRange": {
+        "Total_IgE": "< 100 IU/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "الأطفال لديهم مستويات أعلى.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "قد يتغير.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً. — لا يحتاج صيام.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-asthma",
+        "dis-allergic-rhinitis",
+        "dis-atopic-dermatitis"
+      ],
+      "equipment": "جهاز التحليل المناعي الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica",
+        "Phadia"
+      ],
+      "equipmentPrinciple": "التحليل المناعي الكيميائي.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "حساسية"
+      ],
+      "equipmentLimitations": [
+        "غالي",
+        "يحتاج معايرة"
+      ],
+      "limitations": [
+        "يتأثر بالطفيليات",
+        "يتأثر بالأدوية"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "EAACI Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "IgE المرتفع = حساسية أو طفيليات.",
+      "components": [
+        {
+          "name": "IgE",
+          "range": "< 100 IU/mL",
+          "highCauses": [
+            "الحساسية",
+            "الربو",
+            "الأكزيما",
+            "الطفيليات"
+          ],
+          "lowCauses": [
+            "نقص المناعة"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الطفيليات (ترفع IgE)",
+        "الحساسية الموسمية",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "IgE المرتفع لا يشخص الحساسية (يحتاج Skin Prick Test)",
+        "IgE ضروري لتشخيص الأكزيما والربو",
+        "IgE المرتفع شائع في الأطفال"
+      ],
+      "commonMistakes": [
+        "تفسير IgE المرتفع كحساسية حتمية",
+        "إهمال التاريخ العائلي",
+        "عدم فحص الطفيليات"
+      ],
+      "relatedTests": [
+        "test-cbc",
+        "test-skin-prick"
+      ],
+      "specimen": "مصل"
+    },
+    {
+      "id": "test-ana",
+      "nameAr": "الأجسام المضادة للنواة (ANA)",
+      "nameEn": "Antinuclear Antibodies (ANA)",
+      "abbreviation": "ANA",
+      "category": "المناعة - الذئبة",
+      "clinicalPurpose": "تشخيص أمراض المناعة الذاتية (الذئبة). — تقييم أمراض المناعة الذاتية. — فحص تحرٍّ عند الاشتباه بأمراض مناعية جهازية",
+      "indications": [
+        "طفح جلدي",
+        "ألم مفاصل",
+        "تعب مزمن",
+        "الاشتباه في الذئبة"
+      ],
+      "referenceRange": {
+        "ANA": "سلبي (أقل من 1:40)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (IFA أو ELISA).",
+        "populationAge": "كبار السن لديهم إيجابية كاذبة.",
+        "populationSex": "النساء أكثر عرضة.",
+        "populationPregnancy": "قد يتغير.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً. — لا يحتاج صيام. — أبلغ عن الأدوية والحالة السريرية",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-lupus",
+        "dis-sjogren",
+        "dis-scleroderma"
+      ],
+      "equipment": "مجهر الفلورة المناعية (IFA) أو جهاز ELISA",
+      "equipmentBrands": [
+        "Euroimmun",
+        "Inova",
+        "Bio-Rad"
+      ],
+      "equipmentPrinciple": "الفلورة المناعية (IFA) أو ELISA.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "حساسية"
+      ],
+      "equipmentLimitations": [
+        "يحتاج مجهراً",
+        "يحتاج مفسراً خبيراً"
+      ],
+      "limitations": [
+        "إيجابية كاذبة في كبار السن",
+        "لا يعني ذئبة",
+        "قد توجد إيجابية لدى أشخاص أصحاء"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 24 ساعة"
+      ],
+      "sources": [
+        "WHO",
+        "ACR Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "ANA الإيجابي = قد يكون ذئبة. لكن ليس كل إيجابي يعني ذئبة.",
+      "components": [
+        {
+          "name": "ANA",
+          "range": "سلبي (< 1:40)",
+          "highCauses": [
+            "الذئبة",
+            "الروماتويد",
+            "تصلب الجلد",
+            "أمراض الكبد",
+            "الأدوية"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "كبار السن (إيجابية كاذبة)",
+        "الأدوية",
+        "الأمراض المزمنة"
+      ],
+      "clinicalPearls": [
+        "ANA الإيجابي لا يعني ذئبة (يحتاج Anti-dsDNA)",
+        "النساء أكثر عرضة",
+        "كبار السن لديهم إيجابية كاذبة"
+      ],
+      "commonMistakes": [
+        "تفسير ANA الإيجابي كذئبة",
+        "إهمال الأعراض",
+        "عدم فحص Anti-dsDNA"
+      ],
+      "relatedTests": [
+        "test-anti-dsdna",
+        "test-cbc",
+        "test-rf"
+      ],
+      "specimen": "مصل",
+      "interpretationNote": "الإيجابية وحدها لا تشخص مرضاً مناعياً",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-aso",
+      "nameAr": "الأجسام المضادة للستربتوكوكس (ASO)",
+      "nameEn": "Antistreptolysin O",
+      "abbreviation": "ASO",
+      "category": "المناعة - العدوى",
+      "clinicalPurpose": "تشخيص الحمى الروماتيزمية والتهاب الكبيبات.",
+      "indications": [
+        "ألم مفاصل بعد التهاب حلق",
+        "تورم",
+        "الاشتباه في الحمى الروماتيزمية"
+      ],
+      "referenceRange": {
+        "ASO": "< 200 IU/mL"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "الأطفال لديهم مستويات أعلى.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "قد يتغير.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-peds-rheumatic-fever",
+        "dis-peds-agn",
+        "dis-scarlet-fever"
+      ],
+      "equipment": "جهاز التحليل المناعي الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica"
+      ],
+      "equipmentPrinciple": "التحليل المناعي (Latex أو ELISA).",
+      "equipmentAdvantages": [
+        "سرعة",
+        "دقة"
+      ],
+      "equipmentLimitations": [
+        "يتأثر بالأطفال",
+        "يحتاج معايرة"
+      ],
+      "limitations": [
+        "يرتفع بعد 2-4 أسابيع من العدوى",
+        "لا يعني عدوى نشطة"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "AHA Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "ASO المرتفع = عدوى سابقة بالمكورات العقدية.",
+      "components": [
+        {
+          "name": "ASO",
+          "range": "< 200 IU/mL",
+          "highCauses": [
+            "الحمى الروماتيزمية",
+            "التهاب الكبيبات",
+            "الحمى القرمزية",
+            "عدوى الحلق"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الأطفال (مستويات أعلى)",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "ASO يرتفع بعد 2-4 أسابيع من العدوى",
+        "ASO المرتفع مع ألم مفاصل = حمى روماتيزمية",
+        "ASO المرتفع مع دم في البول = التهاب كبيبات"
+      ],
+      "commonMistakes": [
+        "تفسير ASO المرتفع كعدوى نشطة",
+        "إهمال الأعراض",
+        "عدم فحص وظائف الكلى"
+      ],
+      "relatedTests": [
+        "test-cbc",
+        "test-esr",
+        "test-renal-function"
+      ]
+    },
+    {
+      "id": "test-hiv-elisa",
+      "nameAr": "فحص HIV (ELISA)",
+      "nameEn": "HIV ELISA",
+      "abbreviation": "HIV",
+      "category": "المناعة - الفيروسات",
+      "clinicalPurpose": "تشخيص فيروس نقص المناعة البشري.",
+      "indications": [
+        "الاشتباه في HIV",
+        "الفحص الروتيني قبل الزواج",
+        "الفحص قبل الجراحة"
+      ],
+      "referenceRange": {
+        "HIV_ELISA": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (الجيل الرابع أكثر دقة).",
+        "populationAge": "لا يوجد فرق.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "قد يسبب نتائج كاذبة نادرة.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-hiv"
+      ],
+      "equipment": "جهاز التحليل المناعي الآلي (ELISA)",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica",
+        "Abbott Architect"
+      ],
+      "equipmentPrinciple": "التحليل المناعي (ELISA).",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "حساسية"
+      ],
+      "equipmentLimitations": [
+        "يحتاج تأكيداً",
+        "نافذة زمنية"
+      ],
+      "limitations": [
+        "إيجابية كاذبة نادرة",
+        "لا يظهر في العدوى المبكرة"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "CDC Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "HIV ELISA الإيجابي يحتاج تأكيد بـ Western Blot.",
+      "components": [
+        {
+          "name": "HIV ELISA",
+          "range": "سلبي",
+          "highCauses": [
+            "عدوى HIV",
+            "إيجابية كاذبة نادرة"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الأمراض المناعية (إيجابية كاذبة نادرة)",
+        "الحمل (نادرة)"
+      ],
+      "clinicalPearls": [
+        "HIV ELISA الإيجابي يحتاج تأكيد",
+        "الجيل الرابع أكثر دقة",
+        "HIV لا يظهر في الفحص المبكر (نافذة 3-6 أسابيع)"
+      ],
+      "commonMistakes": [
+        "تفسير ELISA الإيجابي كـ HIV حتمي",
+        "عدم التأكيد",
+        "إهمال النافذة الزمنية"
+      ],
+      "relatedTests": [
+        "test-hiv-viral-load",
+        "test-cd4-count"
+      ]
+    },
+    {
+      "id": "test-hbsag",
+      "nameAr": "مستضد سطح التهاب الكبد B (HBsAg)",
+      "nameEn": "Hepatitis B Surface Antigen",
+      "abbreviation": "HBsAg",
+      "category": "المناعة - الفيروسات",
+      "clinicalPurpose": "تشخيص التهاب الكبد B. — التحري عن عدوى التهاب الكبد B الحالية",
+      "indications": [
+        "اصفرار",
+        "فحص روتيني قبل الجراحة",
+        "الحمل",
+        "الفحص قبل الزواج"
+      ],
+      "referenceRange": {
+        "HBsAg": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس.",
+        "populationAge": "لا يوجد فرق.",
+        "populationSex": "لا يوجد فرق.",
+        "populationPregnancy": "قد يسبب نتائج كاذبة نادرة.",
+        "calibration": "معايرة الجهاز."
+      },
+      "preparation": "لا يحتاج صياماً. — لا يتطلب عادة صياماً",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-hepatitis-b"
+      ],
+      "equipment": "جهاز التحليل المناعي الآلي",
+      "equipmentBrands": [
+        "Roche Cobas",
+        "Siemens Atellica",
+        "Abbott Architect"
+      ],
+      "equipmentPrinciple": "التحليل المناعي الكيميائي.",
+      "equipmentAdvantages": [
+        "دقة عالية",
+        "حساسية"
+      ],
+      "equipmentLimitations": [
+        "يحتاج تأكيداً",
+        "يتأثر بالأدوية"
+      ],
+      "limitations": [
+        "إيجابية كاذبة نادرة",
+        "قد يكون سلبياً في العدوى المبكرة",
+        "قد يلزم تأكيد أو اختبارات إضافية"
+      ],
+      "safetyNotes": [
+        "أنبوب SST",
+        "تحليل العينة خلال 4 ساعات"
+      ],
+      "sources": [
+        "WHO",
+        "AASLD Guidelines",
+        "Harrison's"
+      ],
+      "interpretation": "HBsAg الإيجابي = عدوى كبد B نشطة أو مزمنة.",
+      "components": [
+        {
+          "name": "HBsAg",
+          "range": "سلبي",
+          "highCauses": [
+            "عدوى كبد B الحادة",
+            "عدوى كبد B المزمنة",
+            "إيجابية كاذبة نادرة"
+          ],
+          "lowCauses": [
+            "طبيعي"
+          ]
+        }
+      ],
+      "falseResults": [
+        "الحمل",
+        "الأمراض المناعية",
+        "الأدوية"
+      ],
+      "clinicalPearls": [
+        "HBsAg الإيجابي يحتاج فحص وظائف الكبد و HBV DNA",
+        "HBsAg الإيجابي في الحمل يحتاج حقن الرضيع بالغلوبيولين",
+        "HBsAg الإيجابي لا يعني بالضرورة نشاط المرض"
+      ],
+      "commonMistakes": [
+        "تفسير HBsAg كعدوى نشطة حتمية",
+        "إهمال وظائف الكبد",
+        "عدم فحص HCV"
+      ],
+      "relatedTests": [
+        "test-lft",
+        "test-hcv-antibody",
+        "test-pt-inr"
+      ],
+      "specimen": "مصل",
+      "interpretationNote": "يحتاج تفسيراً ضمن لوحة التهاب الكبد B",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    }
+  ]
+}

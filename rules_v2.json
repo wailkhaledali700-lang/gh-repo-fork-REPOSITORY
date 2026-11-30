@@ -1,0 +1,19 @@
+{
+  "packageId": "rules-v2",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "rules",
+  "recordCount": 10,
+  "records": [
+    { "id": "rule-allergy", "nameAr": "اسأل عن الحساسية قبل وصف الدواء", "nameEn": "Check allergies", "ruleType": "أمان دوائي", "description": "يجب دائماً التحقق من تاريخ حساسية المريض لأي دواء قبل وصفه." },
+    { "id": "rule-pregnancy", "nameAr": "تجنب أدوية الفئة X في الحمل", "nameEn": "Avoid Category X in pregnancy", "ruleType": "حمل", "description": "أدوية مثل الأيزوتريتينوين تسبب تشوهات خلقية شديدة." },
+    { "id": "rule-renal", "nameAr": "تعديل الجرعة لمرضى الكلى", "nameEn": "Adjust dose in renal impairment", "ruleType": "أمان دوائي", "description": "معظم الأدوية يتم إخراجها عن طريق الكلى، لذا يجب تعديل الجرعة." },
+    { "id": "rule-antibiotics", "nameAr": "عدم استخدام المضادات الحيوية للفيروسات", "nameEn": "No antibiotics for viral infections", "ruleType": "مقاومة مضادات", "description": "المضادات الحيوية لا تعالج الإنفلونزا أو الزكام." },
+    { "id": "rule-child-aspirin", "nameAr": "منع الأسبرين للأطفال", "nameEn": "No Aspirin for children", "ruleType": "أمان دوائي", "description": "يرتبط الأسبرين بمتلازمة راي القاتلة عند الأطفال." },
+    { "id": "rule-opioid", "nameAr": "مراقبة الجهاز التنفسي عند المسكنات الأفيونية", "nameEn": "Monitor respiration with opioids", "ruleType": "سلامة", "description": "خطر تثبيط التنفس، يجب البدء بأقل جرعة فعالة." },
+    { "id": "rule-ct-pregnancy", "nameAr": "تجنب الأشعة المقطعية للحوامل", "nameEn": "Avoid CT in pregnancy", "ruleType": "سلامة إشعاعية", "description": "يجب استخدام السونار أو الرنين المغناطيسي إن أمكن." },
+    { "id": "rule-benzos", "nameAr": "عدم الإيقاف المفاجئ للبنزوديازيبينات", "nameEn": "Do not abruptly stop benzodiazepines", "ruleType": "أمان دوائي", "description": "الإيقاف المفاجئ يسبب أعراض انسحاب خطيرة." },
+    { "id": "rule-hydration", "nameAr": "ترطيب المريض قبل صبغة التباين", "nameEn": "Hydrate before contrast", "ruleType": "سلامة كلوية", "description": "الترطيب يقلل من خطر اعتلال الكلية الإشعاعي." },
+    { "id": "rule-tetanus", "nameAr": "تحديث لقاح الكزاز للجروح", "nameEn": "Update Tetanus for wounds", "ruleType": "وقاية", "description": "كل جرح عميق أو ملوث يحتاج للتأكد من لقاح الكزاز." }
+  ]
+}

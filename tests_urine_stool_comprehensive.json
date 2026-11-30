@@ -1,0 +1,398 @@
+{
+  "packageId": "tests-urine-stool-comprehensive",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 15,
+  "records": [
+    {
+      "id": "test-urinalysis",
+      "nameAr": "تحليل البول الكامل",
+      "nameEn": "Urinalysis",
+      "abbreviation": "UA",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "تقييم صحة الكلى والمسالك البولية والكشف عن السكري والتهابات. — فحص كيميائي ومجهري للبول — فحص كيميائي ومجهري للبول.",
+      "indications": [
+        "حرقان بول",
+        "ألم خاصرة",
+        "دم في البول",
+        "متابعة السكري"
+      ],
+      "referenceRange": {
+        "pH": "4.5-8.0",
+        "Specific_Gravity": "1.005-1.030",
+        "Protein": "سلبي",
+        "Glucose": "سلبي",
+        "Ketones": "سلبي",
+        "Blood": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "Dipstick أو المجهر."
+      },
+      "preparation": "عينة منتصف التبول. — عينة نظيفة طازجة؛ تجنب التلوث — عينة نظيفة طازجة.",
+      "sampleType": "بول في حاوية معقمة.",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-uti",
+        "dis-ckd"
+      ],
+      "specimen": "بول منتصف المجرى في وعاء نظيف",
+      "interpretationNote": "النتيجة لا تشخص العدوى وحدها دون أعراض وزرع عند الحاجة",
+      "limitations": "الحيض والتلوث والتأخر تؤثر",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-urine-microscopy",
+      "nameAr": "الفحص المجهري للبول",
+      "nameEn": "Urine Microscopy",
+      "abbreviation": "UM",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "الكشف عن الخلايا، البلورات، الأسطوانات، والبكتيريا.",
+      "indications": [
+        "التهاب مسالك",
+        "حصوات الكلى",
+        "أمراض الكبيبات"
+      ],
+      "referenceRange": {
+        "RBC": "< 2/HPF",
+        "WBC": "< 5/HPF",
+        "Casts": "لا يوجد"
+      },
+      "rangeVariation": {
+        "labMethod": "الفحص المجهري."
+      },
+      "preparation": "عينة بول حديثة.",
+      "sampleType": "بول في حاوية معقمة.",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-uti",
+        "dis-peds-agn",
+        "dis-nephrotic"
+      ]
+    },
+    {
+      "id": "test-urine-protein-24h",
+      "nameAr": "بروتين البول 24 ساعة",
+      "nameEn": "24-Hour Urine Protein",
+      "abbreviation": "24h UP",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "تقييم كمية البروتين المفقودة في البول.",
+      "indications": [
+        "تورم",
+        "زلال في البول",
+        "متابعة الكلى"
+      ],
+      "referenceRange": {
+        "24h_Urine_Protein": "< 150 mg/24h"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "جمع البول 24 ساعة كاملة.",
+      "sampleType": "بول (24 ساعة).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-nephrotic",
+        "dis-ckd"
+      ]
+    },
+    {
+      "id": "test-urine-albumin-creatinine",
+      "nameAr": "نسبة الألبومين/الكرياتينين",
+      "nameEn": "Urine Albumin-to-Creatinine Ratio",
+      "abbreviation": "UACR",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "الكشف المبكر عن اعتلال الكلية السكري.",
+      "indications": [
+        "متابعة السكري",
+        "ارتفاع الضغط",
+        "أمراض الكلى"
+      ],
+      "referenceRange": {
+        "UACR": "< 30 mg/g"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "عينة بول صباحية.",
+      "sampleType": "بول في حاوية معقمة.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-ckd"
+      ]
+    },
+    {
+      "id": "test-urine-electrolytes",
+      "nameAr": "شوارد البول",
+      "nameEn": "Urine Electrolytes",
+      "abbreviation": "U-Lytes",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "تقييم توازن الشوارد في الكلى.",
+      "indications": [
+        "اضطرابات الشوارد",
+        "أمراض الكلى",
+        "ارتفاع الضغط"
+      ],
+      "referenceRange": {
+        "Sodium": "40-220 mmol/L",
+        "Potassium": "25-125 mmol/L"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "عينة بول 24 ساعة أو عينة عشوائية.",
+      "sampleType": "بول في حاوية معقمة.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-ckd",
+        "dis-hypertension"
+      ]
+    },
+    {
+      "id": "test-urine-calcium",
+      "nameAr": "كالسيوم البول",
+      "nameEn": "Urine Calcium",
+      "abbreviation": "U-Ca",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "تقييم خطر حصوات الكلى.",
+      "indications": [
+        "حصوات الكلى المتكررة",
+        "فرط جاردرقية"
+      ],
+      "referenceRange": {
+        "24h_Urine_Calcium": "100-300 mg/24h"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "جمع البول 24 ساعة.",
+      "sampleType": "بول (24 ساعة).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-kidney-stones",
+        "dis-hyperparathyroidism"
+      ]
+    },
+    {
+      "id": "test-urine-uric-acid",
+      "nameAr": "حمض اليوريك في البول",
+      "nameEn": "Urine Uric Acid",
+      "abbreviation": "U-UA",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "تقييم خطر حصوات حمض اليوريك.",
+      "indications": [
+        "حصوات الكلى",
+        "النقرس"
+      ],
+      "referenceRange": {
+        "24h_Urine_Uric_Acid": "250-750 mg/24h"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "جمع البول 24 ساعة.",
+      "sampleType": "بول (24 ساعة).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-gout",
+        "dis-kidney-stones"
+      ]
+    },
+    {
+      "id": "test-urine-pregnancy",
+      "nameAr": "اختبار الحمل (HCG في البول)",
+      "nameEn": "Urine Pregnancy Test",
+      "abbreviation": "UPT",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "الكشف عن الحمل.",
+      "indications": [
+        "تأخر الدورة",
+        "الاشتباه في الحمل",
+        "قبل العمليات"
+      ],
+      "referenceRange": {
+        "HCG": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "عينة بول الصباح الأول (أفضل).",
+      "sampleType": "بول في حاوية معقمة.",
+      "turnaroundTime": "5-15 دقيقة.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-urine-toxicology",
+      "nameAr": "فحص مخدرات البول",
+      "nameEn": "Urine Drug Screen",
+      "abbreviation": "UDS",
+      "category": "فحوصات البول",
+      "clinicalPurpose": "الكشف عن المخدرات في البول.",
+      "indications": [
+        "فقدان وعي",
+        "هذيان",
+        "قبل الجراحة"
+      ],
+      "referenceRange": {
+        "Result": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "بول في حاوية معقمة.",
+      "turnaroundTime": "1-24 ساعة.",
+      "linkedDiseases": [
+        "dis-poisoning"
+      ]
+    },
+    {
+      "id": "test-stool-occult-blood",
+      "nameAr": "الدم الخفي في البراز",
+      "nameEn": "Fecal Occult Blood Test",
+      "abbreviation": "FOBT",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "الكشف عن الدم غير المرئي (سرطان القولون).",
+      "indications": [
+        "فحص سرطان القولون",
+        "فقر دم غير مبرر"
+      ],
+      "referenceRange": {
+        "FOBT": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "Guaiac أو Immunochemical."
+      },
+      "preparation": "تجنب اللحوم الحمراء وفيتامين C قبل الفحص بـ 3 أيام.",
+      "sampleType": "براز (3 عينات في أيام مختلفة).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-colorectal-cancer"
+      ]
+    },
+    {
+      "id": "test-stool-calprotectin",
+      "nameAr": "كالبروتكتين البراز",
+      "nameEn": "Fecal Calprotectin",
+      "abbreviation": "Calprotectin",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "التمييز بين القولون العصبي وأمراض الأمعاء الالتهابية.",
+      "indications": [
+        "ألم بطني مزمن",
+        "إسهال مزمن",
+        "الاشتباه في IBD"
+      ],
+      "referenceRange": {
+        "Calprotectin": "< 50 mcg/g"
+      },
+      "rangeVariation": {
+        "labMethod": "ELISA."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "براز في حاوية معقمة.",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-crohn"
+      ]
+    },
+    {
+      "id": "test-stool-fat",
+      "nameAr": "دهون البراز",
+      "nameEn": "Fecal Fat",
+      "abbreviation": "Stool Fat",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "تقييم سوء الامتصاص (القصور البنكرياسي).",
+      "indications": [
+        "إسهال دهني",
+        "فقدان وزن",
+        "التليف الكيسي"
+      ],
+      "referenceRange": {
+        "Fecal_Fat": "< 7 g/24h"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "جمع البراز 72 ساعة مع نظام غذائي عالي الدهون.",
+      "sampleType": "براز (72 ساعة).",
+      "turnaroundTime": "3-5 أيام.",
+      "linkedDiseases": [
+        "dis-pancreatic-insufficiency",
+        "dis-celiac"
+      ]
+    },
+    {
+      "id": "test-stool-pH",
+      "nameAr": "حموضة البراز (pH)",
+      "nameEn": "Stool pH",
+      "abbreviation": "Stool pH",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "تقييم سوء امتصاص السكريات (عدم تحمل اللاكتوز).",
+      "indications": [
+        "إسهال عند الرضع",
+        "عدم تحمل اللاكتوز",
+        "ألم بطني"
+      ],
+      "referenceRange": {
+        "Stool_pH": "6.0-7.5"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "عينة حديثة.",
+      "sampleType": "براز في حاوية معقمة.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-stool-reducing-substances",
+      "nameAr": "المواد المختزلة في البراز",
+      "nameEn": "Reducing Substances",
+      "abbreviation": "RS",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "الكشف عن سوء امتصاص السكريات عند الرضع.",
+      "indications": [
+        "إسهال رضع",
+        "عدم تحمل اللاكتوز"
+      ],
+      "referenceRange": {
+        "Reducing_Substances": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "عينة حديثة.",
+      "sampleType": "براز في حاوية معقمة.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-stool-ova-parasites",
+      "nameAr": "بيض وطفيليات البراز (O&P)",
+      "nameEn": "Ova and Parasites",
+      "abbreviation": "O&P",
+      "category": "فحوصات البراز",
+      "clinicalPurpose": "الكشف عن الطفيليات في البراز.",
+      "indications": [
+        "إسهال مزمن",
+        "ألم بطني",
+        "سفر للمناطق الاستوائية"
+      ],
+      "referenceRange": {
+        "O&P": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "المجهر."
+      },
+      "preparation": "3 عينات في أيام مختلفة.",
+      "sampleType": "براز في حاوية معقمة.",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-giardiasis",
+        "dis-peds-amebiasis"
+      ]
+    }
+  ]
+}

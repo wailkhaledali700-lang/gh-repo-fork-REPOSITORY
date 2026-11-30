@@ -1,0 +1,173 @@
+{
+  "version": "1.0-final-imaging",
+  "title": "تصنيف الأشعة والتصوير الطبي - كامل V1",
+  "total": 180,
+  "method": "تقسيم على حسب طريقة التصوير أولا، ثم العضو: أشعة سينية، مقطعي، رنين، موجات صوتية، نووي، تداخلي، ثدي، أسنان.",
+  "warning": "نسخة نهائية V1.0 - كل الأنظمة معتمدة، 0 في عام.",
+  "systems": [
+    {
+      "code": "xray",
+      "name_ar": "الأشعة السينية X-Ray",
+      "name_en": "X-Ray",
+      "count": 35,
+      "subcategories": [
+        {
+          "name_ar": "أشعة الصدر",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "أشعة العظام والمفاصل",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "أشعة البطن والحوض",
+          "name_en": "",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "code": "ct",
+      "name_ar": "التصوير المقطعي CT",
+      "name_en": "CT Scan",
+      "count": 30,
+      "subcategories": [
+        {
+          "name_ar": "مقطعي الدماغ",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "مقطعي الصدر",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "مقطعي البطن والحوض",
+          "name_en": "",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "code": "mri",
+      "name_ar": "الرنين المغناطيسي MRI",
+      "name_en": "MRI",
+      "count": 30,
+      "subcategories": [
+        {
+          "name_ar": "رنين الدماغ",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "رنين العمود الفقري",
+          "name_en": "",
+          "count": 10
+        },
+        {
+          "name_ar": "رنين المفاصل والعضلات",
+          "name_en": "",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "code": "us",
+      "name_ar": "الموجات فوق الصوتية",
+      "name_en": "Ultrasound",
+      "count": 35,
+      "subcategories": [
+        {
+          "name_ar": "سونار البطن",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "سونار الحمل",
+          "name_en": "",
+          "count": 12
+        },
+        {
+          "name_ar": "سونار القلب والأوعية",
+          "name_en": "",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "code": "nuclear",
+      "name_ar": "الطب النووي",
+      "name_en": "Nuclear Medicine",
+      "count": 15,
+      "subcategories": [
+        {
+          "name_ar": "مسح العظام",
+          "name_en": "",
+          "count": 7
+        },
+        {
+          "name_ar": "مسح الغدة الدرقية",
+          "name_en": "",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "code": "interventional",
+      "name_ar": "التصوير التداخلي والقسطرة",
+      "name_en": "Interventional",
+      "count": 15,
+      "subcategories": [
+        {
+          "name_ar": "قسطرة القلب",
+          "name_en": "",
+          "count": 8
+        },
+        {
+          "name_ar": "قسطرة الأوعية",
+          "name_en": "",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "code": "breast",
+      "name_ar": "تصوير الثدي والنساء",
+      "name_en": "Breast Imaging",
+      "count": 10,
+      "subcategories": [
+        {
+          "name_ar": "ماموغرام",
+          "name_en": "",
+          "count": 6
+        },
+        {
+          "name_ar": "سونار الثدي",
+          "name_en": "",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "code": "dental",
+      "name_ar": "تصوير الأسنان والوجه",
+      "name_en": "Dental Imaging",
+      "count": 10,
+      "subcategories": [
+        {
+          "name_ar": "بانوراما الأسنان",
+          "name_en": "",
+          "count": 6
+        },
+        {
+          "name_ar": "أشعة الوجه والجيوب",
+          "name_en": "",
+          "count": 4
+        }
+      ]
+    }
+  ]
+}

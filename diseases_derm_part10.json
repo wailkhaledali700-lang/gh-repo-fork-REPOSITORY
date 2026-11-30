@@ -1,0 +1,751 @@
+{
+  "packageId": "diseases-derm-part10",
+  "packageVersion": "10.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "diseases",
+  "recordCount": 29,
+  "records": [
+    {
+      "id": "dis-ebs",
+      "nameAr": "انحلال البشرة الفقاعي البسيط",
+      "nameEn": "Epidermolysis Bullosa Simplex",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-ulcer"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-biopsy-skin"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض وراثي فقاعي.",
+      "treatmentSummary": "عناية بالجروح.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض مناعية وفقاعية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-jeb",
+      "nameAr": "انحلال البشرة الفقاعي الوصلي",
+      "nameEn": "Junctional EB",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-ulcer"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "شكل شديد من EB.",
+      "treatmentSummary": "عناية، دعم.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض مناعية وفقاعية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-deb",
+      "nameAr": "انحلال البشرة الفقاعي الحثلي",
+      "nameEn": "Dystrophic EB",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-ulcer"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "شكل من EB.",
+      "treatmentSummary": "عناية، جراحة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض مناعية وفقاعية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-kindler",
+      "nameAr": "متلازمة كيندلر",
+      "nameEn": "Kindler Syndrome",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-ulcer"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض وراثي فقاعي.",
+      "treatmentSummary": "عناية.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ip",
+      "nameAr": "سلس الصباغ",
+      "nameEn": "Incontinentia Pigmenti",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض وراثي جلدي.",
+      "treatmentSummary": "دعم.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-rothmund",
+      "nameAr": "متلازمة روثموند-تومسون",
+      "nameEn": "Rothmund-Thomson Syndrome",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض وراثي جلدي.",
+      "treatmentSummary": "حماية شمسية، مراقبة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-bloom",
+      "nameAr": "متلازمة بلوم",
+      "nameEn": "Bloom Syndrome",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض وراثي.",
+      "treatmentSummary": "حماية شمسية.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-werner",
+      "nameAr": "متلازمة فيرنر",
+      "nameEn": "Werner Syndrome",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-ulcer"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "شيخوخة مبكرة.",
+      "treatmentSummary": "دعم.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-progeria",
+      "nameAr": "الشيخوخة المبكرة",
+      "nameEn": "Progeria",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-rash",
+        "sym-fatigue"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-lonafarnib"
+      ],
+      "redFlagIds": [],
+      "definition": "شيخوخة مبكرة.",
+      "treatmentSummary": "لونافارنيب.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cutis-laxa",
+      "nameAr": "ارتخاء الجلد",
+      "nameEn": "Cutis Laxa",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "ارتخاء جلدي وراثي.",
+      "treatmentSummary": "جراحة تجميلية.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pxe",
+      "nameAr": "التليف الكاذب المرن",
+      "nameEn": "Pseudoxanthoma Elasticum",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-biopsy-skin"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مرض وراثي جلدي وعائي.",
+      "treatmentSummary": "دعم.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض مناعية وجهازية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-eds-classical",
+      "nameAr": "متلازمة إهلرز-دانلوس الكلاسيكية",
+      "nameEn": "Classical EDS",
+      "specialtyId": "spec-rheumatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-joint-pain"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "شكل من EDS.",
+      "treatmentSummary": "دعم.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-marfan-skin",
+      "nameAr": "جلد مارفان",
+      "nameEn": "Marfan Skin",
+      "specialtyId": "spec-cardiology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-echo"
+      ],
+      "drugIds": [
+        "drug-losartan"
+      ],
+      "redFlagIds": [],
+      "definition": "مظاهر جلدية لمارفان.",
+      "treatmentSummary": "علاج مارفان.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-ts-skin",
+      "nameAr": "التصلب الحدبي الجلدي",
+      "nameEn": "Tuberous Sclerosis Skin",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-mri-brain"
+      ],
+      "drugIds": [
+        "drug-sirolimus"
+      ],
+      "redFlagIds": [],
+      "definition": "مظاهر جلدية للتصلب الحدبي.",
+      "treatmentSummary": "سيروليموس.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض مناعية وجهازية",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-nf1-skin",
+      "nameAr": "الورم العصبي الليفي الجلدي",
+      "nameEn": "NF1 Skin",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-selumetinib"
+      ],
+      "redFlagIds": [],
+      "definition": "مظاهر جلدية لـ NF1.",
+      "treatmentSummary": "سيلوميتينيب.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "الأورام والآفات الحميدة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-nf2-skin",
+      "nameAr": "الورم العصبي الليفي الجلدي 2",
+      "nameEn": "NF2 Skin",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-mri-brain"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "مظاهر جلدية لـ NF2.",
+      "treatmentSummary": "دعم.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "الأورام والآفات الحميدة",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-peutz-jeghers",
+      "nameAr": "متلازمة بيتز-جايغرز",
+      "nameEn": "Peutz-Jeghers",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "بقع مصطبغة مع سلائل.",
+      "treatmentSummary": "مراقبة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-cowden",
+      "nameAr": "متلازمة كاودن",
+      "nameEn": "Cowden Syndrome",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "متلازمة أورام متعددة.",
+      "treatmentSummary": "مراقبة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-muir-torre",
+      "nameAr": "متلازمة موير-توري",
+      "nameEn": "Muir-Torre",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "أورام جلدية مع سرطان.",
+      "treatmentSummary": "مراقبة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-gardner",
+      "nameAr": "متلازمة غاردنر",
+      "nameEn": "Gardner Syndrome",
+      "specialtyId": "spec-oncology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic",
+        "test-colonoscopy"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "أورام معوية وجلدية.",
+      "treatmentSummary": "مراقبة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-gorlin",
+      "nameAr": "متلازمة غورلين",
+      "nameEn": "Gorlin Syndrome",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [
+        "drug-vismodegib"
+      ],
+      "redFlagIds": [],
+      "definition": "سرطانات قاعدية متعددة.",
+      "treatmentSummary": "فيسموديجيب.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-carney-skin",
+      "nameAr": "متلازمة كارني الجلدية",
+      "nameEn": "Carney Complex Skin",
+      "specialtyId": "spec-endocrinology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-genetic"
+      ],
+      "drugIds": [],
+      "redFlagIds": [],
+      "definition": "تصبغات جلدية.",
+      "treatmentSummary": "مراقبة.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-menkes",
+      "nameAr": "داء مينكيس",
+      "nameEn": "Menkes Disease",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-seizure",
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-copper"
+      ],
+      "drugIds": [
+        "drug-copper-histidine"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "نقص نحاس وراثي.",
+      "treatmentSummary": "نحاس هستيدين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-zinc-def-skin",
+      "nameAr": "نقص الزنك الجلدي",
+      "nameEn": "Zinc Deficiency Skin",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-zinc"
+      ],
+      "drugIds": [
+        "drug-zinc-supplement"
+      ],
+      "redFlagIds": [],
+      "definition": "نقص الزنك.",
+      "treatmentSummary": "مكملات الزنك.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-biotinidase",
+      "nameAr": "نقص البيوتينيداز",
+      "nameEn": "Biotinidase Deficiency",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-rash",
+        "sym-seizure"
+      ],
+      "testIds": [
+        "test-biotinidase"
+      ],
+      "drugIds": [
+        "drug-biotin"
+      ],
+      "redFlagIds": [
+        "rf-seizure"
+      ],
+      "definition": "نقص وراثي في البيوتين.",
+      "treatmentSummary": "مكملات البيوتين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-hartnup",
+      "nameAr": "داء هارتنوب",
+      "nameEn": "Hartnup Disease",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-confusion"
+      ],
+      "testIds": [
+        "test-amino-acids"
+      ],
+      "drugIds": [
+        "drug-niacin"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل في امتصاص الأحماض الأمينية.",
+      "treatmentSummary": "نياسين، حماية شمسية.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-pku-skin",
+      "nameAr": "جلد بيلة الفينيل كيتون",
+      "nameEn": "PKU Skin",
+      "specialtyId": "spec-pediatrics",
+      "symptomIds": [
+        "sym-rash"
+      ],
+      "testIds": [
+        "test-phenylalanine"
+      ],
+      "drugIds": [
+        "drug-sapropterin"
+      ],
+      "redFlagIds": [],
+      "definition": "مظاهر جلدية لـ PKU.",
+      "treatmentSummary": "حمية، سابروبتيرين.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-alkaptonuria",
+      "nameAr": "بيلة الألكابتون",
+      "nameEn": "Alkaptonuria",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-joint-pain"
+      ],
+      "testIds": [
+        "test-homogentisic-acid"
+      ],
+      "drugIds": [
+        "drug-nitisinone"
+      ],
+      "redFlagIds": [],
+      "definition": "خلل في استقلاب التيروزين.",
+      "treatmentSummary": "نيتيسينون.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    },
+    {
+      "id": "dis-homocystinuria-skin",
+      "nameAr": "جلد بيلة الهوموسيستين",
+      "nameEn": "Homocystinuria Skin",
+      "specialtyId": "spec-dermatology",
+      "symptomIds": [
+        "sym-rash",
+        "sym-joint-pain"
+      ],
+      "testIds": [
+        "test-homocysteine"
+      ],
+      "drugIds": [
+        "drug-betaine"
+      ],
+      "redFlagIds": [],
+      "definition": "مظاهر جلدية لبيلة الهوموسيستين.",
+      "treatmentSummary": "بيتين، ب12.",
+      "category": "الجلد",
+      "categoryAr": "الجلد",
+      "system": "الجلد",
+      "bodySystem": "الجلد",
+      "subcategory": "أمراض وراثية وخلقية ومتلازمات",
+      "classificationSource": "embedded-diseases-taxonomy",
+      "classificationSystemCode": "derm",
+      "classificationEmbedded": true
+    }
+  ]
+}

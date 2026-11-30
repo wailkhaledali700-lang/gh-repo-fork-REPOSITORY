@@ -1,0 +1,835 @@
+{
+ "packageId": "diseases-neuro-part8",
+ "packageVersion": "8.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 29,
+ "records": [
+  {
+   "id": "dis-neuropathy-uremic",
+   "nameAr": "الاعتلال العصبي اليوريمي",
+   "nameEn": "Uremic Neuropathy",
+   "specialtyId": "spec-nephrology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-weakness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-emg",
+    "test-kidney"
+   ],
+   "drugIds": [
+    "drug-pregabalin"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف عصبي بسبب الفشل الكلوي.",
+   "treatmentSummary": "غسيل كلوي، بريجابالين.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neuropathy-hypothyroid",
+   "nameAr": "الاعتلال العصبي الدرقي",
+   "nameEn": "Hypothyroid Neuropathy",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-emg"
+   ],
+   "drugIds": [
+    "drug-levothyroxine"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف عصبي بسبب قصور الغدة.",
+   "treatmentSummary": "ليفوثيروكسين.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neuropathy-amyloid",
+   "nameAr": "الاعتلال العصبي النشواني",
+   "nameEn": "Amyloid Neuropathy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-electrophoresis"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تلف عصبي بسبب الأميلويد.",
+   "treatmentSummary": "علاج الأميلويد.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neuropathy-paraneoplastic",
+   "nameAr": "الاعتلال العصبي المجاور للورم",
+   "nameEn": "Paraneoplastic Neuropathy",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-onconeural-antibodies",
+    "test-ct-chest"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف عصبي مناعي بسبب ورم.",
+   "treatmentSummary": "كورتيزون، علاج الورم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-plexopathy-diabetic",
+   "nameAr": "اعتلال الضفيرة السكري",
+   "nameEn": "Diabetic Plexopathy",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-emg"
+   ],
+   "drugIds": [
+    "drug-pregabalin"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف ضفيرة عصبية بسبب السكري.",
+   "treatmentSummary": "ضبط السكر، بريجابالين.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-plexopathy-radiation",
+   "nameAr": "اعتلال الضفيرة الإشعاعي",
+   "nameEn": "Radiation Plexopathy",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-emg"
+   ],
+   "drugIds": [
+    "drug-pregabalin"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف ضفيرة عصبية بعد إشعاع.",
+   "treatmentSummary": "علاج طبيعي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-plexopathy-neoplastic",
+   "nameAr": "اعتلال الضفيرة الورمي",
+   "nameEn": "Neoplastic Plexopathy",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-weakness",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تلف ضفيرة عصبية بسبب سرطان.",
+   "treatmentSummary": "علاج الورم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-radiculopathy-cervical",
+   "nameAr": "اعتلال الجذور العنقية",
+   "nameEn": "Cervical Radiculopathy",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-numbness",
+    "sym-weakness",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-emg"
+   ],
+   "drugIds": [
+    "drug-ibuprofen",
+    "drug-pregabalin"
+   ],
+   "redFlagIds": [],
+   "definition": "ضغط جذور عصبية في الرقبة.",
+   "treatmentSummary": "مسكنات، علاج طبيعي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cauda-equina",
+   "nameAr": "متلازمة ذيل الفرس",
+   "nameEn": "Cauda Equina Syndrome",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-incontinence",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-spine"
+   ],
+   "drugIds": [
+    "drug-dexamethasone"
+   ],
+   "redFlagIds": [
+    "rf-incontinence"
+   ],
+   "definition": "ضغط جذور ذيل الفرس، طارئ جراحي.",
+   "treatmentSummary": "جراحة عاجلة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-sciatica",
+   "nameAr": "عرق النسا",
+   "nameEn": "Sciatica",
+   "specialtyId": "spec-orthopedics",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-pain",
+    "sym-numbness"
+   ],
+   "testIds": [
+    "test-mri-spine"
+   ],
+   "drugIds": [
+    "drug-ibuprofen",
+    "drug-pregabalin"
+   ],
+   "redFlagIds": [
+    "rf-incontinence"
+   ],
+   "definition": "ألم في الساق بسبب ضغط العصب الوركي.",
+   "treatmentSummary": "مسكنات، علاج طبيعي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الأعصاب المحيطية والجذور والضفيرة",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-spinal-meningioma",
+   "nameAr": "ورم سحائي شوكي",
+   "nameEn": "Spinal Meningioma",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-spine"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم حميد في أغشية النخاع.",
+   "treatmentSummary": "جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-spinal-schwannoma",
+   "nameAr": "ورم شفاني شوكي",
+   "nameEn": "Spinal Schwannoma",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-weakness",
+    "sym-numbness"
+   ],
+   "testIds": [
+    "test-mri-spine"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم حميد من خلايا شوان.",
+   "treatmentSummary": "جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-ependymoma",
+   "nameAr": "ورم بطاني",
+   "nameEn": "Ependymoma",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-back-pain",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-spine",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم في القناة الشوكية.",
+   "treatmentSummary": "جراحة، إشعاع.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-astrocytoma",
+   "nameAr": "ورم نجمي",
+   "nameEn": "Astrocytoma",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-headache",
+    "sym-seizure"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-temozolomide"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "ورم دماغي من الخلايا النجمية.",
+   "treatmentSummary": "جراحة، تيموزولوميد.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-glioblastoma",
+   "nameAr": "ورم أرومي دبقي",
+   "nameEn": "Glioblastoma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-seizure",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-temozolomide"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "ورم دماغي خبيث.",
+   "treatmentSummary": "جراحة، كيميائي، إشعاعي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-oligodendroglioma",
+   "nameAr": "ورم قليل التغصنات",
+   "nameEn": "Oligodendroglioma",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-seizure",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-temozolomide"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "ورم دماغي نادر.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-medulloblastoma",
+   "nameAr": "ورم النخاع الأرومي",
+   "nameEn": "Medulloblastoma",
+   "specialtyId": "spec-pediatrics",
+   "symptomIds": [
+    "sym-headache",
+    "sym-vomiting"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم دماغي خبيث في الأطفال.",
+   "treatmentSummary": "جراحة، كيميائي، إشعاعي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-craniopharyngioma",
+   "nameAr": "ورم بلعومي قحفي",
+   "nameEn": "Craniopharyngioma",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-headache",
+    "sym-visual-disturbance"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-hormones"
+   ],
+   "drugIds": [
+    "drug-levothyroxine",
+    "drug-hydrocortisone"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم حميد قرب الغدة النخامية.",
+   "treatmentSummary": "جراحة، بدائل هرمونية.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-pituitary-apoplexy",
+   "nameAr": "احتشاء الغدة النخامية",
+   "nameEn": "Pituitary Apoplexy",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-headache",
+    "sym-visual-disturbance",
+    "sym-confusion"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-hormones"
+   ],
+   "drugIds": [
+    "drug-hydrocortisone"
+   ],
+   "redFlagIds": [],
+   "definition": "نزف أو احتشاء في الغدة النخامية.",
+   "treatmentSummary": "كورتيزون، جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "السكتات والأوعية الدماغية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-acoustic-neuroma",
+   "nameAr": "ورم العصب الثامن",
+   "nameEn": "Acoustic Neuroma",
+   "specialtyId": "spec-neurosurgery",
+   "symptomIds": [
+    "sym-hearing-loss",
+    "sym-dizziness",
+    "sym-tinnitus"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-audiometry"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم شفاني في العصب الثامن.",
+   "treatmentSummary": "مراقبة، جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neurofibroma",
+   "nameAr": "ورم ليفي عصبي",
+   "nameEn": "Neurofibroma",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-pain"
+   ],
+   "testIds": [
+    "test-biopsy",
+    "test-genetic"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم ليفي عصبي.",
+   "treatmentSummary": "جراحة إذا عرضي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-schwannoma",
+   "nameAr": "ورم شفاني",
+   "nameEn": "Schwannoma",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-pain",
+    "sym-numbness"
+   ],
+   "testIds": [
+    "test-mri",
+    "test-biopsy"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "ورم شفاني في أي عصب.",
+   "treatmentSummary": "جراحة.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أورام الجهاز العصبي",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-carcinomatous-meningitis",
+   "nameAr": "التهاب السحايا السرطاني",
+   "nameEn": "Carcinomatous Meningitis",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-confusion",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-lumbar-puncture"
+   ],
+   "drugIds": [
+    "drug-methotrexate"
+   ],
+   "redFlagIds": [],
+   "definition": "انتشار سرطاني في السحايا.",
+   "treatmentSummary": "كيميائي داخل القراب.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-paraneoplastic-cerebellar",
+   "nameAr": "التنكس المخيخي المجاور للورم",
+   "nameEn": "Paraneoplastic Cerebellar Degeneration",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-dizziness",
+    "sym-speech-difficulty"
+   ],
+   "testIds": [
+    "test-onconeural-antibodies",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone"
+   ],
+   "redFlagIds": [],
+   "definition": "تلف مخيخي مناعي بسبب ورم.",
+   "treatmentSummary": "كورتيزون، علاج الورم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "أمراض الحركة والتنكس",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-anti-nmda",
+   "nameAr": "التهاب الدماغ بـ NMDA",
+   "nameEn": "Anti-NMDA Encephalitis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-seizure",
+    "sym-confusion"
+   ],
+   "testIds": [
+    "test-nmda-antibodies",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone",
+    "drug-ivig"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "التهاب دماغي مناعي.",
+   "treatmentSummary": "كورتيزون، IVIG، علاج الورم.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-cns-lupus",
+   "nameAr": "الذئبة العصبية",
+   "nameEn": "CNS Lupus",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-seizure",
+    "sym-confusion",
+    "sym-headache"
+   ],
+   "testIds": [
+    "test-ana",
+    "test-mri-brain",
+    "test-lumbar-puncture"
+   ],
+   "drugIds": [
+    "drug-methylprednisolone",
+    "drug-cyclophosphamide"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "إصابة دماغية بمرض الذئبة.",
+   "treatmentSummary": "كورتيزون، سيكلوفوسفاميد.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neurosarcoid",
+   "nameAr": "الساركويد العصبي",
+   "nameEn": "Neurosarcoidosis",
+   "specialtyId": "spec-neurology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-seizure",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-biopsy"
+   ],
+   "drugIds": [
+    "drug-prednisolone"
+   ],
+   "redFlagIds": [
+    "rf-seizure"
+   ],
+   "definition": "ساركويد يصيب الجهاز العصبي.",
+   "treatmentSummary": "كورتيزون.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-behcet-neuro",
+   "nameAr": "مرض بهجت العصبي",
+   "nameEn": "Neuro-Behçet",
+   "specialtyId": "spec-rheumatology",
+   "symptomIds": [
+    "sym-headache",
+    "sym-weakness",
+    "sym-fever"
+   ],
+   "testIds": [
+    "test-mri-brain",
+    "test-lumbar-puncture"
+   ],
+   "drugIds": [
+    "drug-prednisolone",
+    "drug-azathioprine-msk"
+   ],
+   "redFlagIds": [],
+   "definition": "إصابة عصبية بمرض بهجت.",
+   "treatmentSummary": "كورتيزون، أزاثيوبرين.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-neurosyphilis-2",
+   "nameAr": "الزهري العصبي المتقدم",
+   "nameEn": "Late Neurosyphilis",
+   "specialtyId": "spec-infectious-disease",
+   "symptomIds": [
+    "sym-memory-loss",
+    "sym-confusion",
+    "sym-weakness"
+   ],
+   "testIds": [
+    "test-vdrl",
+    "test-lumbar-puncture"
+   ],
+   "drugIds": [
+    "drug-penicillin-g"
+   ],
+   "redFlagIds": [],
+   "definition": "مرحلة متقدمة من الزهري العصبي.",
+   "treatmentSummary": "بنسلين G وريدي.",
+   "category": "الأعصاب",
+   "categoryAr": "الأعصاب",
+   "system": "الأعصاب",
+   "bodySystem": "الأعصاب",
+   "subcategory": "التهابات ومناعة الأعصاب",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "neuro",
+   "classificationEmbedded": true
+  }
+ ]
+}

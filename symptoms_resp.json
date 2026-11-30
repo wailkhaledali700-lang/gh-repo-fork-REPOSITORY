@@ -1,0 +1,69 @@
+{
+ "packageId": "symptoms-resp-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "symptoms",
+ "recordCount": 10,
+ "records": [
+  {
+   "id": "sym-cough",
+   "nameAr": "السعال (الكحة)",
+   "nameEn": "Cough",
+   "category": "أعراض تنفسية (Respiratory)"
+  },
+  {
+   "id": "sym-dyspnea",
+   "nameAr": "ضيق التنفس",
+   "nameEn": "Dyspnea",
+   "category": "أعراض تنفسية (Respiratory)"
+  },
+  {
+   "id": "sym-wheezing",
+   "nameAr": "الأزيز الصدري (الصفير)",
+   "nameEn": "Wheezing",
+   "category": "أعراض تنفسية (Respiratory)"
+  },
+  {
+   "id": "sym-hemoptysis",
+   "nameAr": "نفث الدم",
+   "nameEn": "Hemoptysis",
+   "category": "أعراض تنفسية (Respiratory)"
+  },
+  {
+   "id": "sym-sore-throat",
+   "nameAr": "ألم الحلق",
+   "nameEn": "Sore Throat",
+   "category": "أعراض تنفسية (Respiratory)"
+  },
+  {
+   "id": "sym-runny-nose",
+   "nameAr": "سيلان الأنف",
+   "nameEn": "Rhinorrhea",
+   "category": "أعراض تنفسية (Respiratory)"
+  },
+  {
+   "id": "sym-nasal-congestion",
+   "nameAr": "احتقان الأنف",
+   "nameEn": "Nasal Congestion",
+   "category": "أعراض تنفسية (Respiratory)"
+  },
+  {
+   "id": "sym-sneezing",
+   "nameAr": "العطاس",
+   "nameEn": "Sneezing",
+   "category": "أعراض تنفسية (Respiratory)"
+  },
+  {
+   "id": "sym-cyanosis",
+   "nameAr": "ازرقاق الشفاه أو الأطراف",
+   "nameEn": "Cyanosis",
+   "category": "أعراض تنفسية (Respiratory)"
+  },
+  {
+   "id": "sym-snoring",
+   "nameAr": "الشخير",
+   "nameEn": "Snoring",
+   "category": "أعراض تنفسية (Respiratory)"
+  }
+ ]
+}

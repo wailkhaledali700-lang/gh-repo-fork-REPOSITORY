@@ -1,0 +1,69 @@
+{
+ "packageId": "symptoms-neuro-v1",
+ "packageVersion": "1.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "symptoms",
+ "recordCount": 10,
+ "records": [
+  {
+   "id": "sym-headache",
+   "nameAr": "الصداع",
+   "nameEn": "Headache",
+   "category": "أعراض عصبية (Neurological)"
+  },
+  {
+   "id": "sym-dizziness",
+   "nameAr": "الدوخة / الدوار",
+   "nameEn": "Dizziness",
+   "category": "أعراض عصبية (Neurological)"
+  },
+  {
+   "id": "sym-seizure",
+   "nameAr": "تشنج / نوبة صرع",
+   "nameEn": "Seizure",
+   "category": "أعراض عصبية (Neurological)"
+  },
+  {
+   "id": "sym-weakness",
+   "nameAr": "الضعف العام",
+   "nameEn": "Weakness",
+   "category": "أعراض عصبية (Neurological)"
+  },
+  {
+   "id": "sym-numbness",
+   "nameAr": "الخدر والتنميل",
+   "nameEn": "Numbness and tingling",
+   "category": "أعراض عصبية (Neurological)"
+  },
+  {
+   "id": "sym-tremor",
+   "nameAr": "الرجفة (الرعشة)",
+   "nameEn": "Tremor",
+   "category": "أعراض عصبية (Neurological)"
+  },
+  {
+   "id": "sym-memory-loss",
+   "nameAr": "فقدان الذاكرة",
+   "nameEn": "Memory Loss",
+   "category": "أعراض عصبية (Neurological)"
+  },
+  {
+   "id": "sym-confusion",
+   "nameAr": "التشوش الذهني",
+   "nameEn": "Confusion",
+   "category": "أعراض عصبية (Neurological)"
+  },
+  {
+   "id": "sym-visual-disturbance",
+   "nameAr": "اضطراب الرؤية",
+   "nameEn": "Visual disturbance",
+   "category": "أعراض عصبية (Neurological)"
+  },
+  {
+   "id": "sym-speech-difficulty",
+   "nameAr": "صعوبة التحدث",
+   "nameEn": "Speech difficulty",
+   "category": "أعراض عصبية (Neurological)"
+  }
+ ]
+}

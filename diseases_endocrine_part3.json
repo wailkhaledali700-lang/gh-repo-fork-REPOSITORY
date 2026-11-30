@@ -1,0 +1,800 @@
+{
+ "packageId": "diseases-endocrine-part3",
+ "packageVersion": "3.0.0",
+ "schemaVersion": "3.0",
+ "packageType": "diseases",
+ "recordCount": 28,
+ "records": [
+  {
+   "id": "dis-tsh-oma",
+   "nameAr": "ورم TSH النخامي",
+   "nameEn": "TSH-oma",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ft4",
+    "test-mri-brain"
+   ],
+   "drugIds": [
+    "drug-methimazole"
+   ],
+   "redFlagIds": [],
+   "definition": "ورم نخامي يفرز TSH.",
+   "treatmentSummary": "ميثيمازول، جراحة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد الكظرية والنخامية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thyrotoxicosis",
+   "nameAr": "التسمم الدرقي",
+   "nameEn": "Thyrotoxicosis",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-weight-loss",
+    "sym-night-sweats"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ft4",
+    "test-trab"
+   ],
+   "drugIds": [
+    "drug-methimazole",
+    "drug-propranolol"
+   ],
+   "redFlagIds": [],
+   "definition": "زيادة هرمونات الغدة الدرقية.",
+   "treatmentSummary": "ميثيمازول، بيتا بلوكر.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-subclinical-hyper",
+   "nameAr": "فرط الدرقية تحت السريري",
+   "nameEn": "Subclinical Hyperthyroidism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-palpitations"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ft4"
+   ],
+   "drugIds": [
+    "drug-methimazole"
+   ],
+   "redFlagIds": [],
+   "definition": "انخفاض TSH مع طبيعي FT4.",
+   "treatmentSummary": "متابعة، ميثيمازول.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-t3-toxicosis",
+   "nameAr": "التسمم بـ T3",
+   "nameEn": "T3 Toxicosis",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ft3"
+   ],
+   "drugIds": [
+    "drug-methimazole",
+    "drug-propranolol"
+   ],
+   "redFlagIds": [],
+   "definition": "فرط درقية بسبب T3.",
+   "treatmentSummary": "ميثيمازول، بيتا بلوكر.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thyroiditis",
+   "nameAr": "التهاب الغدة الدرقية",
+   "nameEn": "Thyroiditis",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ft4",
+    "test-esr"
+   ],
+   "drugIds": [
+    "drug-ibuprofen",
+    "drug-propranolol"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب الغدة الدرقية.",
+   "treatmentSummary": "مسكنات، بيتا بلوكر.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-postpartum-thyroiditis",
+   "nameAr": "التهاب الغدة الدرقية بعد الولادة",
+   "nameEn": "Postpartum Thyroiditis",
+   "specialtyId": "spec-obstetrics-gynecology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-palpitations"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ft4"
+   ],
+   "drugIds": [
+    "drug-levothyroxine"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب درقي بعد الولادة.",
+   "treatmentSummary": "ليفوثيروكسين.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hashimoto",
+   "nameAr": "التهاب هاشيموتو",
+   "nameEn": "Hashimoto's Thyroiditis",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-weight-gain",
+    "sym-constipation"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ft4",
+    "test-tpo"
+   ],
+   "drugIds": [
+    "drug-levothyroxine"
+   ],
+   "redFlagIds": [],
+   "definition": "التهاب درقي مناعي.",
+   "treatmentSummary": "ليفوثيروكسين.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-subclinical-hypo",
+   "nameAr": "قصور الدرقية تحت السريري",
+   "nameEn": "Subclinical Hypothyroidism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-weight-gain"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ft4"
+   ],
+   "drugIds": [
+    "drug-levothyroxine"
+   ],
+   "redFlagIds": [],
+   "definition": "ارتفاع TSH مع طبيعي FT4.",
+   "treatmentSummary": "ليفوثيروكسين حسب الحالة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-myxdema",
+   "nameAr": "الوذمة المخاطية",
+   "nameEn": "Myxedema",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-weight-gain"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ft4"
+   ],
+   "drugIds": [
+    "drug-levothyroxine"
+   ],
+   "redFlagIds": [],
+   "definition": "قصور درقي شديد مع وذمة.",
+   "treatmentSummary": "ليفوثيروكسين وريدي.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-myxdema-coma",
+   "nameAr": "غيبوبة الوذمة المخاطية",
+   "nameEn": "Myxedema Coma",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-confusion",
+    "sym-syncope",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ft4",
+    "test-electrolytes"
+   ],
+   "drugIds": [
+    "drug-levothyroxine",
+    "drug-hydrocortisone"
+   ],
+   "redFlagIds": [],
+   "definition": "قصور درقي حاد مهدد للحياة.",
+   "treatmentSummary": "ليفوثيروكسين وريدي، كورتيزون.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thyroid-nodule",
+   "nameAr": "عقيدة الغدة الدرقية",
+   "nameEn": "Thyroid Nodule",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ultrasound",
+    "test-fna"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "عقيدة درقية.",
+   "treatmentSummary": "متابعة، خزعة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-multinodular-goiter",
+   "nameAr": "تضخم الدرقية العقدي",
+   "nameEn": "Multinodular Goiter",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-ultrasound"
+   ],
+   "drugIds": [
+    "drug-levothyroxine"
+   ],
+   "redFlagIds": [],
+   "definition": "تضخم درقي بعدة عقيدات.",
+   "treatmentSummary": "متابعة، جراحة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thyroid-cancer-pap",
+   "nameAr": "سرطان الغدة الدرقية الحليمي",
+   "nameEn": "Papillary Thyroid Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-ultrasound",
+    "test-fna",
+    "test-thyroglobulin"
+   ],
+   "drugIds": [
+    "drug-levothyroxine"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان درقي حليمي.",
+   "treatmentSummary": "استئصال، يود مشع، ليفوثيروكسين.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thyroid-cancer-follicular",
+   "nameAr": "سرطان الغدة الدرقية الجريبي",
+   "nameEn": "Follicular Thyroid Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-fna",
+    "test-thyroglobulin"
+   ],
+   "drugIds": [
+    "drug-levothyroxine"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان درقي جريبي.",
+   "treatmentSummary": "استئصال، يود مشع.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thyroid-cancer-medullary",
+   "nameAr": "سرطان الغدة الدرقية النخاعي",
+   "nameEn": "Medullary Thyroid Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-diarrhea"
+   ],
+   "testIds": [
+    "test-calcitonin",
+    "test-fna",
+    "test-genetic"
+   ],
+   "drugIds": [
+    "drug-vandetanib"
+   ],
+   "redFlagIds": [],
+   "definition": "سرطان درقي نخاعي.",
+   "treatmentSummary": "استئصال، فانديتانيب.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-thyroid-cancer-anaplastic",
+   "nameAr": "سرطان الغدة الدرقية الكشمي",
+   "nameEn": "Anaplastic Thyroid Cancer",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling",
+    "sym-dyspnea"
+   ],
+   "testIds": [
+    "test-fna",
+    "test-ct-neck"
+   ],
+   "drugIds": [],
+   "redFlagIds": [
+    "rf-dyspnea-severe"
+   ],
+   "definition": "سرطان درقي كشمي سريع.",
+   "treatmentSummary": "جراحة، كيميائي.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-mtc-mtc",
+   "nameAr": "سرطان الغدة الدرقية الوراثي",
+   "nameEn": "Hereditary MTC",
+   "specialtyId": "spec-oncology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-ret-mutation"
+   ],
+   "drugIds": [
+    "drug-vandetanib"
+   ],
+   "redFlagIds": [],
+   "definition": "شكل وراثي من MTC (MEN2).",
+   "treatmentSummary": "استئصال درقي وقائي.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدة الدرقية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-men1",
+   "nameAr": "متلازمة MEN1",
+   "nameEn": "MEN1",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-abdominal-pain",
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-genetic",
+    "test-calcium",
+    "test-pth",
+    "test-gastrin"
+   ],
+   "drugIds": [
+    "drug-octreotide",
+    "drug-omeprazole"
+   ],
+   "redFlagIds": [],
+   "definition": "أورام متعددة في الغدد الصماء.",
+   "treatmentSummary": "حسب الورم.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "أورام الغدد والمتلازمات الوراثية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-men2",
+   "nameAr": "متلازمة MEN2",
+   "nameEn": "MEN2",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-palpitations",
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-genetic",
+    "test-calcitonin",
+    "test-catecholamines"
+   ],
+   "drugIds": [
+    "drug-phenoxybenzamine"
+   ],
+   "redFlagIds": [],
+   "definition": "MEN2 مع سرطان درقي نخاعي وقواتم.",
+   "treatmentSummary": "جراحة.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "أورام الغدد والمتلازمات الوراثية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-carney",
+   "nameAr": "متلازمة كارني",
+   "nameEn": "Carney Complex",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-rash",
+    "sym-palpitations"
+   ],
+   "testIds": [
+    "test-genetic",
+    "test-cortisol"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "متلازمة أورام متعددة.",
+   "treatmentSummary": "حسب الورم.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "أورام الغدد والمتلازمات الوراثية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-gyn-comastia",
+   "nameAr": "تضخم الثدي عند الرجال",
+   "nameEn": "Gynecomastia",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-localized-swelling"
+   ],
+   "testIds": [
+    "test-testosterone",
+    "test-estradiol",
+    "test-hcg"
+   ],
+   "drugIds": [],
+   "redFlagIds": [],
+   "definition": "تضخم الثدي عند الذكور.",
+   "treatmentSummary": "علاج السبب.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد التناسلية والهرمونات الجنسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hirsutism",
+   "nameAr": "الشعرانية",
+   "nameEn": "Hirsutism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [],
+   "testIds": [
+    "test-testosterone",
+    "test-dheas",
+    "test-17-oh-progesterone"
+   ],
+   "drugIds": [
+    "drug-spironolactone",
+    "drug-combined-oral-contraceptive"
+   ],
+   "redFlagIds": [],
+   "definition": "نمو شعر زائد عند النساء.",
+   "treatmentSummary": "سبيرونولاكتون، حبوب منع حمل.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد التناسلية والهرمونات الجنسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-premature-ovarian",
+   "nameAr": "فشل المبايض المبكر",
+   "nameEn": "Premature Ovarian Failure",
+   "specialtyId": "spec-obstetrics-gynecology",
+   "symptomIds": [
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-fsh",
+    "test-estradiol",
+    "test-karyotype"
+   ],
+   "drugIds": [
+    "drug-estradiol-hrt"
+   ],
+   "redFlagIds": [],
+   "definition": "فشل مبكر لوظيفة المبايض.",
+   "treatmentSummary": "إستروجين بديل.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد التناسلية والهرمونات الجنسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-turner",
+   "nameAr": "متلازمة تيرنر",
+   "nameEn": "Turner Syndrome",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-karyotype",
+    "test-fsh"
+   ],
+   "drugIds": [
+    "drug-estradiol-hrt",
+    "drug-gh"
+   ],
+   "redFlagIds": [],
+   "definition": "نقص كروموسوم X عند الإناث.",
+   "treatmentSummary": "هرمون النمو، إستروجين.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "أورام الغدد والمتلازمات الوراثية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-klinefelter",
+   "nameAr": "متلازمة كلاينفلتر",
+   "nameEn": "Klinefelter Syndrome",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-karyotype",
+    "test-testosterone"
+   ],
+   "drugIds": [
+    "drug-testosterone-gel"
+   ],
+   "redFlagIds": [],
+   "definition": "زيادة كروموسوم X عند الذكور.",
+   "treatmentSummary": "تستوستيرون بديل.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "أورام الغدد والمتلازمات الوراثية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypogonadism-male",
+   "nameAr": "قصور الغدد التناسلية الذكرية",
+   "nameEn": "Male Hypogonadism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-testosterone",
+    "test-lh",
+    "test-fsh"
+   ],
+   "drugIds": [
+    "drug-testosterone-gel"
+   ],
+   "redFlagIds": [],
+   "definition": "نقص التستوستيرون.",
+   "treatmentSummary": "تستوستيرون بديل.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد التناسلية والهرمونات الجنسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-hypogonadism-female",
+   "nameAr": "قصور الغدد التناسلية الأنثوية",
+   "nameEn": "Female Hypogonadism",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue"
+   ],
+   "testIds": [
+    "test-estradiol",
+    "test-lh",
+    "test-fsh"
+   ],
+   "drugIds": [
+    "drug-estradiol-hrt"
+   ],
+   "redFlagIds": [],
+   "definition": "نقص الإستروجين.",
+   "treatmentSummary": "إستروجين بديل.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "الغدد التناسلية والهرمونات الجنسية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  },
+  {
+   "id": "dis-polyglandular-autoimmune",
+   "nameAr": "قصور الغدد المتعدد المناعي",
+   "nameEn": "APS",
+   "specialtyId": "spec-endocrinology",
+   "symptomIds": [
+    "sym-fatigue",
+    "sym-weight-loss"
+   ],
+   "testIds": [
+    "test-tsh",
+    "test-cortisol",
+    "test-antibodies"
+   ],
+   "drugIds": [
+    "drug-levothyroxine",
+    "drug-hydrocortisone"
+   ],
+   "redFlagIds": [],
+   "definition": "قصور غدد متعدد مناعي.",
+   "treatmentSummary": "بدائل هرمونية.",
+   "category": "الغدد الصماء",
+   "categoryAr": "الغدد الصماء",
+   "system": "الغدد الصماء",
+   "bodySystem": "الغدد الصماء",
+   "subcategory": "أورام الغدد والمتلازمات الوراثية",
+   "classificationSource": "embedded-diseases-taxonomy",
+   "classificationSystemCode": "endocrine",
+   "classificationEmbedded": true
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+  "packageId": "tests-micro-absolute-final",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "tests",
+  "recordCount": 9,
+  "records": [
+    {
+      "id": "test-hcv-antibody",
+      "nameAr": "الأجسام المضادة لفيروس الكبد C",
+      "nameEn": "HCV Antibody",
+      "abbreviation": "Anti-HCV",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "الكشف عن فيروس الكبد C.",
+      "indications": [
+        "ارتفاع إنزيمات الكبد",
+        "الفحص الروتيني",
+        "قبل الجراحة",
+        "الفحص قبل الزواج"
+      ],
+      "referenceRange": {
+        "Anti_HCV": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (ELISA أو CMIA)."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-hepatitis-c"
+      ]
+    },
+    {
+      "id": "test-cmv-igm",
+      "nameAr": "الأجسام المضادة لـ CMV",
+      "nameEn": "CMV IgM",
+      "abbreviation": "CMV",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "الكشف عن عدوى الفيروس المضخم للخلايا (CMV).",
+      "indications": [
+        "الحمل",
+        "نقص المناعة",
+        "بعد زرع الأعضاء",
+        "حمى غير معروفة"
+      ],
+      "referenceRange": {
+        "CMV_IgM": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": []
+    },
+    {
+      "id": "test-h-pylori-stool",
+      "nameAr": "مستضد جرثومة المعدة في البراز",
+      "nameEn": "H. pylori Stool Antigen",
+      "abbreviation": "H. pylori",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "الكشف عن جرثومة المعدة (H. pylori).",
+      "indications": [
+        "قرحة المعدة",
+        "ألم في المعدة",
+        "عسر هضم مزمن"
+      ],
+      "referenceRange": {
+        "H_pylori_Antigen": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس (EIA)."
+      },
+      "preparation": "إيقاف مضادات الحموضة (PPI) قبل الفحص بأسبوعين.",
+      "sampleType": "براز في حاوية معقمة.",
+      "turnaroundTime": "1-2 يوم.",
+      "linkedDiseases": [
+        "dis-peptic",
+        "dis-gastritis"
+      ],
+      "specimen": "براز",
+      "interpretationNote": "لا توقف الأدوية دون توجيه؛ توقيت الاختبار مهم",
+      "limitations": "الأدوية تقلل حساسية الاختبار",
+      "referenceRangeNote": "تضاف القيم المرجعية بعد تحديد طريقة المختبر والعمر والجنس والوحدات والتحقق من المصدر؛ لا تستخدم قيمة عامة غير موثقة.",
+      "clinicalStatus": "educational_draft",
+      "reviewStatus": "needs_medical_review"
+    },
+    {
+      "id": "test-h-pylori-breath",
+      "nameAr": "اختبار التنفس لجرثومة المعدة",
+      "nameEn": "Urea Breath Test",
+      "abbreviation": "UBT",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "الكشف عن جرثومة المعدة (H. pylori).",
+      "indications": [
+        "قرحة المعدة",
+        "متابعة العلاج"
+      ],
+      "referenceRange": {
+        "Urea_Breath_Test": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "صيام 6 ساعات. إيقاف المضادات الحيوية ومضادات الحموضة.",
+      "sampleType": "زفير (نفس) في كيس خاص.",
+      "turnaroundTime": "30 دقيقة - 24 ساعة.",
+      "linkedDiseases": [
+        "dis-peptic"
+      ]
+    },
+    {
+      "id": "test-malaria-smear",
+      "nameAr": "مسحة الملاريا",
+      "nameEn": "Malaria Blood Smear",
+      "abbreviation": "Malaria",
+      "category": "ميكروبيولوجيا - الطفيليات",
+      "clinicalPurpose": "الكشف عن طفيل البلازموديوم المسبب للملاريا.",
+      "indications": [
+        "حمى بعد السفر",
+        "قشعريرة",
+        "تعرق",
+        "فقر دم"
+      ],
+      "referenceRange": {
+        "Malaria_Smear": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة الصبغ (Giemsa)."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب K2-EDTA (بنفسجي).",
+      "turnaroundTime": "1-2 ساعة.",
+      "linkedDiseases": [
+        "dis-malaria"
+      ]
+    },
+    {
+      "id": "test-malaria-rapid",
+      "nameAr": "اختبار الملاريا السريع",
+      "nameEn": "Malaria Rapid Test",
+      "abbreviation": "RDT",
+      "category": "ميكروبيولوجيا - الطفيليات",
+      "clinicalPurpose": "الكشف السريع عن الملاريا في الطوارئ.",
+      "indications": [
+        "حمى بعد السفر",
+        "اشتباه ملاريا"
+      ],
+      "referenceRange": {
+        "Malaria_RDT": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم شعري (من الإصبع).",
+      "turnaroundTime": "15 دقيقة.",
+      "linkedDiseases": [
+        "dis-malaria"
+      ]
+    },
+    {
+      "id": "test-dengue-ns1",
+      "nameAr": "اختبار حمى الضنك (NS1)",
+      "nameEn": "Dengue NS1 Antigen",
+      "abbreviation": "NS1",
+      "category": "ميكروبيولوجيا - الفيروسات",
+      "clinicalPurpose": "الكشف المبكر عن حمى الضنك (أول 5 أيام).",
+      "indications": [
+        "حمى شديدة",
+        "طفح جلدي",
+        "ألم في العظام",
+        "صداع خلف العين"
+      ],
+      "referenceRange": {
+        "Dengue_NS1": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "1 ساعة.",
+      "linkedDiseases": [
+        "dis-dengue"
+      ]
+    },
+    {
+      "id": "test-torch",
+      "nameAr": "TORCH للنساء الحوامل",
+      "nameEn": "TORCH Panel",
+      "abbreviation": "TORCH",
+      "category": "ميكروبيولوجيا - الحمل",
+      "clinicalPurpose": "الكشف عن العدوى التي تؤثر على الجنين (توكسوبلازما، CMV، حصبة ألمانية، هربس).",
+      "indications": [
+        "الحمل (خاصة في الثلث الأول)",
+        "الإجهاض المتكرر",
+        "تشوهات الجنين"
+      ],
+      "referenceRange": {
+        "IgM": "سلبي",
+        "IgG": "سلبي أو إيجابي (مناعة)"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "دم وريدي في أنبوب SST (أصفر).",
+      "turnaroundTime": "2-3 أيام.",
+      "linkedDiseases": [
+        "dis-rubella"
+      ]
+    },
+    {
+      "id": "test-strep-pneumoniae-antigen",
+      "nameAr": "مستضد المكورات الرئوية في البول",
+      "nameEn": "Pneumococcal Urine Antigen",
+      "abbreviation": "SP-Ag",
+      "category": "ميكروبيولوجيا - البكتيريا",
+      "clinicalPurpose": "الكشف السريع عن المكورات الرئوية المسببة للالتهاب الرئوي.",
+      "indications": [
+        "الالتهاب الرئوي الشديد",
+        "حمى",
+        "ضيق نفس",
+        "سعال مع بلغم"
+      ],
+      "referenceRange": {
+        "Pneumococcal_Antigen": "سلبي"
+      },
+      "rangeVariation": {
+        "labMethod": "تختلف طريقة القياس."
+      },
+      "preparation": "لا يحتاج صياماً.",
+      "sampleType": "بول في حاوية معقمة.",
+      "turnaroundTime": "15-60 دقيقة.",
+      "linkedDiseases": [
+        "dis-pneumonia"
+      ]
+    }
+  ]
+}

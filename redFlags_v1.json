@@ -1,0 +1,73 @@
+{
+  "packageId": "core-redflags-v1",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "3.0",
+  "packageType": "redFlags",
+  "recordCount": 9,
+  "dependencies": [],
+  "records": [
+    {
+      "id": "rf-chest",
+      "nameAr": "ألم في الصدر ينتشر للذراع",
+      "nameEn": "Chest pain radiating to arm",
+      "urgency": "طوارئ قصوى",
+      "description": "قد يشير إلى احتشاء عضلة القلب."
+    },
+    {
+      "id": "rf-headache",
+      "nameAr": "صداع مفاجئ وشديد جداً",
+      "nameEn": "Sudden severe headache",
+      "urgency": "طوارئ قصوى",
+      "description": "قد يشير إلى نزيف تحت العنكبوتية."
+    },
+    {
+      "id": "rf-fever",
+      "nameAr": "حمى مع تيبس في الرقبة",
+      "nameEn": "Fever with neck stiffness",
+      "urgency": "طوارئ قصوى",
+      "description": "قد يشير إلى التهاب السحايا."
+    },
+    {
+      "id": "rf-breath",
+      "nameAr": "ضيق تنفس شديد ومفاجئ",
+      "nameEn": "Sudden severe shortness of breath",
+      "urgency": "طوارئ قصوى",
+      "description": "قد يشير إلى انصمام رئوي."
+    },
+    {
+      "id": "rf-bleed",
+      "nameAr": "نزيف مستمر لا يتوقف",
+      "nameEn": "Uncontrolled bleeding",
+      "urgency": "طوارئ",
+      "description": "يتطلب إسعافاً فورياً."
+    },
+    {
+      "id": "rf-belly",
+      "nameAr": "ألم بطن شديد وصلب",
+      "nameEn": "Severe rigid abdominal pain",
+      "urgency": "طوارئ قصوى",
+      "description": "قد يشير إلى التهاب الصفاق."
+    },
+    {
+      "id": "rf-preg",
+      "nameAr": "نزيف مهبلي أثناء الحمل",
+      "nameEn": "Vaginal bleeding in pregnancy",
+      "urgency": "طوارئ",
+      "description": "يجب تقييمه فوراً لاستبعاد الإجهاض أو الحمل خارج الرحم."
+    },
+    {
+      "id": "rf-eye",
+      "nameAr": "فقدان مفاجئ للرؤية",
+      "nameEn": "Sudden vision loss",
+      "urgency": "طوارئ",
+      "description": "قد يشير إلى جلطة في الشبكية أو شرايين العين."
+    },
+    {
+      "id": "rf-child",
+      "nameAr": "طفل خامل ولا يستجيب",
+      "nameEn": "Lethargic unresponsive child",
+      "urgency": "طوارئ قصوى",
+      "description": "علامة خطر شديدة تدل على تدهور الحالة."
+    }
+  ]
+}

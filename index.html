@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/x-icon" href="favicon.ico?v=1">
+  <link rel="apple-touch-icon" href="favicon.png?v=1">
+
+  <title>المرجع الطبي الشامل</title>
+
+  <link rel="stylesheet" href="css/style.css?v=117">
+  <link rel="stylesheet" href="css/store-styles.css?v=121">
+</head>
+
+<body>
+
+  <header class="app-header">
+
+    <div class="header-top">
+      <button type="button" id="homeButton" class="icon-button">🏠</button>
+      <h1 class="app-title">المرجع الطبي</h1>
+      <div style="display:flex;gap:6px;">
+        <button type="button" id="settingsButton" class="icon-button" title="الإعدادات">⚙️</button>
+        <button type="button" id="menuButton" class="icon-button">☰</button>
+      </div>
+    </div>
+
+    <div class="search-bar">
+      <input type="search" id="globalSearch" class="search-input"
+        placeholder="ابحث في الأدوية والأمراض والأعراض..." autocomplete="off">
+    </div>
+
+    <div class="status-bar">
+      <span id="systemStatus" class="status-text">جارٍ تهيئة التطبيق...</span>
+      <span id="totalRecords" class="total-records">0</span>
+    </div>
+
+    <div class="phase-bar">
+      <span id="phaseLabel" class="phase-label">جارٍ التهيئة...</span>
+    </div>
+
+    <div class="datetime-bar" style="text-align:center;font-size:12px;color:#8aa3a3;padding:2px 0 4px;">
+      <span id="dateTimeLabel">جارٍ تحميل التاريخ والوقت...</span>
+    </div>
+
+  </header>
+
+  <main id="mainContent" class="main-content">
+    <section class="panel">
+      <h2>جارٍ تحميل التطبيق...</h2>
+      <p class="hint">يرجى الانتظار حتى اكتمال تحميل قاعدة البيانات والواجهة.</p>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button type="button" id="navHome" class="nav-button active">
+      <span class="nav-icon">🏠</span>
+      <span class="nav-label">الرئيسية</span>
+    </button>
+    <button type="button" id="navSearch" class="nav-button">
+      <span class="nav-icon">🔍</span>
+      <span class="nav-label">البحث</span>
+    </button>
+    <button type="button" id="navTools" class="nav-button">
+      <span class="nav-icon">🩺</span>
+      <span class="nav-label">الأدوات</span>
+    </button>
+    <button type="button" id="navNotes" class="nav-button">
+      <span class="nav-icon">📝</span>
+      <span class="nav-label">المفكرة</span>
+    </button>
+    <button type="button" id="navMore" class="nav-button">
+      <span class="nav-icon">⚙️</span>
+      <span class="nav-label">المزيد</span>
+    </button>
+  </nav>
+
+  <script>
+    (function () {
+      "use strict";
+
+      function updateDateTime() {
+        var el = document.getElementById("dateTimeLabel");
+        if (!el) return;
+
+        try {
+          var now = new Date();
+          var fmt = new Intl.DateTimeFormat("ar-EG", {
+            weekday: "long",
+            day: "numeric",
+            month: "long",
+            year: "numeric",
+            hour: "numeric",
+            minute: "2-digit",
+            timeZone: "Asia/Aden"
+          });
+          el.textContent = fmt.format(now);
+        } catch (e) {
+          el.textContent = new Date().toLocaleString("ar-EG");
+        }
+      }
+
+      updateDateTime();
+      setInterval(updateDateTime, 30000);
+
+      function openMore() {
+        if (window.App &&
+            typeof window.App.renderClinicalToolsMenu === "function") {
+          try {
+            window.App.renderClinicalToolsMenu();
+            return;
+          } catch (e) {}
+        }
+
+        if (window.App &&
+            typeof window.App.renderMore === "function") {
+          try {
+            window.App.renderMore();
+            return;
+          } catch (e) {}
+        }
+
+        var hb = document.getElementById("navHome");
+        if (hb) hb.click();
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        var s = document.getElementById("settingsButton");
+        if (s) s.addEventListener("click", openMore);
+
+        var m = document.getElementById("navMore");
+        if (m) m.addEventListener("click", openMore);
+      });
+    })();
+  </script>
+
+  <!-- الملفات الأساسية -->
+  <script src="js/config.js?v=108"></script>
+  <script src="js/logger.js?v=108"></script>
+  <script src="js/db.js?v=108"></script>
+
+  <script src="js/app/state.js?v=108"></script>
+  <script src="js/app/constants.js?v=108"></script>
+  <script src="js/app/utils.js?v=108"></script>
+  <script src="js/app/manage.js?v=109"></script>
+
+  <!-- محمّل الحزم -->
+  <script src="js/app/package-loader.js?v=121"></script>
+
+  <!-- إعدادات وتقسيمات المتاجر -->
+  <script src="js/app/Store/00-store-shared-utils.js?v=120"></script>
+  <script src="js/app/Store/01-store-config.js?v=120"></script>
+  <script src="js/app/Store/02-store-data-taxonomies.js?v=120"></script>
+  <script src="js/app/Store/02b-store-data-classification-maps.js?v=120"></script>
+  <script src="js/app/Store/03-store-data-drugs-v2.js?v=120"></script>
+  <script src="js/app/Store/04-store-data-links.js?v=120"></script>
+  <script src="js/app/Store/05-compat-StoreTaxonomies.js?v=120"></script>
+
+  <!-- محرك التصنيف: بعد بيانات التقسيمات -->
+  <script src="js/app/classifiers/medical-classifiers.js?v=120"></script>
+
+  <!-- جسر توحيد MedicalClassifiers -->
+  <script src="js/app/Store/05b-medical-classifiers-bridge.js?v=120"></script>
+
+  <!-- ملفات تسجيل المصنفات: بعد المحرك والجسر -->
+  <script src="js/app/classifiers/diseases.js?v=120"></script>
+  <script src="js/app/classifiers/drugs.js?v=120"></script>
+  <script src="js/app/classifiers/symptoms.js?v=120"></script>
+  <script src="js/app/classifiers/tests.js?v=120"></script>
+  <script src="js/app/classifiers/imaging.js?v=120"></script>
+  <script src="js/app/classifiers/procedures.js?v=120"></script>
+  <script src="js/app/classifiers/drug-interactions.js?v=120"></script>
+  <script src="js/app/classifiers/red-flags.js?v=120"></script>
+  <script src="js/app/classifiers/rules.js?v=120"></script>
+  <script src="js/app/classifiers/sources.js?v=120"></script>
+  <script src="js/app/classifiers/clinical-cases.js?v=120"></script>
+
+  <!-- بيانات الأمراض والأدوية -->
+
+  <!-- محرك التصنيف الرسمي: التصنيف قبل العرض -->
+  <script src="js/app/Store/02c-store-classification-engine-fixed-1183.js?v=124"></script>
+
+  <!-- محرك عرض المتاجر بعد تسجيل المصنفات -->
+  <script src="js/app/Store/06-store-renderer-core.js?v=126"></script>
+  <script src="js/app/Store/07-store-detail-enhancer.js?v=120"></script>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const MAIN_SCRIPTS = [
+        "js/app/render-detail.js?v=110",
+        "js/app/search.js?v=144",
+        "js/app/home.js?v=135",
+        "js/app/tools-menu.js?v=109",
+        "js/app/calculators.js?v=131",
+        "js/app/interactions.js?v=108",
+        "js/app/symptom-checker.js?v=108",
+        "js/app/diagnosis.js?v=108",
+        "js/app/audit.js?v=108",
+        "js/app.js?v=121"
+      ];
+      const CRITICAL_SCRIPTS = new Set([
+        "js/app/render-detail.js",
+        "js/app/search.js",
+        "js/app/home.js",
+        "js/app.js"
+      ]);
+
+      function updateStatus(message) {
+        const el = document.getElementById("systemStatus");
+        if (el) el.textContent = message;
+      }
+
+      function updatePhase(message) {
+        const el = document.getElementById("phaseLabel");
+        if (el) el.textContent = message;
+      }
+
+      function showError(message) {
+        updateStatus("تعذر تشغيل التطبيق");
+        updatePhase("حدث خطأ أثناء التهيئة");
+
+        const main = document.getElementById("mainContent");
+
+        if (main) {
+          main.innerHTML = "";
+
+          const section = document.createElement("section");
+          section.className = "panel";
+
+          const heading = document.createElement("h2");
+          heading.textContent = "تعذر تحميل التطبيق";
+
+          const paragraph = document.createElement("p");
+          paragraph.className = "hint";
+          paragraph.textContent = message;
+
+          section.appendChild(heading);
+          section.appendChild(paragraph);
+          main.appendChild(section);
+        }
+
+        console.error("[Medical Reference] Bootstrap Error:", message);
+      }
+
+      function loadScript(src) {
+        return new Promise(function (resolve, reject) {
+          const script = document.createElement("script");
+          script.src = src;
+
+          script.onload = function () {
+            resolve(src);
+          };
+
+          script.onerror = function () {
+            reject(new Error("تعذر تحميل ملف JavaScript: " + src));
+          };
+
+          document.body.appendChild(script);
+        });
+      }
+
+      async function applyTaxonomy() {
+        try {
+          updateStatus("جارٍ تطبيق تصنيف الأمراض...");
+
+          const response = await fetch(
+            "packages/diseases-taxonomy.json",
+            { cache: "no-cache" }
+          );
+
+          if (!response.ok) {
+            console.warn("[taxonomy] لم يتم العثور على ملف التصنيف");
+            return 0;
+          }
+
+          const tax = await response.json();
+          const map = {};
+
+          (tax.diseases || []).forEach(function (disease) {
+            if (disease.id) map[disease.id] = disease;
+          });
+
+          console.info(
+            "[taxonomy] loaded " + Object.keys(map).length + " diseases"
+          );
+
+          const catalog = window.MedicalPackageCatalog;
+          let fixed = 0;
+          let total = 0;
+
+          if (catalog) {
+            const fixOne = function (record) {
+              if (!record || typeof record !== "object") return;
+
+              total++;
+
+              const item = map[record.id];
+
+              if (item) {
+                record.system_ar = item.system_ar;
+                record.system_en = item.system_en;
+                record.system_code = item.system_code;
+                record.subcategory_ar = item.subcategory_ar;
+                record.subcategory_en = item.subcategory_en;
+                record.category = item.system_ar;
+                record.system = item.system_ar;
+                record.classification = item.system_ar;
+                record._taxonomy_fixed = true;
+                fixed++;
+              }
+            };
+
+            if (Array.isArray(catalog)) {
+              catalog.forEach(fixOne);
+            } else {
+              Object.keys(catalog).forEach(function (key) {
+                const list = catalog[key];
+                if (Array.isArray(list)) list.forEach(fixOne);
+              });
+            }
+          }
+
+          console.info("[taxonomy] fixed " + fixed + " / " + total);
+
+          try {
+            const old = window.MedicalClassifiers.get("diseases") || {};
+            const merged = Object.assign({}, old);
+
+            merged.byId = map;
+            merged.systems = tax.systems || old.systems || [];
+
+            merged.classifyById = function (id) {
+              return map[id] || null;
+            };
+
+            if (typeof old.classify === "function") {
+              const oldClassify = old.classify.bind(old);
+
+              merged.classify = function (record) {
+                const item = record && map[record.id];
+                if (item) return item;
+                return oldClassify(record);
+              };
+            }
+
+            window.MedicalClassifiers.register("diseases", merged);
+            window.MedicalClassifiers.register("diseases-taxonomy", tax);
+
+            console.info("[taxonomy] classifier updated");
+          } catch (error) {
+            console.warn("[taxonomy] classifier update failed", error);
+          }
+
+          return fixed;
+
+        } catch (error) {
+          console.warn("[taxonomy] apply failed:", error);
+          return 0;
+        }
+      }
+
+      async function startApplication() {
+        try {
+          updateStatus("جارٍ تجهيز محمّل البيانات...");
+          updatePhase("المرحلة 1: تهيئة البيانات");
+
+          if (!window.MedicalPackageLoader) {
+            throw new Error(
+              "لم يتم العثور على js/app/package-loader.js"
+            );
+          }
+
+          updateStatus("جارٍ تحميل حزم البيانات...");
+          updatePhase("المرحلة 2: تحميل قاعدة البيانات");
+
+          const report =
+            await window.MedicalPackageLoader.loadAll();
+
+          if (!report) {
+            throw new Error(
+              "لم يُرجع محمّل الحزم تقرير التحميل."
+            );
+          }
+
+          if (!window.MedicalPackageCatalog) {
+            throw new Error(
+              "لم يتم إنشاء MedicalPackageCatalog."
+            );
+          }
+
+          if (report.failedFileCount > 0) {
+            console.warn(
+              "[Medical Reference] ملفات لم يتم تحميلها:",
+              report.failedFiles
+            );
+          }
+
+          if (report.skippedFileCount > 0) {
+            console.warn(
+              "[Medical Reference] ملفات تم تجاوزها:",
+              report.skippedFiles
+            );
+          }
+
+          console.info(
+            "[Medical Reference] Package loading completed:",
+            {
+              loadedFiles: report.loadedFileCount,
+              totalFiles: report.totalFiles,
+              failedFiles: report.failedFileCount,
+              skippedFiles: report.skippedFileCount,
+              records: report.totalRecords
+            }
+          );
+
+          const total = document.getElementById("totalRecords");
+
+          if (total) {
+            total.textContent =
+              report.totalRecords.toLocaleString("en-US");
+          }
+
+          updateStatus(
+            "تم تحميل " +
+            report.totalRecords.toLocaleString("en-US") +
+            " سجل"
+          );
+
+          let taxonomyFixed = 0;
+          try {
+            taxonomyFixed = await applyTaxonomy();
+          } catch (error) {
+            console.warn("[taxonomy] apply failed:", error);
+          }
+
+          if (taxonomyFixed > 0) {
+            updateStatus("تم تطبيق تصنيف الأمراض (" + taxonomyFixed + ")");
+          } else {
+            updateStatus("لم يتم تطبيق تصنيف الأمراض، نكمل بدون تصنيف");
+            console.warn("[taxonomy] لم يتم تطبيق التصنيف، نكمل بدون تصنيف");
+          }
+
+          for (let i = 0; i < MAIN_SCRIPTS.length; i++) {
+            updatePhase(
+              "المرحلة 3: تحميل الواجهة " +
+              (i + 1) +
+              " / " +
+              MAIN_SCRIPTS.length
+            );
+
+            try {
+              await loadScript(MAIN_SCRIPTS[i]);
+            } catch (error) {
+              console.warn(
+                "[Medical Reference] فشل تحميل ملف، نكمل للذي بعده:",
+                MAIN_SCRIPTS[i],
+                error
+              );
+              if (CRITICAL_SCRIPTS.has(MAIN_SCRIPTS[i].split("?")[0])) {
+                throw error;
+              }
+            }
+          }
+
+          // app.js may refresh the header from IndexedDB before package loading
+          // completes; restore the authoritative package count afterwards.
+          const finalTotal = document.getElementById("totalRecords");
+          if (finalTotal && report.totalRecords != null) {
+            finalTotal.textContent = Number(report.totalRecords).toLocaleString("en-US");
+          }
+          setTimeout(function () {
+            const delayedTotal = document.getElementById("totalRecords");
+            if (delayedTotal && report.totalRecords != null) {
+              delayedTotal.textContent = Number(report.totalRecords).toLocaleString("en-US");
+            }
+          }, 2000);
+
+          updateStatus("تم تحميل ملفات التطبيق");
+          updatePhase("اكتملت مرحلة تحميل الملفات");
+
+          console.info(
+            "[Medical Reference] All application scripts loaded."
+          );
+
+          console.info(
+            "[Medical Reference] Registered classifiers:",
+            Object.keys(
+              window.MedicalClassifiers?.registry || {}
+            )
+          );
+
+        } catch (error) {
+          showError(
+            error && error.message
+              ? error.message
+              : String(error)
+          );
+        }
+      }
+
+      startApplication();
+    })();
+  </script>
+
+  <script>
+    (function () {
+      "use strict";
+
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("./sw.js").catch(function (error) {
+          console.warn("[Medical Reference] تعذر تسجيل Service Worker", error);
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
